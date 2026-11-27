@@ -1,0 +1,130 @@
+--- a/integrated-reader.tex
++++ b/integrated-reader.tex
+@@ -6674,8 +6674,7 @@
+ 
+ 
+ مطالب این فصل ساخت دستگاه‌های عددی را در نظریهٔ طبیعی مجموعه‌ها عرضه
+-می‌کند. این مطالب از متن «نظریهٔ بازِ مجموعه‌ها» نوشتهٔ تیم باتن گرفته
+-شده است.
++می‌کند. این مطالب از کتاب «Open Set Theory» نوشتهٔ تیم باتن گرفته شده است.
+ 
+ 
+ \OLPEpubEnd{editorial}
+@@ -6699,7 +6698,7 @@
+ دو مشاهدهٔ بنیادی از این قرارند:
+ 	\begin{enumerate}
+ 		\item هر عدد صحیح را می‌توان به‌شکل $n - m$ نوشت، که در آن $n, m \in\Nat$.
+-		\item اطلاعات نهفته در عبارت $n - m$ را به‌همان اندازه می‌توان با زوج مرتب $\tuple{n, m}$ رمزگذاری کرد.
++		\item اطلاعات نهفته در عبارت $n - m$ را می‌توان با زوج مرتب $\tuple{n, m}$ نیز رمزگذاری کرد.
+ 	\end{enumerate}
+ از پیش می‌دانیم که زوج‌های مرتبِ اعداد طبیعی همان اعضایِ $\Nat^2$ هستند. همچنین فرض می‌کنیم که $\Nat$ را می‌شناسیم. پس بر پایهٔ دو مشاهدهٔ بالا، پیشنهاد ساده‌انگارانهٔ زیر به ذهن می‌رسد: \emph{اعداد صحیح را زوج‌های مرتبِ اعداد طبیعی در نظر بگیریم}.
+ 
+@@ -6815,8 +6814,8 @@
+ \begin{enumerate}
+ 	\item هر عدد گویا را می‌توان به‌شکل $\nicefrac{i}{j}$ نوشت،
+ 	که در آن $i$ و $j$ هر دو عدد صحیح‌اند، اما $j$ ناصفر است.
+-	\item اطلاعات نهفته در عبارت $\nicefrac{i}{j}$ را به‌همان اندازه
+-	می‌توان با زوج مرتب $\tuple{ i, j}$ رمزگذاری کرد.
++	\item اطلاعات نهفته در عبارت $\nicefrac{i}{j}$ را می‌توان
++	با زوج مرتب $\tuple{ i, j}$ نیز رمزگذاری کرد.
+ \end{enumerate}
+ رویکرد آشکار آن بود که اعداد گویا را \emph{همان} زوج‌های مرتبِ برگرفته
+ از $\Int \times (\Int \setminus \{0_\Int\})$ در نظر بگیریم. اما مانند
+@@ -6866,7 +6865,7 @@
+ 	\equivrep{a, b}{\Ratequiv} + \equivrep{c, d}{\Ratequiv} &= \equivrep{ad + bc,  bd}{\Ratequiv}\\
+ 	\equivrep{a, b}{\Ratequiv} \times \equivrep{c, d}{\Ratequiv} &= \equivrep{a  c, b d}{\Ratequiv}.
+ \intertext{برای تعریف $r \leq s$ روی این اعداد گویا، از این واقعیت بهره می‌بریم که
+-$r \le s$ اگر و تنها اگر $s - r$ منفی نباشد؛ یعنی $r - s$ را بتوان به‌شکل
++$r \le s$ اگر و تنها اگر $s - r$ منفی نباشد؛ یعنی $s - r$ را بتوان به‌شکل
+ $\nicefrac{i}{j}$ نوشت، که در آن $i$ نامنفی و $j$ مثبت است:}
+ 	\equivrep{a, b}{\Ratequiv} \leq \equivrep{c, d}{\Ratequiv} &\text{ iff }
+ 	\equivrep{c, d}{\Ratequiv} - \equivrep{a, b}{\Ratequiv} =
+@@ -6911,8 +6910,8 @@
+ \section{\OLPEpubHeadingNumber{@section}خط حقیقی}\ollabel{sec}
+ 
+ گام بعدی آن است که نشان دهیم چگونه می‌توان اعداد حقیقی را از اعداد
+-گویا ساخت. پیش از آن، باید دریابیم چه چیزی در اعداد حقیقی
+-\emph{متمایز} است.
++گویا ساخت. پیش از آن، باید دریابیم چه ویژگی‌ای اعداد حقیقی را
++\emph{متمایز} می‌کند.
+ 
+ اعداد حقیقی بسیار شبیه اعداد گویا رفتار می‌کنند. (از نظر فنی، هر دو
+ نمونه‌هایی از \emph{میدان‌های مرتب} هستند؛ برای تعریف آن به
+@@ -6991,7 +6990,7 @@
+ به‌آسانی می‌توان دید که اعداد گویا خاصیت تمامیت را ندارند. برای نمونه،
+ مجموعهٔ اعداد گویای کوچک‌تر از $\sqrt{2}$ را در نظر بگیرید؛ یعنی:
+ \[
+-	\Setabs{p \in \Rat}{p^2 < 2 \text{ or }p < 0}
++	\Setabs{p \in \Rat}{p^2 < 2 \text{ یا }p < 0}
+ \]
+ این مجموعه در اعداد گویا کران بالا دارد؛ برای نمونه، همهٔ اعضا<
+ آن از $3$ کوچک‌ترند. اما کوچک‌ترین کران بالای آن چیست؟ می‌خواهیم بگوییم
+@@ -7038,10 +7037,10 @@
+ \textbf{برش}\par
+ 
+ 
+-یک \emph{برش} $\alpha$ هر پارهٔ آغازینِ ناتهی و حقیقی از اعداد گویاست
+-که بزرگ‌ترین عضو ندارد. یعنی $\alpha$ برش است اگر و تنها اگر:
++یک \emph{برش} $\alpha$ پاره‌ای آغازین از اعداد گویاست که ناتهی است،
++با مجموعهٔ همهٔ اعداد گویا برابر نیست و بزرگ‌ترین عضو ندارد. یعنی $\alpha$ برش است اگر و تنها اگر:
+ \begin{enumerate}
+-	\item \emph{ناتهی و حقیقی}: $\emptyset \neq \alpha \subsetneq \Rat$
++	\item \emph{ناتهی و نابرابر با مجموعهٔ اعداد گویا}: $\emptyset \neq \alpha \subsetneq \Rat$
+ 	\item \emph{آغازین}: برای همهٔ $p,q \in \Rat$: اگر $p < q \in \alpha$، آنگاه $p \in \alpha$
+ 	\item \emph{بدون بیشینه}: برای هر $p \in \alpha$، عددی $q \in \alpha$ وجود دارد چنان‌که $p < q$
+ \end{enumerate}
+@@ -7088,23 +7087,23 @@
+ 
+ نخست ادعا می‌کنیم $\lambda$ یک برش است:
+ \begin{enumerate}
+-\item چون $S$ کران بالا دارد، دست‌کم یک برش در $S$ است، پس
++\item چون $S$ ناتهی است، دست‌کم یک برش در $S$ است، پس
+ $\emptyset \neq \lambda$. چون $S$ مجموعه‌ای از برش‌هاست، $\lambda
+ \subseteq \Rat$. چون $S$ کران بالا دارد، عددی $p \in \Rat$ هست که در
+ هیچ برش $\alpha \in S$ حضور ندارد. پس $p\notin \lambda$، و در نتیجه
+ $\lambda \subsetneq \Rat$.
+-\item فرض کنید $p < q \in \lambda$. پس $\alpha \in S$ای وجود دارد که
++\item فرض کنید $p < q \in \lambda$. پس برشی $\alpha \in S$ وجود دارد که
+ $q \in \alpha$. چون $\alpha$ برش است، $p \in \alpha$. بنابراین
+ $p \in \lambda$.
+-\item فرض کنید $p \in \lambda$. پس $\alpha \in S$ای وجود دارد که
+-$p \in \alpha$. چون $\alpha$ برش است، $q \in \alpha$ای وجود دارد که
++\item فرض کنید $p \in \lambda$. پس برشی $\alpha \in S$ وجود دارد که
++$p \in \alpha$. چون $\alpha$ برش است، عددی $q \in \alpha$ وجود دارد که
+ $p < q$. بنابراین $q \in \lambda$.
+ \end{enumerate}
+-این ادعا را ثابت می‌کند. افزون بر این، آشکارا $(\forall \alpha \in
++پس ادعا ثابت شد. افزون بر این، آشکارا $(\forall \alpha \in
+ S)\alpha \subseteq \bigcup S = \lambda$؛ یعنی\ $\lambda$ کران بالای
+ $S$ است. اکنون فرض کنید $\beta \in \mathbb{R}$ نیز کران بالا باشد، یعنی\ $(\forall
+ \alpha \in S)\alpha \subseteq \beta$. برای هر $p \in \Rat$،
+-اگر $p \in \lambda$، آنگاه $\alpha \in S$ای هست که $p \in \alpha$،
++اگر $p \in \lambda$، آنگاه برشی $\alpha \in S$ هست که $p \in \alpha$،
+ پس $p \in \beta$. با تعمیم، $\lambda \subseteq \beta$. بنابراین
+ $\lambda$ \emph{کوچک‌ترین} کران بالای $S$ است.
+ \end{proof}
+@@ -7121,7 +7120,7 @@
+ 	\alpha + \beta &= \Setabs{p + q}{p \in \alpha \land q \in \beta}\\
+ 
+ 	\alpha \times \beta &=
+-	\Setabs{p \times q}{0 \leq p \in \alpha \land 0 \leq q \in \beta} \cup 0^\mathbb{R} & \text{اگر }\alpha, \beta \geq 0_\Real
++	\Setabs{p \times q}{0 \leq p \in \alpha \land 0 \leq q \in \beta} \cup 0_\Real & \text{اگر }\alpha, \beta \geq 0_\Real
+ 
+ 
+ \end{align*}
+@@ -7134,12 +7133,12 @@
+ 	\alpha \times \beta &\defis
+ 	\begin{cases}
+ 		\mathord{-}\alpha \times \mathord{-}\beta &\text{اگر }\alpha < 0_\Real\text{ و }\beta < 0_\Real\\
+-		\mathord{-}(\mathord{-}\alpha \times \beta) &\text{اگر }\alpha < 0_\Real \text{ و }\beta > 0_\Real\\
+-		\mathord{-}(\alpha \times \mathord{-}\beta) &\text{اگر }\alpha > 0_\Real \text{ و }\beta < 0_\Real
++		\mathord{-}(\mathord{-}\alpha \times \beta) &\text{اگر }\alpha < 0_\Real \text{ و }\beta \geq 0_\Real\\
++		\mathord{-}(\alpha \times \mathord{-}\beta) &\text{اگر }\alpha \geq 0_\Real \text{ و }\beta < 0_\Real
+ 	\end{cases}
+ \end{align*}
+ سپس باید بررسی کنیم که هر یک از این تعریف‌ها همواره برشی به دست می‌دهد.
+-و در پایان باید نمایشی آسان (اما طولانی) عرضه کنیم که برش‌هایی که بدین
++و در پایان باید اثباتی ساده (اما طولانی) عرضه کنیم که برش‌هایی که بدین
+ شیوه تعریف شده‌اند دقیقاً چنان رفتار می‌کنند که باید. همهٔ این کارها را به
+ \olref[check]{sec} واگذار می‌کنیم.
+ 

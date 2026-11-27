@@ -1,0 +1,3173 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-sequent-reviewed-20261015\\integrated-reader.tex",
+    "bytes": 4303288,
+    "sha256": "81bc42bad2d67a5465e07e1f9247b7bc45d92b637f049e482d85efad81316ff8"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-sequent-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643645,
+    "sha256": "8f87865e71d5b0c9b563092ca1715fde9878f7e22188c21cc7e3411062eadcfc"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\natural-deduction-provability-reviewed-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4303632,
+    "sha256": "366a0191256d61ee5f210b89aa47648aa15a5818f60fe637adb0a4f37f9c2705"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\natural-deduction-provability-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4644153,
+    "sha256": "7c3206f4753c30ccda56820b997147f389235cedb121481ce807a8638c05215e"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\natural-deduction-provability-reviewed-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 72515,
+    "sha256": "23d2ebc8a060a24328cada06c2c04a6449f845ec4fbca5eacbf5795aa9c45525"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\natural_deduction_provability_stage.json",
+    "bytes": 3657,
+    "sha256": "f346b19d50cf860e0cd0fb8694b193ba5f52dbbd01a33a9ffe53a167fdc2c5db"
+  },
+  "rules": [
+    {
+      "id": "FA-ND85-C01",
+      "unit": "OLP-0085",
+      "chunk": "c00175",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ND",
+        "H5-RULES"
+      ],
+      "before": "قرار است دستگاه‌های استنتاج طبیعی با استدلال غیرصوریِ به‌کاررفته در\nبرهان‌های ریاضی تناظر نزدیکی داشته باشند (و ازاین‌رو تا حدی «طبیعی»\nهستند).",
+      "after": "دستگاه‌های استنتاج طبیعی طوری طراحی شده‌اند که به شیوهٔ استدلال\nغیرصوری در برهان‌های ریاضی نزدیک باشند (به همین دلیل تا حدی «طبیعی»\nهستند).",
+      "cumulative_before": "قرار است دستگاه‌های استنتاج طبیعی با استدلال غیرصوریِ به‌کاررفته در\r\nبرهان‌های ریاضی تناظر نزدیکی داشته باشند (و ازاین‌رو تا حدی «طبیعی»\r\nهستند).",
+      "cumulative_after": "دستگاه‌های استنتاج طبیعی طوری طراحی شده‌اند که به شیوهٔ استدلال\r\nغیرصوری در برهان‌های ریاضی نزدیک باشند (به همین دلیل تا حدی «طبیعی»\r\nهستند).",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C02",
+      "unit": "OLP-0085",
+      "chunk": "c00175",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "«!!{discharged}» می‌شوند",
+      "after": "«رفع» می‌شوند",
+      "cumulative_before": "«!!{discharged}» می‌شوند",
+      "cumulative_after": "«رفع» می‌شوند",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C03",
+      "unit": "OLP-0085",
+      "chunk": "c00175",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "H5-ASSUMPTION"
+      ],
+      "before": "هر !!{sentence}ای",
+      "after": "هر !!{sentence}‌ای",
+      "cumulative_before": "هر !!{sentence}ای",
+      "cumulative_after": "هر !!{sentence}‌ای",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C04",
+      "unit": "OLP-0085",
+      "chunk": "c00175",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES",
+        "H5-ASSUMPTION",
+        "MT9-SYNTAX"
+      ],
+      "before": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند؛ و اگر\n!!a{sentence} زیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید به‌درستی از\nیک قاعدهٔ استنتاج نتیجه شود. !!{sentence}s بالای استنتاج را\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\nمعرفی و یک قاعدهٔ حذف وجود دارد. این قواعد در نتیجه !!a{operator} را\nمعرفی می‌کنند یا !!a{operator} را از مقدمه‌ای از قاعده حذف می‌کنند.\nبرخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{!!{discharged}} شود.\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج !!{discharged}\nمی‌شود، به فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "after": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند. اگر !!a{sentence}‌ای\nزیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید با کاربرد درست یک قاعدهٔ\nاستنتاج از آن‌ها به دست آید. !!{sentence}sی بالای هر استنتاج را\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\nمعرفی و یک قاعدهٔ حذف وجود دارد. قاعدهٔ معرفی، !!a{operator} را در\nنتیجه معرفی می‌کند و قاعدهٔ حذف، !!a{operator} را از یکی از مقدمات\nحذف می‌کند. برخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{رفع} شود.\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج رفع می‌شود،\nبه فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "cumulative_before": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\r\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند؛ و اگر\r\n!!a{sentence} زیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید به‌درستی از\r\nیک قاعدهٔ استنتاج نتیجه شود. !!{sentence}s بالای استنتاج را\r\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\r\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\r\nمعرفی و یک قاعدهٔ حذف وجود دارد. این قواعد در نتیجه !!a{operator} را\r\nمعرفی می‌کنند یا !!a{operator} را از مقدمه‌ای از قاعده حذف می‌کنند.\r\nبرخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{!!{discharged}} شود.\r\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج !!{discharged}\r\nمی‌شود، به فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\r\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "cumulative_after": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\r\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند. اگر !!a{sentence}‌ای\r\nزیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید با کاربرد درست یک قاعدهٔ\r\nاستنتاج از آن‌ها به دست آید. !!{sentence}sی بالای هر استنتاج را\r\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\r\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\r\nمعرفی و یک قاعدهٔ حذف وجود دارد. قاعدهٔ معرفی، !!a{operator} را در\r\nنتیجه معرفی می‌کند و قاعدهٔ حذف، !!a{operator} را از یکی از مقدمات\r\nحذف می‌کند. برخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{رفع} شود.\r\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج رفع می‌شود،\r\nبه فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\r\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C01",
+      "unit": "OLP-0085",
+      "chunk": "c00378",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ND",
+        "H5-RULES"
+      ],
+      "before": "قرار است دستگاه‌های استنتاج طبیعی با استدلال غیرصوریِ به‌کاررفته در\nبرهان‌های ریاضی تناظر نزدیکی داشته باشند (و ازاین‌رو تا حدی «طبیعی»\nهستند).",
+      "after": "دستگاه‌های استنتاج طبیعی طوری طراحی شده‌اند که به شیوهٔ استدلال\nغیرصوری در برهان‌های ریاضی نزدیک باشند (به همین دلیل تا حدی «طبیعی»\nهستند).",
+      "cumulative_before": "قرار است دستگاه‌های استنتاج طبیعی با استدلال غیرصوریِ به‌کاررفته در\r\nبرهان‌های ریاضی تناظر نزدیکی داشته باشند (و ازاین‌رو تا حدی «طبیعی»\r\nهستند).",
+      "cumulative_after": "دستگاه‌های استنتاج طبیعی طوری طراحی شده‌اند که به شیوهٔ استدلال\r\nغیرصوری در برهان‌های ریاضی نزدیک باشند (به همین دلیل تا حدی «طبیعی»\r\nهستند).",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C02",
+      "unit": "OLP-0085",
+      "chunk": "c00378",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "«!!{discharged}» می‌شوند",
+      "after": "«رفع» می‌شوند",
+      "cumulative_before": "«!!{discharged}» می‌شوند",
+      "cumulative_after": "«رفع» می‌شوند",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C03",
+      "unit": "OLP-0085",
+      "chunk": "c00378",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "H5-ASSUMPTION"
+      ],
+      "before": "هر !!{sentence}ای",
+      "after": "هر !!{sentence}‌ای",
+      "cumulative_before": "هر !!{sentence}ای",
+      "cumulative_after": "هر !!{sentence}‌ای",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C04",
+      "unit": "OLP-0085",
+      "chunk": "c00378",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES",
+        "H5-ASSUMPTION",
+        "MT9-SYNTAX"
+      ],
+      "before": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند؛ و اگر\n!!a{sentence} زیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید به‌درستی از\nیک قاعدهٔ استنتاج نتیجه شود. !!{sentence}s بالای استنتاج را\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\nمعرفی و یک قاعدهٔ حذف وجود دارد. این قواعد در نتیجه !!a{operator} را\nمعرفی می‌کنند یا !!a{operator} را از مقدمه‌ای از قاعده حذف می‌کنند.\nبرخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{!!{discharged}} شود.\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج !!{discharged}\nمی‌شود، به فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "after": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند. اگر !!a{sentence}‌ای\nزیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید با کاربرد درست یک قاعدهٔ\nاستنتاج از آن‌ها به دست آید. !!{sentence}sی بالای هر استنتاج را\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\nمعرفی و یک قاعدهٔ حذف وجود دارد. قاعدهٔ معرفی، !!a{operator} را در\nنتیجه معرفی می‌کند و قاعدهٔ حذف، !!a{operator} را از یکی از مقدمات\nحذف می‌کند. برخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{رفع} شود.\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج رفع می‌شود،\nبه فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "cumulative_before": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\r\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند؛ و اگر\r\n!!a{sentence} زیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید به‌درستی از\r\nیک قاعدهٔ استنتاج نتیجه شود. !!{sentence}s بالای استنتاج را\r\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\r\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\r\nمعرفی و یک قاعدهٔ حذف وجود دارد. این قواعد در نتیجه !!a{operator} را\r\nمعرفی می‌کنند یا !!a{operator} را از مقدمه‌ای از قاعده حذف می‌کنند.\r\nبرخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{!!{discharged}} شود.\r\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج !!{discharged}\r\nمی‌شود، به فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\r\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "cumulative_after": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\r\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند. اگر !!a{sentence}‌ای\r\nزیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید با کاربرد درست یک قاعدهٔ\r\nاستنتاج از آن‌ها به دست آید. !!{sentence}sی بالای هر استنتاج را\r\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\r\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\r\nمعرفی و یک قاعدهٔ حذف وجود دارد. قاعدهٔ معرفی، !!a{operator} را در\r\nنتیجه معرفی می‌کند و قاعدهٔ حذف، !!a{operator} را از یکی از مقدمات\r\nحذف می‌کند. برخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{رفع} شود.\r\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج رفع می‌شود،\r\nبه فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\r\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND86-C05",
+      "unit": "OLP-0086",
+      "chunk": "c00177",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-CONNECTIVES",
+        "H5-RULES"
+      ],
+      "before": "یک !!{sentence} منفی",
+      "after": "یک !!{sentence} نفی‌شده",
+      "cumulative_before": "یک !!{sentence} منفی",
+      "cumulative_after": "یک !!{sentence} نفی‌شده",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND86-C06",
+      "unit": "OLP-0086",
+      "chunk": "c00177",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-CONNECTIVES",
+        "H5-RULES"
+      ],
+      "before": "یک !!{sentence} مثبت، یعنی~$!A$، را.",
+      "after": "خودِ !!{sentence}، یعنی~$!A$، را.",
+      "cumulative_before": "یک !!{sentence} مثبت، یعنی~$!A$، را.",
+      "cumulative_after": "خودِ !!{sentence}، یعنی~$!A$، را.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND86-C07",
+      "unit": "OLP-0086",
+      "chunk": "c00177",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، آن را اجازه می‌گیریم\nنه الزام.",
+      "after": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، منظور این است که\nرفع آن فرض مجاز است، نه الزامی.",
+      "cumulative_before": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، آن را اجازه می‌گیریم\r\nنه الزام.",
+      "cumulative_after": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، منظور این است که\r\nرفع آن فرض مجاز است، نه الزامی.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND86-C05",
+      "unit": "OLP-0086",
+      "chunk": "c00380",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-CONNECTIVES",
+        "H5-RULES"
+      ],
+      "before": "یک !!{sentence} منفی",
+      "after": "یک !!{sentence} نفی‌شده",
+      "cumulative_before": "یک !!{sentence} منفی",
+      "cumulative_after": "یک !!{sentence} نفی‌شده",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND86-C06",
+      "unit": "OLP-0086",
+      "chunk": "c00380",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-CONNECTIVES",
+        "H5-RULES"
+      ],
+      "before": "یک !!{sentence} مثبت، یعنی~$!A$، را.",
+      "after": "خودِ !!{sentence}، یعنی~$!A$، را.",
+      "cumulative_before": "یک !!{sentence} مثبت، یعنی~$!A$، را.",
+      "cumulative_after": "خودِ !!{sentence}، یعنی~$!A$، را.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND86-C07",
+      "unit": "OLP-0086",
+      "chunk": "c00380",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، آن را اجازه می‌گیریم\nنه الزام.",
+      "after": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، منظور این است که\nرفع آن فرض مجاز است، نه الزامی.",
+      "cumulative_before": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، آن را اجازه می‌گیریم\r\nنه الزام.",
+      "cumulative_after": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، منظور این است که\r\nرفع آن فرض مجاز است، نه الزامی.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND87-C01",
+      "unit": "OLP-0087",
+      "chunk": "c00382",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-TERMS",
+        "MT10-FREE-BOUND",
+        "H5-RULES"
+      ],
+      "before": "شرط اینکه متغیر ویژه نه در نتیجه‌ها و نه در هیچ فرضِ !!{undischarged}\nدر !!{derivation}s منتهی به مقدمات استنتاج \\Intro{\\lforall} یا\n\\Elim{\\lexists} رخ دهد، \\emph{شرط متغیر ویژه}\nنامیده می‌شود.",
+      "after": "شرط‌های عدم وقوعِ متغیر ویژه که برای دو قاعدهٔ \\Intro{\\lforall} و\n\\Elim{\\lexists} بیان کردیم، \\emph{شرط متغیر ویژه} نامیده می‌شوند.",
+      "cumulative_before": "شرط اینکه متغیر ویژه نه در نتیجه‌ها و نه در هیچ فرضِ !!{undischarged}\r\nدر !!{derivation}s منتهی به مقدمات استنتاج \\Intro{\\lforall} یا\r\n\\Elim{\\lexists} رخ دهد، \\emph{شرط متغیر ویژه}\r\nنامیده می‌شود.",
+      "cumulative_after": "شرط‌های عدم وقوعِ متغیر ویژه که برای دو قاعدهٔ \\Intro{\\lforall} و\r\n\\Elim{\\lexists} بیان کردیم، \\emph{شرط متغیر ویژه} نامیده می‌شوند.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND87-C02",
+      "unit": "OLP-0087",
+      "chunk": "c00382",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-TERMS",
+        "MT10-FREE-BOUND"
+      ],
+      "before": "در \\Intro{\\lexists} و \\Elim{\\lforall} هیچ محدودیتی وجود ندارد و\nترم~$t$ می‌تواند هر چیزی باشد؛ پس لازم نیست نگران هیچ شرطی باشیم. از",
+      "after": "در \\Intro{\\lexists} و \\Elim{\\lforall}، ترم~$t$ می‌تواند هر ترم\nبسته‌ای باشد؛ در این دو قاعده شرط متغیر ویژه نداریم. از",
+      "cumulative_before": "در \\Intro{\\lexists} و \\Elim{\\lforall} هیچ محدودیتی وجود ندارد و\r\nترم~$t$ می‌تواند هر چیزی باشد؛ پس لازم نیست نگران هیچ شرطی باشیم. از",
+      "cumulative_after": "در \\Intro{\\lexists} و \\Elim{\\lforall}، ترم~$t$ می‌تواند هر ترم\r\nبسته‌ای باشد؛ در این دو قاعده شرط متغیر ویژه نداریم. از",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND87-C03",
+      "unit": "OLP-0087",
+      "chunk": "c00382",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-TERMS",
+        "MT11-SENTENCE",
+        "H5-RULES",
+        "H5-ASSUMPTION"
+      ],
+      "before": "ایجاب می‌کند که !!{constant}~$a$ هیچ‌جا در نتیجه یا در یک فرض\n!!{undischarged} رخ ندهد. این شرط برای تضمین صحت دستگاه ضروری است؛ یعنی\nدر آن فقط !!{derive}s کردنِ !!{sentence}s از فرض‌های !!{undischarged}ی\nمجاز باشد که آن جمله‌ها از آن‌ها نتیجه می‌شوند. بدون این شرط، عبارت زیر\nمجاز می‌بود:",
+      "after": "برای !!{constant}~$a$ باید مطابق توضیح‌های بالا رعایت شود. این شرط\nبرای تضمین صحت دستگاه ضروری است؛ یعنی دستگاه تنها جمله‌هایی را از\nفرض‌های رفع‌نشده اشتقاق کند که از آن فرض‌ها نتیجه می‌شوند. بدون این\nشرط، اشتقاق زیر مجاز می‌بود:",
+      "cumulative_before": "ایجاب می‌کند که !!{constant}~$a$ هیچ‌جا در نتیجه یا در یک فرض\r\n!!{undischarged} رخ ندهد. این شرط برای تضمین صحت دستگاه ضروری است؛ یعنی\r\nدر آن فقط !!{derive}s کردنِ !!{sentence}s از فرض‌های !!{undischarged}ی\r\nمجاز باشد که آن جمله‌ها از آن‌ها نتیجه می‌شوند. بدون این شرط، عبارت زیر\r\nمجاز می‌بود:",
+      "cumulative_after": "برای !!{constant}~$a$ باید مطابق توضیح‌های بالا رعایت شود. این شرط\r\nبرای تضمین صحت دستگاه ضروری است؛ یعنی دستگاه تنها جمله‌هایی را از\r\nفرض‌های رفع‌نشده اشتقاق کند که از آن فرض‌ها نتیجه می‌شوند. بدون این\r\nشرط، اشتقاق زیر مجاز می‌بود:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND87-C13",
+      "unit": "OLP-0087",
+      "chunk": "c00382",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "!!{undischarged} در !!{derivation}s منتهی",
+      "after": "!!{undischarged} در !!{derivation}sی منتهی",
+      "cumulative_before": "!!{undischarged} در !!{derivation}s منتهی",
+      "cumulative_after": "!!{undischarged} در !!{derivation}sی منتهی",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C04",
+      "unit": "OLP-0088",
+      "chunk": "c00179",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "MT10-SEMANTICS"
+      ],
+      "before": "یا از یک، دو یا سه\n!!{derivation}s تشکیل می‌شود",
+      "after": "یا از یک، دو یا سه\n!!{derivation} تشکیل می‌شود",
+      "cumulative_before": "یا از یک، دو یا سه\r\n!!{derivation}s تشکیل می‌شود",
+      "cumulative_after": "یا از یک، دو یا سه\r\n!!{derivation} تشکیل می‌شود",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C05",
+      "unit": "OLP-0088",
+      "chunk": "c00179",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "MT11-SENTENCE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "\\emph{!!{derivation}} از !!a{sentence}~$!A$ از",
+      "after": "\\emph{!!{derivation}} برای !!a{sentence}~$!A$ از",
+      "cumulative_before": "\\emph{!!{derivation}} از !!a{sentence}~$!A$ از",
+      "cumulative_after": "\\emph{!!{derivation}} برای !!a{sentence}~$!A$ از",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C06",
+      "unit": "OLP-0088",
+      "chunk": "c00179",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "!!{discharged} می‌شوند",
+      "after": "رفع می‌شوند",
+      "cumulative_before": "!!{discharged} می‌شوند",
+      "cumulative_after": "رفع می‌شوند",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C07",
+      "unit": "OLP-0088",
+      "chunk": "c00179",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "اگر !!a{derivation} از $!A$ از~$\\Gamma$",
+      "after": "اگر !!a{derivation}ی برای $!A$ از~$\\Gamma$",
+      "cumulative_before": "اگر !!a{derivation} از $!A$ از~$\\Gamma$",
+      "cumulative_after": "اگر !!a{derivation}ی برای $!A$ از~$\\Gamma$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C08",
+      "unit": "OLP-0088",
+      "chunk": "c00179",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "اگر !!a{derivation} از~$!A$ وجود داشته باشد",
+      "after": "اگر !!a{derivation}ی برای~$!A$ وجود داشته باشد",
+      "cumulative_before": "اگر !!a{derivation} از~$!A$ وجود داشته باشد",
+      "cumulative_after": "اگر !!a{derivation}ی برای~$!A$ وجود داشته باشد",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C09",
+      "unit": "OLP-0088",
+      "chunk": "c00179",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "هر فرض !!{discharged} شده است",
+      "after": "هر فرض رفع شده است",
+      "cumulative_before": "هر فرض !!{discharged} شده است",
+      "cumulative_after": "هر فرض رفع شده است",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C10",
+      "unit": "OLP-0088",
+      "chunk": "c00179",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT11-SENTENCE",
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "قرار است این قواعد کلی باشند: می‌توانیم $!A$ و~$!B$ در آن را با هر\n!!{sentence}sی،",
+      "after": "این قواعد کلی‌اند: می‌توانیم $!A$ و~$!B$ در آن را با\n!!{sentence}sی دلخواه،",
+      "cumulative_before": "قرار است این قواعد کلی باشند: می‌توانیم $!A$ و~$!B$ در آن را با هر\r\n!!{sentence}sی،",
+      "cumulative_after": "این قواعد کلی‌اند: می‌توانیم $!A$ و~$!B$ در آن را با\r\n!!{sentence}sی دلخواه،",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C11",
+      "unit": "OLP-0088",
+      "chunk": "c00179",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "پس هر دو عبارت زیر !!{derivation}s\nدرستی خواهند بود:",
+      "after": "پس هر دو درخت زیر !!{derivation}sی\nدرستی هستند:",
+      "cumulative_before": "پس هر دو عبارت زیر !!{derivation}s\r\nدرستی خواهند بود:",
+      "cumulative_after": "پس هر دو درخت زیر !!{derivation}sی\r\nدرستی هستند:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C12",
+      "unit": "OLP-0088",
+      "chunk": "c00179",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES",
+        "H17-TREE"
+      ],
+      "before": "به یاد داشته باشید که رفع فرض‌ها اجازه است نه الزام: ناچار نیستیم فرض‌ها\nرا رفع کنیم. به‌ویژه، حتی اگر فرض‌ها در !!{derivation} حاضر نباشند نیز\nمی‌توانیم قاعده‌ای را اعمال کنیم. برای نمونه، عبارت زیر مجاز است، هرچند\nهیچ فرض~$!A$ای برای !!{discharged} شدن وجود ندارد:",
+      "after": "به یاد داشته باشید که رفع فرض‌ها مجاز است، نه الزامی: ناچار نیستیم\nفرض‌ها را رفع کنیم. به‌ویژه، حتی اگر فرض‌های مورد نظر در !!{derivation}\nنباشند نیز می‌توانیم قاعده را اعمال کنیم. برای نمونه، اشتقاق زیر مجاز\nاست، هرچند هیچ فرضی به صورت~$!A$ برای رفع‌شدن وجود ندارد:",
+      "cumulative_before": "به یاد داشته باشید که رفع فرض‌ها اجازه است نه الزام: ناچار نیستیم فرض‌ها\r\nرا رفع کنیم. به‌ویژه، حتی اگر فرض‌ها در !!{derivation} حاضر نباشند نیز\r\nمی‌توانیم قاعده‌ای را اعمال کنیم. برای نمونه، عبارت زیر مجاز است، هرچند\r\nهیچ فرض~$!A$ای برای !!{discharged} شدن وجود ندارد:",
+      "cumulative_after": "به یاد داشته باشید که رفع فرض‌ها مجاز است، نه الزامی: ناچار نیستیم\r\nفرض‌ها را رفع کنیم. به‌ویژه، حتی اگر فرض‌های مورد نظر در !!{derivation}\r\nنباشند نیز می‌توانیم قاعده را اعمال کنیم. برای نمونه، اشتقاق زیر مجاز\r\nاست، هرچند هیچ فرضی به صورت~$!A$ برای رفع‌شدن وجود ندارد:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C14",
+      "unit": "OLP-0088",
+      "chunk": "c00179",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT11-SENTENCE",
+        "H17-TREE"
+      ],
+      "before": "بالاترین !!{sentence}s درخت",
+      "after": "بالاترین !!{sentence}sی درخت",
+      "cumulative_before": "بالاترین !!{sentence}s درخت",
+      "cumulative_after": "بالاترین !!{sentence}sی درخت",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C15",
+      "unit": "OLP-0088",
+      "chunk": "c00179",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 2,
+      "native_occurrences": 2,
+      "canon_passage_ids": [
+        "MT11-SENTENCE",
+        "H17-TREE"
+      ],
+      "before": "!!{sentence} درخت",
+      "after": "!!{sentence}ٔ درخت",
+      "cumulative_before": "!!{sentence} درخت",
+      "cumulative_after": "!!{sentence}ٔ درخت",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C16",
+      "unit": "OLP-0088",
+      "chunk": "c00179",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H17-TREE"
+      ],
+      "before": "!!{undischarged} آن است",
+      "after": "!!{undischarged}ٔ آن است",
+      "cumulative_before": "!!{undischarged} آن است",
+      "cumulative_after": "!!{undischarged}ٔ آن است",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C17",
+      "unit": "OLP-0088",
+      "chunk": "c00179",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 2,
+      "native_occurrences": 2,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "!!a{derivation} است",
+      "after": "!!a{derivation}ی است",
+      "cumulative_before": "!!a{derivation} است",
+      "cumulative_after": "!!a{derivation}ی است",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C04",
+      "unit": "OLP-0088",
+      "chunk": "c00384",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "MT10-SEMANTICS"
+      ],
+      "before": "یا از یک، دو یا سه\n!!{derivation}s تشکیل می‌شود",
+      "after": "یا از یک، دو یا سه\n!!{derivation} تشکیل می‌شود",
+      "cumulative_before": "یا از یک، دو یا سه\r\n!!{derivation}s تشکیل می‌شود",
+      "cumulative_after": "یا از یک، دو یا سه\r\n!!{derivation} تشکیل می‌شود",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C05",
+      "unit": "OLP-0088",
+      "chunk": "c00384",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "MT11-SENTENCE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "\\emph{!!{derivation}} از !!a{sentence}~$!A$ از",
+      "after": "\\emph{!!{derivation}} برای !!a{sentence}~$!A$ از",
+      "cumulative_before": "\\emph{!!{derivation}} از !!a{sentence}~$!A$ از",
+      "cumulative_after": "\\emph{!!{derivation}} برای !!a{sentence}~$!A$ از",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C06",
+      "unit": "OLP-0088",
+      "chunk": "c00384",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "!!{discharged} می‌شوند",
+      "after": "رفع می‌شوند",
+      "cumulative_before": "!!{discharged} می‌شوند",
+      "cumulative_after": "رفع می‌شوند",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C07",
+      "unit": "OLP-0088",
+      "chunk": "c00384",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "اگر !!a{derivation} از $!A$ از~$\\Gamma$",
+      "after": "اگر !!a{derivation}ی برای $!A$ از~$\\Gamma$",
+      "cumulative_before": "اگر !!a{derivation} از $!A$ از~$\\Gamma$",
+      "cumulative_after": "اگر !!a{derivation}ی برای $!A$ از~$\\Gamma$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C08",
+      "unit": "OLP-0088",
+      "chunk": "c00384",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "اگر !!a{derivation} از~$!A$ وجود داشته باشد",
+      "after": "اگر !!a{derivation}ی برای~$!A$ وجود داشته باشد",
+      "cumulative_before": "اگر !!a{derivation} از~$!A$ وجود داشته باشد",
+      "cumulative_after": "اگر !!a{derivation}ی برای~$!A$ وجود داشته باشد",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C09",
+      "unit": "OLP-0088",
+      "chunk": "c00384",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "هر فرض !!{discharged} شده است",
+      "after": "هر فرض رفع شده است",
+      "cumulative_before": "هر فرض !!{discharged} شده است",
+      "cumulative_after": "هر فرض رفع شده است",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C10",
+      "unit": "OLP-0088",
+      "chunk": "c00384",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT11-SENTENCE",
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "قرار است این قواعد کلی باشند: می‌توانیم $!A$ و~$!B$ در آن را با هر\n!!{sentence}sی،",
+      "after": "این قواعد کلی‌اند: می‌توانیم $!A$ و~$!B$ در آن را با\n!!{sentence}sی دلخواه،",
+      "cumulative_before": "قرار است این قواعد کلی باشند: می‌توانیم $!A$ و~$!B$ در آن را با هر\r\n!!{sentence}sی،",
+      "cumulative_after": "این قواعد کلی‌اند: می‌توانیم $!A$ و~$!B$ در آن را با\r\n!!{sentence}sی دلخواه،",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C11",
+      "unit": "OLP-0088",
+      "chunk": "c00384",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "پس هر دو عبارت زیر !!{derivation}s\nدرستی خواهند بود:",
+      "after": "پس هر دو درخت زیر !!{derivation}sی\nدرستی هستند:",
+      "cumulative_before": "پس هر دو عبارت زیر !!{derivation}s\r\nدرستی خواهند بود:",
+      "cumulative_after": "پس هر دو درخت زیر !!{derivation}sی\r\nدرستی هستند:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C12",
+      "unit": "OLP-0088",
+      "chunk": "c00384",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES",
+        "H17-TREE"
+      ],
+      "before": "به یاد داشته باشید که رفع فرض‌ها اجازه است نه الزام: ناچار نیستیم فرض‌ها\nرا رفع کنیم. به‌ویژه، حتی اگر فرض‌ها در !!{derivation} حاضر نباشند نیز\nمی‌توانیم قاعده‌ای را اعمال کنیم. برای نمونه، عبارت زیر مجاز است، هرچند\nهیچ فرض~$!A$ای برای !!{discharged} شدن وجود ندارد:",
+      "after": "به یاد داشته باشید که رفع فرض‌ها مجاز است، نه الزامی: ناچار نیستیم\nفرض‌ها را رفع کنیم. به‌ویژه، حتی اگر فرض‌های مورد نظر در !!{derivation}\nنباشند نیز می‌توانیم قاعده را اعمال کنیم. برای نمونه، اشتقاق زیر مجاز\nاست، هرچند هیچ فرضی به صورت~$!A$ برای رفع‌شدن وجود ندارد:",
+      "cumulative_before": "به یاد داشته باشید که رفع فرض‌ها اجازه است نه الزام: ناچار نیستیم فرض‌ها\r\nرا رفع کنیم. به‌ویژه، حتی اگر فرض‌ها در !!{derivation} حاضر نباشند نیز\r\nمی‌توانیم قاعده‌ای را اعمال کنیم. برای نمونه، عبارت زیر مجاز است، هرچند\r\nهیچ فرض~$!A$ای برای !!{discharged} شدن وجود ندارد:",
+      "cumulative_after": "به یاد داشته باشید که رفع فرض‌ها مجاز است، نه الزامی: ناچار نیستیم\r\nفرض‌ها را رفع کنیم. به‌ویژه، حتی اگر فرض‌های مورد نظر در !!{derivation}\r\nنباشند نیز می‌توانیم قاعده را اعمال کنیم. برای نمونه، اشتقاق زیر مجاز\r\nاست، هرچند هیچ فرضی به صورت~$!A$ برای رفع‌شدن وجود ندارد:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C14",
+      "unit": "OLP-0088",
+      "chunk": "c00384",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT11-SENTENCE",
+        "H17-TREE"
+      ],
+      "before": "بالاترین !!{sentence}s درخت",
+      "after": "بالاترین !!{sentence}sی درخت",
+      "cumulative_before": "بالاترین !!{sentence}s درخت",
+      "cumulative_after": "بالاترین !!{sentence}sی درخت",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C15",
+      "unit": "OLP-0088",
+      "chunk": "c00384",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 2,
+      "native_occurrences": 2,
+      "canon_passage_ids": [
+        "MT11-SENTENCE",
+        "H17-TREE"
+      ],
+      "before": "!!{sentence} درخت",
+      "after": "!!{sentence}ٔ درخت",
+      "cumulative_before": "!!{sentence} درخت",
+      "cumulative_after": "!!{sentence}ٔ درخت",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C16",
+      "unit": "OLP-0088",
+      "chunk": "c00384",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H17-TREE"
+      ],
+      "before": "!!{undischarged} آن است",
+      "after": "!!{undischarged}ٔ آن است",
+      "cumulative_before": "!!{undischarged} آن است",
+      "cumulative_after": "!!{undischarged}ٔ آن است",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND88-C17",
+      "unit": "OLP-0088",
+      "chunk": "c00384",
+      "audit_sha256": "6d5bd2886d3fbe3449bba44749afa268b5c616a36d4456dd8aad9ef340f46c83",
+      "occurrences": 2,
+      "native_occurrences": 2,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "!!a{derivation} است",
+      "after": "!!a{derivation}ی است",
+      "cumulative_before": "!!a{derivation} است",
+      "cumulative_after": "!!a{derivation}ی است",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C01",
+      "unit": "OLP-0089",
+      "chunk": "c00181",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 4,
+      "native_occurrences": 4,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "MT11-SENTENCE"
+      ],
+      "before": "!!a{derivation} از",
+      "after": "!!a{derivation}ی برای",
+      "cumulative_before": "!!a{derivation} از",
+      "cumulative_after": "!!a{derivation}ی برای",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C02",
+      "unit": "OLP-0089",
+      "chunk": "c00181",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 3,
+      "native_occurrences": 3,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "!!{derivation}sی به دست دهید",
+      "after": "!!{derivation}‌هایی به دست دهید",
+      "cumulative_before": "!!{derivation}sی به دست دهید",
+      "cumulative_after": "!!{derivation}‌هایی به دست دهید",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C05",
+      "unit": "OLP-0089",
+      "chunk": "c00181",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "!!{discharged} شده‌اند",
+      "after": "رفع شده‌اند",
+      "cumulative_before": "!!{discharged} شده‌اند",
+      "cumulative_after": "رفع شده‌اند",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C06",
+      "unit": "OLP-0089",
+      "chunk": "c00181",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "H5-RULES"
+      ],
+      "before": "!!{main operator} نتیجه",
+      "after": "!!{main operator}ِ نتیجه",
+      "cumulative_before": "!!{main operator} نتیجه",
+      "cumulative_after": "!!{main operator}ِ نتیجه",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C07",
+      "unit": "OLP-0089",
+      "chunk": "c00181",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "!!{derivation} درستی از",
+      "after": "!!{derivation} درستی برای",
+      "cumulative_before": "!!{derivation} درستی از",
+      "cumulative_after": "!!{derivation} درستی برای",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C08",
+      "unit": "OLP-0089",
+      "chunk": "c00181",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "MT11-SENTENCE"
+      ],
+      "before": "!!{main operator}\n!!{sentence} در پایین اشتقاق",
+      "after": "!!{main operator}ِ\n!!{sentence}ٔ پایین اشتقاق",
+      "cumulative_before": "!!{main operator}\r\n!!{sentence} در پایین اشتقاق",
+      "cumulative_after": "!!{main operator}ِ\r\n!!{sentence}ٔ پایین اشتقاق",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C09",
+      "unit": "OLP-0089",
+      "chunk": "c00181",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES",
+        "MT9-SYNTAX"
+      ],
+      "before": "به‌ترتیب از فرضی دیگر، یعنی یکی از دو منفصلِ",
+      "after": "جداگانه از فرضی دیگر، یعنی یکی از دو طرفِ",
+      "cumulative_before": "به‌ترتیب از فرضی دیگر، یعنی یکی از دو منفصلِ",
+      "cumulative_after": "جداگانه از فرضی دیگر، یعنی یکی از دو طرفِ",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C10",
+      "unit": "OLP-0089",
+      "chunk": "c00181",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "برای دو بخش مفقود !!{derivation}، به !!{derivation}sی از $!B$ از\n$\\lnot !A$ و $!A$ در وسط، و از $!A$ و $!B$ در سمت چپ نیاز داریم.",
+      "after": "برای کامل‌کردن دو بخش باقی‌ماندهٔ !!{derivation}، به !!{derivation}‌هایی برای $!B$ از\n$\\lnot !A$ و $!A$ در وسط، و از $!A$ و $!B$ در سمت راست نیاز داریم.",
+      "cumulative_before": "برای دو بخش مفقود !!{derivation}، به !!{derivation}sی از $!B$ از\r\n$\\lnot !A$ و $!A$ در وسط، و از $!A$ و $!B$ در سمت چپ نیاز داریم.",
+      "cumulative_after": "برای کامل‌کردن دو بخش باقی‌ماندهٔ !!{derivation}، به !!{derivation}‌هایی برای $!B$ از\r\n$\\lnot !A$ و $!A$ در وسط، و از $!A$ و $!B$ در سمت راست نیاز داریم.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C11",
+      "unit": "OLP-0089",
+      "chunk": "c00181",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "H5-RULES"
+      ],
+      "before": "که !!{formula}ی فرعی از نتیجهٔ\nقاعده نیست",
+      "after": "که زیر‌فرمولِ نتیجهٔ\nقاعده نیست",
+      "cumulative_before": "که !!{formula}ی فرعی از نتیجهٔ\r\nقاعده نیست",
+      "cumulative_after": "که زیر‌فرمولِ نتیجهٔ\r\nقاعده نیست",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C12",
+      "unit": "OLP-0089",
+      "chunk": "c00181",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ND",
+        "H5-RULES"
+      ],
+      "before": "که در آن فقط \\FalseInt{} مجاز است",
+      "after": "که در آن، از این دو قاعده فقط \\FalseInt{} مجاز است",
+      "cumulative_before": "که در آن فقط \\FalseInt{} مجاز است",
+      "cumulative_after": "که در آن، از این دو قاعده فقط \\FalseInt{} مجاز است",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C24",
+      "unit": "OLP-0089",
+      "chunk": "c00181",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT11-SENTENCE"
+      ],
+      "before": "!!{sentence}~",
+      "after": "!!{sentence}ٔ~",
+      "cumulative_before": "!!{sentence}~",
+      "cumulative_after": "!!{sentence}ٔ~",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C25",
+      "unit": "OLP-0089",
+      "chunk": "c00181",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT11-SENTENCE",
+        "H5-RULES"
+      ],
+      "before": "!!a{sentence} با این صورت",
+      "after": "!!a{sentence}‌ای با این صورت",
+      "cumulative_before": "!!a{sentence} با این صورت",
+      "cumulative_after": "!!a{sentence}‌ای با این صورت",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C01",
+      "unit": "OLP-0089",
+      "chunk": "c00386",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 4,
+      "native_occurrences": 4,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "MT11-SENTENCE"
+      ],
+      "before": "!!a{derivation} از",
+      "after": "!!a{derivation}ی برای",
+      "cumulative_before": "!!a{derivation} از",
+      "cumulative_after": "!!a{derivation}ی برای",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C02",
+      "unit": "OLP-0089",
+      "chunk": "c00386",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 3,
+      "native_occurrences": 3,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "!!{derivation}sی به دست دهید",
+      "after": "!!{derivation}‌هایی به دست دهید",
+      "cumulative_before": "!!{derivation}sی به دست دهید",
+      "cumulative_after": "!!{derivation}‌هایی به دست دهید",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C05",
+      "unit": "OLP-0089",
+      "chunk": "c00386",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "!!{discharged} شده‌اند",
+      "after": "رفع شده‌اند",
+      "cumulative_before": "!!{discharged} شده‌اند",
+      "cumulative_after": "رفع شده‌اند",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C06",
+      "unit": "OLP-0089",
+      "chunk": "c00386",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "H5-RULES"
+      ],
+      "before": "!!{main operator} نتیجه",
+      "after": "!!{main operator}ِ نتیجه",
+      "cumulative_before": "!!{main operator} نتیجه",
+      "cumulative_after": "!!{main operator}ِ نتیجه",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C07",
+      "unit": "OLP-0089",
+      "chunk": "c00386",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "!!{derivation} درستی از",
+      "after": "!!{derivation} درستی برای",
+      "cumulative_before": "!!{derivation} درستی از",
+      "cumulative_after": "!!{derivation} درستی برای",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C08",
+      "unit": "OLP-0089",
+      "chunk": "c00386",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "MT11-SENTENCE"
+      ],
+      "before": "!!{main operator}\n!!{sentence} در پایین اشتقاق",
+      "after": "!!{main operator}ِ\n!!{sentence}ٔ پایین اشتقاق",
+      "cumulative_before": "!!{main operator}\r\n!!{sentence} در پایین اشتقاق",
+      "cumulative_after": "!!{main operator}ِ\r\n!!{sentence}ٔ پایین اشتقاق",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C09",
+      "unit": "OLP-0089",
+      "chunk": "c00386",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES",
+        "MT9-SYNTAX"
+      ],
+      "before": "به‌ترتیب از فرضی دیگر، یعنی یکی از دو منفصلِ",
+      "after": "جداگانه از فرضی دیگر، یعنی یکی از دو طرفِ",
+      "cumulative_before": "به‌ترتیب از فرضی دیگر، یعنی یکی از دو منفصلِ",
+      "cumulative_after": "جداگانه از فرضی دیگر، یعنی یکی از دو طرفِ",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C10",
+      "unit": "OLP-0089",
+      "chunk": "c00386",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "برای دو بخش مفقود !!{derivation}، به !!{derivation}sی از $!B$ از\n$\\lnot !A$ و $!A$ در وسط، و از $!A$ و $!B$ در سمت چپ نیاز داریم.",
+      "after": "برای کامل‌کردن دو بخش باقی‌ماندهٔ !!{derivation}، به !!{derivation}‌هایی برای $!B$ از\n$\\lnot !A$ و $!A$ در وسط، و از $!A$ و $!B$ در سمت راست نیاز داریم.",
+      "cumulative_before": "برای دو بخش مفقود !!{derivation}، به !!{derivation}sی از $!B$ از\r\n$\\lnot !A$ و $!A$ در وسط، و از $!A$ و $!B$ در سمت چپ نیاز داریم.",
+      "cumulative_after": "برای کامل‌کردن دو بخش باقی‌ماندهٔ !!{derivation}، به !!{derivation}‌هایی برای $!B$ از\r\n$\\lnot !A$ و $!A$ در وسط، و از $!A$ و $!B$ در سمت راست نیاز داریم.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C11",
+      "unit": "OLP-0089",
+      "chunk": "c00386",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "H5-RULES"
+      ],
+      "before": "که !!{formula}ی فرعی از نتیجهٔ\nقاعده نیست",
+      "after": "که زیر‌فرمولِ نتیجهٔ\nقاعده نیست",
+      "cumulative_before": "که !!{formula}ی فرعی از نتیجهٔ\r\nقاعده نیست",
+      "cumulative_after": "که زیر‌فرمولِ نتیجهٔ\r\nقاعده نیست",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C12",
+      "unit": "OLP-0089",
+      "chunk": "c00386",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ND",
+        "H5-RULES"
+      ],
+      "before": "که در آن فقط \\FalseInt{} مجاز است",
+      "after": "که در آن، از این دو قاعده فقط \\FalseInt{} مجاز است",
+      "cumulative_before": "که در آن فقط \\FalseInt{} مجاز است",
+      "cumulative_after": "که در آن، از این دو قاعده فقط \\FalseInt{} مجاز است",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C24",
+      "unit": "OLP-0089",
+      "chunk": "c00386",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT11-SENTENCE"
+      ],
+      "before": "!!{sentence}~",
+      "after": "!!{sentence}ٔ~",
+      "cumulative_before": "!!{sentence}~",
+      "cumulative_after": "!!{sentence}ٔ~",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX89-C25",
+      "unit": "OLP-0089",
+      "chunk": "c00386",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT11-SENTENCE",
+        "H5-RULES"
+      ],
+      "before": "!!a{sentence} با این صورت",
+      "after": "!!a{sentence}‌ای با این صورت",
+      "cumulative_before": "!!a{sentence} با این صورت",
+      "cumulative_after": "!!a{sentence}‌ای با این صورت",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C03",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 4,
+      "native_occurrences": 4,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "MT11-SENTENCE"
+      ],
+      "before": "!!a{derivation} از",
+      "after": "!!a{derivation}ی برای",
+      "cumulative_before": "!!a{derivation} از",
+      "cumulative_after": "!!a{derivation}ی برای",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C04",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 2,
+      "native_occurrences": 2,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "!!{derivation}sی به دست دهید",
+      "after": "!!{derivation}‌هایی به دست دهید",
+      "cumulative_before": "!!{derivation}sی به دست دهید",
+      "cumulative_after": "!!{derivation}‌هایی به دست دهید",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C13",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-TERMS"
+      ],
+      "before": "هیچ !!{constant}sی",
+      "after": "هیچ !!{constant}ی",
+      "cumulative_before": "هیچ !!{constant}sی",
+      "cumulative_after": "هیچ !!{constant}ی",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C14",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-RULES",
+        "H17-TREE"
+      ],
+      "before": "چون قاعدهٔ آشکاری برای اعمال بر $\\lnot \\lforall[x][!A(x)]$ وجود\nندارد،",
+      "after": "چون در این مرحله راه روشنی برای پیش‌رفتن از $\\lnot \\lforall[x][!A(x)]$\nنمی‌بینیم،",
+      "cumulative_before": "چون قاعدهٔ آشکاری برای اعمال بر $\\lnot \\lforall[x][!A(x)]$ وجود\r\nندارد،",
+      "cumulative_after": "چون در این مرحله راه روشنی برای پیش‌رفتن از $\\lnot \\lforall[x][!A(x)]$\r\nنمی‌بینیم،",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C15",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "البته این تناقض ممکن است فرض $\\lnot !A(a)$ را دربر گیرد که استنتاج\n\\Elim{\\lexists} آن را رفع خواهد کرد.",
+      "after": "البته در اشتقاق این تناقض می‌توانیم از فرض $\\lnot !A(a)$ استفاده کنیم؛ استنتاج\n\\Elim{\\lexists} این فرض را رفع خواهد کرد.",
+      "cumulative_before": "البته این تناقض ممکن است فرض $\\lnot !A(a)$ را دربر گیرد که استنتاج\r\n\\Elim{\\lexists} آن را رفع خواهد کرد.",
+      "cumulative_after": "البته در اشتقاق این تناقض می‌توانیم از فرض $\\lnot !A(a)$ استفاده کنیم؛ استنتاج\r\n\\Elim{\\lexists} این فرض را رفع خواهد کرد.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C16",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-TERMS",
+        "MT9-QUANTIFIERS",
+        "MT10-FREE-BOUND"
+      ],
+      "before": "چون می‌توانیم هر\nترمی را که می‌خواهیم به‌جای $x$ با سور همگانی به کار ببریم، معقول‌تر",
+      "after": "چون می‌توانیم هر\nترم بسته‌ای را به‌جای $x$ که زیر سور کلی است به کار ببریم، معقول‌تر",
+      "cumulative_before": "چون می‌توانیم هر\r\nترمی را که می‌خواهیم به‌جای $x$ با سور همگانی به کار ببریم، معقول‌تر",
+      "cumulative_after": "چون می‌توانیم هر\r\nترم بسته‌ای را به‌جای $x$ که زیر سور کلی است به کار ببریم، معقول‌تر",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C17",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H17-TREE",
+        "MT10-FREE-BOUND"
+      ],
+      "before": "فرض‌هایی که به آن‌ها وابسته است رخ نمی‌دهد",
+      "after": "فرض‌های رفع‌نشده‌ای که نتیجهٔ این استنتاج به آن‌ها وابسته است رخ نمی‌دهد",
+      "cumulative_before": "فرض‌هایی که به آن‌ها وابسته است رخ نمی‌دهد",
+      "cumulative_after": "فرض‌های رفع‌نشده‌ای که نتیجهٔ این استنتاج به آن‌ها وابسته است رخ نمی‌دهد",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C18",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "MT11-SENTENCE"
+      ],
+      "before": "!!{formula}s دیگر",
+      "after": "!!{formula}sی دیگر",
+      "cumulative_before": "!!{formula}s دیگر",
+      "cumulative_after": "!!{formula}sی دیگر",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C19",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "قاعده شرط متغیر ویژه دارد، نخست آن را اعمال می‌کنیم. عبارت زیر را به\nدست می‌آوریم:",
+      "after": "قاعده شرط متغیر ویژه دارد، نخست آن را اعمال می‌کنیم. درخت زیر را به\nدست می‌آوریم:",
+      "cumulative_before": "قاعده شرط متغیر ویژه دارد، نخست آن را اعمال می‌کنیم. عبارت زیر را به\r\nدست می‌آوریم:",
+      "cumulative_after": "قاعده شرط متغیر ویژه دارد، نخست آن را اعمال می‌کنیم. درخت زیر را به\r\nدست می‌آوریم:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C20",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-TERMS",
+        "MT10-FREE-BOUND",
+        "H5-RULES"
+      ],
+      "before": "استفاده از \\Elim{\\lforall}، $x$ را با !!{constant}~$a$ نمونه‌سازی کنیم",
+      "after": "استفاده از \\Elim{\\lforall}، به‌جای $x$، !!{constant}~$a$ را بگذاریم",
+      "cumulative_before": "استفاده از \\Elim{\\lforall}، $x$ را با !!{constant}~$a$ نمونه‌سازی کنیم",
+      "cumulative_after": "استفاده از \\Elim{\\lforall}، به‌جای $x$، !!{constant}~$a$ را بگذاریم",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C21",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "حرکت بعدی ما باید کاربرد",
+      "after": "گام بعدی ما باید کاربرد",
+      "cumulative_before": "حرکت بعدی ما باید کاربرد",
+      "cumulative_after": "گام بعدی ما باید کاربرد",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C22",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "اکنون یک فرض نهایی برای کار داریم",
+      "after": "اکنون یک فرض دیگر باقی مانده است",
+      "cumulative_before": "اکنون یک فرض نهایی برای کار داریم",
+      "cumulative_after": "اکنون یک فرض دیگر باقی مانده است",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C23",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX"
+      ],
+      "before": "\\lexists[x][(!A(x) \\land !B(x)])",
+      "after": "\\lexists[x][(!A(x) \\land !B(x))]",
+      "cumulative_before": "\\lexists[x][(!A(x) \\land !B(x)])",
+      "cumulative_after": "\\lexists[x][(!A(x) \\land !B(x))]",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDEX90-C26",
+      "unit": "OLP-0090",
+      "chunk": "c00388",
+      "audit_sha256": "43cc84028e12ea97095e16718f55e81f83d3694f0c0acc75b3d15817c6fecff7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "H5-ASSUMPTION"
+      ],
+      "before": "!!a{formula} را از",
+      "after": "!!a{formula}ی را از",
+      "cumulative_before": "!!a{formula} را از",
+      "cumulative_after": "!!a{formula}ی را از",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C01",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-PROOF-THEORY",
+        "KH57-PROOF-THEORY"
+      ],
+      "before": "\\olsection{مفاهیم برهان‌نظری}",
+      "after": "\\olsection{مفاهیم نظریهٔ برهان}",
+      "cumulative_before": "\\olsection{مفاهیم برهان‌نظری}",
+      "cumulative_after": "\\olsection{مفاهیم نظریهٔ برهان}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C02",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-PROOF-THEORY",
+        "KH57-PROOF-THEORY"
+      ],
+      "before": "\\emph{مفاهیم برهان‌نظریِ} متناظر",
+      "after": "\\emph{مفاهیم متناظرِ نظریهٔ برهان}",
+      "cumulative_before": "\\emph{مفاهیم برهان‌نظریِ} متناظر",
+      "cumulative_after": "\\emph{مفاهیم متناظرِ نظریهٔ برهان}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C03",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "KH57-PROOF-THEORY",
+        "KH60-PROVABLE",
+        "KH16-VALUATION",
+        "MT11-SENTENCE"
+      ],
+      "before": "این مفاهیم با توسل به ارضای !!{sentence}s در",
+      "after": "مبنای تعریف این مفاهیم، ارضای !!{sentence}s در",
+      "cumulative_before": "این مفاهیم با توسل به ارضای !!{sentence}s در",
+      "cumulative_after": "مبنای تعریف این مفاهیم، ارضای !!{sentence}s در",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C04",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "KH57-PROOF-THEORY",
+        "KH60-PROVABLE",
+        "KH16-VALUATION",
+        "MT11-SENTENCE"
+      ],
+      "before": "تعریف نمی‌شوند، بلکه با\nتوسل به !!{derivability} یا !!{nonderivability} چند !!{sentence}s از\nجمله‌های دیگر تعریف می‌شوند.",
+      "after": "نیست، بلکه\n!!{derivability} یا !!{nonderivability} !!{sentence}sی معین از\nجمله‌های دیگر است.",
+      "cumulative_before": "تعریف نمی‌شوند، بلکه با\r\nتوسل به !!{derivability} یا !!{nonderivability} چند !!{sentence}s از\r\nجمله‌های دیگر تعریف می‌شوند.",
+      "cumulative_after": "نیست، بلکه\r\n!!{derivability} یا !!{nonderivability} !!{sentence}sی معین از\r\nجمله‌های دیگر است.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C05",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 3,
+      "native_occurrences": 3,
+      "canon_passage_ids": [
+        "MT11-SENTENCE"
+      ],
+      "before": "!!{sentence}~",
+      "after": "!!{sentence}ٔ~",
+      "cumulative_before": "!!{sentence}~",
+      "cumulative_after": "!!{sentence}ٔ~",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C06",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "KH60-PROVABLE",
+        "H17-TREE",
+        "MT11-SENTENCE"
+      ],
+      "before": "!!^a{sentence}~$!A$~\\emph{!!{derivable}} است از مجموعه‌ای از\n!!{sentence}s، یعنی~$\\Gamma$، و $\\Gamma \\Proves !A$، اگر !!{derivation}ی",
+      "after": "می‌گوییم !!^a{sentence}~$!A$ از مجموعه‌ای از\n!!{sentence}s به نام~$\\Gamma$ \\emph{!!{derivable}} است و می‌نویسیم $\\Gamma \\Proves !A$، هرگاه !!{derivation}ی",
+      "cumulative_before": "!!^a{sentence}~$!A$~\\emph{!!{derivable}} است از مجموعه‌ای از\r\n!!{sentence}s، یعنی~$\\Gamma$، و $\\Gamma \\Proves !A$، اگر !!{derivation}ی",
+      "cumulative_after": "می‌گوییم !!^a{sentence}~$!A$ از مجموعه‌ای از\r\n!!{sentence}s به نام~$\\Gamma$ \\emph{!!{derivable}} است و می‌نویسیم $\\Gamma \\Proves !A$، هرگاه !!{derivation}ی",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C07",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "هر فرض یا !!{discharged}\nشده",
+      "after": "هر فرض یا رفع\nشده",
+      "cumulative_before": "هر فرض یا !!{discharged}\r\nشده",
+      "cumulative_after": "هر فرض یا رفع\r\nشده",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C08",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "KH61-CONSISTENT",
+        "MT11-SENTENCE"
+      ],
+      "before": "مجموعهٔ !!{sentence}s، یعنی~$\\Gamma$،",
+      "after": "مجموعه‌ای از !!{sentence}s به نام~$\\Gamma$،",
+      "cumulative_before": "مجموعهٔ !!{sentence}s، یعنی~$\\Gamma$،",
+      "cumulative_after": "مجموعه‌ای از !!{sentence}s به نام~$\\Gamma$،",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C09",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "KH61-CONSISTENT",
+        "MT11-SENTENCE"
+      ],
+      "before": "برای یک !!{sentence}",
+      "after": "برای دست‌کم یک !!{sentence}",
+      "cumulative_before": "برای یک !!{sentence}",
+      "cumulative_after": "برای دست‌کم یک !!{sentence}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C10",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "!!{discharged} شده",
+      "after": "رفع شده",
+      "cumulative_before": "!!{discharged} شده",
+      "cumulative_after": "رفع شده",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C12",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 4,
+      "native_occurrences": 4,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation} از",
+      "after": "!!a{derivation}ی برای",
+      "cumulative_before": "!!a{derivation} از",
+      "cumulative_after": "!!a{derivation}ی برای",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C16",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "هر !!{derivation} از $!A$ از $\\Gamma$",
+      "after": "هر !!{derivation} برای $!A$ از $\\Gamma$",
+      "cumulative_before": "هر !!{derivation} از $!A$ از $\\Gamma$",
+      "cumulative_after": "هر !!{derivation} برای $!A$ از $\\Gamma$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C17",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation}~$\\delta_0$ از~",
+      "after": "!!a{derivation}ی به نام~$\\delta_0$ برای~",
+      "cumulative_before": "!!a{derivation}~$\\delta_0$ از~",
+      "cumulative_after": "!!a{derivation}ی به نام~$\\delta_0$ برای~",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C18",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation}~$\\delta_1$ از\n",
+      "after": "!!a{derivation}ی به نام~$\\delta_1$ برای\n",
+      "cumulative_before": "!!a{derivation}~$\\delta_1$ از\r\n",
+      "cumulative_after": "!!a{derivation}ی به نام~$\\delta_1$ برای\r\n",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C19",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 2,
+      "native_occurrences": 2,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H17-TREE"
+      ],
+      "before": "!!{undischarged} آن",
+      "after": "!!{undischarged}ٔ آن",
+      "cumulative_before": "!!{undischarged} آن",
+      "cumulative_after": "!!{undischarged}ٔ آن",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C20",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE"
+      ],
+      "before": "اکنون عبارت زیر را در نظر بگیرید:",
+      "after": "اکنون درخت زیر را در نظر بگیرید:",
+      "cumulative_before": "اکنون عبارت زیر را در نظر بگیرید:",
+      "cumulative_after": "اکنون درخت زیر را در نظر بگیرید:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C21",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE"
+      ],
+      "before": "پس این عبارت $\\Gamma \\cup \\Delta \\Proves !B$ را نشان",
+      "after": "پس این اشتقاق $\\Gamma \\cup \\Delta \\Proves !B$ را نشان",
+      "cumulative_before": "پس این عبارت $\\Gamma \\cup \\Delta \\Proves !B$ را نشان",
+      "cumulative_after": "پس این اشتقاق $\\Gamma \\cup \\Delta \\Proves !B$ را نشان",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C22",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "KH60-PROVABLE",
+        "KH17-COMPACT"
+      ],
+      "before": "!!a{derivation}~$\\delta$ از\n      ~$!A$ از~$\\Gamma$",
+      "after": "!!a{derivation}ی به نام~$\\delta$ برای\n      ~$!A$ از~$\\Gamma$",
+      "cumulative_before": "!!a{derivation}~$\\delta$ از\r\n      ~$!A$ از~$\\Gamma$",
+      "cumulative_after": "!!a{derivation}ی به نام~$\\delta$ برای\r\n      ~$!A$ از~$\\Gamma$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C23",
+      "unit": "OLP-0091",
+      "chunk": "c00183",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "KH17-COMPACT",
+        "H17-TREE"
+      ],
+      "before": "از یک\n      $\\Gamma_0 \\subseteq \\Gamma$ متناهی است.",
+      "after": "از مجموعهٔ متناهیِ\n      $\\Gamma_0 \\subseteq \\Gamma$ است.",
+      "cumulative_before": "از یک\r\n      $\\Gamma_0 \\subseteq \\Gamma$ متناهی است.",
+      "cumulative_after": "از مجموعهٔ متناهیِ\r\n      $\\Gamma_0 \\subseteq \\Gamma$ است.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C01",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-PROOF-THEORY",
+        "KH57-PROOF-THEORY"
+      ],
+      "before": "\\olsection{مفاهیم برهان‌نظری}",
+      "after": "\\olsection{مفاهیم نظریهٔ برهان}",
+      "cumulative_before": "\\olsection{مفاهیم برهان‌نظری}",
+      "cumulative_after": "\\olsection{مفاهیم نظریهٔ برهان}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C02",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-PROOF-THEORY",
+        "KH57-PROOF-THEORY"
+      ],
+      "before": "\\emph{مفاهیم برهان‌نظریِ} متناظر",
+      "after": "\\emph{مفاهیم متناظرِ نظریهٔ برهان}",
+      "cumulative_before": "\\emph{مفاهیم برهان‌نظریِ} متناظر",
+      "cumulative_after": "\\emph{مفاهیم متناظرِ نظریهٔ برهان}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C03",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "KH57-PROOF-THEORY",
+        "KH60-PROVABLE",
+        "KH16-VALUATION",
+        "MT11-SENTENCE"
+      ],
+      "before": "این مفاهیم با توسل به ارضای !!{sentence}s در",
+      "after": "مبنای تعریف این مفاهیم، ارضای !!{sentence}s در",
+      "cumulative_before": "این مفاهیم با توسل به ارضای !!{sentence}s در",
+      "cumulative_after": "مبنای تعریف این مفاهیم، ارضای !!{sentence}s در",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C04",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "KH57-PROOF-THEORY",
+        "KH60-PROVABLE",
+        "KH16-VALUATION",
+        "MT11-SENTENCE"
+      ],
+      "before": "تعریف نمی‌شوند، بلکه با\nتوسل به !!{derivability} یا !!{nonderivability} چند !!{sentence}s از\nجمله‌های دیگر تعریف می‌شوند.",
+      "after": "نیست، بلکه\n!!{derivability} یا !!{nonderivability} !!{sentence}sی معین از\nجمله‌های دیگر است.",
+      "cumulative_before": "تعریف نمی‌شوند، بلکه با\r\nتوسل به !!{derivability} یا !!{nonderivability} چند !!{sentence}s از\r\nجمله‌های دیگر تعریف می‌شوند.",
+      "cumulative_after": "نیست، بلکه\r\n!!{derivability} یا !!{nonderivability} !!{sentence}sی معین از\r\nجمله‌های دیگر است.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C05",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 3,
+      "native_occurrences": 3,
+      "canon_passage_ids": [
+        "MT11-SENTENCE"
+      ],
+      "before": "!!{sentence}~",
+      "after": "!!{sentence}ٔ~",
+      "cumulative_before": "!!{sentence}~",
+      "cumulative_after": "!!{sentence}ٔ~",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C06",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "KH60-PROVABLE",
+        "H17-TREE",
+        "MT11-SENTENCE"
+      ],
+      "before": "!!^a{sentence}~$!A$~\\emph{!!{derivable}} است از مجموعه‌ای از\n!!{sentence}s، یعنی~$\\Gamma$، و $\\Gamma \\Proves !A$، اگر !!{derivation}ی",
+      "after": "می‌گوییم !!^a{sentence}~$!A$ از مجموعه‌ای از\n!!{sentence}s به نام~$\\Gamma$ \\emph{!!{derivable}} است و می‌نویسیم $\\Gamma \\Proves !A$، هرگاه !!{derivation}ی",
+      "cumulative_before": "!!^a{sentence}~$!A$~\\emph{!!{derivable}} است از مجموعه‌ای از\r\n!!{sentence}s، یعنی~$\\Gamma$، و $\\Gamma \\Proves !A$، اگر !!{derivation}ی",
+      "cumulative_after": "می‌گوییم !!^a{sentence}~$!A$ از مجموعه‌ای از\r\n!!{sentence}s به نام~$\\Gamma$ \\emph{!!{derivable}} است و می‌نویسیم $\\Gamma \\Proves !A$، هرگاه !!{derivation}ی",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C07",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "هر فرض یا !!{discharged}\nشده",
+      "after": "هر فرض یا رفع\nشده",
+      "cumulative_before": "هر فرض یا !!{discharged}\r\nشده",
+      "cumulative_after": "هر فرض یا رفع\r\nشده",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C08",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "KH61-CONSISTENT",
+        "MT11-SENTENCE"
+      ],
+      "before": "مجموعهٔ !!{sentence}s، یعنی~$\\Gamma$،",
+      "after": "مجموعه‌ای از !!{sentence}s به نام~$\\Gamma$،",
+      "cumulative_before": "مجموعهٔ !!{sentence}s، یعنی~$\\Gamma$،",
+      "cumulative_after": "مجموعه‌ای از !!{sentence}s به نام~$\\Gamma$،",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C09",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "KH61-CONSISTENT",
+        "MT11-SENTENCE"
+      ],
+      "before": "برای یک !!{sentence}",
+      "after": "برای دست‌کم یک !!{sentence}",
+      "cumulative_before": "برای یک !!{sentence}",
+      "cumulative_after": "برای دست‌کم یک !!{sentence}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C10",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "!!{discharged} شده",
+      "after": "رفع شده",
+      "cumulative_before": "!!{discharged} شده",
+      "cumulative_after": "رفع شده",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C12",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 4,
+      "native_occurrences": 4,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation} از",
+      "after": "!!a{derivation}ی برای",
+      "cumulative_before": "!!a{derivation} از",
+      "cumulative_after": "!!a{derivation}ی برای",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C16",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "هر !!{derivation} از $!A$ از $\\Gamma$",
+      "after": "هر !!{derivation} برای $!A$ از $\\Gamma$",
+      "cumulative_before": "هر !!{derivation} از $!A$ از $\\Gamma$",
+      "cumulative_after": "هر !!{derivation} برای $!A$ از $\\Gamma$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C17",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation}~$\\delta_0$ از~",
+      "after": "!!a{derivation}ی به نام~$\\delta_0$ برای~",
+      "cumulative_before": "!!a{derivation}~$\\delta_0$ از~",
+      "cumulative_after": "!!a{derivation}ی به نام~$\\delta_0$ برای~",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C18",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation}~$\\delta_1$ از\n",
+      "after": "!!a{derivation}ی به نام~$\\delta_1$ برای\n",
+      "cumulative_before": "!!a{derivation}~$\\delta_1$ از\r\n",
+      "cumulative_after": "!!a{derivation}ی به نام~$\\delta_1$ برای\r\n",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C19",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 2,
+      "native_occurrences": 2,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H17-TREE"
+      ],
+      "before": "!!{undischarged} آن",
+      "after": "!!{undischarged}ٔ آن",
+      "cumulative_before": "!!{undischarged} آن",
+      "cumulative_after": "!!{undischarged}ٔ آن",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C20",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE"
+      ],
+      "before": "اکنون عبارت زیر را در نظر بگیرید:",
+      "after": "اکنون درخت زیر را در نظر بگیرید:",
+      "cumulative_before": "اکنون عبارت زیر را در نظر بگیرید:",
+      "cumulative_after": "اکنون درخت زیر را در نظر بگیرید:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C21",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE"
+      ],
+      "before": "پس این عبارت $\\Gamma \\cup \\Delta \\Proves !B$ را نشان",
+      "after": "پس این اشتقاق $\\Gamma \\cup \\Delta \\Proves !B$ را نشان",
+      "cumulative_before": "پس این عبارت $\\Gamma \\cup \\Delta \\Proves !B$ را نشان",
+      "cumulative_after": "پس این اشتقاق $\\Gamma \\cup \\Delta \\Proves !B$ را نشان",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C22",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "KH60-PROVABLE",
+        "KH17-COMPACT"
+      ],
+      "before": "!!a{derivation}~$\\delta$ از\n      ~$!A$ از~$\\Gamma$",
+      "after": "!!a{derivation}ی به نام~$\\delta$ برای\n      ~$!A$ از~$\\Gamma$",
+      "cumulative_before": "!!a{derivation}~$\\delta$ از\r\n      ~$!A$ از~$\\Gamma$",
+      "cumulative_after": "!!a{derivation}ی به نام~$\\delta$ برای\r\n      ~$!A$ از~$\\Gamma$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR91-C23",
+      "unit": "OLP-0091",
+      "chunk": "c00390",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "KH17-COMPACT",
+        "H17-TREE"
+      ],
+      "before": "از یک\n      $\\Gamma_0 \\subseteq \\Gamma$ متناهی است.",
+      "after": "از مجموعهٔ متناهیِ\n      $\\Gamma_0 \\subseteq \\Gamma$ است.",
+      "cumulative_before": "از یک\r\n      $\\Gamma_0 \\subseteq \\Gamma$ متناهی است.",
+      "cumulative_after": "از مجموعهٔ متناهیِ\r\n      $\\Gamma_0 \\subseteq \\Gamma$ است.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C11",
+      "unit": "OLP-0092",
+      "chunk": "c00185",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 2,
+      "native_occurrences": 2,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "!!{discharged} شده",
+      "after": "رفع شده",
+      "cumulative_before": "!!{discharged} شده",
+      "cumulative_after": "رفع شده",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C13",
+      "unit": "OLP-0092",
+      "chunk": "c00185",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation} از~$!A$",
+      "after": "!!a{derivation}ی برای~$!A$",
+      "cumulative_before": "!!a{derivation} از~$!A$",
+      "cumulative_after": "!!a{derivation}ی برای~$!A$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C14",
+      "unit": "OLP-0092",
+      "chunk": "c00185",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation} از~$\\lfalse$",
+      "after": "!!a{derivation}ی برای~$\\lfalse$",
+      "cumulative_before": "!!a{derivation} از~$\\lfalse$",
+      "cumulative_after": "!!a{derivation}ی برای~$\\lfalse$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C24",
+      "unit": "OLP-0092",
+      "chunk": "c00185",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "KH60-PROVABLE"
+      ],
+      "before": "فرض کنید !!{derivation} از~$!A$ از~$\\Gamma$ برابر~$\\delta_1$ و\n!!{derivation} از~$\\lfalse$ از $\\Gamma \\cup \\{!A\\}$ برابر~$\\delta_2$\nباشد.",
+      "after": "فرض کنید !!{derivation}ی برای~$!A$ از~$\\Gamma$ را با~$\\delta_1$ و\n!!{derivation}ی برای~$\\lfalse$ از $\\Gamma \\cup \\{!A\\}$ را با~$\\delta_2$\nنشان دهیم.",
+      "cumulative_before": "فرض کنید !!{derivation} از~$!A$ از~$\\Gamma$ برابر~$\\delta_1$ و\r\n!!{derivation} از~$\\lfalse$ از $\\Gamma \\cup \\{!A\\}$ برابر~$\\delta_2$\r\nباشد.",
+      "cumulative_after": "فرض کنید !!{derivation}ی برای~$!A$ از~$\\Gamma$ را با~$\\delta_1$ و\r\n!!{derivation}ی برای~$\\lfalse$ از $\\Gamma \\cup \\{!A\\}$ را با~$\\delta_2$\r\nنشان دهیم.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C25",
+      "unit": "OLP-0092",
+      "chunk": "c00185",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "آنگاه می‌توانیم عبارت زیر را !!{derive} کنیم:",
+      "after": "آنگاه !!{derivation} زیر را می‌سازیم:",
+      "cumulative_before": "آنگاه می‌توانیم عبارت زیر را !!{derive} کنیم:",
+      "cumulative_after": "آنگاه !!{derivation} زیر را می‌سازیم:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C26",
+      "unit": "OLP-0092",
+      "chunk": "c00185",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "!!a{derivation} از~$\\Gamma$ است.",
+      "after": "!!a{derivation}ی از~$\\Gamma$ است.",
+      "cumulative_before": "!!a{derivation} از~$\\Gamma$ است.",
+      "cumulative_after": "!!a{derivation}ی از~$\\Gamma$ است.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C27",
+      "unit": "OLP-0092",
+      "chunk": "c00185",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation}~$\\delta_0$ از\n~$!A$ از فرض‌های !!{undischarged}~$\\Gamma$",
+      "after": "!!a{derivation}ی به نام~$\\delta_0$ برای\n~$!A$ از فرض‌های !!{undischarged} در~$\\Gamma$",
+      "cumulative_before": "!!a{derivation}~$\\delta_0$ از\r\n~$!A$ از فرض‌های !!{undischarged}~$\\Gamma$",
+      "cumulative_after": "!!a{derivation}ی به نام~$\\delta_0$ برای\r\n~$!A$ از فرض‌های !!{undischarged} در~$\\Gamma$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C28",
+      "unit": "OLP-0092",
+      "chunk": "c00185",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "!!a{derivation}\nاز $\\lfalse$ از",
+      "after": "!!a{derivation}ی\nبرای $\\lfalse$ از",
+      "cumulative_before": "!!a{derivation}\r\nاز $\\lfalse$ از",
+      "cumulative_after": "!!a{derivation}ی\r\nبرای $\\lfalse$ از",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C29",
+      "unit": "OLP-0092",
+      "chunk": "c00185",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "$\\delta_1$~!!{derivation} متناظر از~$\\lfalse$ از فرض‌های",
+      "after": "$\\delta_1$~!!{derivation} متناظر برای~$\\lfalse$ از فرض‌های",
+      "cumulative_before": "$\\delta_1$~!!{derivation} متناظر از~$\\lfalse$ از فرض‌های",
+      "cumulative_after": "$\\delta_1$~!!{derivation} متناظر برای~$\\lfalse$ از فرض‌های",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C30",
+      "unit": "OLP-0092",
+      "chunk": "c00185",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "باشد. با استفاده\n!!a{derivation}",
+      "after": "باشد.\n!!a{derivation}",
+      "cumulative_before": "باشد. با استفاده\r\n!!a{derivation}",
+      "cumulative_after": "باشد.\r\n!!a{derivation}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C31",
+      "unit": "OLP-0092",
+      "chunk": "c00185",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation}~$\\delta$ از~$!A$",
+      "after": "!!a{derivation}ی به نام~$\\delta$ برای~$!A$",
+      "cumulative_before": "!!a{derivation}~$\\delta$ از~$!A$",
+      "cumulative_after": "!!a{derivation}ی به نام~$\\delta$ برای~$!A$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C32",
+      "unit": "OLP-0092",
+      "chunk": "c00185",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "KH61-CONSISTENT"
+      ],
+      "before": "بنابراین این عبارت $\\Gamma \\Proves \\lfalse$ را",
+      "after": "بنابراین این اشتقاق $\\Gamma \\Proves \\lfalse$ را",
+      "cumulative_before": "بنابراین این عبارت $\\Gamma \\Proves \\lfalse$ را",
+      "cumulative_after": "بنابراین این اشتقاق $\\Gamma \\Proves \\lfalse$ را",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C33",
+      "unit": "OLP-0092",
+      "chunk": "c00185",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "H5-RULES",
+        "KH61-CONSISTENT"
+      ],
+      "before": "!!{derivation}sی چون $\\delta_1$ و $\\delta_2$ وجود دارند که به‌ترتیب،\n  اولی از~$\\lfalse$ از $\\Gamma \\cup \\{ !A \\}$ و دومی از $\\lfalse$ از\n  $\\Gamma \\cup \\{ \\lnot !A \\}$ است. آنگاه می‌توانیم عبارت زیر را\n  !!{derive} کنیم:",
+      "after": "دو !!{derivation} به نام‌های $\\delta_1$ و $\\delta_2$ داریم که به‌ترتیب،\n  اولی برای~$\\lfalse$ از $\\Gamma \\cup \\{ !A \\}$ و دومی برای $\\lfalse$ از\n  $\\Gamma \\cup \\{ \\lnot !A \\}$ است. آنگاه !!{derivation} زیر را\n  می‌سازیم:",
+      "cumulative_before": "!!{derivation}sی چون $\\delta_1$ و $\\delta_2$ وجود دارند که به‌ترتیب،\r\n  اولی از~$\\lfalse$ از $\\Gamma \\cup \\{ !A \\}$ و دومی از $\\lfalse$ از\r\n  $\\Gamma \\cup \\{ \\lnot !A \\}$ است. آنگاه می‌توانیم عبارت زیر را\r\n  !!{derive} کنیم:",
+      "cumulative_after": "دو !!{derivation} به نام‌های $\\delta_1$ و $\\delta_2$ داریم که به‌ترتیب،\r\n  اولی برای~$\\lfalse$ از $\\Gamma \\cup \\{ !A \\}$ و دومی برای $\\lfalse$ از\r\n  $\\Gamma \\cup \\{ \\lnot !A \\}$ است. آنگاه !!{derivation} زیر را\r\n  می‌سازیم:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C11",
+      "unit": "OLP-0092",
+      "chunk": "c00392",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 2,
+      "native_occurrences": 2,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "!!{discharged} شده",
+      "after": "رفع شده",
+      "cumulative_before": "!!{discharged} شده",
+      "cumulative_after": "رفع شده",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C13",
+      "unit": "OLP-0092",
+      "chunk": "c00392",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation} از~$!A$",
+      "after": "!!a{derivation}ی برای~$!A$",
+      "cumulative_before": "!!a{derivation} از~$!A$",
+      "cumulative_after": "!!a{derivation}ی برای~$!A$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C14",
+      "unit": "OLP-0092",
+      "chunk": "c00392",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation} از~$\\lfalse$",
+      "after": "!!a{derivation}ی برای~$\\lfalse$",
+      "cumulative_before": "!!a{derivation} از~$\\lfalse$",
+      "cumulative_after": "!!a{derivation}ی برای~$\\lfalse$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C24",
+      "unit": "OLP-0092",
+      "chunk": "c00392",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "KH60-PROVABLE"
+      ],
+      "before": "فرض کنید !!{derivation} از~$!A$ از~$\\Gamma$ برابر~$\\delta_1$ و\n!!{derivation} از~$\\lfalse$ از $\\Gamma \\cup \\{!A\\}$ برابر~$\\delta_2$\nباشد.",
+      "after": "فرض کنید !!{derivation}ی برای~$!A$ از~$\\Gamma$ را با~$\\delta_1$ و\n!!{derivation}ی برای~$\\lfalse$ از $\\Gamma \\cup \\{!A\\}$ را با~$\\delta_2$\nنشان دهیم.",
+      "cumulative_before": "فرض کنید !!{derivation} از~$!A$ از~$\\Gamma$ برابر~$\\delta_1$ و\r\n!!{derivation} از~$\\lfalse$ از $\\Gamma \\cup \\{!A\\}$ برابر~$\\delta_2$\r\nباشد.",
+      "cumulative_after": "فرض کنید !!{derivation}ی برای~$!A$ از~$\\Gamma$ را با~$\\delta_1$ و\r\n!!{derivation}ی برای~$\\lfalse$ از $\\Gamma \\cup \\{!A\\}$ را با~$\\delta_2$\r\nنشان دهیم.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C25",
+      "unit": "OLP-0092",
+      "chunk": "c00392",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "آنگاه می‌توانیم عبارت زیر را !!{derive} کنیم:",
+      "after": "آنگاه !!{derivation} زیر را می‌سازیم:",
+      "cumulative_before": "آنگاه می‌توانیم عبارت زیر را !!{derive} کنیم:",
+      "cumulative_after": "آنگاه !!{derivation} زیر را می‌سازیم:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C26",
+      "unit": "OLP-0092",
+      "chunk": "c00392",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "!!a{derivation} از~$\\Gamma$ است.",
+      "after": "!!a{derivation}ی از~$\\Gamma$ است.",
+      "cumulative_before": "!!a{derivation} از~$\\Gamma$ است.",
+      "cumulative_after": "!!a{derivation}ی از~$\\Gamma$ است.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C27",
+      "unit": "OLP-0092",
+      "chunk": "c00392",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation}~$\\delta_0$ از\n~$!A$ از فرض‌های !!{undischarged}~$\\Gamma$",
+      "after": "!!a{derivation}ی به نام~$\\delta_0$ برای\n~$!A$ از فرض‌های !!{undischarged} در~$\\Gamma$",
+      "cumulative_before": "!!a{derivation}~$\\delta_0$ از\r\n~$!A$ از فرض‌های !!{undischarged}~$\\Gamma$",
+      "cumulative_after": "!!a{derivation}ی به نام~$\\delta_0$ برای\r\n~$!A$ از فرض‌های !!{undischarged} در~$\\Gamma$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C28",
+      "unit": "OLP-0092",
+      "chunk": "c00392",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "!!a{derivation}\nاز $\\lfalse$ از",
+      "after": "!!a{derivation}ی\nبرای $\\lfalse$ از",
+      "cumulative_before": "!!a{derivation}\r\nاز $\\lfalse$ از",
+      "cumulative_after": "!!a{derivation}ی\r\nبرای $\\lfalse$ از",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C29",
+      "unit": "OLP-0092",
+      "chunk": "c00392",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION"
+      ],
+      "before": "$\\delta_1$~!!{derivation} متناظر از~$\\lfalse$ از فرض‌های",
+      "after": "$\\delta_1$~!!{derivation} متناظر برای~$\\lfalse$ از فرض‌های",
+      "cumulative_before": "$\\delta_1$~!!{derivation} متناظر از~$\\lfalse$ از فرض‌های",
+      "cumulative_after": "$\\delta_1$~!!{derivation} متناظر برای~$\\lfalse$ از فرض‌های",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C30",
+      "unit": "OLP-0092",
+      "chunk": "c00392",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "باشد. با استفاده\n!!a{derivation}",
+      "after": "باشد.\n!!a{derivation}",
+      "cumulative_before": "باشد. با استفاده\r\n!!a{derivation}",
+      "cumulative_after": "باشد.\r\n!!a{derivation}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C31",
+      "unit": "OLP-0092",
+      "chunk": "c00392",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation}~$\\delta$ از~$!A$",
+      "after": "!!a{derivation}ی به نام~$\\delta$ برای~$!A$",
+      "cumulative_before": "!!a{derivation}~$\\delta$ از~$!A$",
+      "cumulative_after": "!!a{derivation}ی به نام~$\\delta$ برای~$!A$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C32",
+      "unit": "OLP-0092",
+      "chunk": "c00392",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "KH61-CONSISTENT"
+      ],
+      "before": "بنابراین این عبارت $\\Gamma \\Proves \\lfalse$ را",
+      "after": "بنابراین این اشتقاق $\\Gamma \\Proves \\lfalse$ را",
+      "cumulative_before": "بنابراین این عبارت $\\Gamma \\Proves \\lfalse$ را",
+      "cumulative_after": "بنابراین این اشتقاق $\\Gamma \\Proves \\lfalse$ را",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR92-C33",
+      "unit": "OLP-0092",
+      "chunk": "c00392",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "H5-RULES",
+        "KH61-CONSISTENT"
+      ],
+      "before": "!!{derivation}sی چون $\\delta_1$ و $\\delta_2$ وجود دارند که به‌ترتیب،\n  اولی از~$\\lfalse$ از $\\Gamma \\cup \\{ !A \\}$ و دومی از $\\lfalse$ از\n  $\\Gamma \\cup \\{ \\lnot !A \\}$ است. آنگاه می‌توانیم عبارت زیر را\n  !!{derive} کنیم:",
+      "after": "دو !!{derivation} به نام‌های $\\delta_1$ و $\\delta_2$ داریم که به‌ترتیب،\n  اولی برای~$\\lfalse$ از $\\Gamma \\cup \\{ !A \\}$ و دومی برای $\\lfalse$ از\n  $\\Gamma \\cup \\{ \\lnot !A \\}$ است. آنگاه !!{derivation} زیر را\n  می‌سازیم:",
+      "cumulative_before": "!!{derivation}sی چون $\\delta_1$ و $\\delta_2$ وجود دارند که به‌ترتیب،\r\n  اولی از~$\\lfalse$ از $\\Gamma \\cup \\{ !A \\}$ و دومی از $\\lfalse$ از\r\n  $\\Gamma \\cup \\{ \\lnot !A \\}$ است. آنگاه می‌توانیم عبارت زیر را\r\n  !!{derive} کنیم:",
+      "cumulative_after": "دو !!{derivation} به نام‌های $\\delta_1$ و $\\delta_2$ داریم که به‌ترتیب،\r\n  اولی برای~$\\lfalse$ از $\\Gamma \\cup \\{ !A \\}$ و دومی برای $\\lfalse$ از\r\n  $\\Gamma \\cup \\{ \\lnot !A \\}$ است. آنگاه !!{derivation} زیر را\r\n  می‌سازیم:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR93-C15",
+      "unit": "OLP-0093",
+      "chunk": "c00187",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation} از",
+      "after": "!!a{derivation}ی برای",
+      "cumulative_before": "!!a{derivation} از",
+      "cumulative_after": "!!a{derivation}ی برای",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR93-C34",
+      "unit": "OLP-0093",
+      "chunk": "c00187",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 2,
+      "native_occurrences": 2,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "عبارت زیر را می‌توانیم !!{derive} کنیم:",
+      "after": "!!{derivation} زیر را داریم:",
+      "cumulative_before": "عبارت زیر را می‌توانیم !!{derive} کنیم:",
+      "cumulative_after": "!!{derivation} زیر را داریم:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR93-C35",
+      "unit": "OLP-0093",
+      "chunk": "c00187",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE"
+      ],
+      "before": "دو !!{derivation}s زیر",
+      "after": "دو !!{derivation} زیر",
+      "cumulative_before": "دو !!{derivation}s زیر",
+      "cumulative_after": "دو !!{derivation} زیر",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR93-C15",
+      "unit": "OLP-0093",
+      "chunk": "c00394",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-ASSUMPTION",
+        "KH60-PROVABLE"
+      ],
+      "before": "!!a{derivation} از",
+      "after": "!!a{derivation}ی برای",
+      "cumulative_before": "!!a{derivation} از",
+      "cumulative_after": "!!a{derivation}ی برای",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR93-C34",
+      "unit": "OLP-0093",
+      "chunk": "c00394",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 2,
+      "native_occurrences": 2,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES"
+      ],
+      "before": "عبارت زیر را می‌توانیم !!{derive} کنیم:",
+      "after": "!!{derivation} زیر را داریم:",
+      "cumulative_before": "عبارت زیر را می‌توانیم !!{derive} کنیم:",
+      "cumulative_after": "!!{derivation} زیر را داریم:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NDPR93-C35",
+      "unit": "OLP-0093",
+      "chunk": "c00394",
+      "audit_sha256": "88f981d1b2fbe48c71a10895c5925fac3e040e14850ec3131750e4b6c42538d7",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE"
+      ],
+      "before": "دو !!{derivation}s زیر",
+      "after": "دو !!{derivation} زیر",
+      "cumulative_before": "دو !!{derivation}s زیر",
+      "cumulative_after": "دو !!{derivation} زیر",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": false,
+  "math_structure_signatures_equal_after_explicit_errata": true,
+  "unchanged_chunk_count": 1679,
+  "changed_chunk_ids": [
+    "c00175",
+    "c00177",
+    "c00179",
+    "c00181",
+    "c00183",
+    "c00185",
+    "c00187",
+    "c00378",
+    "c00380",
+    "c00382",
+    "c00384",
+    "c00386",
+    "c00388",
+    "c00390",
+    "c00392",
+    "c00394"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "native_projection": {
+    "exporter": {
+      "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-full-20260912/full_export.py",
+      "sha256": "b203e9a5cc41ea7423c66f3019de458ce14bfcd133d44536ac6329622805fc29"
+    },
+    "reference_run": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-sequent-reviewed-20261015/reference-run",
+    "inputs": [
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/open-logic-config.sty",
+        "sha256": "ab19be71b50b415738603290317b504d9fa6b82850fe640d585c62db1540ced3"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/locale/fa-IR/open-logic-config.sty",
+        "sha256": "c8df8c39abbd1ab36dbac380490b72e9b3c565bbd1ec3d1f1be88bdc300abd0b"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-sequent-reviewed-20261015/reference-run/primary/open-logic-standalone-fa-IR.aux",
+        "sha256": "1c7f8b37f0aff648bf998d6ed726324b781f59701e2d802d570b028021b02114"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-sequent-reviewed-20261015/reference-run/primary/open-logic-standalone-fa-IR.bbl",
+        "sha256": "9333047b718ab11d8a4e9de4080d1797c395719a4daf124b79318372812561f8"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/build/check_functions_source_corrections.py",
+        "sha256": "464011b2fc6488690f50ecee189e406368e61f49fd7bbdc3940ce2e2b693968d"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/build/make_standalone_ledger.py",
+        "sha256": "2bdba3b06743147ee833d772678272a638c14467f1c663f76a2d9ab545439414"
+      }
+    ]
+  },
+  "projection_replays": [
+    {
+      "chunk": "c00175",
+      "unit": "OLP-0085",
+      "old_block_sha256": "7ce6b7f4562e95040fa5b4cfceb82d6b234ab497f83ab11677baf19591803d81",
+      "new_block_sha256": "a087cca99dd3d92b0b12bc73040700d563bef52f6d17156163be3a9d21de2226",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00378",
+      "unit": "OLP-0085",
+      "old_block_sha256": "c89d386359ab003f455999443f37c612039b01469407e3ecb86d494d0a0bddef",
+      "new_block_sha256": "61e51b7f23461669160c1e3def01c0a14dda3f197eb9f58f583aeaca37c269a6",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00177",
+      "unit": "OLP-0086",
+      "old_block_sha256": "6fdc65e787d5e73b40c1267364cc1d17900636cfc99149cfb88201a831f1fcdb",
+      "new_block_sha256": "52e4f58bab709d93665c46237c1164158275a2c8b51b637cfc0c48855a5decc2",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00380",
+      "unit": "OLP-0086",
+      "old_block_sha256": "ba321f48c6c72b2c1b2db30f6fafe565aedb3d8754e5decb06385dac529bd755",
+      "new_block_sha256": "779e56542c4adb59a1778c965b37acfcec11bf5f3709c8ec61eb49aa0d2dfbe8",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00382",
+      "unit": "OLP-0087",
+      "old_block_sha256": "d56d4f122fe91f776ac25af863a77e4f2fdaf13997dfa0f50228c2c96bad082f",
+      "new_block_sha256": "7c1d3fb9bacea2d158cc01ea616dd89c5fa7c64e479122047132f27ae4d09bf3",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00179",
+      "unit": "OLP-0088",
+      "old_block_sha256": "ca252eada86902081126664090341da7c106d5c6d195034d9ad31b7e91b0ea16",
+      "new_block_sha256": "be228bea5646b6c77d08b0a5fba8eb4f2025c74f17a6c254b07619a5a44a1869",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00384",
+      "unit": "OLP-0088",
+      "old_block_sha256": "fffe64c577b9341fafc7e7d1c6c00fbe6f9efa5cea2e87eab2482bde6493862a",
+      "new_block_sha256": "1e38b2c3d2feb1720b1b0d004a406af50b49b5569145738762019f360831ea7a",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00181",
+      "unit": "OLP-0089",
+      "old_block_sha256": "83bb2c2fde1741f1bd1428ebeca3c5935783cb1a1481e8c3079b4ee140cb9615",
+      "new_block_sha256": "1565df7c86e0b04b96538cd96d9e6d72ca9a83a5b32a485353ce1c3992211a77",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00386",
+      "unit": "OLP-0089",
+      "old_block_sha256": "3f3ba8eabededbd1397e228d4c6811047a09a356ec65a5914797dbbaea451745",
+      "new_block_sha256": "9d3f09f9fde7de4fc0b1137a5ec7489ab7a1139cd96b959820ca87a00e386048",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00388",
+      "unit": "OLP-0090",
+      "old_block_sha256": "a9daa5f73a5b95ed6790153d971d4dbaed76df5e96e3745751c95af640e275b7",
+      "new_block_sha256": "93936e9ae58efee1b8bea87adc0085eb7ed8d6e072bf351aa09623ab48a66c71",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00183",
+      "unit": "OLP-0091",
+      "old_block_sha256": "e83e485f551279ff7b06d5426249624231a19057aefb8a8985cf2b79bfef601a",
+      "new_block_sha256": "b93768cbbbf1056766ca41a5ecac091cc74e57177aab9d5c4d26ebcd65bb95d7",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00390",
+      "unit": "OLP-0091",
+      "old_block_sha256": "735109b63cf460a557dcfe30d16defbd8cd69c345199fcd5e7ec7b3387ed36b7",
+      "new_block_sha256": "2d5539d38dd3464175757e6a40e8f991336426312da12f8b5c5ae3e172a4b588",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00185",
+      "unit": "OLP-0092",
+      "old_block_sha256": "f86d89dc1187b81818ce835b69956d7e120c20162d89c92ed16fdc6a7b0bdc25",
+      "new_block_sha256": "ce2ca1dd064c9142e64e04dd987dcc16670b925eb48acec333e56c06d0d71b73",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00392",
+      "unit": "OLP-0092",
+      "old_block_sha256": "d101359aa1ad98ded3fde24d62479d6ff598d7603c948b336c1025fc1d103040",
+      "new_block_sha256": "ab319d0988c16ecfaa42c7e39a4a17c4dd47d44d38c90ef67a93f500c17f0152",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00187",
+      "unit": "OLP-0093",
+      "old_block_sha256": "b2b13e686a2a91c3aa90309b3549b67e46fd3a278985a8dc59dd83fdea04f0b7",
+      "new_block_sha256": "d15e7b4d506bf1965b06587ec181fa68c7f7c81832c90b00dc8fa4750334f2b7",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00394",
+      "unit": "OLP-0093",
+      "old_block_sha256": "801191fcfe39e03258b2176736575bf398c51723217e281d12825f0b60c24108",
+      "new_block_sha256": "c993112ca7ce3e79a1ce187bc6e18617137e3f05ee676d8505852a9d6c7f4569",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    }
+  ],
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}

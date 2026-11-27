@@ -1,0 +1,115 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-reviewed-20261015\\integrated-reader.tex",
+    "bytes": 4301758,
+    "sha256": "bde17bc9e93ebfb9225c908489d70f22d3ef9e32da988fd494627ec1069068ff"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4642708,
+    "sha256": "a95696bea1c9c2fef64479f7962e51cca0f3a76396acd78fffc00dc92cba2645"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\size-review-batch-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4301801,
+    "sha256": "c6d071968dfb6cb3926d723129040113f311a17c6a80908454319d76368a2075"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\size-review-batch-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4642750,
+    "sha256": "1d55587743bb2cbc8ceef737d9d865d2428c00f5e54704cff1dbe488aeb1b5e6"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\size-review-batch-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 1749,
+    "sha256": "7231abb44efcb74d886d24e2799df8bb7ef6643940e83deeaa08ac767cc403c2"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\size_review_stage.json",
+    "bytes": 1468,
+    "sha256": "a99f99e1fc9870ee972e950195124909578800219e3b00e07ec506b760b246d2"
+  },
+  "rules": [
+    {
+      "id": "FA-0717-ISO-ATTESTED-ALIAS",
+      "unit": "OLP-0717",
+      "chunk": "c00057",
+      "audit_sha256": "5c848762967d1c9954a3ae93b2b87585c62de84dea413ec43194cf0a3cb0a067",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I24-ISOMORPHISM"
+      ],
+      "before": "یک \\emph{هم‌ریختی} تناظری دوسویی است",
+      "after": "یک \\emph{هم‌ریختی (ایزومرفیسم)} تناظری دوسویی است",
+      "cumulative_before": "یک \\emph{هم‌ریختی} تناظری دوسویی است",
+      "cumulative_after": "یک \\emph{هم‌ریختی (ایزومرفیسم)} تناظری دوسویی است",
+      "literal_token_evidence": null
+    },
+    {
+      "id": "FA-0717-FUNCTION-INTRO",
+      "unit": "OLP-0717",
+      "chunk": "c00057",
+      "audit_sha256": "5c848762967d1c9954a3ae93b2b87585c62de84dea413ec43194cf0a3cb0a067",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I24-ISOMORPHISM"
+      ],
+      "before": "پس تابع~!!a{bijective} چون\n",
+      "after": "بنابراین، تابع~!!{bijective}\n",
+      "cumulative_before": "پس تابع~دوسویی چون\r\n",
+      "cumulative_after": "بنابراین، تابع~دوسویی\r\n",
+      "literal_token_evidence": {
+        "binding": {
+          "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/locale/fa-IR/open-logic-config.sty",
+          "sha256": "c8df8c39abbd1ab36dbac380490b72e9b3c565bbd1ec3d1f1be88bdc300abd0b",
+          "allowed_tokens": [
+            "bijective"
+          ]
+        },
+        "before": [
+          {
+            "token": "!!a{bijective}",
+            "value": "دوسویی"
+          }
+        ],
+        "after": [
+          {
+            "token": "!!{bijective}",
+            "value": "دوسویی"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FA-0717-EXAMPLE-FORMULA",
+      "unit": "OLP-0717",
+      "chunk": "c00057",
+      "audit_sha256": "5c848762967d1c9954a3ae93b2b87585c62de84dea413ec43194cf0a3cb0a067",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D50-FORMULA-IDIOM"
+      ],
+      "before": "تابع~$f\\colon X \\to Y$ که\n$f(x) = 7-x$،",
+      "after": "تابع~$f\\colon X \\to Y$ با ضابطهٔ\n$f(x) = 7-x$،",
+      "cumulative_before": "تابع~$f\\colon X \\to Y$ که\r\n$f(x) = 7-x$،",
+      "cumulative_after": "تابع~$f\\colon X \\to Y$ با ضابطهٔ\r\n$f(x) = 7-x$،",
+      "literal_token_evidence": null
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": true,
+  "unchanged_chunk_count": 1694,
+  "changed_chunk_ids": [
+    "c00057"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}

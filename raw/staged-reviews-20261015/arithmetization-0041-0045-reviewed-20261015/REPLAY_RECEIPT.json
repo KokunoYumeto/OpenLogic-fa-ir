@@ -1,0 +1,357 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-chapter-reviewed-20261015\\integrated-reader.tex",
+    "bytes": 4302878,
+    "sha256": "5f0de7763c7df873a8426d5b387babc77fcc6f843c07bd0c0d9c58c322c028d5"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-chapter-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643170,
+    "sha256": "842b4d998143e8cbe5e3ed4ce2ba20cf4fa3fd5e54e40d1ff587663ea659668e"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\arithmetization-0041-0045-reviewed-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4302932,
+    "sha256": "d2025a81713b9e77fc95e46bc64b20bb06c60c40c459e4cf9e81cf7e447ff26e"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\arithmetization-0041-0045-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643226,
+    "sha256": "9cd1b0e4d40352bb82d6361261a0c153e506c2febac1441cfe9a937d7176d9f3"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\arithmetization-0041-0045-reviewed-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 9353,
+    "sha256": "495f7b229243916e02580a159968d6845ea6ade0ff5f525286c6b989cd79300a"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\reals_cuts_stage.json",
+    "bytes": 1367,
+    "sha256": "f7ca63102d3f160f5fb8149ade0c0ff6d722b96d3951ca95b4b3a08604f7343a"
+  },
+  "rules": [
+    {
+      "id": "FA-ARITH41-BOOK-IDENTITY",
+      "unit": "OLP-0041",
+      "chunk": "c00092",
+      "audit_sha256": "96a268044eda920860a31e768f35a253f3ca7cb9b366eabff460737aa0385907",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "OLP-BOOK-IDENTITY"
+      ],
+      "before": "این مطالب از متن «نظریهٔ بازِ مجموعه‌ها» نوشتهٔ تیم باتن گرفته\nشده است.",
+      "after": "این مطالب از کتاب «Open Set Theory» نوشتهٔ تیم باتن گرفته شده است.",
+      "cumulative_before": "این مطالب از متن «نظریهٔ بازِ مجموعه‌ها» نوشتهٔ تیم باتن گرفته\r\nشده است.",
+      "cumulative_after": "این مطالب از کتاب «Open Set Theory» نوشتهٔ تیم باتن گرفته شده است.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-ARITH42-ENCODING",
+      "unit": "OLP-0042",
+      "chunk": "c00094",
+      "audit_sha256": "53bab3845b39b7c7c7f38354a7fe0a190dd3edebe63033f3e4676bef844e38f7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D42-PAIRS",
+        "D36-NUMBERS"
+      ],
+      "before": "اطلاعات نهفته در عبارت $n - m$ را به‌همان اندازه می‌توان با زوج مرتب $\\tuple{n, m}$ رمزگذاری کرد.",
+      "after": "اطلاعات نهفته در عبارت $n - m$ را می‌توان با زوج مرتب $\\tuple{n, m}$ نیز رمزگذاری کرد.",
+      "cumulative_before": "اطلاعات نهفته در عبارت $n - m$ را به‌همان اندازه می‌توان با زوج مرتب $\\tuple{n, m}$ رمزگذاری کرد.",
+      "cumulative_after": "اطلاعات نهفته در عبارت $n - m$ را می‌توان با زوج مرتب $\\tuple{n, m}$ نیز رمزگذاری کرد.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-ARITH43-ENCODING",
+      "unit": "OLP-0043",
+      "chunk": "c00096",
+      "audit_sha256": "53bab3845b39b7c7c7f38354a7fe0a190dd3edebe63033f3e4676bef844e38f7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D42-PAIRS",
+        "D58-RATIONAL-RELATION"
+      ],
+      "before": "اطلاعات نهفته در عبارت $\\nicefrac{i}{j}$ را به‌همان اندازه\n\tمی‌توان با زوج مرتب $\\tuple{ i, j}$ رمزگذاری کرد.",
+      "after": "اطلاعات نهفته در عبارت $\\nicefrac{i}{j}$ را می‌توان\n\tبا زوج مرتب $\\tuple{ i, j}$ نیز رمزگذاری کرد.",
+      "cumulative_before": "اطلاعات نهفته در عبارت $\\nicefrac{i}{j}$ را به‌همان اندازه\r\n\tمی‌توان با زوج مرتب $\\tuple{ i, j}$ رمزگذاری کرد.",
+      "cumulative_after": "اطلاعات نهفته در عبارت $\\nicefrac{i}{j}$ را می‌توان\r\n\tبا زوج مرتب $\\tuple{ i, j}$ نیز رمزگذاری کرد.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-ARITH43-ORDER-SIGN",
+      "unit": "OLP-0043",
+      "chunk": "c00096",
+      "audit_sha256": "53bab3845b39b7c7c7f38354a7fe0a190dd3edebe63033f3e4676bef844e38f7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D36-NUMBERS",
+        "D55-RELATIONS"
+      ],
+      "before": "$r - s$",
+      "after": "$s - r$",
+      "cumulative_before": "$r - s$",
+      "cumulative_after": "$s - r$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-REAL44-DISTINCTIVE",
+      "unit": "OLP-0044",
+      "chunk": "c00098",
+      "audit_sha256": "4d437bac6a7744ef40bfd3d353e4cbce24de288d70b8f73c28d123736ed7fb44",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "B17-COMPLETE-FIELD",
+        "S21-COMPLETENESS"
+      ],
+      "before": "پیش از آن، باید دریابیم چه چیزی در اعداد حقیقی\n\\emph{متمایز} است.",
+      "after": "پیش از آن، باید دریابیم چه ویژگی‌ای اعداد حقیقی را\n\\emph{متمایز} می‌کند.",
+      "cumulative_before": "پیش از آن، باید دریابیم چه چیزی در اعداد حقیقی\r\n\\emph{متمایز} است.",
+      "cumulative_after": "پیش از آن، باید دریابیم چه ویژگی‌ای اعداد حقیقی را\r\n\\emph{متمایز} می‌کند.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-REAL44-OR",
+      "unit": "OLP-0044",
+      "chunk": "c00098",
+      "audit_sha256": "4d437bac6a7744ef40bfd3d353e4cbce24de288d70b8f73c28d123736ed7fb44",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "B17-CUT",
+        "D36-NUMBERS"
+      ],
+      "before": "\\text{ or }",
+      "after": "\\text{ یا }",
+      "cumulative_before": "\\text{ or }",
+      "cumulative_after": "\\text{ یا }",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-CUT45-PROPER-DEFINITION",
+      "unit": "OLP-0045",
+      "chunk": "c00100",
+      "audit_sha256": "4d437bac6a7744ef40bfd3d353e4cbce24de288d70b8f73c28d123736ed7fb44",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "B17-CUT"
+      ],
+      "before": "یک \\emph{برش} $\\alpha$ هر پارهٔ آغازینِ ناتهی و حقیقی از اعداد گویاست\nکه بزرگ‌ترین عضو ندارد.",
+      "after": "یک \\emph{برش} $\\alpha$ پاره‌ای آغازین از اعداد گویاست که ناتهی است،\nبا مجموعهٔ همهٔ اعداد گویا برابر نیست و بزرگ‌ترین عضو ندارد.",
+      "cumulative_before": "یک \\emph{برش} $\\alpha$ هر پارهٔ آغازینِ ناتهی و حقیقی از اعداد گویاست\r\nکه بزرگ‌ترین عضو ندارد.",
+      "cumulative_after": "یک \\emph{برش} $\\alpha$ پاره‌ای آغازین از اعداد گویاست که ناتهی است،\r\nبا مجموعهٔ همهٔ اعداد گویا برابر نیست و بزرگ‌ترین عضو ندارد.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-CUT45-PROPER-LABEL",
+      "unit": "OLP-0045",
+      "chunk": "c00100",
+      "audit_sha256": "4d437bac6a7744ef40bfd3d353e4cbce24de288d70b8f73c28d123736ed7fb44",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "B17-CUT"
+      ],
+      "before": "\\emph{ناتهی و حقیقی}",
+      "after": "\\emph{ناتهی و نابرابر با مجموعهٔ اعداد گویا}",
+      "cumulative_before": "\\emph{ناتهی و حقیقی}",
+      "cumulative_after": "\\emph{ناتهی و نابرابر با مجموعهٔ اعداد گویا}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-CUT45-NONEMPTY",
+      "unit": "OLP-0045",
+      "chunk": "c00100",
+      "audit_sha256": "4d437bac6a7744ef40bfd3d353e4cbce24de288d70b8f73c28d123736ed7fb44",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "B17-COMPLETE-FIELD",
+        "B17-CUT"
+      ],
+      "before": "\\item چون $S$ کران بالا دارد، دست‌کم یک برش در $S$ است، پس",
+      "after": "\\item چون $S$ ناتهی است، دست‌کم یک برش در $S$ است، پس",
+      "cumulative_before": "\\item چون $S$ کران بالا دارد، دست‌کم یک برش در $S$ است، پس",
+      "cumulative_after": "\\item چون $S$ ناتهی است، دست‌کم یک برش در $S$ است، پس",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-CUT45-CUT-EXISTS",
+      "unit": "OLP-0045",
+      "chunk": "c00100",
+      "audit_sha256": "4d437bac6a7744ef40bfd3d353e4cbce24de288d70b8f73c28d123736ed7fb44",
+      "occurrences": 2,
+      "canon_passage_ids": [
+        "B17-CUT",
+        "D18-ROOT-PROOF"
+      ],
+      "before": "پس $\\alpha \\in S$ای وجود دارد که",
+      "after": "پس برشی $\\alpha \\in S$ وجود دارد که",
+      "cumulative_before": "پس $\\alpha \\in S$ای وجود دارد که",
+      "cumulative_after": "پس برشی $\\alpha \\in S$ وجود دارد که",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 2,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-CUT45-CUT-EXISTS-LAST",
+      "unit": "OLP-0045",
+      "chunk": "c00100",
+      "audit_sha256": "4d437bac6a7744ef40bfd3d353e4cbce24de288d70b8f73c28d123736ed7fb44",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "B17-CUT",
+        "B17-COMPLETE-FIELD"
+      ],
+      "before": "آنگاه $\\alpha \\in S$ای هست که",
+      "after": "آنگاه برشی $\\alpha \\in S$ هست که",
+      "cumulative_before": "آنگاه $\\alpha \\in S$ای هست که",
+      "cumulative_after": "آنگاه برشی $\\alpha \\in S$ هست که",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-CUT45-Q-EXISTS",
+      "unit": "OLP-0045",
+      "chunk": "c00100",
+      "audit_sha256": "4d437bac6a7744ef40bfd3d353e4cbce24de288d70b8f73c28d123736ed7fb44",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "B17-CUT"
+      ],
+      "before": "$q \\in \\alpha$ای وجود دارد که",
+      "after": "عددی $q \\in \\alpha$ وجود دارد که",
+      "cumulative_before": "$q \\in \\alpha$ای وجود دارد که",
+      "cumulative_after": "عددی $q \\in \\alpha$ وجود دارد که",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-CUT45-CLAIM-CLOSE",
+      "unit": "OLP-0045",
+      "chunk": "c00100",
+      "audit_sha256": "4d437bac6a7744ef40bfd3d353e4cbce24de288d70b8f73c28d123736ed7fb44",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D18-ROOT-PROOF",
+        "B17-CUT"
+      ],
+      "before": "این ادعا را ثابت می‌کند.",
+      "after": "پس ادعا ثابت شد.",
+      "cumulative_before": "این ادعا را ثابت می‌کند.",
+      "cumulative_after": "پس ادعا ثابت شد.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-CUT45-DEMONSTRATION",
+      "unit": "OLP-0045",
+      "chunk": "c00100",
+      "audit_sha256": "4d437bac6a7744ef40bfd3d353e4cbce24de288d70b8f73c28d123736ed7fb44",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D17-CONTRADICTION",
+        "D18-ROOT-PROOF",
+        "B17-OPERATIONS"
+      ],
+      "before": "نمایشی آسان (اما طولانی)",
+      "after": "اثباتی ساده (اما طولانی)",
+      "cumulative_before": "نمایشی آسان (اما طولانی)",
+      "cumulative_after": "اثباتی ساده (اما طولانی)",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-CUT45-ZERO-NOTATION",
+      "unit": "OLP-0045",
+      "chunk": "c00100",
+      "audit_sha256": "4d437bac6a7744ef40bfd3d353e4cbce24de288d70b8f73c28d123736ed7fb44",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "B17-OPERATIONS"
+      ],
+      "before": "0^\\mathbb{R}",
+      "after": "0_\\Real",
+      "cumulative_before": "0^\\mathbb{R}",
+      "cumulative_after": "0_\\Real",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-CUT45-NEG-ZERO",
+      "unit": "OLP-0045",
+      "chunk": "c00100",
+      "audit_sha256": "4d437bac6a7744ef40bfd3d353e4cbce24de288d70b8f73c28d123736ed7fb44",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "B17-OPERATIONS"
+      ],
+      "before": "\\alpha < 0_\\Real \\text{ و }\\beta > 0_\\Real",
+      "after": "\\alpha < 0_\\Real \\text{ و }\\beta \\geq 0_\\Real",
+      "cumulative_before": "\\alpha < 0_\\Real \\text{ و }\\beta > 0_\\Real",
+      "cumulative_after": "\\alpha < 0_\\Real \\text{ و }\\beta \\geq 0_\\Real",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-CUT45-ZERO-NEG",
+      "unit": "OLP-0045",
+      "chunk": "c00100",
+      "audit_sha256": "4d437bac6a7744ef40bfd3d353e4cbce24de288d70b8f73c28d123736ed7fb44",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "B17-OPERATIONS"
+      ],
+      "before": "\\alpha > 0_\\Real \\text{ و }\\beta < 0_\\Real",
+      "after": "\\alpha \\geq 0_\\Real \\text{ و }\\beta < 0_\\Real",
+      "cumulative_before": "\\alpha > 0_\\Real \\text{ و }\\beta < 0_\\Real",
+      "cumulative_after": "\\alpha \\geq 0_\\Real \\text{ و }\\beta < 0_\\Real",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": false,
+  "math_structure_signatures_equal_after_explicit_errata": true,
+  "unchanged_chunk_count": 1690,
+  "changed_chunk_ids": [
+    "c00092",
+    "c00094",
+    "c00096",
+    "c00098",
+    "c00100"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "native_projection": null,
+  "projection_replays": [],
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}

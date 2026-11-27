@@ -1,0 +1,395 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-sequent-reviewed-20261015\\integrated-reader.tex",
+    "bytes": 4303288,
+    "sha256": "81bc42bad2d67a5465e07e1f9247b7bc45d92b637f049e482d85efad81316ff8"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-sequent-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643645,
+    "sha256": "8f87865e71d5b0c9b563092ca1715fde9878f7e22188c21cc7e3411062eadcfc"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\natural-deduction-opening-reviewed-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4303378,
+    "sha256": "29e03b4f6d537ea90ae8ee595e3223c5e6ee1ae435651e069e0fcb07e8d0334d"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\natural-deduction-opening-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643741,
+    "sha256": "0edcb185bb71406311200b065b61cea4b3c804c8cf6d0559e936860862caa388"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\natural-deduction-opening-reviewed-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 9586,
+    "sha256": "8421d737acbb6fb24f599ec943f159ff404b5bc9420faf8ac935a28598a6cb1a"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\natural_deduction_opening_stage.json",
+    "bytes": 2627,
+    "sha256": "2e0732cbc51c041ca1468f7b293fa022a2fdc80a5c65e66f89645ba616a8dcb7"
+  },
+  "rules": [
+    {
+      "id": "FA-ND85-C01",
+      "unit": "OLP-0085",
+      "chunk": "c00175",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ND",
+        "H5-RULES"
+      ],
+      "before": "قرار است دستگاه‌های استنتاج طبیعی با استدلال غیرصوریِ به‌کاررفته در\nبرهان‌های ریاضی تناظر نزدیکی داشته باشند (و ازاین‌رو تا حدی «طبیعی»\nهستند).",
+      "after": "دستگاه‌های استنتاج طبیعی طوری طراحی شده‌اند که به شیوهٔ استدلال\nغیرصوری در برهان‌های ریاضی نزدیک باشند (به همین دلیل تا حدی «طبیعی»\nهستند).",
+      "cumulative_before": "قرار است دستگاه‌های استنتاج طبیعی با استدلال غیرصوریِ به‌کاررفته در\r\nبرهان‌های ریاضی تناظر نزدیکی داشته باشند (و ازاین‌رو تا حدی «طبیعی»\r\nهستند).",
+      "cumulative_after": "دستگاه‌های استنتاج طبیعی طوری طراحی شده‌اند که به شیوهٔ استدلال\r\nغیرصوری در برهان‌های ریاضی نزدیک باشند (به همین دلیل تا حدی «طبیعی»\r\nهستند).",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C02",
+      "unit": "OLP-0085",
+      "chunk": "c00175",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "«!!{discharged}» می‌شوند",
+      "after": "«رفع» می‌شوند",
+      "cumulative_before": "«!!{discharged}» می‌شوند",
+      "cumulative_after": "«رفع» می‌شوند",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C03",
+      "unit": "OLP-0085",
+      "chunk": "c00175",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "H5-ASSUMPTION"
+      ],
+      "before": "هر !!{sentence}ای",
+      "after": "هر !!{sentence}‌ای",
+      "cumulative_before": "هر !!{sentence}ای",
+      "cumulative_after": "هر !!{sentence}‌ای",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C04",
+      "unit": "OLP-0085",
+      "chunk": "c00175",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES",
+        "H5-ASSUMPTION",
+        "MT9-SYNTAX"
+      ],
+      "before": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند؛ و اگر\n!!a{sentence} زیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید به‌درستی از\nیک قاعدهٔ استنتاج نتیجه شود. !!{sentence}s بالای استنتاج را\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\nمعرفی و یک قاعدهٔ حذف وجود دارد. این قواعد در نتیجه !!a{operator} را\nمعرفی می‌کنند یا !!a{operator} را از مقدمه‌ای از قاعده حذف می‌کنند.\nبرخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{!!{discharged}} شود.\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج !!{discharged}\nمی‌شود، به فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "after": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند. اگر !!a{sentence}‌ای\nزیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید با کاربرد درست یک قاعدهٔ\nاستنتاج از آن‌ها به دست آید. !!{sentence}sی بالای هر استنتاج را\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\nمعرفی و یک قاعدهٔ حذف وجود دارد. قاعدهٔ معرفی، !!a{operator} را در\nنتیجه معرفی می‌کند و قاعدهٔ حذف، !!a{operator} را از یکی از مقدمات\nحذف می‌کند. برخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{رفع} شود.\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج رفع می‌شود،\nبه فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "cumulative_before": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\r\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند؛ و اگر\r\n!!a{sentence} زیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید به‌درستی از\r\nیک قاعدهٔ استنتاج نتیجه شود. !!{sentence}s بالای استنتاج را\r\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\r\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\r\nمعرفی و یک قاعدهٔ حذف وجود دارد. این قواعد در نتیجه !!a{operator} را\r\nمعرفی می‌کنند یا !!a{operator} را از مقدمه‌ای از قاعده حذف می‌کنند.\r\nبرخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{!!{discharged}} شود.\r\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج !!{discharged}\r\nمی‌شود، به فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\r\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "cumulative_after": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\r\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند. اگر !!a{sentence}‌ای\r\nزیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید با کاربرد درست یک قاعدهٔ\r\nاستنتاج از آن‌ها به دست آید. !!{sentence}sی بالای هر استنتاج را\r\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\r\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\r\nمعرفی و یک قاعدهٔ حذف وجود دارد. قاعدهٔ معرفی، !!a{operator} را در\r\nنتیجه معرفی می‌کند و قاعدهٔ حذف، !!a{operator} را از یکی از مقدمات\r\nحذف می‌کند. برخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{رفع} شود.\r\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج رفع می‌شود،\r\nبه فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\r\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C01",
+      "unit": "OLP-0085",
+      "chunk": "c00378",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ND",
+        "H5-RULES"
+      ],
+      "before": "قرار است دستگاه‌های استنتاج طبیعی با استدلال غیرصوریِ به‌کاررفته در\nبرهان‌های ریاضی تناظر نزدیکی داشته باشند (و ازاین‌رو تا حدی «طبیعی»\nهستند).",
+      "after": "دستگاه‌های استنتاج طبیعی طوری طراحی شده‌اند که به شیوهٔ استدلال\nغیرصوری در برهان‌های ریاضی نزدیک باشند (به همین دلیل تا حدی «طبیعی»\nهستند).",
+      "cumulative_before": "قرار است دستگاه‌های استنتاج طبیعی با استدلال غیرصوریِ به‌کاررفته در\r\nبرهان‌های ریاضی تناظر نزدیکی داشته باشند (و ازاین‌رو تا حدی «طبیعی»\r\nهستند).",
+      "cumulative_after": "دستگاه‌های استنتاج طبیعی طوری طراحی شده‌اند که به شیوهٔ استدلال\r\nغیرصوری در برهان‌های ریاضی نزدیک باشند (به همین دلیل تا حدی «طبیعی»\r\nهستند).",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C02",
+      "unit": "OLP-0085",
+      "chunk": "c00378",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "«!!{discharged}» می‌شوند",
+      "after": "«رفع» می‌شوند",
+      "cumulative_before": "«!!{discharged}» می‌شوند",
+      "cumulative_after": "«رفع» می‌شوند",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C03",
+      "unit": "OLP-0085",
+      "chunk": "c00378",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "H5-ASSUMPTION"
+      ],
+      "before": "هر !!{sentence}ای",
+      "after": "هر !!{sentence}‌ای",
+      "cumulative_before": "هر !!{sentence}ای",
+      "cumulative_after": "هر !!{sentence}‌ای",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND85-C04",
+      "unit": "OLP-0085",
+      "chunk": "c00378",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H5-RULES",
+        "H5-ASSUMPTION",
+        "MT9-SYNTAX"
+      ],
+      "before": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند؛ و اگر\n!!a{sentence} زیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید به‌درستی از\nیک قاعدهٔ استنتاج نتیجه شود. !!{sentence}s بالای استنتاج را\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\nمعرفی و یک قاعدهٔ حذف وجود دارد. این قواعد در نتیجه !!a{operator} را\nمعرفی می‌کنند یا !!a{operator} را از مقدمه‌ای از قاعده حذف می‌کنند.\nبرخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{!!{discharged}} شود.\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج !!{discharged}\nمی‌شود، به فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "after": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند. اگر !!a{sentence}‌ای\nزیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید با کاربرد درست یک قاعدهٔ\nاستنتاج از آن‌ها به دست آید. !!{sentence}sی بالای هر استنتاج را\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\nمعرفی و یک قاعدهٔ حذف وجود دارد. قاعدهٔ معرفی، !!a{operator} را در\nنتیجه معرفی می‌کند و قاعدهٔ حذف، !!a{operator} را از یکی از مقدمات\nحذف می‌کند. برخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{رفع} شود.\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج رفع می‌شود،\nبه فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "cumulative_before": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\r\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند؛ و اگر\r\n!!a{sentence} زیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید به‌درستی از\r\nیک قاعدهٔ استنتاج نتیجه شود. !!{sentence}s بالای استنتاج را\r\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\r\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\r\nمعرفی و یک قاعدهٔ حذف وجود دارد. این قواعد در نتیجه !!a{operator} را\r\nمعرفی می‌کنند یا !!a{operator} را از مقدمه‌ای از قاعده حذف می‌کنند.\r\nبرخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{!!{discharged}} شود.\r\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج !!{discharged}\r\nمی‌شود، به فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\r\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "cumulative_after": "!!^{derivation}s در استنتاج طبیعی درخت‌های معینی از !!{sentence}s\r\nهستند که در آن‌ها بالاترین !!{sentence}s فرض‌اند. اگر !!a{sentence}‌ای\r\nزیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید با کاربرد درست یک قاعدهٔ\r\nاستنتاج از آن‌ها به دست آید. !!{sentence}sی بالای هر استنتاج را\r\n\\emph{مقدمات} و !!{sentence} زیر آن‌ها را \\emph{نتیجهٔ} استنتاج\r\nمی‌نامند. قواعد به‌صورت جفت می‌آیند: برای هر !!{operator} یک قاعدهٔ\r\nمعرفی و یک قاعدهٔ حذف وجود دارد. قاعدهٔ معرفی، !!a{operator} را در\r\nنتیجه معرفی می‌کند و قاعدهٔ حذف، !!a{operator} را از یکی از مقدمات\r\nحذف می‌کند. برخی قواعد اجازه می‌دهند فرضی از نوعی معین \\emph{رفع} شود.\r\nبرای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج رفع می‌شود،\r\nبه فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به\r\nصورت «$\\Discharge{!A}{n}$» نشان داده می‌شود.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND86-C05",
+      "unit": "OLP-0086",
+      "chunk": "c00177",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-CONNECTIVES",
+        "H5-RULES"
+      ],
+      "before": "یک !!{sentence} منفی",
+      "after": "یک !!{sentence} نفی‌شده",
+      "cumulative_before": "یک !!{sentence} منفی",
+      "cumulative_after": "یک !!{sentence} نفی‌شده",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND86-C06",
+      "unit": "OLP-0086",
+      "chunk": "c00177",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-CONNECTIVES",
+        "H5-RULES"
+      ],
+      "before": "یک !!{sentence} مثبت، یعنی~$!A$، را.",
+      "after": "خودِ !!{sentence}، یعنی~$!A$، را.",
+      "cumulative_before": "یک !!{sentence} مثبت، یعنی~$!A$، را.",
+      "cumulative_after": "خودِ !!{sentence}، یعنی~$!A$، را.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND86-C07",
+      "unit": "OLP-0086",
+      "chunk": "c00177",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، آن را اجازه می‌گیریم\nنه الزام.",
+      "after": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، منظور این است که\nرفع آن فرض مجاز است، نه الزامی.",
+      "cumulative_before": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، آن را اجازه می‌گیریم\r\nنه الزام.",
+      "cumulative_after": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، منظور این است که\r\nرفع آن فرض مجاز است، نه الزامی.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND86-C05",
+      "unit": "OLP-0086",
+      "chunk": "c00380",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-CONNECTIVES",
+        "H5-RULES"
+      ],
+      "before": "یک !!{sentence} منفی",
+      "after": "یک !!{sentence} نفی‌شده",
+      "cumulative_before": "یک !!{sentence} منفی",
+      "cumulative_after": "یک !!{sentence} نفی‌شده",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND86-C06",
+      "unit": "OLP-0086",
+      "chunk": "c00380",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-CONNECTIVES",
+        "H5-RULES"
+      ],
+      "before": "یک !!{sentence} مثبت، یعنی~$!A$، را.",
+      "after": "خودِ !!{sentence}، یعنی~$!A$، را.",
+      "cumulative_before": "یک !!{sentence} مثبت، یعنی~$!A$، را.",
+      "cumulative_after": "خودِ !!{sentence}، یعنی~$!A$، را.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-ND86-C07",
+      "unit": "OLP-0086",
+      "chunk": "c00380",
+      "audit_sha256": "b615d5feb25251e97b8cf5bf2d1809889e95ed14a34e5c079eda9237961caaa4",
+      "occurrences": 1,
+      "native_occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ASSUMPTION",
+        "H5-RULES"
+      ],
+      "before": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، آن را اجازه می‌گیریم\nنه الزام.",
+      "after": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، منظور این است که\nرفع آن فرض مجاز است، نه الزامی.",
+      "cumulative_before": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، آن را اجازه می‌گیریم\r\nنه الزام.",
+      "cumulative_after": "هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، منظور این است که\r\nرفع آن فرض مجاز است، نه الزامی.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": true,
+  "math_structure_signatures_equal_after_explicit_errata": true,
+  "unchanged_chunk_count": 1691,
+  "changed_chunk_ids": [
+    "c00175",
+    "c00177",
+    "c00378",
+    "c00380"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "native_projection": {
+    "exporter": {
+      "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-full-20260912/full_export.py",
+      "sha256": "b203e9a5cc41ea7423c66f3019de458ce14bfcd133d44536ac6329622805fc29"
+    },
+    "reference_run": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-sequent-reviewed-20261015/reference-run",
+    "inputs": [
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/open-logic-config.sty",
+        "sha256": "ab19be71b50b415738603290317b504d9fa6b82850fe640d585c62db1540ced3"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/locale/fa-IR/open-logic-config.sty",
+        "sha256": "c8df8c39abbd1ab36dbac380490b72e9b3c565bbd1ec3d1f1be88bdc300abd0b"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-sequent-reviewed-20261015/reference-run/primary/open-logic-standalone-fa-IR.aux",
+        "sha256": "1c7f8b37f0aff648bf998d6ed726324b781f59701e2d802d570b028021b02114"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-sequent-reviewed-20261015/reference-run/primary/open-logic-standalone-fa-IR.bbl",
+        "sha256": "9333047b718ab11d8a4e9de4080d1797c395719a4daf124b79318372812561f8"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/build/check_functions_source_corrections.py",
+        "sha256": "464011b2fc6488690f50ecee189e406368e61f49fd7bbdc3940ce2e2b693968d"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/build/make_standalone_ledger.py",
+        "sha256": "2bdba3b06743147ee833d772678272a638c14467f1c663f76a2d9ab545439414"
+      }
+    ]
+  },
+  "projection_replays": [
+    {
+      "chunk": "c00175",
+      "unit": "OLP-0085",
+      "old_block_sha256": "7ce6b7f4562e95040fa5b4cfceb82d6b234ab497f83ab11677baf19591803d81",
+      "new_block_sha256": "a087cca99dd3d92b0b12bc73040700d563bef52f6d17156163be3a9d21de2226",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00378",
+      "unit": "OLP-0085",
+      "old_block_sha256": "c89d386359ab003f455999443f37c612039b01469407e3ecb86d494d0a0bddef",
+      "new_block_sha256": "61e51b7f23461669160c1e3def01c0a14dda3f197eb9f58f583aeaca37c269a6",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00177",
+      "unit": "OLP-0086",
+      "old_block_sha256": "6fdc65e787d5e73b40c1267364cc1d17900636cfc99149cfb88201a831f1fcdb",
+      "new_block_sha256": "52e4f58bab709d93665c46237c1164158275a2c8b51b637cfc0c48855a5decc2",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00380",
+      "unit": "OLP-0086",
+      "old_block_sha256": "ba321f48c6c72b2c1b2db30f6fafe565aedb3d8754e5decb06385dac529bd755",
+      "new_block_sha256": "779e56542c4adb59a1778c965b37acfcec11bf5f3709c8ec61eb49aa0d2dfbe8",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    }
+  ],
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}

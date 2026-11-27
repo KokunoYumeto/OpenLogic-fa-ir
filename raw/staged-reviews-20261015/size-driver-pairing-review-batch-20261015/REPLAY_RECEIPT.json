@@ -1,0 +1,197 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-reviewed-20261015\\integrated-reader.tex",
+    "bytes": 4301758,
+    "sha256": "bde17bc9e93ebfb9225c908489d70f22d3ef9e32da988fd494627ec1069068ff"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4642708,
+    "sha256": "a95696bea1c9c2fef64479f7962e51cca0f3a76396acd78fffc00dc92cba2645"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\size-driver-pairing-review-batch-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4302091,
+    "sha256": "a22919984ee66bdc880b8022b36d81a5c1035f03a83e46ee58990ea99553b9e9"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\size-driver-pairing-review-batch-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643042,
+    "sha256": "d21902ec18a04e27ea46b19a2a58bc23f69744af78925d3743828706b56c4b2d"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\size-driver-pairing-review-batch-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 4914,
+    "sha256": "cb59c965fc6e8ef7ac148b1a2960f902d6edff4b26dfcc7f51676139a42e8def"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\driver_pairing_stage.json",
+    "bytes": 1591,
+    "sha256": "051c71349116dbe0d0b665d38313e8ee70f0a6474bbe2f5855c4eba334c4d254"
+  },
+  "rules": [
+    {
+      "id": "FA-0717-ISO-ATTESTED-ALIAS",
+      "unit": "OLP-0717",
+      "chunk": "c00057",
+      "audit_sha256": "5c848762967d1c9954a3ae93b2b87585c62de84dea413ec43194cf0a3cb0a067",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I24-ISOMORPHISM"
+      ],
+      "before": "یک \\emph{هم‌ریختی} تناظری دوسویی است",
+      "after": "یک \\emph{هم‌ریختی (ایزومرفیسم)} تناظری دوسویی است",
+      "cumulative_before": "یک \\emph{هم‌ریختی} تناظری دوسویی است",
+      "cumulative_after": "یک \\emph{هم‌ریختی (ایزومرفیسم)} تناظری دوسویی است",
+      "literal_token_evidence": null
+    },
+    {
+      "id": "FA-0717-FUNCTION-INTRO",
+      "unit": "OLP-0717",
+      "chunk": "c00057",
+      "audit_sha256": "5c848762967d1c9954a3ae93b2b87585c62de84dea413ec43194cf0a3cb0a067",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I24-ISOMORPHISM"
+      ],
+      "before": "پس تابع~!!a{bijective} چون\n",
+      "after": "بنابراین، تابع~!!{bijective}\n",
+      "cumulative_before": "پس تابع~دوسویی چون\r\n",
+      "cumulative_after": "بنابراین، تابع~دوسویی\r\n",
+      "literal_token_evidence": {
+        "binding": {
+          "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/locale/fa-IR/open-logic-config.sty",
+          "sha256": "c8df8c39abbd1ab36dbac380490b72e9b3c565bbd1ec3d1f1be88bdc300abd0b",
+          "allowed_tokens": [
+            "bijective"
+          ]
+        },
+        "before": [
+          {
+            "token": "!!a{bijective}",
+            "value": "دوسویی"
+          }
+        ],
+        "after": [
+          {
+            "token": "!!{bijective}",
+            "value": "دوسویی"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FA-0717-EXAMPLE-FORMULA",
+      "unit": "OLP-0717",
+      "chunk": "c00057",
+      "audit_sha256": "5c848762967d1c9954a3ae93b2b87585c62de84dea413ec43194cf0a3cb0a067",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D50-FORMULA-IDIOM"
+      ],
+      "before": "تابع~$f\\colon X \\to Y$ که\n$f(x) = 7-x$،",
+      "after": "تابع~$f\\colon X \\to Y$ با ضابطهٔ\n$f(x) = 7-x$،",
+      "cumulative_before": "تابع~$f\\colon X \\to Y$ که\r\n$f(x) = 7-x$،",
+      "cumulative_after": "تابع~$f\\colon X \\to Y$ با ضابطهٔ\r\n$f(x) = 7-x$،",
+      "literal_token_evidence": null
+    },
+    {
+      "id": "FA-SIZE-0722-RESTORE-COMPLETE-POINTER",
+      "unit": "OLP-0722",
+      "chunk": "c01665",
+      "audit_sha256": "094b64b8c3803b7dbb028c0b4739621f299ff7ce00f8c19d6bfdcbf43f46843d",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I53-COUNTABILITY"
+      ],
+      "before": "نظریهٔ مجموعه‌ها با تفصیل بیشتری بررسی می‌شود. در این روایت، نسخه‌های\nمقدماتی ارائه می‌شوند.",
+      "after": "نظریهٔ مجموعه‌ها با تفصیل بیشتری بررسی می‌شود. این فایل فقط نسخه‌های\nمقدماتی را در بر می‌گیرد. نسخه‌های پیشرفته‌تر در فایل\n\\verb|size-of-sets-complete| آمده‌اند.",
+      "cumulative_before": "نظریهٔ مجموعه‌ها با تفصیل بیشتری بررسی می‌شود. در این روایت، نسخه‌های\r\nمقدماتی ارائه می‌شوند.",
+      "cumulative_after": "نظریهٔ مجموعه‌ها با تفصیل بیشتری بررسی می‌شود. این فایل فقط نسخه‌های\r\nمقدماتی را در بر می‌گیرد. نسخه‌های پیشرفته‌تر در فایل\r\n\\verb|size-of-sets-complete| آمده‌اند.",
+      "literal_token_evidence": null
+    },
+    {
+      "id": "FA-PAIRING-POSITIVE-COLUMN",
+      "unit": "OLP-0031",
+      "chunk": "c00070",
+      "audit_sha256": "508656f5676c66ae5f170c1c37a23c9b6c9358e05488dc026d91b2457f37429c",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D42-ORDERED-PRODUCT"
+      ],
+      "before": "نخست: اگر\nسطر $n$اُم و ستون $m$اُم حاوی مقدار~$v$ باشد، آنگاه سطر",
+      "after": "نخست: اگر\nسطر $n$اُم و ستون $m$اُم حاوی مقدار~$v$ باشد و شمارهٔ ستون مثبت باشد، آنگاه سطر",
+      "cumulative_before": "نخست: اگر\r\nسطر $n$اُم و ستون $m$اُم حاوی مقدار~$v$ باشد، آنگاه سطر",
+      "cumulative_after": "نخست: اگر\r\nسطر $n$اُم و ستون $m$اُم حاوی مقدار~$v$ باشد و شمارهٔ ستون مثبت باشد، آنگاه سطر",
+      "literal_token_evidence": null
+    },
+    {
+      "id": "FA-PAIRING-TRIANGULAR-BOUND",
+      "unit": "OLP-0031",
+      "chunk": "c00070",
+      "audit_sha256": "508656f5676c66ae5f170c1c37a23c9b6c9358e05488dc026d91b2457f37429c",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D42-ORDERED-PRODUCT"
+      ],
+      "before": "مجموع اعداد طبیعیِ $< k$ است",
+      "after": "مجموع اعداد طبیعیِ $\\leq k$ است",
+      "cumulative_before": "مجموع اعداد طبیعیِ $< k$ است",
+      "cumulative_after": "مجموع اعداد طبیعیِ $\\leq k$ است",
+      "literal_token_evidence": null
+    },
+    {
+      "id": "FA-PAIRING-INVERSE-ON-IMAGE",
+      "unit": "OLP-0031",
+      "chunk": "c00070",
+      "audit_sha256": "508656f5676c66ae5f170c1c37a23c9b6c9358e05488dc026d91b2457f37429c",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D46-INJECTION",
+        "D50-INVERSE",
+        "I53-COUNTABILITY"
+      ],
+      "before": "نشان دهید وارونِ $f$ یک برشماری از $A \\times B$ است.",
+      "after": "نشان دهید با استفاده از وارونِ $f$ روی بردش، می‌توان برشماری‌ای از\n$A \\times B$ ساخت (حالتِ حاصل‌ضربِ تهی را هم در نظر بگیرید).",
+      "cumulative_before": "نشان دهید وارونِ $f$ یک برشماری از $A \\times B$ است.",
+      "cumulative_after": "نشان دهید با استفاده از وارونِ $f$ روی بردش، می‌توان برشماری‌ای از\r\n$A \\times B$ ساخت (حالتِ حاصل‌ضربِ تهی را هم در نظر بگیرید).",
+      "literal_token_evidence": null
+    },
+    {
+      "id": "FA-PAIRING-ALT-SECOND-PAIR",
+      "unit": "OLP-0032",
+      "chunk": "c00072",
+      "audit_sha256": "508656f5676c66ae5f170c1c37a23c9b6c9358e05488dc026d91b2457f37429c",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D42-ORDERED-PRODUCT",
+        "D50-INVERSE"
+      ],
+      "before": "دومین زوج (یعنی $\\tuple{0,2}$)",
+      "after": "دومین زوج (یعنی $\\tuple{0,1}$)",
+      "cumulative_before": "دومین زوج (یعنی $\\tuple{0,2}$)",
+      "cumulative_after": "دومین زوج (یعنی $\\tuple{0,1}$)",
+      "literal_token_evidence": null
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": false,
+  "math_structure_signatures_equal_after_explicit_errata": true,
+  "unchanged_chunk_count": 1691,
+  "changed_chunk_ids": [
+    "c00057",
+    "c00070",
+    "c00072",
+    "c01665"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}

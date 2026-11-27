@@ -1,0 +1,158 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-infinite-reviewed-20261015\\integrated-reader.tex",
+    "bytes": 4303801,
+    "sha256": "c74f8c3e5d6611bc087beb14ceeafe180d4c899fc3f51cc16878a1d47483a8e8"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-infinite-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4644111,
+    "sha256": "fdd237943d55feaea065570beb00788da98ac35ce2e5da2540e976fb5eb402e2"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\propositional-0055-0059-reviewed-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4303833,
+    "sha256": "aa138c65574153c373617f012e7cae99f2298eae0b27a1994aa785759bcffa96"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\propositional-0055-0059-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4644143,
+    "sha256": "6446e3f43409e53b4fe2900cf4d7a20b4adc45eb5b6c21cbb045b281418e8373"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\propositional-0055-0059-reviewed-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 4610,
+    "sha256": "3c9e272a55e3570d22e465c551acc7148087ef6cd0d937edeaaf089b9d397ac7"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\propositional_stage.json",
+    "bytes": 898,
+    "sha256": "6adb7c2ca29576bab7dc2f4cf26987f26d2bd3cf47e38394134a699c90959d06"
+  },
+  "rules": [
+    {
+      "id": "FA-PL55-INCLUSION",
+      "unit": "OLP-0055",
+      "chunk": "c00122",
+      "audit_sha256": "1d9228a4607794a1b0ef60b2933e18d355a5afa81185f01a96330d7ac0950bcc",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX"
+      ],
+      "before": "از بخش منطق مرتبهٔ اول درون‌برد شده‌اند",
+      "after": "از بخش منطق مرتبهٔ اول وارد شده‌اند",
+      "cumulative_before": "از بخش منطق مرتبهٔ اول درون‌برد شده‌اند",
+      "cumulative_after": "از بخش منطق مرتبهٔ اول وارد شده‌اند",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-PL57-MODAL-DISTINCTIONS",
+      "unit": "OLP-0057",
+      "chunk": "c00126",
+      "audit_sha256": "1d9228a4607794a1b0ef60b2933e18d355a5afa81185f01a96330d7ac0950bcc",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "MT10-SEMANTICS"
+      ],
+      "before": "به‌ویژه، در منطق گزاره‌ای هرگونه تعیینِ بیشترِ\nصدق و کذب را از بررسی کنار می‌گذاریم؛ برای نمونه، اینکه چیزی ضرورتاً صادق\nاست نه فقط به‌نحو غیرضروری،",
+      "after": "به‌ویژه، در منطق گزاره‌ای تمایزهای دیگری دربارهٔ\nصدق و کذب را بررسی نمی‌کنیم؛ برای نمونه، اینکه چیزی ضرورتاً صادق\nاست یا صادق است ولی صدقش ضروری نیست،",
+      "cumulative_before": "به‌ویژه، در منطق گزاره‌ای هرگونه تعیینِ بیشترِ\r\nصدق و کذب را از بررسی کنار می‌گذاریم؛ برای نمونه، اینکه چیزی ضرورتاً صادق\r\nاست نه فقط به‌نحو غیرضروری،",
+      "cumulative_after": "به‌ویژه، در منطق گزاره‌ای تمایزهای دیگری دربارهٔ\r\nصدق و کذب را بررسی نمی‌کنیم؛ برای نمونه، اینکه چیزی ضرورتاً صادق\r\nاست یا صادق است ولی صدقش ضروری نیست،",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-PL57-TRUTH-FUNCTIONS",
+      "unit": "OLP-0057",
+      "chunk": "c00126",
+      "audit_sha256": "1d9228a4607794a1b0ef60b2933e18d355a5afa81185f01a96330d7ac0950bcc",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-CONNECTIVES",
+        "MT10-SEMANTICS"
+      ],
+      "before": "توابع ارزشِ رابط‌های منطقی",
+      "after": "توابع ارزش صدقِ رابط‌های منطقی",
+      "cumulative_before": "توابع ارزشِ رابط‌های منطقی",
+      "cumulative_after": "توابع ارزش صدقِ رابط‌های منطقی",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-PL59-CLASS-SYNTAX",
+      "unit": "OLP-0059",
+      "chunk": "c00130",
+      "audit_sha256": "1d9228a4607794a1b0ef60b2933e18d355a5afa81185f01a96330d7ac0950bcc",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I7-CLASS"
+      ],
+      "before": "کوچک‌ترین ردهٔ\n  از این دست",
+      "after": "کوچک‌ترین رده\n  از این دست",
+      "cumulative_before": "کوچک‌ترین ردهٔ\r\n  از این دست",
+      "cumulative_after": "کوچک‌ترین رده\r\n  از این دست",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-PL59-EXERCISE-BALANCED",
+      "unit": "OLP-0059",
+      "chunk": "c00130",
+      "audit_sha256": "1d9228a4607794a1b0ef60b2933e18d355a5afa81185f01a96330d7ac0950bcc",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "MT11-SAT"
+      ],
+      "before": "اثبات کنید \\olref[pl][syn][pre]{prop:balanced}",
+      "after": "گزارهٔ \\olref[pl][syn][pre]{prop:balanced} را ثابت کنید.",
+      "cumulative_before": "اثبات کنید \\olref[pl][syn][pre]{prop:balanced}",
+      "cumulative_after": "گزارهٔ \\olref[pl][syn][pre]{prop:balanced} را ثابت کنید.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-PL59-EXERCISE-NOINIT",
+      "unit": "OLP-0059",
+      "chunk": "c00130",
+      "audit_sha256": "1d9228a4607794a1b0ef60b2933e18d355a5afa81185f01a96330d7ac0950bcc",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "MT11-SAT"
+      ],
+      "before": "اثبات کنید \\olref[pl][syn][pre]{prop:noinit}",
+      "after": "گزارهٔ \\olref[pl][syn][pre]{prop:noinit} را ثابت کنید.",
+      "cumulative_before": "اثبات کنید \\olref[pl][syn][pre]{prop:noinit}",
+      "cumulative_after": "گزارهٔ \\olref[pl][syn][pre]{prop:noinit} را ثابت کنید.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": true,
+  "math_structure_signatures_equal_after_explicit_errata": true,
+  "unchanged_chunk_count": 1692,
+  "changed_chunk_ids": [
+    "c00122",
+    "c00126",
+    "c00130"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "native_projection": null,
+  "projection_replays": [],
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}

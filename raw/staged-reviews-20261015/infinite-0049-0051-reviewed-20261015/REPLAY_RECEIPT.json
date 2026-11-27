@@ -1,0 +1,242 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-arithmetic-reviewed-20261015\\integrated-reader.tex",
+    "bytes": 4303287,
+    "sha256": "525c80cd62ba3d73b3bbe910cbbbd50cb920602d4c05b3e92fe2e25e7b802b9f"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-arithmetic-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643581,
+    "sha256": "1ee364afa09719753b9a0923352724b185b0769a649581db6b041f36130bc603"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\infinite-0049-0051-reviewed-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4303475,
+    "sha256": "c99f7bb8fee3d6a6d1b2cb9272e54673dde9714082ade62c3af23bdca38c6af4"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\infinite-0049-0051-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643775,
+    "sha256": "27ae4ca374d6ce6e3a35cdcaf0dccc3b3ec4dd805989c048990f878b1c8bb2fa"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\infinite-0049-0051-reviewed-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 5583,
+    "sha256": "96f61886a73e52ddf3f4f24c4dcd8f106797a55e74c954bc6239708ccc7ebd4f"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\infinite_stage.json",
+    "bytes": 1146,
+    "sha256": "eb283791c5fd7efb10dba76e1b3f2b19b3ad34772060c72bed8160c702dcb49b"
+  },
+  "rules": [
+    {
+      "id": "FA-INF49-BOOK",
+      "unit": "OLP-0049",
+      "chunk": "c00109",
+      "audit_sha256": "20beb81ed5f9562c7d8bb54840031ea1c7dcc5c27db7e62fb9aaab2f7f267e39",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "OLP-BOOK-IDENTITY"
+      ],
+      "before": "\\emph{نظریهٔ بازِ مجموعه‌ها}",
+      "after": "\\emph{Open Set Theory}",
+      "cumulative_before": "\\emph{نظریهٔ بازِ مجموعه‌ها}",
+      "cumulative_after": "\\emph{Open Set Theory}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-INF50-DEFINITION",
+      "unit": "OLP-0050",
+      "chunk": "c00111",
+      "audit_sha256": "20beb81ed5f9562c7d8bb54840031ea1c7dcc5c27db7e62fb9aaab2f7f267e39",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I27-PROPER",
+        "I46-INJECTION",
+        "I53-INFINITE"
+      ],
+      "before": "مجموعهٔ $A$ \\emph{نامتناهیِ ددکیندی} است اگر و تنها اگر !!a{injection}ای\nاز~$A$ به یک زیرمجموعهٔ حقیقی از~$A$ وجود داشته باشد. یعنی $o \\in A$ای\nو !!a{injection}ای چون $f \\colon A \\to A$ وجود دارند چنان‌که\n$o \\notin \\ran{f}$.",
+      "after": "مجموعهٔ $A$ \\emph{نامتناهیِ ددکیندی} است اگر و تنها اگر یک !!a{injection}\nاز~$A$ به یک زیرمجموعهٔ سره از~$A$ وجود داشته باشد. یعنی عضوی چون $o \\in A$\nو یک !!a{injection} به صورت $f \\colon A \\to A$ وجود داشته باشند، به‌طوری‌که\n$o \\notin \\ran{f}$.",
+      "cumulative_before": "مجموعهٔ $A$ \\emph{نامتناهیِ ددکیندی} است اگر و تنها اگر نگاشت یک‌به‌یکای\r\nاز~$A$ به یک زیرمجموعهٔ حقیقی از~$A$ وجود داشته باشد. یعنی $o \\in A$ای\r\nو نگاشت یک‌به‌یکای چون $f \\colon A \\to A$ وجود دارند چنان‌که\r\n$o \\notin \\ran{f}$.",
+      "cumulative_after": "مجموعهٔ $A$ \\emph{نامتناهیِ ددکیندی} است اگر و تنها اگر یک نگاشت یک‌به‌یک\r\nاز~$A$ به یک زیرمجموعهٔ سره از~$A$ وجود داشته باشد. یعنی عضوی چون $o \\in A$\r\nو یک نگاشت یک‌به‌یک به صورت $f \\colon A \\to A$ وجود داشته باشند، به‌طوری‌که\r\n$o \\notin \\ran{f}$.",
+      "literal_token_evidence": {
+        "binding": {
+          "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/locale/fa-IR/open-logic-config.sty",
+          "sha256": "c8df8c39abbd1ab36dbac380490b72e9b3c565bbd1ec3d1f1be88bdc300abd0b",
+          "allowed_tokens": [
+            "injection"
+          ]
+        },
+        "before": [
+          {
+            "token": "!!a{injection}",
+            "value": "نگاشت یک‌به‌یک"
+          },
+          {
+            "token": "!!a{injection}",
+            "value": "نگاشت یک‌به‌یک"
+          }
+        ],
+        "after": [
+          {
+            "token": "!!a{injection}",
+            "value": "نگاشت یک‌به‌یک"
+          },
+          {
+            "token": "!!a{injection}",
+            "value": "نگاشت یک‌به‌یک"
+          }
+        ]
+      },
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-INF50-QUOTE-CREDIT",
+      "unit": "OLP-0050",
+      "chunk": "c00111",
+      "audit_sha256": "20beb81ed5f9562c7d8bb54840031ea1c7dcc5c27db7e62fb9aaab2f7f267e39",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "OLP-BOOK-IDENTITY"
+      ],
+      "before": "؛ ترجمهٔ ما)",
+      "after": "؛ ترجمهٔ نقل‌قول در متن مبنا)",
+      "cumulative_before": "؛ ترجمهٔ ما)",
+      "cumulative_after": "؛ ترجمهٔ نقل‌قول در متن مبنا)",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-INF51-NATURALS",
+      "unit": "OLP-0051",
+      "chunk": "c00113",
+      "audit_sha256": "20beb81ed5f9562c7d8bb54840031ea1c7dcc5c27db7e62fb9aaab2f7f267e39",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I45-NATURAL",
+        "I53-INFINITE"
+      ],
+      "before": "نه‌تنها می‌خواهیم اعداد طبیعی نامتناهی باشند، بلکه می‌خواهیم خواص\n(جبریِ) معینی نیز داشته باشند: باید تحت جمع، ضرب و مانند آن به‌خوبی رفتار\nکنند.",
+      "after": "نه‌تنها می‌خواهیم مجموعهٔ اعداد طبیعی نامتناهی باشد، بلکه می‌خواهیم اعداد طبیعی\nخواص (جبریِ) معینی نیز داشته باشند: جمع، ضرب و مانند آن باید خواص مطلوب را\nداشته باشند.",
+      "cumulative_before": "نه‌تنها می‌خواهیم اعداد طبیعی نامتناهی باشند، بلکه می‌خواهیم خواص\r\n(جبریِ) معینی نیز داشته باشند: باید تحت جمع، ضرب و مانند آن به‌خوبی رفتار\r\nکنند.",
+      "cumulative_after": "نه‌تنها می‌خواهیم مجموعهٔ اعداد طبیعی نامتناهی باشد، بلکه می‌خواهیم اعداد طبیعی\r\nخواص (جبریِ) معینی نیز داشته باشند: جمع، ضرب و مانند آن باید خواص مطلوب را\r\nداشته باشند.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-INF51-ZERO",
+      "unit": "OLP-0051",
+      "chunk": "c00113",
+      "audit_sha256": "20beb81ed5f9562c7d8bb54840031ea1c7dcc5c27db7e62fb9aaab2f7f267e39",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I46-INJECTION",
+        "I72-CLOSURE"
+      ],
+      "before": "\\item[3$'$.] اعداد طبیعی کوچک‌ترین مجموعه‌ای هستند که\n\t\\emph{تحت تابع جانشین بسته} است:",
+      "after": "\\item[3$'$.] اعداد طبیعی کوچک‌ترین مجموعه‌ای هستند که صفر را در بر دارد و\n\t\\emph{تحت تابع جانشین بسته} است:",
+      "cumulative_before": "\\item[3$'$.] اعداد طبیعی کوچک‌ترین مجموعه‌ای هستند که\r\n\t\\emph{تحت تابع جانشین بسته} است:",
+      "cumulative_after": "\\item[3$'$.] اعداد طبیعی کوچک‌ترین مجموعه‌ای هستند که صفر را در بر دارد و\r\n\t\\emph{تحت تابع جانشین بسته} است:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-INF51-CLOSURE-DEFINITION",
+      "unit": "OLP-0051",
+      "chunk": "c00113",
+      "audit_sha256": "20beb81ed5f9562c7d8bb54840031ea1c7dcc5c27db7e62fb9aaab2f7f267e39",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I46-CLOSED",
+        "I72-CLOSURE"
+      ],
+      "before": "برای هر تابع $f$، مجموعهٔ $X$ تحت $f$-\n\t\\emph{بسته} است {اگر و تنها اگر} $(\\forall x \\in X)f(x) \\in X$. اکنون\n\tبرای هر $o$ تعریف کنید:",
+      "after": "برای هر تابع $f \\colon A \\to A$، مجموعهٔ $X \\subseteq A$ تحت $f$\n\t\\emph{بسته} است {اگر و تنها اگر} $(\\forall x \\in X)f(x) \\in X$. اکنون\n\tبرای هر $o \\in A$ تعریف می‌کنیم:",
+      "cumulative_before": "برای هر تابع $f$، مجموعهٔ $X$ تحت $f$-\r\n\t\\emph{بسته} است {اگر و تنها اگر} $(\\forall x \\in X)f(x) \\in X$. اکنون\r\n\tبرای هر $o$ تعریف کنید:",
+      "cumulative_after": "برای هر تابع $f \\colon A \\to A$، مجموعهٔ $X \\subseteq A$ تحت $f$\r\n\t\\emph{بسته} است {اگر و تنها اگر} $(\\forall x \\in X)f(x) \\in X$. اکنون\r\n\tبرای هر $o \\in A$ تعریف می‌کنیم:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-INF51-CLOSURE-LEMMA",
+      "unit": "OLP-0051",
+      "chunk": "c00113",
+      "audit_sha256": "20beb81ed5f9562c7d8bb54840031ea1c7dcc5c27db7e62fb9aaab2f7f267e39",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I46-INJECTION",
+        "I72-CLOSURE"
+      ],
+      "before": "برای هر تابع $f$ و هر $o \\in A$:",
+      "after": "برای هر تابع $f \\colon A \\to A$ و هر $o \\in A$:",
+      "cumulative_before": "برای هر تابع $f$ و هر $o \\in A$:",
+      "cumulative_after": "برای هر تابع $f \\colon A \\to A$ و هر $o \\in A$:",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-INF51-INJECTION-PROOF",
+      "unit": "OLP-0051",
+      "chunk": "c00113",
+      "audit_sha256": "20beb81ed5f9562c7d8bb54840031ea1c7dcc5c27db7e62fb9aaab2f7f267e39",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I46-INJECTION"
+      ],
+      "before": "تابع تزریقیِ $g",
+      "after": "تابع یک‌به‌یکِ $g",
+      "cumulative_before": "تابع تزریقیِ $g",
+      "cumulative_after": "تابع یک‌به‌یکِ $g",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-INF51-INJECTION-RESTRICTION",
+      "unit": "OLP-0051",
+      "chunk": "c00113",
+      "audit_sha256": "20beb81ed5f9562c7d8bb54840031ea1c7dcc5c27db7e62fb9aaab2f7f267e39",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I46-INJECTION"
+      ],
+      "before": "دربارهٔ \\olref{ded:injection}: تابع $g$ روی $D$ تزریقی است؛ پس\n$f \\subseteq g$ نیز باید تزریقی باشد.",
+      "after": "دربارهٔ \\olref{ded:injection}: تابع $g$ روی $D$ یک‌به‌یک است؛ پس\n$f \\subseteq g$ نیز باید یک‌به‌یک باشد.",
+      "cumulative_before": "دربارهٔ \\olref{ded:injection}: تابع $g$ روی $D$ تزریقی است؛ پس\r\n$f \\subseteq g$ نیز باید تزریقی باشد.",
+      "cumulative_after": "دربارهٔ \\olref{ded:injection}: تابع $g$ روی $D$ یک‌به‌یک است؛ پس\r\n$f \\subseteq g$ نیز باید یک‌به‌یک باشد.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": false,
+  "math_structure_signatures_equal_after_explicit_errata": true,
+  "unchanged_chunk_count": 1692,
+  "changed_chunk_ids": [
+    "c00109",
+    "c00111",
+    "c00113"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "native_projection": null,
+  "projection_replays": [],
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}

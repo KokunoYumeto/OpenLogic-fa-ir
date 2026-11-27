@@ -1,0 +1,156 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-size-reviewed-20261015\\integrated-reader.tex",
+    "bytes": 4302091,
+    "sha256": "a22919984ee66bdc880b8022b36d81a5c1035f03a83e46ee58990ea99553b9e9"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-size-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643042,
+    "sha256": "d21902ec18a04e27ea46b19a2a58bc23f69744af78925d3743828706b56c4b2d"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\nonenum-reduction-review-batch-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4302123,
+    "sha256": "0a71ca50fe1c6b35a72503d99ab84118ecbb8b29ebf3d16cd814d3e3f5e0be4a"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\nonenum-reduction-review-batch-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643074,
+    "sha256": "b5f5182b3739b5d4c1579090aac103660b4cb3ab387d5f0691b5bce071793c92"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\nonenum-reduction-review-batch-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 2456,
+    "sha256": "cf2d182c85fee7a5dc51307fcafd351408a5075a881cd1020fde02b18b6ef414"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\nonenum_reduction_stage.json",
+    "bytes": 1157,
+    "sha256": "6185d4eea1b73914ec60d0341c6dcca2b200f6797a96e22a912a530af9bc312c"
+  },
+  "rules": [
+    {
+      "id": "FA-NEN-NONEMPTY-CRITERION",
+      "unit": "OLP-0033",
+      "chunk": "c00074",
+      "audit_sha256": "17afcb72333db0d42435c755d937d261d67f620ae14a775ecd9752756251da5d",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "EN-EMPTY",
+        "D46-MAPS",
+        "I53-COUNT"
+      ],
+      "before": "برای هر مجموعهٔ !!{enumerable} مانند~$A$",
+      "after": "برای هر مجموعهٔ ناتهیِ !!{enumerable} مانند~$A$",
+      "cumulative_before": "برای هر مجموعهٔ شمارا مانند~$A$",
+      "cumulative_after": "برای هر مجموعهٔ ناتهیِ شمارا مانند~$A$",
+      "literal_token_evidence": {
+        "binding": {
+          "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/locale/fa-IR/open-logic-config.sty",
+          "sha256": "c8df8c39abbd1ab36dbac380490b72e9b3c565bbd1ec3d1f1be88bdc300abd0b",
+          "allowed_tokens": [
+            "enumerable",
+            "nonenumerable"
+          ]
+        },
+        "before": [
+          {
+            "token": "!!{enumerable}",
+            "value": "شمارا"
+          }
+        ],
+        "after": [
+          {
+            "token": "!!{enumerable}",
+            "value": "شمارا"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FA-NEN-NONEMPTY-METHOD",
+      "unit": "OLP-0033",
+      "chunk": "c00074",
+      "audit_sha256": "17afcb72333db0d42435c755d937d261d67f620ae14a775ecd9752756251da5d",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "EN-EMPTY",
+        "D46-MAPS"
+      ],
+      "before": "چگونه می‌توان ثابت کرد که مجموعه‌ای !!{nonenumerable} است؟",
+      "after": "چگونه می‌توان ثابت کرد که مجموعه‌ای ناتهی !!{nonenumerable} است؟",
+      "cumulative_before": "چگونه می‌توان ثابت کرد که مجموعه‌ای ناشمارا است؟",
+      "cumulative_after": "چگونه می‌توان ثابت کرد که مجموعه‌ای ناتهی ناشمارا است؟",
+      "literal_token_evidence": {
+        "binding": {
+          "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/locale/fa-IR/open-logic-config.sty",
+          "sha256": "c8df8c39abbd1ab36dbac380490b72e9b3c565bbd1ec3d1f1be88bdc300abd0b",
+          "allowed_tokens": [
+            "enumerable",
+            "nonenumerable"
+          ]
+        },
+        "before": [
+          {
+            "token": "!!{nonenumerable}",
+            "value": "ناشمارا"
+          }
+        ],
+        "after": [
+          {
+            "token": "!!{nonenumerable}",
+            "value": "ناشمارا"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FA-NEN-CONTRADICTION-IDIOM",
+      "unit": "OLP-0033",
+      "chunk": "c00074",
+      "audit_sha256": "17afcb72333db0d42435c755d937d261d67f620ae14a775ecd9752756251da5d",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D17-CONTRADICTION"
+      ],
+      "before": "به قصد خلف، فرض کنید",
+      "after": "برای برهان خلف، فرض کنید",
+      "cumulative_before": "به قصد خلف، فرض کنید",
+      "cumulative_after": "برای برهان خلف، فرض کنید",
+      "literal_token_evidence": null
+    },
+    {
+      "id": "FA-NEN-ALTERNATIVE-REFERENCE",
+      "unit": "OLP-0033",
+      "chunk": "c00074",
+      "audit_sha256": "17afcb72333db0d42435c755d937d261d67f620ae14a775ecd9752756251da5d",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "EN-ALT-REF"
+      ],
+      "before": "\\olref[enm-alt]{sec}",
+      "after": "\\olref[nen-alt]{sec}",
+      "cumulative_before": "\\olref[enm-alt]{sec}",
+      "cumulative_after": "\\olref[nen-alt]{sec}",
+      "literal_token_evidence": null
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": false,
+  "math_structure_signatures_equal_after_explicit_errata": true,
+  "unchanged_chunk_count": 1694,
+  "changed_chunk_ids": [
+    "c00074"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}

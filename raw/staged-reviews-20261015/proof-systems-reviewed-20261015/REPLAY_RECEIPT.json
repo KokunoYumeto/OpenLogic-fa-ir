@@ -1,0 +1,640 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-propositional-reviewed-20261015\\integrated-reader.tex",
+    "bytes": 4303810,
+    "sha256": "677a61d3389b96330c00d9dc2331d90d234397298f15dcffcb3e87b09fe8746f"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-propositional-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4644126,
+    "sha256": "4e785d4ff48c2b029eefd1d19e0f187db1adf0e508bd6ae98ec7d378758bfb97"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\proof-systems-reviewed-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4303428,
+    "sha256": "701a920e0b562061161f08107d4485938539facbc6ab43e819a3a1496c1b46dc"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\proof-systems-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643744,
+    "sha256": "78e0860b286b29227f4bf7213c6b9dff994f1d7a6e7c39f73d967a34abf50561"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\proof-systems-reviewed-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 23567,
+    "sha256": "feebd0d5d5c199a2605d6d9f92219b6277599574dd5e7f9ce5fa595e53fee6ed"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\proof_systems_stage.json",
+    "bytes": 3252,
+    "sha256": "5ad8a5d876adb8c5b3039dd2a32676a8a08d8b8e4e990cd02c2b460c3d27aeaf"
+  },
+  "rules": [
+    {
+      "id": "FA-PRF64-SEQUENT-NAME",
+      "unit": "OLP-0064",
+      "chunk": "c00141",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "حساب دنباله‌ای",
+      "after": "حساب رشته",
+      "cumulative_before": "حساب دنباله‌ای",
+      "cumulative_after": "حساب رشته",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF64-SEQUENT-DERIVATION",
+      "unit": "OLP-0064",
+      "chunk": "c00141",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "دنباله‌ای، درخت‌های صدق",
+      "after": "حساب رشته، درخت‌های صدق",
+      "cumulative_before": "دنباله‌ای، درخت‌های صدق",
+      "cumulative_after": "حساب رشته، درخت‌های صدق",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF64-SEQUENT-NAME",
+      "unit": "OLP-0064",
+      "chunk": "c00334",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "حساب دنباله‌ای",
+      "after": "حساب رشته",
+      "cumulative_before": "حساب دنباله‌ای",
+      "cumulative_after": "حساب رشته",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF64-SEQUENT-DERIVATION",
+      "unit": "OLP-0064",
+      "chunk": "c00334",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "دنباله‌ای، درخت‌های صدق",
+      "after": "حساب رشته، درخت‌های صدق",
+      "cumulative_before": "دنباله‌ای، درخت‌های صدق",
+      "cumulative_after": "حساب رشته، درخت‌های صدق",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF65-SEQUENT-CALCULUS",
+      "unit": "OLP-0065",
+      "chunk": "c00143",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 10,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "حساب دنباله‌ای",
+      "after": "حساب رشته",
+      "cumulative_before": "حساب دنباله‌ای",
+      "cumulative_after": "حساب رشته",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 10,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF65-SEQUENT-PLURAL",
+      "unit": "OLP-0065",
+      "chunk": "c00143",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 6,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "دنباله‌ها",
+      "after": "رشته‌ها",
+      "cumulative_before": "دنباله‌ها",
+      "cumulative_after": "رشته‌ها",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 6,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF65-SEQUENT-NOUN",
+      "unit": "OLP-0065",
+      "chunk": "c00143",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "دنباله\nعبارتی",
+      "after": "رشته\nعبارتی",
+      "cumulative_before": "دنباله\r\nعبارتی",
+      "cumulative_after": "رشته\r\nعبارتی",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF65-SEQUENT-EZAFE",
+      "unit": "OLP-0065",
+      "chunk": "c00143",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 4,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "دنبالهٔ",
+      "after": "رشتهٔ",
+      "cumulative_before": "دنبالهٔ",
+      "cumulative_after": "رشتهٔ",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 4,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF65-SEQUENT-EMPTY",
+      "unit": "OLP-0065",
+      "chunk": "c00143",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "راست دنباله تهی",
+      "after": "راست رشته تهی",
+      "cumulative_before": "راست دنباله تهی",
+      "cumulative_after": "راست رشته تهی",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF65-INDEPENDENT-LENGTHS",
+      "unit": "OLP-0065",
+      "chunk": "c00143",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "!A_1, \\dots, !A_m \\Sequent !B_1, \\dots, !B_m,",
+      "after": "!A_1, \\dots, !A_m \\Sequent !B_1, \\dots, !B_n,",
+      "cumulative_before": "!A_1, \\dots, !A_m \\Sequent !B_1, \\dots, !B_m,",
+      "cumulative_after": "!A_1, \\dots, !A_m \\Sequent !B_1, \\dots, !B_n,",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF65-SEQUENT-CALCULUS",
+      "unit": "OLP-0065",
+      "chunk": "c00336",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 10,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "حساب دنباله‌ای",
+      "after": "حساب رشته",
+      "cumulative_before": "حساب دنباله‌ای",
+      "cumulative_after": "حساب رشته",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 10,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF65-SEQUENT-PLURAL",
+      "unit": "OLP-0065",
+      "chunk": "c00336",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 6,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "دنباله‌ها",
+      "after": "رشته‌ها",
+      "cumulative_before": "دنباله‌ها",
+      "cumulative_after": "رشته‌ها",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 6,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF65-SEQUENT-NOUN",
+      "unit": "OLP-0065",
+      "chunk": "c00336",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "دنباله\nعبارتی",
+      "after": "رشته\nعبارتی",
+      "cumulative_before": "دنباله\r\nعبارتی",
+      "cumulative_after": "رشته\r\nعبارتی",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF65-SEQUENT-EZAFE",
+      "unit": "OLP-0065",
+      "chunk": "c00336",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 4,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "دنبالهٔ",
+      "after": "رشتهٔ",
+      "cumulative_before": "دنبالهٔ",
+      "cumulative_after": "رشتهٔ",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 4,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF65-SEQUENT-EMPTY",
+      "unit": "OLP-0065",
+      "chunk": "c00336",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "راست دنباله تهی",
+      "after": "راست رشته تهی",
+      "cumulative_before": "راست دنباله تهی",
+      "cumulative_after": "راست رشته تهی",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF65-INDEPENDENT-LENGTHS",
+      "unit": "OLP-0065",
+      "chunk": "c00336",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "!A_1, \\dots, !A_m \\Sequent !B_1, \\dots, !B_m,",
+      "after": "!A_1, \\dots, !A_m \\Sequent !B_1, \\dots, !B_n,",
+      "cumulative_before": "!A_1, \\dots, !A_m \\Sequent !B_1, \\dots, !B_m,",
+      "cumulative_after": "!A_1, \\dots, !A_m \\Sequent !B_1, \\dots, !B_n,",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF66-TEMPORARY-ASSUMPTIONS",
+      "unit": "OLP-0066",
+      "chunk": "c00145",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ND",
+        "H5-RULES"
+      ],
+      "before": "فرضیه‌هایی را وارد می‌کنیم که فقط مدتی کوتاه\nمعتبر می‌مانند.",
+      "after": "فرض‌هایی را وارد می‌کنیم که فقط موقتاً در استدلال\nبرقرارند.",
+      "cumulative_before": "فرضیه‌هایی را وارد می‌کنیم که فقط مدتی کوتاه\r\nمعتبر می‌مانند.",
+      "cumulative_after": "فرض‌هایی را وارد می‌کنیم که فقط موقتاً در استدلال\r\nبرقرارند.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF66-TEMPORARY-ASSUMPTIONS",
+      "unit": "OLP-0066",
+      "chunk": "c00338",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H5-ND",
+        "H5-RULES"
+      ],
+      "before": "فرضیه‌هایی را وارد می‌کنیم که فقط مدتی کوتاه\nمعتبر می‌مانند.",
+      "after": "فرض‌هایی را وارد می‌کنیم که فقط موقتاً در استدلال\nبرقرارند.",
+      "cumulative_before": "فرضیه‌هایی را وارد می‌کنیم که فقط مدتی کوتاه\r\nمعتبر می‌مانند.",
+      "cumulative_after": "فرض‌هایی را وارد می‌کنیم که فقط موقتاً در استدلال\r\nبرقرارند.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF67-SEQUENT-NAME",
+      "unit": "OLP-0067",
+      "chunk": "c00147",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 2,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "حساب دنباله‌ای",
+      "after": "حساب رشته",
+      "cumulative_before": "حساب دنباله‌ای",
+      "cumulative_after": "حساب رشته",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 2,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF67-SEQUENT-NAME",
+      "unit": "OLP-0067",
+      "chunk": "c00340",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 2,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "حساب دنباله‌ای",
+      "after": "حساب رشته",
+      "cumulative_before": "حساب دنباله‌ای",
+      "cumulative_after": "حساب رشته",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 2,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF68-COMPLETE-ADJECTIVE",
+      "unit": "OLP-0068",
+      "chunk": "c00149",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H16-COMPLETE"
+      ],
+      "before": "صحیح و کامل",
+      "after": "صحیح و تام",
+      "cumulative_before": "صحیح و کامل",
+      "cumulative_after": "صحیح و تام",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF68-COMPLETE-EXPLOSION",
+      "unit": "OLP-0068",
+      "chunk": "c00149",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H16-COMPLETE"
+      ],
+      "before": "اصل‌موضوعی کامل",
+      "after": "اصل‌موضوعی تام",
+      "cumulative_before": "اصل‌موضوعی کامل",
+      "cumulative_after": "اصل‌موضوعی تام",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF68-ABBREVIATION",
+      "unit": "OLP-0068",
+      "chunk": "c00149",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-AXIOM",
+        "MT9-SYNTAX"
+      ],
+      "before": "اگر آن را به صورت $!D$ کوتاه کنیم",
+      "after": "اگر آن را به‌اختصار با $!D$ نشان دهیم",
+      "cumulative_before": "اگر آن را به صورت $!D$ کوتاه کنیم",
+      "cumulative_after": "اگر آن را به‌اختصار با $!D$ نشان دهیم",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF68-COMPLETE-ADJECTIVE",
+      "unit": "OLP-0068",
+      "chunk": "c00342",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H16-COMPLETE"
+      ],
+      "before": "صحیح و کامل",
+      "after": "صحیح و تام",
+      "cumulative_before": "صحیح و کامل",
+      "cumulative_after": "صحیح و تام",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF68-COMPLETE-EXPLOSION",
+      "unit": "OLP-0068",
+      "chunk": "c00342",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H16-COMPLETE"
+      ],
+      "before": "اصل‌موضوعی کامل",
+      "after": "اصل‌موضوعی تام",
+      "cumulative_before": "اصل‌موضوعی کامل",
+      "cumulative_after": "اصل‌موضوعی تام",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-PRF68-ABBREVIATION",
+      "unit": "OLP-0068",
+      "chunk": "c00342",
+      "audit_sha256": "5601ddeda9f78eb1806d3c157048aaee0e2ceb56d075dfb639b2367b17e5f5b5",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-AXIOM",
+        "MT9-SYNTAX"
+      ],
+      "before": "اگر آن را به صورت $!D$ کوتاه کنیم",
+      "after": "اگر آن را به‌اختصار با $!D$ نشان دهیم",
+      "cumulative_before": "اگر آن را به صورت $!D$ کوتاه کنیم",
+      "cumulative_after": "اگر آن را به‌اختصار با $!D$ نشان دهیم",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": false,
+  "math_structure_signatures_equal_after_explicit_errata": true,
+  "unchanged_chunk_count": 1685,
+  "changed_chunk_ids": [
+    "c00141",
+    "c00143",
+    "c00145",
+    "c00147",
+    "c00149",
+    "c00334",
+    "c00336",
+    "c00338",
+    "c00340",
+    "c00342"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "native_projection": {
+    "exporter": {
+      "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-full-20260912\\full_export.py",
+      "bytes": 30752,
+      "sha256": "b203e9a5cc41ea7423c66f3019de458ce14bfcd133d44536ac6329622805fc29"
+    },
+    "reference_run": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-propositional-reviewed-20261015\\reference-run",
+    "inputs": [
+      {
+        "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\source\\open-logic-config.sty",
+        "bytes": 52113,
+        "sha256": "ab19be71b50b415738603290317b504d9fa6b82850fe640d585c62db1540ced3"
+      },
+      {
+        "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\source\\locale\\fa-IR\\open-logic-config.sty",
+        "bytes": 6879,
+        "sha256": "c8df8c39abbd1ab36dbac380490b72e9b3c565bbd1ec3d1f1be88bdc300abd0b"
+      },
+      {
+        "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-propositional-reviewed-20261015\\reference-run\\primary\\open-logic-standalone-fa-IR.aux",
+        "bytes": 1377584,
+        "sha256": "1c7f8b37f0aff648bf998d6ed726324b781f59701e2d802d570b028021b02114"
+      },
+      {
+        "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-propositional-reviewed-20261015\\reference-run\\primary\\open-logic-standalone-fa-IR.bbl",
+        "bytes": 33582,
+        "sha256": "9333047b718ab11d8a4e9de4080d1797c395719a4daf124b79318372812561f8"
+      },
+      {
+        "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\build\\check_functions_source_corrections.py",
+        "bytes": 148142,
+        "sha256": "464011b2fc6488690f50ecee189e406368e61f49fd7bbdc3940ce2e2b693968d"
+      },
+      {
+        "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\build\\make_standalone_ledger.py",
+        "bytes": 21348,
+        "sha256": "2bdba3b06743147ee833d772678272a638c14467f1c663f76a2d9ab545439414"
+      }
+    ]
+  },
+  "projection_replays": [
+    {
+      "chunk": "c00141",
+      "unit": "OLP-0064",
+      "old_block_sha256": "1e2045bd72cf3fef22539ed4666fd326df8c32feed3726b249c29f76a3cc1b60",
+      "new_block_sha256": "f46122bef306561306d9ba16977c25ee98cefd545ca9f056efd5741421041699",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00334",
+      "unit": "OLP-0064",
+      "old_block_sha256": "d49d5f79d94929bb3784644d08fbdfc28e0d5cc7ce374dacb5c6ef371af7ce4d",
+      "new_block_sha256": "b3ab1724d2c27ee1a70be7fe80c3072937ac87398a70a5b145e6d9dd7db6a563",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00143",
+      "unit": "OLP-0065",
+      "old_block_sha256": "20c16f779f7e925f500abafc59a33e0768a806748ca7b41f2f835337ad87e06b",
+      "new_block_sha256": "db4bfe717066b907ba29ff02afe8726b4be130601232f6a7c20bb260ceafa857",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00336",
+      "unit": "OLP-0065",
+      "old_block_sha256": "e6c83cd86955ac15e9d8219077d6f87e8a7021e26d1357ee0bd5f15e9a89f0c5",
+      "new_block_sha256": "aa84b49596496a274dd1198079a5be9cdca78f4070c01e72db3a78ef0e6cbfb3",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00145",
+      "unit": "OLP-0066",
+      "old_block_sha256": "12ae8b9d383cc53c4db02e6378623eed19dfaa2c3bfa027d1e8c21a34cf0c806",
+      "new_block_sha256": "d5439c76bf6fa3e75e885c00e9b76b26f968c28729e02ee1c1b61192233e753a",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00338",
+      "unit": "OLP-0066",
+      "old_block_sha256": "6ccee7644674c5664b40c8b82499b29e74eaf271bd01c4cf4c690aaec008f855",
+      "new_block_sha256": "43449a51d826a07fa5c0f39f0ad01ed2c81391b818deb4b976fa01e7e2d63ceb",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00147",
+      "unit": "OLP-0067",
+      "old_block_sha256": "7b117299660ec2dd723e791a45b8ec9d55b98c119b1a06db97a098f9ad3a2843",
+      "new_block_sha256": "4de024d035741a683cfe795e2ff650088c1eb5619a8a0a34e8aa69c5d78f9439",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00340",
+      "unit": "OLP-0067",
+      "old_block_sha256": "438afdcd0c361aa1e9208ebda23f1af52f1b659451a9c8fe43678b776bbeb07c",
+      "new_block_sha256": "83ab51b733dd437f97018efa51f1fa4bc2a2257ab8e1fc93dc50bb72423d4c8e",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00149",
+      "unit": "OLP-0068",
+      "old_block_sha256": "462156d116b5d0f077d61232e534ee9c60430a69e95a0bbc38c091a97ca176bc",
+      "new_block_sha256": "5854038fa65dfd9144ff2ec6214cc6fa247f9b4456103060b456b1bd883a2230",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00342",
+      "unit": "OLP-0068",
+      "old_block_sha256": "a752349dca5e0b54865a8f8af3920f102084061e45251830d5a5c6aa09341826",
+      "new_block_sha256": "2c3f4aa81e8420fe305d3fb649bc924083811d3df84a059ac0ce1df959c2d076",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    }
+  ],
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}

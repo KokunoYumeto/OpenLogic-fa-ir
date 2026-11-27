@@ -1,0 +1,70 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-chapter-reviewed-20261015\\integrated-reader.tex",
+    "bytes": 4302878,
+    "sha256": "5f0de7763c7df873a8426d5b387babc77fcc6f843c07bd0c0d9c58c322c028d5"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-chapter-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643170,
+    "sha256": "842b4d998143e8cbe5e3ed4ce2ba20cf4fa3fd5e54e40d1ff587663ea659668e"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\arithmetization-reviewed-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4302853,
+    "sha256": "105cfa8f8ed4071d58d82bdc01f578e2e0b00ceda23cb116d163edada779b517"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\arithmetization-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643145,
+    "sha256": "e850999ac0d088f7b4eef703bab81d0c30acd5417321318a0ae259cb834a5fd6"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\arithmetization-reviewed-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 519,
+    "sha256": "32111cb2bf6b4373fbcdcd70d96c2fcd955d5aed19caed46083460c1a770c6ef"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\arithmetization_driver_stage.json",
+    "bytes": 889,
+    "sha256": "31332580bc1fcb826d88d87ad99d3acec85466983a2151447e0d973ded45da2c"
+  },
+  "rules": [
+    {
+      "id": "FA-ARITH41-BOOK-IDENTITY",
+      "unit": "OLP-0041",
+      "chunk": "c00092",
+      "audit_sha256": "96a268044eda920860a31e768f35a253f3ca7cb9b366eabff460737aa0385907",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "OLP-BOOK-IDENTITY"
+      ],
+      "before": "این مطالب از متن «نظریهٔ بازِ مجموعه‌ها» نوشتهٔ تیم باتن گرفته\nشده است.",
+      "after": "این مطالب از کتاب «Open Set Theory» نوشتهٔ تیم باتن گرفته شده است.",
+      "cumulative_before": "این مطالب از متن «نظریهٔ بازِ مجموعه‌ها» نوشتهٔ تیم باتن گرفته\r\nشده است.",
+      "cumulative_after": "این مطالب از کتاب «Open Set Theory» نوشتهٔ تیم باتن گرفته شده است.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": true,
+  "math_structure_signatures_equal_after_explicit_errata": true,
+  "unchanged_chunk_count": 1694,
+  "changed_chunk_ids": [
+    "c00092"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "native_projection": null,
+  "projection_replays": [],
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}

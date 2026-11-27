@@ -1,0 +1,77 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-canon-20261014\\integrated-reader.tex",
+    "bytes": 4301714,
+    "sha256": "77d3346e345e308192c9010d197421c2ef9a6df50fd3d06f57362e2ffd1eba2e"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-canon-20261014\\COMPOSED_CHUNKS.json",
+    "bytes": 4642664,
+    "sha256": "e451a5c8c8278f9a74ba1fc679ae1a8b384abeca7ec3face19e01f7da4f0071a"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\review-batch-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4301758,
+    "sha256": "bde17bc9e93ebfb9225c908489d70f22d3ef9e32da988fd494627ec1069068ff"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\review-batch-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4642708,
+    "sha256": "a95696bea1c9c2fef64479f7962e51cca0f3a76396acd78fffc00dc92cba2645"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\review-batch-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 1246,
+    "sha256": "289c6b1f5dd08b0acc4b52f5eb85b46909fd5d392583bafabde8999e820895e0"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\trees_draft_replay.json",
+    "bytes": 843,
+    "sha256": "d5152e7830cf21dd5dd68544faf5091d0cb6aaaee01bca60de57244ce9a016f0"
+  },
+  "rules": [
+    {
+      "id": "FA-TREE-WELLORDER-SYNTAX",
+      "unit": "OLP-0018",
+      "chunk": "c00040",
+      "audit_sha256": "66029c3d1a0203e707fd4d56f81df32cacde071aacd918506dc8bfd764044c5a",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I23-ORDER",
+        "I64-TREE"
+      ],
+      "before": "یک مجموعه \\emph{خوش‌ترتیب} به‌وسیلهٔ~$\\le$ است اگر هر\nزیرمجموعهٔ ناتهی آن کوچک‌ترین عضو داشته باشد.",
+      "after": "یک مجموعه را نسبت به~$\\le$ \\emph{خوش‌ترتیب} می‌نامیم اگر هر\nزیرمجموعهٔ ناتهی آن کوچک‌ترین عضو داشته باشد."
+    },
+    {
+      "id": "FA-TREE-SUCCESSOR-SYNTAX",
+      "unit": "OLP-0018",
+      "chunk": "c00040",
+      "audit_sha256": "66029c3d1a0203e707fd4d56f81df32cacde071aacd918506dc8bfd764044c5a",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "I23-ORDER",
+        "I28-MAXIMAL",
+        "D147-KINSHIP"
+      ],
+      "before": "اگر $x,y \\in A$، $x < y$، و هیچ $z \\in A$ای وجود نداشته باشد که\n$x < z < y$، آنگاه می‌گوییم $y$ یک \\emph{جانشینِ}~$x$ است.",
+      "after": "اگر $x,y \\in A$ باشند، $x < y$ باشد و هیچ عضوی مانند $z \\in A$\nوجود نداشته باشد که $x < z < y$، آنگاه می‌گوییم $y$ یک \\emph{جانشینِ}~$x$ است."
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": true,
+  "unchanged_chunk_count": 1694,
+  "changed_chunk_ids": [
+    "c00040"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}

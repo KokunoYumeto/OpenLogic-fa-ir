@@ -1,0 +1,126 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-chapter-reviewed-20261015\\integrated-reader.tex",
+    "bytes": 4302878,
+    "sha256": "5f0de7763c7df873a8426d5b387babc77fcc6f843c07bd0c0d9c58c322c028d5"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-chapter-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643170,
+    "sha256": "842b4d998143e8cbe5e3ed4ce2ba20cf4fa3fd5e54e40d1ff587663ea659668e"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\arithmetization-0041-0043-reviewed-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4302809,
+    "sha256": "6281cf9faa4cd6f7a0203dfdd4db80ceea4b54ede5440257b6d333253efb1f3e"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\arithmetization-0041-0043-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643101,
+    "sha256": "a70df809a2195c3ee52ae7c96db90d773ec414496873e5a93ec399448e38c53d"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\arithmetization-0041-0043-reviewed-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 3148,
+    "sha256": "ec8475d932c11295f896361029c8f05d151515c54d24591102cb0d9c8133da60"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\integers_rationals_stage.json",
+    "bytes": 1131,
+    "sha256": "430a959f29a42286bdc0ed590ac464361b930724357f9f15d2b0ae877560cdfc"
+  },
+  "rules": [
+    {
+      "id": "FA-ARITH41-BOOK-IDENTITY",
+      "unit": "OLP-0041",
+      "chunk": "c00092",
+      "audit_sha256": "96a268044eda920860a31e768f35a253f3ca7cb9b366eabff460737aa0385907",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "OLP-BOOK-IDENTITY"
+      ],
+      "before": "این مطالب از متن «نظریهٔ بازِ مجموعه‌ها» نوشتهٔ تیم باتن گرفته\nشده است.",
+      "after": "این مطالب از کتاب «Open Set Theory» نوشتهٔ تیم باتن گرفته شده است.",
+      "cumulative_before": "این مطالب از متن «نظریهٔ بازِ مجموعه‌ها» نوشتهٔ تیم باتن گرفته\r\nشده است.",
+      "cumulative_after": "این مطالب از کتاب «Open Set Theory» نوشتهٔ تیم باتن گرفته شده است.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-ARITH42-ENCODING",
+      "unit": "OLP-0042",
+      "chunk": "c00094",
+      "audit_sha256": "e4cfcfada4eb59db433806b28ecd217ede4649b5674c7529a4064ff2f8d2149b",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D42-PAIRS",
+        "D36-NUMBERS"
+      ],
+      "before": "اطلاعات نهفته در عبارت $n - m$ را به‌همان اندازه می‌توان با زوج مرتب $\\tuple{n, m}$ رمزگذاری کرد.",
+      "after": "اطلاعات نهفته در عبارت $n - m$ را می‌توان با زوج مرتب $\\tuple{n, m}$ نیز رمزگذاری کرد.",
+      "cumulative_before": "اطلاعات نهفته در عبارت $n - m$ را به‌همان اندازه می‌توان با زوج مرتب $\\tuple{n, m}$ رمزگذاری کرد.",
+      "cumulative_after": "اطلاعات نهفته در عبارت $n - m$ را می‌توان با زوج مرتب $\\tuple{n, m}$ نیز رمزگذاری کرد.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-ARITH43-ENCODING",
+      "unit": "OLP-0043",
+      "chunk": "c00096",
+      "audit_sha256": "e4cfcfada4eb59db433806b28ecd217ede4649b5674c7529a4064ff2f8d2149b",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D42-PAIRS",
+        "D58-RATIONAL-RELATION"
+      ],
+      "before": "اطلاعات نهفته در عبارت $\\nicefrac{i}{j}$ را به‌همان اندازه\n\tمی‌توان با زوج مرتب $\\tuple{ i, j}$ رمزگذاری کرد.",
+      "after": "اطلاعات نهفته در عبارت $\\nicefrac{i}{j}$ را می‌توان\n\tبا زوج مرتب $\\tuple{ i, j}$ نیز رمزگذاری کرد.",
+      "cumulative_before": "اطلاعات نهفته در عبارت $\\nicefrac{i}{j}$ را به‌همان اندازه\r\n\tمی‌توان با زوج مرتب $\\tuple{ i, j}$ رمزگذاری کرد.",
+      "cumulative_after": "اطلاعات نهفته در عبارت $\\nicefrac{i}{j}$ را می‌توان\r\n\tبا زوج مرتب $\\tuple{ i, j}$ نیز رمزگذاری کرد.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    },
+    {
+      "id": "FA-ARITH43-ORDER-SIGN",
+      "unit": "OLP-0043",
+      "chunk": "c00096",
+      "audit_sha256": "e4cfcfada4eb59db433806b28ecd217ede4649b5674c7529a4064ff2f8d2149b",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D36-NUMBERS",
+        "D55-RELATIONS"
+      ],
+      "before": "$r - s$",
+      "after": "$s - r$",
+      "cumulative_before": "$r - s$",
+      "cumulative_after": "$s - r$",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "literal-exact-substitution"
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": false,
+  "math_structure_signatures_equal_after_explicit_errata": true,
+  "unchanged_chunk_count": 1692,
+  "changed_chunk_ids": [
+    "c00092",
+    "c00094",
+    "c00096"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "native_projection": null,
+  "projection_replays": [],
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}

@@ -1,0 +1,391 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-size-reviewed-20261015\\integrated-reader.tex",
+    "bytes": 4302091,
+    "sha256": "a22919984ee66bdc880b8022b36d81a5c1035f03a83e46ee58990ea99553b9e9"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-size-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643042,
+    "sha256": "d21902ec18a04e27ea46b19a2a58bc23f69744af78925d3743828706b56c4b2d"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\size-comparison-reviewed-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4302303,
+    "sha256": "c52fa072b965e8d38d71b389a4e8146aba55687d7748f7160cd352557b49f904"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\size-comparison-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643099,
+    "sha256": "2b6452b7920d94007484a1ffc10887cfd21d526a23034ec61ce900172fd5a2fa"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\size-comparison-reviewed-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 4397,
+    "sha256": "8648f1ec38c97e5a3163cd88ec4b7f70286c5bafd11d366de3f9a14ab59416e6"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\cardinality_stage.json",
+    "bytes": 3099,
+    "sha256": "05a93c7df4540aeb1ce2ff31f31ba5f3a2938ec8f159b8b640d137509269a9a7"
+  },
+  "rules": [
+    {
+      "id": "FA-NEN-NONEMPTY-CRITERION",
+      "unit": "OLP-0033",
+      "chunk": "c00074",
+      "audit_sha256": "b70476c088d21ca1b6a6c94542dd53796e4d09d22b8df0449558b911e6b85083",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "EN-EMPTY",
+        "D46-MAPS",
+        "I53-COUNT"
+      ],
+      "before": "برای هر مجموعهٔ !!{enumerable} مانند~$A$",
+      "after": "برای هر مجموعهٔ ناتهیِ !!{enumerable} مانند~$A$",
+      "cumulative_before": "برای هر مجموعهٔ شمارا مانند~$A$",
+      "cumulative_after": "برای هر مجموعهٔ ناتهیِ شمارا مانند~$A$",
+      "literal_token_evidence": {
+        "binding": {
+          "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/locale/fa-IR/open-logic-config.sty",
+          "sha256": "c8df8c39abbd1ab36dbac380490b72e9b3c565bbd1ec3d1f1be88bdc300abd0b",
+          "allowed_tokens": [
+            "enumerable",
+            "nonenumerable",
+            "element"
+          ]
+        },
+        "before": [
+          {
+            "token": "!!{enumerable}",
+            "value": "شمارا"
+          }
+        ],
+        "after": [
+          {
+            "token": "!!{enumerable}",
+            "value": "شمارا"
+          }
+        ]
+      },
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NEN-NONEMPTY-METHOD",
+      "unit": "OLP-0033",
+      "chunk": "c00074",
+      "audit_sha256": "b70476c088d21ca1b6a6c94542dd53796e4d09d22b8df0449558b911e6b85083",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "EN-EMPTY",
+        "D46-MAPS"
+      ],
+      "before": "چگونه می‌توان ثابت کرد که مجموعه‌ای !!{nonenumerable} است؟",
+      "after": "چگونه می‌توان ثابت کرد که مجموعه‌ای ناتهی !!{nonenumerable} است؟",
+      "cumulative_before": "چگونه می‌توان ثابت کرد که مجموعه‌ای ناشمارا است؟",
+      "cumulative_after": "چگونه می‌توان ثابت کرد که مجموعه‌ای ناتهی ناشمارا است؟",
+      "literal_token_evidence": {
+        "binding": {
+          "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/locale/fa-IR/open-logic-config.sty",
+          "sha256": "c8df8c39abbd1ab36dbac380490b72e9b3c565bbd1ec3d1f1be88bdc300abd0b",
+          "allowed_tokens": [
+            "enumerable",
+            "nonenumerable",
+            "element"
+          ]
+        },
+        "before": [
+          {
+            "token": "!!{nonenumerable}",
+            "value": "ناشمارا"
+          }
+        ],
+        "after": [
+          {
+            "token": "!!{nonenumerable}",
+            "value": "ناشمارا"
+          }
+        ]
+      },
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NEN-CONTRADICTION-IDIOM",
+      "unit": "OLP-0033",
+      "chunk": "c00074",
+      "audit_sha256": "b70476c088d21ca1b6a6c94542dd53796e4d09d22b8df0449558b911e6b85083",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D17-CONTRADICTION"
+      ],
+      "before": "به قصد خلف، فرض کنید",
+      "after": "برای برهان خلف، فرض کنید",
+      "cumulative_before": "به قصد خلف، فرض کنید",
+      "cumulative_after": "برای برهان خلف، فرض کنید",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-NEN-ALTERNATIVE-REFERENCE",
+      "unit": "OLP-0033",
+      "chunk": "c00074",
+      "audit_sha256": "b70476c088d21ca1b6a6c94542dd53796e4d09d22b8df0449558b911e6b85083",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "EN-ALT-REF"
+      ],
+      "before": "\\olref[enm-alt]{sec}",
+      "after": "\\olref[nen-alt]{sec}",
+      "cumulative_before": "\\olref[enm-alt]{sec}",
+      "cumulative_after": "\\olref[nen-alt]{sec}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-EQU-EMPTY-COPULA",
+      "unit": "OLP-0035",
+      "chunk": "c00078",
+      "audit_sha256": "7aa67bc12b8ee5a2f4efe096f25f8bcf7f91d15cce01d26c60efe9acc405cf99",
+      "occurrences": 2,
+      "canon_passage_ids": [
+        "I50-EQUINUM",
+        "D47-BIJECTION"
+      ],
+      "before": "نیز (زیرا در غیر این صورت",
+      "after": "نیز برقرار است (زیرا در غیر این صورت",
+      "cumulative_before": "نیز (زیرا در غیر این صورت",
+      "cumulative_after": "نیز برقرار است (زیرا در غیر این صورت",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-CARD-INJECTION-PROSE",
+      "unit": "OLP-0036",
+      "chunk": "c00080",
+      "audit_sha256": "7aa67bc12b8ee5a2f4efe096f25f8bcf7f91d15cce01d26c60efe9acc405cf99",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D46-MAPS"
+      ],
+      "before": "هیچ دو مورد از !!{element}s واقع در دامنه به یک !!{element} در برد\nنگاشته نمی‌شوند.",
+      "after": "هیچ دو عضو متمایز از دامنه به یک عضو از برد\nنگاشته نمی‌شوند.",
+      "cumulative_before": "هیچ دو مورد از اعضا واقع در دامنه به یک عضو در برد\r\nنگاشته نمی‌شوند.",
+      "cumulative_after": "هیچ دو عضو متمایز از دامنه به یک عضو از برد\r\nنگاشته نمی‌شوند.",
+      "literal_token_evidence": {
+        "binding": {
+          "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/locale/fa-IR/open-logic-config.sty",
+          "sha256": "c8df8c39abbd1ab36dbac380490b72e9b3c565bbd1ec3d1f1be88bdc300abd0b",
+          "allowed_tokens": [
+            "enumerable",
+            "nonenumerable",
+            "element"
+          ]
+        },
+        "before": [
+          {
+            "token": "!!{element}s",
+            "value": "اعضا"
+          },
+          {
+            "token": "!!{element}",
+            "value": "عضو"
+          }
+        ],
+        "after": []
+      },
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-CARD-CONTRADICTION-IDIOM",
+      "unit": "OLP-0036",
+      "chunk": "c00080",
+      "audit_sha256": "7aa67bc12b8ee5a2f4efe096f25f8bcf7f91d15cce01d26c60efe9acc405cf99",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "D17-CONTRA"
+      ],
+      "before": "به قصد خلف، فرض کنید",
+      "after": "برای برهان خلف، فرض کنید",
+      "cumulative_before": "به قصد خلف، فرض کنید",
+      "cumulative_after": "برای برهان خلف، فرض کنید",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SB-PROOF-CONDITION",
+      "unit": "OLP-0037",
+      "chunk": "c00082",
+      "audit_sha256": "7aa67bc12b8ee5a2f4efe096f25f8bcf7f91d15cce01d26c60efe9acc405cf99",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "EN-SB-DEST"
+      ],
+      "before": "sfr:cardinals:card-sb:sec",
+      "after": "sfr:infinite:card-sb:sec",
+      "cumulative_before": "sfr:cardinals:card-sb:sec",
+      "cumulative_after": "sfr:infinite:card-sb:sec",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SB-PROOF-LINK",
+      "unit": "OLP-0037",
+      "chunk": "c00082",
+      "audit_sha256": "7aa67bc12b8ee5a2f4efe096f25f8bcf7f91d15cce01d26c60efe9acc405cf99",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "EN-SB-DEST"
+      ],
+      "before": "\\olref[sfr][cardinals][card-sb]{sec}",
+      "after": "\\olref[sfr][infinite][card-sb]{sec}",
+      "cumulative_before": "\\olref[sfr][cardinals][card-sb]{sec}",
+      "cumulative_after": "\\olref[sfr][infinite][card-sb]{sec}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": false,
+  "math_structure_signatures_equal_after_explicit_errata": true,
+  "unchanged_chunk_count": 1691,
+  "changed_chunk_ids": [
+    "c00074",
+    "c00078",
+    "c00080",
+    "c00082"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "native_projection": {
+    "exporter": {
+      "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-full-20260912/full_export.py",
+      "sha256": "b203e9a5cc41ea7423c66f3019de458ce14bfcd133d44536ac6329622805fc29"
+    },
+    "reference_run": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-size-reviewed-20261015/reference-run",
+    "inputs": [
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/open-logic-config.sty",
+        "sha256": "ab19be71b50b415738603290317b504d9fa6b82850fe640d585c62db1540ced3"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/locale/fa-IR/open-logic-config.sty",
+        "sha256": "c8df8c39abbd1ab36dbac380490b72e9b3c565bbd1ec3d1f1be88bdc300abd0b"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-size-reviewed-20261015/reference-run/primary/open-logic-standalone-fa-IR.aux",
+        "sha256": "1c7f8b37f0aff648bf998d6ed726324b781f59701e2d802d570b028021b02114"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-size-reviewed-20261015/reference-run/primary/open-logic-standalone-fa-IR.bbl",
+        "sha256": "9333047b718ab11d8a4e9de4080d1797c395719a4daf124b79318372812561f8"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/build/check_functions_source_corrections.py",
+        "sha256": "464011b2fc6488690f50ecee189e406368e61f49fd7bbdc3940ce2e2b693968d"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/build/make_standalone_ledger.py",
+        "sha256": "2bdba3b06743147ee833d772678272a638c14467f1c663f76a2d9ab545439414"
+      }
+    ]
+  },
+  "projection_replays": [
+    {
+      "chunk": "c00074",
+      "unit": "OLP-0033",
+      "old_block_sha256": "9e8e6536ffc34f4c1305809c03da9d5c8a9ac3f0d8b6f50089cf666d37fa93af",
+      "new_block_sha256": "1d9a248781cba1c3d4cb717b08a035ad950ac6421e22151d52c3af65f2448c57",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": [
+        {
+          "before": "\\olref[enm-alt]{sec}",
+          "after": "\\olref[nen-alt]{sec}",
+          "expected_count": 1,
+          "classification_fa": "تعمیر ارجاع تحریری به نسخهٔ جایگزین برهان",
+          "reason_fa": "شاهد non-enumerability-alt شناسهٔ nen-alt دارد و همان برهان ناشمارایی را ارائه می‌کند؛ enm-alt فصل تعریف است.",
+          "source_sha256": "7d9312ab40e0fdd45b0856fff528559c0a06fe04a55b67f9a6f04ce85ec17708",
+          "source_locations": [
+            {
+              "byte_start": 583,
+              "byte_end": 603
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chunk": "c00078",
+      "unit": "OLP-0035",
+      "old_block_sha256": "a0c16af58473753d508b3a265fb9aa735bb850efb091a487b1e99805b59eaf5b",
+      "new_block_sha256": "7a3d404a3c4b218635982b1fad18bf01b169751d4e45611f2077351cf0cc0679",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00080",
+      "unit": "OLP-0036",
+      "old_block_sha256": "f8129ef14500371dd7323cfc46a834a173a719e8db559f02a7a3c7955cd9c563",
+      "new_block_sha256": "062a9a2f84bfc6bfc9271125016ec9529d96a7ccf9b0c7a9428ba82f1c7e3827",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00082",
+      "unit": "OLP-0037",
+      "old_block_sha256": "a165eeda4209aca5d25882fdcdb3c94bc6e5bf2cdeb0c449553a60ad457aff9f",
+      "new_block_sha256": "932aed9a78f01b41c5ea16867afe07b11bc49cc1ec442aa5bcfd1c3e0484935c",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": [
+        {
+          "source_sha256": "4d0b31c43e71bd11db08aa7d0b8420275626e0a8c3b13128d0cda9677984c820",
+          "before": "sfr:cardinals:card-sb:sec",
+          "after": "sfr:infinite:card-sb:sec",
+          "expected_count": 1,
+          "classification_fa": "تعمیر مقصد ارجاع برهان",
+          "reason_fa": "شناسهٔ واقعی فایل مقصد sfr/infinite/card-sb است؛ شرط نمایش و لینک باید همان شناسه را به کار ببرند.",
+          "source_locations": [
+            {
+              "byte_start": 1731,
+              "byte_end": 1756
+            }
+          ]
+        },
+        {
+          "source_sha256": "4d0b31c43e71bd11db08aa7d0b8420275626e0a8c3b13128d0cda9677984c820",
+          "before": "\\olref[sfr][cardinals][card-sb]{sec}",
+          "after": "\\olref[sfr][infinite][card-sb]{sec}",
+          "expected_count": 1,
+          "classification_fa": "تعمیر مقصد ارجاع برهان",
+          "reason_fa": "شناسهٔ واقعی فایل مقصد sfr/infinite/card-sb است؛ شرط نمایش و لینک باید همان شناسه را به کار ببرند.",
+          "source_locations": [
+            {
+              "byte_start": 1881,
+              "byte_end": 1917
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}

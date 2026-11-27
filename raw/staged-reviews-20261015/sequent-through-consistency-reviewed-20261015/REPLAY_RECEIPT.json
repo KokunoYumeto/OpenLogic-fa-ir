@@ -1,0 +1,1172 @@
+{
+  "status": "COMPLETE_SCOPE_EDITABLE_DRAFT_NOT_RENDERED_OR_RELEASED",
+  "baseline_cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-proofsystems-reviewed-20261015\\integrated-reader.tex",
+    "bytes": 4303428,
+    "sha256": "701a920e0b562061161f08107d4485938539facbc6ab43e819a3a1496c1b46dc"
+  },
+  "baseline_chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\corpus\\epub-production-proofsystems-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643744,
+    "sha256": "78e0860b286b29227f4bf7213c6b9dff994f1d7a6e7c39f73d967a34abf50561"
+  },
+  "cumulative": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\sequent-through-consistency-reviewed-20261015\\CUMULATIVE_REVIEWED_DRAFT.fa.tex",
+    "bytes": 4303138,
+    "sha256": "b0a383c1275a0f91fb6406d4397b8c577f6440e1b3e991e0c180231f5ba0aab1"
+  },
+  "chunks": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\sequent-through-consistency-reviewed-20261015\\COMPOSED_CHUNKS.json",
+    "bytes": 4643490,
+    "sha256": "b9605f29ddd14a950c0a52b45143c055996bc4dccca1bf5173d7bc5f9e59a932"
+  },
+  "patch": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-integration\\repo\\direct\\sequent-through-consistency-reviewed-20261015\\CUMULATIVE_PROSE_CORRECTIONS.patch",
+    "bytes": 62122,
+    "sha256": "d5e7eb0c5f7cd21ceea575ec53bf9413b12c4ee07d6b301d9245f9c4a086a5c8"
+  },
+  "manifest": {
+    "path": "C:\\interlanguage-production\\openlogic-fa-canon-audit\\sequent_through_consistency_stage.json",
+    "bytes": 3185,
+    "sha256": "023239258a20c309b39836b8973e1d4207e3548b6b1370236ff815cbcce70d9d"
+  },
+  "rules": [
+    {
+      "id": "FA-SEQ69-TITLE-PL",
+      "unit": "OLP-0069",
+      "chunk": "c00152",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "\\olchapter{pl}{seq}{حساب دنباله‌ای}",
+      "after": "\\olchapter{pl}{seq}{حساب رشته}",
+      "cumulative_before": "\\olchapter{pl}{seq}{حساب دنباله‌ای}",
+      "cumulative_after": "\\olchapter{pl}{seq}{حساب رشته}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ69-P05",
+      "unit": "OLP-0069",
+      "chunk": "c00152",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "\\begin{editorial}\n  این فصل حساب دنباله‌ای استاندارد گنتسن، ال‌کی، را برای منطق کلاسیک\n  مرتبهٔ اول عرضه می‌کند. فصل به مثال‌ها و تمرین‌های بیشتری نیاز دارد.\n  برای گنجاندن یا کنارگذاشتن مطالب مربوط به حساب دنباله‌ای به‌منزلهٔ یک\n  دستگاه اثبات، از برچسب «prfLK» استفاده کنید.\n\\end{editorial}",
+      "after": "\\begin{editorial}\n  این فصل حساب رشته استاندارد گنتسن، ال‌کی، را برای منطق کلاسیک\n  مرتبهٔ اول عرضه می‌کند. افزودن مثال‌ها و تمرین‌های بیشتر می‌تواند به این فصل کمک کند.\n  برای گنجاندن یا کنارگذاشتن مطالب مربوط به حساب رشته به‌منزلهٔ یک\n  دستگاه اثبات، از برچسب «prfLK» استفاده کنید.\n\\end{editorial}",
+      "cumulative_before": "\\begin{editorial}\r\n  این فصل حساب دنباله‌ای استاندارد گنتسن، ال‌کی، را برای منطق کلاسیک\r\n  مرتبهٔ اول عرضه می‌کند. فصل به مثال‌ها و تمرین‌های بیشتری نیاز دارد.\r\n  برای گنجاندن یا کنارگذاشتن مطالب مربوط به حساب دنباله‌ای به‌منزلهٔ یک\r\n  دستگاه اثبات، از برچسب «prfLK» استفاده کنید.\r\n\\end{editorial}",
+      "cumulative_after": "\\begin{editorial}\r\n  این فصل حساب رشته استاندارد گنتسن، ال‌کی، را برای منطق کلاسیک\r\n  مرتبهٔ اول عرضه می‌کند. افزودن مثال‌ها و تمرین‌های بیشتر می‌تواند به این فصل کمک کند.\r\n  برای گنجاندن یا کنارگذاشتن مطالب مربوط به حساب رشته به‌منزلهٔ یک\r\n  دستگاه اثبات، از برچسب «prfLK» استفاده کنید.\r\n\\end{editorial}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ69-TITLE-FOL",
+      "unit": "OLP-0069",
+      "chunk": "c00345",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "\\olchapter{fol}{seq}{حساب دنباله‌ای}",
+      "after": "\\olchapter{fol}{seq}{حساب رشته}",
+      "cumulative_before": "\\olchapter{fol}{seq}{حساب دنباله‌ای}",
+      "cumulative_after": "\\olchapter{fol}{seq}{حساب رشته}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ69-P05",
+      "unit": "OLP-0069",
+      "chunk": "c00345",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "\\begin{editorial}\n  این فصل حساب دنباله‌ای استاندارد گنتسن، ال‌کی، را برای منطق کلاسیک\n  مرتبهٔ اول عرضه می‌کند. فصل به مثال‌ها و تمرین‌های بیشتری نیاز دارد.\n  برای گنجاندن یا کنارگذاشتن مطالب مربوط به حساب دنباله‌ای به‌منزلهٔ یک\n  دستگاه اثبات، از برچسب «prfLK» استفاده کنید.\n\\end{editorial}",
+      "after": "\\begin{editorial}\n  این فصل حساب رشته استاندارد گنتسن، ال‌کی، را برای منطق کلاسیک\n  مرتبهٔ اول عرضه می‌کند. افزودن مثال‌ها و تمرین‌های بیشتر می‌تواند به این فصل کمک کند.\n  برای گنجاندن یا کنارگذاشتن مطالب مربوط به حساب رشته به‌منزلهٔ یک\n  دستگاه اثبات، از برچسب «prfLK» استفاده کنید.\n\\end{editorial}",
+      "cumulative_before": "\\begin{editorial}\r\n  این فصل حساب دنباله‌ای استاندارد گنتسن، ال‌کی، را برای منطق کلاسیک\r\n  مرتبهٔ اول عرضه می‌کند. فصل به مثال‌ها و تمرین‌های بیشتری نیاز دارد.\r\n  برای گنجاندن یا کنارگذاشتن مطالب مربوط به حساب دنباله‌ای به‌منزلهٔ یک\r\n  دستگاه اثبات، از برچسب «prfLK» استفاده کنید.\r\n\\end{editorial}",
+      "cumulative_after": "\\begin{editorial}\r\n  این فصل حساب رشته استاندارد گنتسن، ال‌کی، را برای منطق کلاسیک\r\n  مرتبهٔ اول عرضه می‌کند. افزودن مثال‌ها و تمرین‌های بیشتر می‌تواند به این فصل کمک کند.\r\n  برای گنجاندن یا کنارگذاشتن مطالب مربوط به حساب رشته به‌منزلهٔ یک\r\n  دستگاه اثبات، از برچسب «prfLK» استفاده کنید.\r\n\\end{editorial}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ70-P07",
+      "unit": "OLP-0070",
+      "chunk": "c00154",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "MT10-SEMANTICS"
+      ],
+      "before": "\\begin{defn}[دنباله]\n\\emph{دنباله} عبارتی است به صورت\n\\[\n\\Gamma \\Sequent \\Delta\n\\]\nکه در آن $\\Gamma$ و $\\Delta$ توالی‌های متناهی (و چه‌بسا تهی) از\n!!{sentence}sی زبان $\\Lang L$ هستند. $\\Gamma$ را \\emph{مقدم} و\n$\\Delta$ را \\emph{تالی} می‌نامند.\n\\end{defn}",
+      "after": "\\begin{defn}[رشته]\n\\emph{رشته} عبارتی است به صورت\n\\[\n\\Gamma \\Sequent \\Delta\n\\]\nکه در آن $\\Gamma$ و $\\Delta$ توالی‌های متناهی (و چه‌بسا تهی) از\n!!{sentence}sی زبان $\\Lang L$ هستند. $\\Gamma$ را \\emph{مقدم} و\n$\\Delta$ را \\emph{تالی} می‌نامند.\n\\end{defn}",
+      "cumulative_before": "\\begin{defn}[دنباله]\r\n\\emph{دنباله} عبارتی است به صورت\r\n\\[\r\n\\Gamma \\Sequent \\Delta\r\n\\]\r\nکه در آن $\\Gamma$ و $\\Delta$ توالی‌های متناهی (و چه‌بسا تهی) از\r\n!!{sentence}sی زبان $\\Lang L$ هستند. $\\Gamma$ را \\emph{مقدم} و\r\n$\\Delta$ را \\emph{تالی} می‌نامند.\r\n\\end{defn}",
+      "cumulative_after": "\\begin{defn}[رشته]\r\n\\emph{رشته} عبارتی است به صورت\r\n\\[\r\n\\Gamma \\Sequent \\Delta\r\n\\]\r\nکه در آن $\\Gamma$ و $\\Delta$ توالی‌های متناهی (و چه‌بسا تهی) از\r\n!!{sentence}sی زبان $\\Lang L$ هستند. $\\Gamma$ را \\emph{مقدم} و\r\n$\\Delta$ را \\emph{تالی} می‌نامند.\r\n\\end{defn}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ70-P08",
+      "unit": "OLP-0070",
+      "chunk": "c00154",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "MT10-SEMANTICS"
+      ],
+      "before": "\\begin{explain}\nشهود نهفته در پس یک دنباله چنین است: اگر همهٔ !!{sentence}sی مقدم برقرار\nباشند، آنگاه دست‌کم یکی از !!{sentence}sی تالی برقرار است. یعنی اگر\n$\\Gamma = \\tuple{!A_1, \\dots, !A_m}$ و\n$\\Delta = \\tuple{!B_1, \\dots, !B_n}$ باشند، آنگاه\n$\\Gamma \\Sequent \\Delta$ برقرار است اگر و تنها اگر\n\\[\n(!A_1 \\land \\cdots \\land !A_m) \\lif (!B_1 \\lor \\cdots \\lor\n!B_n)\n\\]\nبرقرار باشد. دو حالت خاص وجود دارد: حالتی که $\\Gamma$ تهی است و حالتی\nکه $\\Delta$~تهی است. هنگامی که $\\Gamma$ تهی است، یعنی $m = 0$،\n$\\quad \\Sequent \\Delta$ برقرار است اگر و تنها اگر\n$!B_1 \\lor \\dots \\lor !B_n$ برقرار باشد. هنگامی که $\\Delta$ تهی است،\nیعنی $n = 0$، $\\Gamma \\Sequent \\quad$ برقرار است اگر و تنها اگر\n$\\lnot(!A_1 \\land \\dots \\land !A_m)$ برقرار باشد. می‌گوییم یک دنباله\nمعتبر است اگر و تنها اگر !!{sentence}‌ی متناظر با آن معتبر باشد.\n\\end{explain}",
+      "after": "\\begin{explain}\nشهود نهفته در پس یک رشته چنین است: اگر همهٔ !!{sentence}sی مقدم برقرار\nباشند، آنگاه دست‌کم یکی از !!{sentence}sی تالی برقرار است. یعنی اگر\n$\\Gamma = \\tuple{!A_1, \\dots, !A_m}$ و\n$\\Delta = \\tuple{!B_1, \\dots, !B_n}$ باشند، آنگاه\n$\\Gamma \\Sequent \\Delta$ برقرار است اگر و تنها اگر\n\\[\n(!A_1 \\land \\cdots \\land !A_m) \\lif (!B_1 \\lor \\cdots \\lor\n!B_n)\n\\]\nبرقرار باشد. دو حالت خاص وجود دارد: حالتی که $\\Gamma$ تهی است و حالتی\nکه $\\Delta$~تهی است. هنگامی که $\\Gamma$ تهی است، یعنی $m = 0$،\n$\\quad \\Sequent \\Delta$ برقرار است اگر و تنها اگر\n$!B_1 \\lor \\dots \\lor !B_n$ برقرار باشد. هنگامی که $\\Delta$ تهی است،\nیعنی $n = 0$، $\\Gamma \\Sequent \\quad$ برقرار است اگر و تنها اگر\n$\\lnot(!A_1 \\land \\dots \\land !A_m)$ برقرار باشد. می‌گوییم یک رشته\nمعتبر است اگر و تنها اگر !!{sentence}‌ی متناظر با آن معتبر باشد.\n\\end{explain}",
+      "cumulative_before": "\\begin{explain}\r\nشهود نهفته در پس یک دنباله چنین است: اگر همهٔ !!{sentence}sی مقدم برقرار\r\nباشند، آنگاه دست‌کم یکی از !!{sentence}sی تالی برقرار است. یعنی اگر\r\n$\\Gamma = \\tuple{!A_1, \\dots, !A_m}$ و\r\n$\\Delta = \\tuple{!B_1, \\dots, !B_n}$ باشند، آنگاه\r\n$\\Gamma \\Sequent \\Delta$ برقرار است اگر و تنها اگر\r\n\\[\r\n(!A_1 \\land \\cdots \\land !A_m) \\lif (!B_1 \\lor \\cdots \\lor\r\n!B_n)\r\n\\]\r\nبرقرار باشد. دو حالت خاص وجود دارد: حالتی که $\\Gamma$ تهی است و حالتی\r\nکه $\\Delta$~تهی است. هنگامی که $\\Gamma$ تهی است، یعنی $m = 0$،\r\n$\\quad \\Sequent \\Delta$ برقرار است اگر و تنها اگر\r\n$!B_1 \\lor \\dots \\lor !B_n$ برقرار باشد. هنگامی که $\\Delta$ تهی است،\r\nیعنی $n = 0$، $\\Gamma \\Sequent \\quad$ برقرار است اگر و تنها اگر\r\n$\\lnot(!A_1 \\land \\dots \\land !A_m)$ برقرار باشد. می‌گوییم یک دنباله\r\nمعتبر است اگر و تنها اگر !!{sentence}‌ی متناظر با آن معتبر باشد.\r\n\\end{explain}",
+      "cumulative_after": "\\begin{explain}\r\nشهود نهفته در پس یک رشته چنین است: اگر همهٔ !!{sentence}sی مقدم برقرار\r\nباشند، آنگاه دست‌کم یکی از !!{sentence}sی تالی برقرار است. یعنی اگر\r\n$\\Gamma = \\tuple{!A_1, \\dots, !A_m}$ و\r\n$\\Delta = \\tuple{!B_1, \\dots, !B_n}$ باشند، آنگاه\r\n$\\Gamma \\Sequent \\Delta$ برقرار است اگر و تنها اگر\r\n\\[\r\n(!A_1 \\land \\cdots \\land !A_m) \\lif (!B_1 \\lor \\cdots \\lor\r\n!B_n)\r\n\\]\r\nبرقرار باشد. دو حالت خاص وجود دارد: حالتی که $\\Gamma$ تهی است و حالتی\r\nکه $\\Delta$~تهی است. هنگامی که $\\Gamma$ تهی است، یعنی $m = 0$،\r\n$\\quad \\Sequent \\Delta$ برقرار است اگر و تنها اگر\r\n$!B_1 \\lor \\dots \\lor !B_n$ برقرار باشد. هنگامی که $\\Delta$ تهی است،\r\nیعنی $n = 0$، $\\Gamma \\Sequent \\quad$ برقرار است اگر و تنها اگر\r\n$\\lnot(!A_1 \\land \\dots \\land !A_m)$ برقرار باشد. می‌گوییم یک رشته\r\nمعتبر است اگر و تنها اگر !!{sentence}‌ی متناظر با آن معتبر باشد.\r\n\\end{explain}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ70-INITIAL-NAME",
+      "unit": "OLP-0070",
+      "chunk": "c00154",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H14-AXIOM"
+      ],
+      "before": "\\begin{defn}[دنبالهٔ آغازین]\n\\emph{دنبالهٔ آغازین} دنباله‌ای است",
+      "after": "\\begin{defn}[رشتهٔ آغازین]\n\\emph{رشتهٔ آغازین} رشته‌ای است",
+      "cumulative_before": "\\begin{defn}[دنبالهٔ آغازین]\r\n\\emph{دنبالهٔ آغازین} دنباله‌ای است",
+      "cumulative_after": "\\begin{defn}[رشتهٔ آغازین]\r\n\\emph{رشتهٔ آغازین} رشته‌ای است",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ70-P11",
+      "unit": "OLP-0070",
+      "chunk": "c00154",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE",
+        "MT9-CONNECTIVES"
+      ],
+      "before": "!!^{derivation}s در حساب دنباله‌ای درخت‌های خاصی از دنباله‌ها هستند که\nدر آن‌ها بالاترین دنباله‌ها دنباله‌های آغازین‌اند، و اگر دنباله‌ای زیر\nیک یا دو دنبالهٔ دیگر قرار گیرد، باید به‌درستی با یک قاعدهٔ استنتاج از\nآن‌ها به دست آید. قواعد $\\Log{LK}$ به دو نوع اصلی تقسیم می‌شوند: قواعد\n\\emph{منطقی} و قواعد \\emph{ساختاری}. قواعد منطقی به نام !!{main\n  operator} آن !!{sentence}‌ی خوانده می‌شوند که $!A$ و/یا $!B$ را در\nدنبالهٔ پایینی دربر دارد. هر قاعده دو نسخه دارد: یکی برای استنتاج\nدنباله‌ای که !!{sentence}‌ی حاوی !!{operator} در سمت چپ آن است، و دیگری\nبرای دنباله‌ای که !!{sentence} در سمت راست آن است.",
+      "after": "!!^{derivation}s در حساب رشته درخت‌های خاصی از رشته‌ها هستند که\nدر آن‌ها بالاترین رشته‌ها رشته‌های آغازین‌اند، و اگر رشته‌ای زیر\nیک یا دو رشتهٔ دیگر قرار گیرد، باید به‌درستی با یک قاعدهٔ استنتاج از\nآن‌ها به دست آید. قواعد $\\Log{LK}$ به دو نوع اصلی تقسیم می‌شوند: قواعد\n\\emph{منطقی} و قواعد \\emph{ساختاری}. هر قاعدهٔ منطقی نام خود را از !!{main\n  operator} جمله‌ای می‌گیرد که در رشتهٔ پایینی قرار دارد و $!A$ و/یا $!B$ را\nدربر دارد. هر قاعده دو نسخه دارد: یکی برای استنتاج\nرشته‌ای که !!{sentence}‌ی حاوی !!{operator} در سمت چپ آن است، و دیگری\nبرای رشته‌ای که !!{sentence} در سمت راست آن است.",
+      "cumulative_before": "!!^{derivation}s در حساب دنباله‌ای درخت‌های خاصی از دنباله‌ها هستند که\r\nدر آن‌ها بالاترین دنباله‌ها دنباله‌های آغازین‌اند، و اگر دنباله‌ای زیر\r\nیک یا دو دنبالهٔ دیگر قرار گیرد، باید به‌درستی با یک قاعدهٔ استنتاج از\r\nآن‌ها به دست آید. قواعد $\\Log{LK}$ به دو نوع اصلی تقسیم می‌شوند: قواعد\r\n\\emph{منطقی} و قواعد \\emph{ساختاری}. قواعد منطقی به نام !!{main\r\n  operator} آن !!{sentence}‌ی خوانده می‌شوند که $!A$ و/یا $!B$ را در\r\nدنبالهٔ پایینی دربر دارد. هر قاعده دو نسخه دارد: یکی برای استنتاج\r\nدنباله‌ای که !!{sentence}‌ی حاوی !!{operator} در سمت چپ آن است، و دیگری\r\nبرای دنباله‌ای که !!{sentence} در سمت راست آن است.",
+      "cumulative_after": "!!^{derivation}s در حساب رشته درخت‌های خاصی از رشته‌ها هستند که\r\nدر آن‌ها بالاترین رشته‌ها رشته‌های آغازین‌اند، و اگر رشته‌ای زیر\r\nیک یا دو رشتهٔ دیگر قرار گیرد، باید به‌درستی با یک قاعدهٔ استنتاج از\r\nآن‌ها به دست آید. قواعد $\\Log{LK}$ به دو نوع اصلی تقسیم می‌شوند: قواعد\r\n\\emph{منطقی} و قواعد \\emph{ساختاری}. هر قاعدهٔ منطقی نام خود را از !!{main\r\n  operator} جمله‌ای می‌گیرد که در رشتهٔ پایینی قرار دارد و $!A$ و/یا $!B$ را\r\nدربر دارد. هر قاعده دو نسخه دارد: یکی برای استنتاج\r\nرشته‌ای که !!{sentence}‌ی حاوی !!{operator} در سمت چپ آن است، و دیگری\r\nبرای رشته‌ای که !!{sentence} در سمت راست آن است.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ70-P07",
+      "unit": "OLP-0070",
+      "chunk": "c00347",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "MT10-SEMANTICS"
+      ],
+      "before": "\\begin{defn}[دنباله]\n\\emph{دنباله} عبارتی است به صورت\n\\[\n\\Gamma \\Sequent \\Delta\n\\]\nکه در آن $\\Gamma$ و $\\Delta$ توالی‌های متناهی (و چه‌بسا تهی) از\n!!{sentence}sی زبان $\\Lang L$ هستند. $\\Gamma$ را \\emph{مقدم} و\n$\\Delta$ را \\emph{تالی} می‌نامند.\n\\end{defn}",
+      "after": "\\begin{defn}[رشته]\n\\emph{رشته} عبارتی است به صورت\n\\[\n\\Gamma \\Sequent \\Delta\n\\]\nکه در آن $\\Gamma$ و $\\Delta$ توالی‌های متناهی (و چه‌بسا تهی) از\n!!{sentence}sی زبان $\\Lang L$ هستند. $\\Gamma$ را \\emph{مقدم} و\n$\\Delta$ را \\emph{تالی} می‌نامند.\n\\end{defn}",
+      "cumulative_before": "\\begin{defn}[دنباله]\r\n\\emph{دنباله} عبارتی است به صورت\r\n\\[\r\n\\Gamma \\Sequent \\Delta\r\n\\]\r\nکه در آن $\\Gamma$ و $\\Delta$ توالی‌های متناهی (و چه‌بسا تهی) از\r\n!!{sentence}sی زبان $\\Lang L$ هستند. $\\Gamma$ را \\emph{مقدم} و\r\n$\\Delta$ را \\emph{تالی} می‌نامند.\r\n\\end{defn}",
+      "cumulative_after": "\\begin{defn}[رشته]\r\n\\emph{رشته} عبارتی است به صورت\r\n\\[\r\n\\Gamma \\Sequent \\Delta\r\n\\]\r\nکه در آن $\\Gamma$ و $\\Delta$ توالی‌های متناهی (و چه‌بسا تهی) از\r\n!!{sentence}sی زبان $\\Lang L$ هستند. $\\Gamma$ را \\emph{مقدم} و\r\n$\\Delta$ را \\emph{تالی} می‌نامند.\r\n\\end{defn}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ70-P08",
+      "unit": "OLP-0070",
+      "chunk": "c00347",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "MT10-SEMANTICS"
+      ],
+      "before": "\\begin{explain}\nشهود نهفته در پس یک دنباله چنین است: اگر همهٔ !!{sentence}sی مقدم برقرار\nباشند، آنگاه دست‌کم یکی از !!{sentence}sی تالی برقرار است. یعنی اگر\n$\\Gamma = \\tuple{!A_1, \\dots, !A_m}$ و\n$\\Delta = \\tuple{!B_1, \\dots, !B_n}$ باشند، آنگاه\n$\\Gamma \\Sequent \\Delta$ برقرار است اگر و تنها اگر\n\\[\n(!A_1 \\land \\cdots \\land !A_m) \\lif (!B_1 \\lor \\cdots \\lor\n!B_n)\n\\]\nبرقرار باشد. دو حالت خاص وجود دارد: حالتی که $\\Gamma$ تهی است و حالتی\nکه $\\Delta$~تهی است. هنگامی که $\\Gamma$ تهی است، یعنی $m = 0$،\n$\\quad \\Sequent \\Delta$ برقرار است اگر و تنها اگر\n$!B_1 \\lor \\dots \\lor !B_n$ برقرار باشد. هنگامی که $\\Delta$ تهی است،\nیعنی $n = 0$، $\\Gamma \\Sequent \\quad$ برقرار است اگر و تنها اگر\n$\\lnot(!A_1 \\land \\dots \\land !A_m)$ برقرار باشد. می‌گوییم یک دنباله\nمعتبر است اگر و تنها اگر !!{sentence}‌ی متناظر با آن معتبر باشد.\n\\end{explain}",
+      "after": "\\begin{explain}\nشهود نهفته در پس یک رشته چنین است: اگر همهٔ !!{sentence}sی مقدم برقرار\nباشند، آنگاه دست‌کم یکی از !!{sentence}sی تالی برقرار است. یعنی اگر\n$\\Gamma = \\tuple{!A_1, \\dots, !A_m}$ و\n$\\Delta = \\tuple{!B_1, \\dots, !B_n}$ باشند، آنگاه\n$\\Gamma \\Sequent \\Delta$ برقرار است اگر و تنها اگر\n\\[\n(!A_1 \\land \\cdots \\land !A_m) \\lif (!B_1 \\lor \\cdots \\lor\n!B_n)\n\\]\nبرقرار باشد. دو حالت خاص وجود دارد: حالتی که $\\Gamma$ تهی است و حالتی\nکه $\\Delta$~تهی است. هنگامی که $\\Gamma$ تهی است، یعنی $m = 0$،\n$\\quad \\Sequent \\Delta$ برقرار است اگر و تنها اگر\n$!B_1 \\lor \\dots \\lor !B_n$ برقرار باشد. هنگامی که $\\Delta$ تهی است،\nیعنی $n = 0$، $\\Gamma \\Sequent \\quad$ برقرار است اگر و تنها اگر\n$\\lnot(!A_1 \\land \\dots \\land !A_m)$ برقرار باشد. می‌گوییم یک رشته\nمعتبر است اگر و تنها اگر !!{sentence}‌ی متناظر با آن معتبر باشد.\n\\end{explain}",
+      "cumulative_before": "\\begin{explain}\r\nشهود نهفته در پس یک دنباله چنین است: اگر همهٔ !!{sentence}sی مقدم برقرار\r\nباشند، آنگاه دست‌کم یکی از !!{sentence}sی تالی برقرار است. یعنی اگر\r\n$\\Gamma = \\tuple{!A_1, \\dots, !A_m}$ و\r\n$\\Delta = \\tuple{!B_1, \\dots, !B_n}$ باشند، آنگاه\r\n$\\Gamma \\Sequent \\Delta$ برقرار است اگر و تنها اگر\r\n\\[\r\n(!A_1 \\land \\cdots \\land !A_m) \\lif (!B_1 \\lor \\cdots \\lor\r\n!B_n)\r\n\\]\r\nبرقرار باشد. دو حالت خاص وجود دارد: حالتی که $\\Gamma$ تهی است و حالتی\r\nکه $\\Delta$~تهی است. هنگامی که $\\Gamma$ تهی است، یعنی $m = 0$،\r\n$\\quad \\Sequent \\Delta$ برقرار است اگر و تنها اگر\r\n$!B_1 \\lor \\dots \\lor !B_n$ برقرار باشد. هنگامی که $\\Delta$ تهی است،\r\nیعنی $n = 0$، $\\Gamma \\Sequent \\quad$ برقرار است اگر و تنها اگر\r\n$\\lnot(!A_1 \\land \\dots \\land !A_m)$ برقرار باشد. می‌گوییم یک دنباله\r\nمعتبر است اگر و تنها اگر !!{sentence}‌ی متناظر با آن معتبر باشد.\r\n\\end{explain}",
+      "cumulative_after": "\\begin{explain}\r\nشهود نهفته در پس یک رشته چنین است: اگر همهٔ !!{sentence}sی مقدم برقرار\r\nباشند، آنگاه دست‌کم یکی از !!{sentence}sی تالی برقرار است. یعنی اگر\r\n$\\Gamma = \\tuple{!A_1, \\dots, !A_m}$ و\r\n$\\Delta = \\tuple{!B_1, \\dots, !B_n}$ باشند، آنگاه\r\n$\\Gamma \\Sequent \\Delta$ برقرار است اگر و تنها اگر\r\n\\[\r\n(!A_1 \\land \\cdots \\land !A_m) \\lif (!B_1 \\lor \\cdots \\lor\r\n!B_n)\r\n\\]\r\nبرقرار باشد. دو حالت خاص وجود دارد: حالتی که $\\Gamma$ تهی است و حالتی\r\nکه $\\Delta$~تهی است. هنگامی که $\\Gamma$ تهی است، یعنی $m = 0$،\r\n$\\quad \\Sequent \\Delta$ برقرار است اگر و تنها اگر\r\n$!B_1 \\lor \\dots \\lor !B_n$ برقرار باشد. هنگامی که $\\Delta$ تهی است،\r\nیعنی $n = 0$، $\\Gamma \\Sequent \\quad$ برقرار است اگر و تنها اگر\r\n$\\lnot(!A_1 \\land \\dots \\land !A_m)$ برقرار باشد. می‌گوییم یک رشته\r\nمعتبر است اگر و تنها اگر !!{sentence}‌ی متناظر با آن معتبر باشد.\r\n\\end{explain}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ70-INITIAL-NAME",
+      "unit": "OLP-0070",
+      "chunk": "c00347",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H14-AXIOM"
+      ],
+      "before": "\\begin{defn}[دنبالهٔ آغازین]\n\\emph{دنبالهٔ آغازین} دنباله‌ای است",
+      "after": "\\begin{defn}[رشتهٔ آغازین]\n\\emph{رشتهٔ آغازین} رشته‌ای است",
+      "cumulative_before": "\\begin{defn}[دنبالهٔ آغازین]\r\n\\emph{دنبالهٔ آغازین} دنباله‌ای است",
+      "cumulative_after": "\\begin{defn}[رشتهٔ آغازین]\r\n\\emph{رشتهٔ آغازین} رشته‌ای است",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ70-P11",
+      "unit": "OLP-0070",
+      "chunk": "c00347",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE",
+        "MT9-CONNECTIVES"
+      ],
+      "before": "!!^{derivation}s در حساب دنباله‌ای درخت‌های خاصی از دنباله‌ها هستند که\nدر آن‌ها بالاترین دنباله‌ها دنباله‌های آغازین‌اند، و اگر دنباله‌ای زیر\nیک یا دو دنبالهٔ دیگر قرار گیرد، باید به‌درستی با یک قاعدهٔ استنتاج از\nآن‌ها به دست آید. قواعد $\\Log{LK}$ به دو نوع اصلی تقسیم می‌شوند: قواعد\n\\emph{منطقی} و قواعد \\emph{ساختاری}. قواعد منطقی به نام !!{main\n  operator} آن !!{sentence}‌ی خوانده می‌شوند که $!A$ و/یا $!B$ را در\nدنبالهٔ پایینی دربر دارد. هر قاعده دو نسخه دارد: یکی برای استنتاج\nدنباله‌ای که !!{sentence}‌ی حاوی !!{operator} در سمت چپ آن است، و دیگری\nبرای دنباله‌ای که !!{sentence} در سمت راست آن است.",
+      "after": "!!^{derivation}s در حساب رشته درخت‌های خاصی از رشته‌ها هستند که\nدر آن‌ها بالاترین رشته‌ها رشته‌های آغازین‌اند، و اگر رشته‌ای زیر\nیک یا دو رشتهٔ دیگر قرار گیرد، باید به‌درستی با یک قاعدهٔ استنتاج از\nآن‌ها به دست آید. قواعد $\\Log{LK}$ به دو نوع اصلی تقسیم می‌شوند: قواعد\n\\emph{منطقی} و قواعد \\emph{ساختاری}. هر قاعدهٔ منطقی نام خود را از !!{main\n  operator} جمله‌ای می‌گیرد که در رشتهٔ پایینی قرار دارد و $!A$ و/یا $!B$ را\nدربر دارد. هر قاعده دو نسخه دارد: یکی برای استنتاج\nرشته‌ای که !!{sentence}‌ی حاوی !!{operator} در سمت چپ آن است، و دیگری\nبرای رشته‌ای که !!{sentence} در سمت راست آن است.",
+      "cumulative_before": "!!^{derivation}s در حساب دنباله‌ای درخت‌های خاصی از دنباله‌ها هستند که\r\nدر آن‌ها بالاترین دنباله‌ها دنباله‌های آغازین‌اند، و اگر دنباله‌ای زیر\r\nیک یا دو دنبالهٔ دیگر قرار گیرد، باید به‌درستی با یک قاعدهٔ استنتاج از\r\nآن‌ها به دست آید. قواعد $\\Log{LK}$ به دو نوع اصلی تقسیم می‌شوند: قواعد\r\n\\emph{منطقی} و قواعد \\emph{ساختاری}. قواعد منطقی به نام !!{main\r\n  operator} آن !!{sentence}‌ی خوانده می‌شوند که $!A$ و/یا $!B$ را در\r\nدنبالهٔ پایینی دربر دارد. هر قاعده دو نسخه دارد: یکی برای استنتاج\r\nدنباله‌ای که !!{sentence}‌ی حاوی !!{operator} در سمت چپ آن است، و دیگری\r\nبرای دنباله‌ای که !!{sentence} در سمت راست آن است.",
+      "cumulative_after": "!!^{derivation}s در حساب رشته درخت‌های خاصی از رشته‌ها هستند که\r\nدر آن‌ها بالاترین رشته‌ها رشته‌های آغازین‌اند، و اگر رشته‌ای زیر\r\nیک یا دو رشتهٔ دیگر قرار گیرد، باید به‌درستی با یک قاعدهٔ استنتاج از\r\nآن‌ها به دست آید. قواعد $\\Log{LK}$ به دو نوع اصلی تقسیم می‌شوند: قواعد\r\n\\emph{منطقی} و قواعد \\emph{ساختاری}. هر قاعدهٔ منطقی نام خود را از !!{main\r\n  operator} جمله‌ای می‌گیرد که در رشتهٔ پایینی قرار دارد و $!A$ و/یا $!B$ را\r\nدربر دارد. هر قاعده دو نسخه دارد: یکی برای استنتاج\r\nرشته‌ای که !!{sentence}‌ی حاوی !!{operator} در سمت چپ آن است، و دیگری\r\nبرای رشته‌ای که !!{sentence} در سمت راست آن است.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ72-P08",
+      "unit": "OLP-0072",
+      "chunk": "c00351",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "MT10-FREE-BOUND"
+      ],
+      "before": "در \\LeftR{\\lforall}، $t$ ترمی بسته است (یعنی متغیر ندارد). در\n\\RightR{\\lforall}، $a$~!!a{constant}ی است که نباید در هیچ جای دنبالهٔ\nپایینیِ قاعدهٔ \\RightR{\\lforall} رخ دهد. $a$ را \\emph{متغیر ویژهٔ}\nاستنتاج \\RightR{\\forall} می‌نامیم.\\footnote{گرچه $a$ در قاعدهٔ بالا\n!!a{constant} است، اصطلاح «متغیر ویژه» را به کار می‌بریم. این کاربرد\nدلایل تاریخی دارد.}",
+      "after": "در \\LeftR{\\lforall}، $t$ ترمی بسته است (یعنی متغیر ندارد). در\n\\RightR{\\lforall}، $a$~!!a{constant}ی است که نباید در هیچ جای رشتهٔ\nپایینیِ قاعدهٔ \\RightR{\\lforall} رخ دهد. $a$ را \\emph{متغیر ویژهٔ}\nاستنتاج \\RightR{\\forall} می‌نامیم.\\footnote{گرچه $a$ در قاعدهٔ بالا\n!!a{constant} است، اصطلاح «متغیر ویژه» را به کار می‌بریم. این کاربرد\nدلایل تاریخی دارد.}",
+      "cumulative_before": "در \\LeftR{\\lforall}، $t$ ترمی بسته است (یعنی متغیر ندارد). در\r\n\\RightR{\\lforall}، $a$~!!a{constant}ی است که نباید در هیچ جای دنبالهٔ\r\nپایینیِ قاعدهٔ \\RightR{\\lforall} رخ دهد. $a$ را \\emph{متغیر ویژهٔ}\r\nاستنتاج \\RightR{\\forall} می‌نامیم.\\footnote{گرچه $a$ در قاعدهٔ بالا\r\n!!a{constant} است، اصطلاح «متغیر ویژه» را به کار می‌بریم. این کاربرد\r\nدلایل تاریخی دارد.}",
+      "cumulative_after": "در \\LeftR{\\lforall}، $t$ ترمی بسته است (یعنی متغیر ندارد). در\r\n\\RightR{\\lforall}، $a$~!!a{constant}ی است که نباید در هیچ جای رشتهٔ\r\nپایینیِ قاعدهٔ \\RightR{\\lforall} رخ دهد. $a$ را \\emph{متغیر ویژهٔ}\r\nاستنتاج \\RightR{\\forall} می‌نامیم.\\footnote{گرچه $a$ در قاعدهٔ بالا\r\n!!a{constant} است، اصطلاح «متغیر ویژه» را به کار می‌بریم. این کاربرد\r\nدلایل تاریخی دارد.}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ72-P11",
+      "unit": "OLP-0072",
+      "chunk": "c00351",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "MT10-FREE-BOUND"
+      ],
+      "before": "باز هم $t$~ترمی بسته است و $a$~!!a{constant}ی است که در دنبالهٔ\nپایینیِ قاعدهٔ \\LeftR{\\lexists} رخ نمی‌دهد. $a$ را \\emph{متغیر ویژهٔ}\nاستنتاج \\LeftR{\\lexists} می‌نامیم.",
+      "after": "باز هم $t$~ترمی بسته است و $a$~!!a{constant}ی است که در رشتهٔ\nپایینیِ قاعدهٔ \\LeftR{\\lexists} رخ نمی‌دهد. $a$ را \\emph{متغیر ویژهٔ}\nاستنتاج \\LeftR{\\lexists} می‌نامیم.",
+      "cumulative_before": "باز هم $t$~ترمی بسته است و $a$~!!a{constant}ی است که در دنبالهٔ\r\nپایینیِ قاعدهٔ \\LeftR{\\lexists} رخ نمی‌دهد. $a$ را \\emph{متغیر ویژهٔ}\r\nاستنتاج \\LeftR{\\lexists} می‌نامیم.",
+      "cumulative_after": "باز هم $t$~ترمی بسته است و $a$~!!a{constant}ی است که در رشتهٔ\r\nپایینیِ قاعدهٔ \\LeftR{\\lexists} رخ نمی‌دهد. $a$ را \\emph{متغیر ویژهٔ}\r\nاستنتاج \\LeftR{\\lexists} می‌نامیم.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ72-P12",
+      "unit": "OLP-0072",
+      "chunk": "c00351",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "MT10-FREE-BOUND"
+      ],
+      "before": "این شرط که متغیر ویژه در دنبالهٔ پایینیِ استنتاج\n\\RightR{\\lforall} یا \\LeftR{\\lexists} رخ ندهد، \\emph{شرط متغیر ویژه}\nنامیده می‌شود.",
+      "after": "این شرط که متغیر ویژه در رشتهٔ پایینیِ استنتاج\n\\RightR{\\lforall} یا \\LeftR{\\lexists} رخ ندهد، \\emph{شرط متغیر ویژه}\nنامیده می‌شود.",
+      "cumulative_before": "این شرط که متغیر ویژه در دنبالهٔ پایینیِ استنتاج\r\n\\RightR{\\lforall} یا \\LeftR{\\lexists} رخ ندهد، \\emph{شرط متغیر ویژه}\r\nنامیده می‌شود.",
+      "cumulative_after": "این شرط که متغیر ویژه در رشتهٔ پایینیِ استنتاج\r\n\\RightR{\\lforall} یا \\LeftR{\\lexists} رخ ندهد، \\emph{شرط متغیر ویژه}\r\nنامیده می‌شود.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ72-P13",
+      "unit": "OLP-0072",
+      "chunk": "c00351",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "MT10-FREE-BOUND"
+      ],
+      "before": "\\begin{explain}\nقرارداد زیر را به یاد آورید: هرگاه $!A$ !!a{formula}ی باشد که\n!!{variable}~$x$ در آن آزاد است، این امر را با نوشتن~$!A(x)$ نشان\nمی‌دهیم. در همان بافت، $!A(t)$ کوتاه‌شدهٔ~$\\Subst{!A}{t}{x}$ است.\nبنابراین می‌توانستیم قاعدهٔ \\RightR{\\lexists} را چنین نیز بنویسیم:\n\\begin{prooftree}\n  \\Axiom$\\Gamma \\fCenter \\Delta, \\Subst{!A}{t}{x}$\n  \\RightLabel{\\RightR{\\lexists}}\n  \\UnaryInf$\\Gamma \\fCenter \\Delta, \\lexists[x][!A]$\n\\end{prooftree}\nتوجه کنید که $t$ ممکن است از پیش در~$!A$ رخ دهد؛ برای نمونه، ممکن است\n$!A$ همان~$\\Atom{\\Obj P}{t,x}$ باشد. پس استنتاج\n$\\Gamma \\Sequent \\Delta, \\lexists[x][\\Atom{\\Obj P}{t,x}]$ از\n~$\\Gamma \\Sequent \\Delta, \\Atom{\\Obj P}{t,t}$ کاربرد درستی از\n~\\RightR{\\lexists} است---می‌توان یک یا چند رخداد~$t$ در مقدمه را، و\nنه لزوماً همهٔ آن‌ها را، با !!{variable} مقید~$x$ «جایگزین» کرد.\nبااین‌حال، شرط‌های متغیر ویژه در \\RightR{\\lforall} و\n~\\LeftR{\\lexists} ایجاب می‌کنند که !!{constant}~$a$ در~$!A$ رخ ندهد.\nپس نمی‌توان $\\Gamma \\Sequent \\Delta, \\lforall[x][\\Atom{\\Obj P}{a,x}]$\nرا به‌درستی از $\\Gamma \\Sequent \\Delta, \\Atom{\\Obj P}{a,a}$ با استفاده\nاز~$\\RightR{\\lforall}$ استنتاج کرد.\n\\end{explain}",
+      "after": "\\begin{explain}\nقرارداد زیر را به یاد آورید: هرگاه $!A$ !!a{formula}ی باشد که\n!!{variable}~$x$ در آن آزاد است، این امر را با نوشتن~$!A(x)$ نشان\nمی‌دهیم. در همان بافت، $!A(t)$ صورت اختصاریِ~$\\Subst{!A}{t}{x}$ است.\nبنابراین می‌توانستیم قاعدهٔ \\RightR{\\lexists} را چنین نیز بنویسیم:\n\\begin{prooftree}\n  \\Axiom$\\Gamma \\fCenter \\Delta, \\Subst{!A}{t}{x}$\n  \\RightLabel{\\RightR{\\lexists}}\n  \\UnaryInf$\\Gamma \\fCenter \\Delta, \\lexists[x][!A]$\n\\end{prooftree}\nتوجه کنید که $t$ ممکن است از پیش در~$!A$ رخ دهد؛ برای نمونه، ممکن است\n$!A$ همان~$\\Atom{\\Obj P}{t,x}$ باشد. پس استنتاج\n$\\Gamma \\Sequent \\Delta, \\lexists[x][\\Atom{\\Obj P}{t,x}]$ از\n~$\\Gamma \\Sequent \\Delta, \\Atom{\\Obj P}{t,t}$ کاربرد درستی از\n~\\RightR{\\lexists} است---می‌توان یک یا چند رخداد~$t$ در مقدمه را، و\nنه لزوماً همهٔ آن‌ها را، با !!{variable} مقید~$x$ «جایگزین» کرد.\nبااین‌حال، شرط‌های متغیر ویژه در \\RightR{\\lforall} و\n~\\LeftR{\\lexists} ایجاب می‌کنند که !!{constant}~$a$ در~$!A$ رخ ندهد.\nپس نمی‌توان $\\Gamma \\Sequent \\Delta, \\lforall[x][\\Atom{\\Obj P}{a,x}]$\nرا به‌درستی از $\\Gamma \\Sequent \\Delta, \\Atom{\\Obj P}{a,a}$ با استفاده\nاز~$\\RightR{\\lforall}$ استنتاج کرد.\n\\end{explain}",
+      "cumulative_before": "\\begin{explain}\r\nقرارداد زیر را به یاد آورید: هرگاه $!A$ !!a{formula}ی باشد که\r\n!!{variable}~$x$ در آن آزاد است، این امر را با نوشتن~$!A(x)$ نشان\r\nمی‌دهیم. در همان بافت، $!A(t)$ کوتاه‌شدهٔ~$\\Subst{!A}{t}{x}$ است.\r\nبنابراین می‌توانستیم قاعدهٔ \\RightR{\\lexists} را چنین نیز بنویسیم:\r\n\\begin{prooftree}\r\n  \\Axiom$\\Gamma \\fCenter \\Delta, \\Subst{!A}{t}{x}$\r\n  \\RightLabel{\\RightR{\\lexists}}\r\n  \\UnaryInf$\\Gamma \\fCenter \\Delta, \\lexists[x][!A]$\r\n\\end{prooftree}\r\nتوجه کنید که $t$ ممکن است از پیش در~$!A$ رخ دهد؛ برای نمونه، ممکن است\r\n$!A$ همان~$\\Atom{\\Obj P}{t,x}$ باشد. پس استنتاج\r\n$\\Gamma \\Sequent \\Delta, \\lexists[x][\\Atom{\\Obj P}{t,x}]$ از\r\n~$\\Gamma \\Sequent \\Delta, \\Atom{\\Obj P}{t,t}$ کاربرد درستی از\r\n~\\RightR{\\lexists} است---می‌توان یک یا چند رخداد~$t$ در مقدمه را، و\r\nنه لزوماً همهٔ آن‌ها را، با !!{variable} مقید~$x$ «جایگزین» کرد.\r\nبااین‌حال، شرط‌های متغیر ویژه در \\RightR{\\lforall} و\r\n~\\LeftR{\\lexists} ایجاب می‌کنند که !!{constant}~$a$ در~$!A$ رخ ندهد.\r\nپس نمی‌توان $\\Gamma \\Sequent \\Delta, \\lforall[x][\\Atom{\\Obj P}{a,x}]$\r\nرا به‌درستی از $\\Gamma \\Sequent \\Delta, \\Atom{\\Obj P}{a,a}$ با استفاده\r\nاز~$\\RightR{\\lforall}$ استنتاج کرد.\r\n\\end{explain}",
+      "cumulative_after": "\\begin{explain}\r\nقرارداد زیر را به یاد آورید: هرگاه $!A$ !!a{formula}ی باشد که\r\n!!{variable}~$x$ در آن آزاد است، این امر را با نوشتن~$!A(x)$ نشان\r\nمی‌دهیم. در همان بافت، $!A(t)$ صورت اختصاریِ~$\\Subst{!A}{t}{x}$ است.\r\nبنابراین می‌توانستیم قاعدهٔ \\RightR{\\lexists} را چنین نیز بنویسیم:\r\n\\begin{prooftree}\r\n  \\Axiom$\\Gamma \\fCenter \\Delta, \\Subst{!A}{t}{x}$\r\n  \\RightLabel{\\RightR{\\lexists}}\r\n  \\UnaryInf$\\Gamma \\fCenter \\Delta, \\lexists[x][!A]$\r\n\\end{prooftree}\r\nتوجه کنید که $t$ ممکن است از پیش در~$!A$ رخ دهد؛ برای نمونه، ممکن است\r\n$!A$ همان~$\\Atom{\\Obj P}{t,x}$ باشد. پس استنتاج\r\n$\\Gamma \\Sequent \\Delta, \\lexists[x][\\Atom{\\Obj P}{t,x}]$ از\r\n~$\\Gamma \\Sequent \\Delta, \\Atom{\\Obj P}{t,t}$ کاربرد درستی از\r\n~\\RightR{\\lexists} است---می‌توان یک یا چند رخداد~$t$ در مقدمه را، و\r\nنه لزوماً همهٔ آن‌ها را، با !!{variable} مقید~$x$ «جایگزین» کرد.\r\nبااین‌حال، شرط‌های متغیر ویژه در \\RightR{\\lforall} و\r\n~\\LeftR{\\lexists} ایجاب می‌کنند که !!{constant}~$a$ در~$!A$ رخ ندهد.\r\nپس نمی‌توان $\\Gamma \\Sequent \\Delta, \\lforall[x][\\Atom{\\Obj P}{a,x}]$\r\nرا به‌درستی از $\\Gamma \\Sequent \\Delta, \\Atom{\\Obj P}{a,a}$ با استفاده\r\nاز~$\\RightR{\\lforall}$ استنتاج کرد.\r\n\\end{explain}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ72-P14",
+      "unit": "OLP-0072",
+      "chunk": "c00351",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "MT9-SYNTAX",
+        "MT10-FREE-BOUND",
+        "H16-COMPLETE"
+      ],
+      "before": "\\begin{explain}\nدر \\RightR{\\lexists} و \\LeftR{\\lforall} هیچ محدودیتی بر ترم~$t$ وجود\nندارد. از سوی دیگر، در قواعد \\LeftR{\\lexists} و\n\\RightR{\\lforall}، شرط متغیر ویژه ایجاب می‌کند که !!{constant}~$a$\nدر دنبالهٔ بالایی در هیچ جایی بیرون از~$!A(a)$ رخ ندهد. این شرط برای\nتضمین صحت دستگاه ضروری است؛ یعنی دستگاه فقط دنباله‌هایی را که معتبرند\n!!{derive}s می‌کند. بدون این شرط، استنتاج زیر مجاز می‌بود:\n\\begin{prooftree}\n  \\Axiom$!A(a) \\fCenter !A(a)$\n  \\RightLabel{*\\LeftR{\\lexists}}\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter !A(a)$\n  \\RightLabel{\\RightR{\\lforall}}\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$\n  \\DisplayProof\\bottomAlignProof\n  \\qquad\n  \\Axiom$!A(a) \\fCenter !A(a)$\n  \\RightLabel{*\\RightR{\\lforall}}\n  \\UnaryInf$!A(a) \\fCenter \\lforall[x][!A(x)]$\n  \\RightLabel{\\LeftR{\\lexists}}\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$\n\\end{prooftree}\nاما $\\lexists[x][!A(x)] \\Sequent \\lforall[x][!A(x)]$ معتبر نیست.\n\\end{explain}",
+      "after": "\\begin{explain}\nدر \\RightR{\\lexists} و \\LeftR{\\lforall} بر ترم بستهٔ~$t$ شرط دیگری تحمیل\nنمی‌شود. از سوی دیگر، در قواعد \\LeftR{\\lexists} و\n\\RightR{\\lforall}، شرط متغیر ویژه ایجاب می‌کند که !!{constant}~$a$\nدر رشتهٔ بالایی در هیچ جایی بیرون از~$!A(a)$ رخ ندهد. این شرط برای\nتضمین صحت دستگاه ضروری است؛ یعنی دستگاه فقط رشته‌هایی را که معتبرند\n!!{derive}s می‌کند. بدون این شرط، استنتاج زیر مجاز می‌بود:\n\\begin{prooftree}\n  \\Axiom$!A(a) \\fCenter !A(a)$\n  \\RightLabel{*\\LeftR{\\lexists}}\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter !A(a)$\n  \\RightLabel{\\RightR{\\lforall}}\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$\n  \\DisplayProof\\bottomAlignProof\n  \\qquad\n  \\Axiom$!A(a) \\fCenter !A(a)$\n  \\RightLabel{*\\RightR{\\lforall}}\n  \\UnaryInf$!A(a) \\fCenter \\lforall[x][!A(x)]$\n  \\RightLabel{\\LeftR{\\lexists}}\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$\n\\end{prooftree}\nاما $\\lexists[x][!A(x)] \\Sequent \\lforall[x][!A(x)]$ معتبر نیست.\n\\end{explain}",
+      "cumulative_before": "\\begin{explain}\r\nدر \\RightR{\\lexists} و \\LeftR{\\lforall} هیچ محدودیتی بر ترم~$t$ وجود\r\nندارد. از سوی دیگر، در قواعد \\LeftR{\\lexists} و\r\n\\RightR{\\lforall}، شرط متغیر ویژه ایجاب می‌کند که !!{constant}~$a$\r\nدر دنبالهٔ بالایی در هیچ جایی بیرون از~$!A(a)$ رخ ندهد. این شرط برای\r\nتضمین صحت دستگاه ضروری است؛ یعنی دستگاه فقط دنباله‌هایی را که معتبرند\r\n!!{derive}s می‌کند. بدون این شرط، استنتاج زیر مجاز می‌بود:\r\n\\begin{prooftree}\r\n  \\Axiom$!A(a) \\fCenter !A(a)$\r\n  \\RightLabel{*\\LeftR{\\lexists}}\r\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter !A(a)$\r\n  \\RightLabel{\\RightR{\\lforall}}\r\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$\r\n  \\DisplayProof\\bottomAlignProof\r\n  \\qquad\r\n  \\Axiom$!A(a) \\fCenter !A(a)$\r\n  \\RightLabel{*\\RightR{\\lforall}}\r\n  \\UnaryInf$!A(a) \\fCenter \\lforall[x][!A(x)]$\r\n  \\RightLabel{\\LeftR{\\lexists}}\r\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$\r\n\\end{prooftree}\r\nاما $\\lexists[x][!A(x)] \\Sequent \\lforall[x][!A(x)]$ معتبر نیست.\r\n\\end{explain}",
+      "cumulative_after": "\\begin{explain}\r\nدر \\RightR{\\lexists} و \\LeftR{\\lforall} بر ترم بستهٔ~$t$ شرط دیگری تحمیل\r\nنمی‌شود. از سوی دیگر، در قواعد \\LeftR{\\lexists} و\r\n\\RightR{\\lforall}، شرط متغیر ویژه ایجاب می‌کند که !!{constant}~$a$\r\nدر رشتهٔ بالایی در هیچ جایی بیرون از~$!A(a)$ رخ ندهد. این شرط برای\r\nتضمین صحت دستگاه ضروری است؛ یعنی دستگاه فقط رشته‌هایی را که معتبرند\r\n!!{derive}s می‌کند. بدون این شرط، استنتاج زیر مجاز می‌بود:\r\n\\begin{prooftree}\r\n  \\Axiom$!A(a) \\fCenter !A(a)$\r\n  \\RightLabel{*\\LeftR{\\lexists}}\r\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter !A(a)$\r\n  \\RightLabel{\\RightR{\\lforall}}\r\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$\r\n  \\DisplayProof\\bottomAlignProof\r\n  \\qquad\r\n  \\Axiom$!A(a) \\fCenter !A(a)$\r\n  \\RightLabel{*\\RightR{\\lforall}}\r\n  \\UnaryInf$!A(a) \\fCenter \\lforall[x][!A(x)]$\r\n  \\RightLabel{\\LeftR{\\lexists}}\r\n  \\UnaryInf$\\lexists[x][!A(x)] \\fCenter \\lforall[x][!A(x)]$\r\n\\end{prooftree}\r\nاما $\\lexists[x][!A(x)] \\Sequent \\lforall[x][!A(x)]$ معتبر نیست.\r\n\\end{explain}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ73-P06",
+      "unit": "OLP-0073",
+      "chunk": "c00158",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H15-WEAKEN",
+        "H17-TREE"
+      ],
+      "before": "همچنین به چند قاعده نیاز داریم که امکان بازآرایی !!{sentence}s را در\nسمت چپ و راست دنباله فراهم کنند. چون قواعد منطقی ایجاب می‌کنند که در\nمقدمه، !!{sentence}sیی که قاعده بر آن‌ها عمل می‌کند یا در منتهی‌الیه\nچپ باشند یا در منتهی‌الیه راست، به قاعدهٔ «تبادل» نیاز داریم تا\n!!{sentence}s را به جایگاه درست منتقل کنیم. گاهی نیز مهم است که بتوان\nاز میان !!{sentence}s، دو مورد یکسان را در یکی ادغام کرد و\n!!a{sentence} را به هر\nیک از دو سو افزود.",
+      "after": "همچنین به چند قاعده نیاز داریم که امکان بازآرایی !!{sentence}s را در\nسمت چپ و راست رشته فراهم کنند. چون قواعد منطقی ایجاب می‌کنند که در\nمقدمه، !!{sentence}sیی که قاعده بر آن‌ها عمل می‌کند یا در منتهی‌الیه\nچپ باشند یا در منتهی‌الیه راست، به قاعدهٔ «تبادل» نیاز داریم تا\n!!{sentence}s را به جایگاه درست منتقل کنیم. گاهی نیز مهم است که بتوان\nاز میان !!{sentence}s، دو مورد یکسان را در یکی ادغام کرد و\n!!a{sentence} را به هر\nیک از دو سو افزود.",
+      "cumulative_before": "همچنین به چند قاعده نیاز داریم که امکان بازآرایی !!{sentence}s را در\r\nسمت چپ و راست دنباله فراهم کنند. چون قواعد منطقی ایجاب می‌کنند که در\r\nمقدمه، !!{sentence}sیی که قاعده بر آن‌ها عمل می‌کند یا در منتهی‌الیه\r\nچپ باشند یا در منتهی‌الیه راست، به قاعدهٔ «تبادل» نیاز داریم تا\r\n!!{sentence}s را به جایگاه درست منتقل کنیم. گاهی نیز مهم است که بتوان\r\nاز میان !!{sentence}s، دو مورد یکسان را در یکی ادغام کرد و\r\n!!a{sentence} را به هر\r\nیک از دو سو افزود.",
+      "cumulative_after": "همچنین به چند قاعده نیاز داریم که امکان بازآرایی !!{sentence}s را در\r\nسمت چپ و راست رشته فراهم کنند. چون قواعد منطقی ایجاب می‌کنند که در\r\nمقدمه، !!{sentence}sیی که قاعده بر آن‌ها عمل می‌کند یا در منتهی‌الیه\r\nچپ باشند یا در منتهی‌الیه راست، به قاعدهٔ «تبادل» نیاز داریم تا\r\n!!{sentence}s را به جایگاه درست منتقل کنیم. گاهی نیز مهم است که بتوان\r\nاز میان !!{sentence}s، دو مورد یکسان را در یکی ادغام کرد و\r\n!!a{sentence} را به هر\r\nیک از دو سو افزود.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ73-P06",
+      "unit": "OLP-0073",
+      "chunk": "c00353",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H15-WEAKEN",
+        "H17-TREE"
+      ],
+      "before": "همچنین به چند قاعده نیاز داریم که امکان بازآرایی !!{sentence}s را در\nسمت چپ و راست دنباله فراهم کنند. چون قواعد منطقی ایجاب می‌کنند که در\nمقدمه، !!{sentence}sیی که قاعده بر آن‌ها عمل می‌کند یا در منتهی‌الیه\nچپ باشند یا در منتهی‌الیه راست، به قاعدهٔ «تبادل» نیاز داریم تا\n!!{sentence}s را به جایگاه درست منتقل کنیم. گاهی نیز مهم است که بتوان\nاز میان !!{sentence}s، دو مورد یکسان را در یکی ادغام کرد و\n!!a{sentence} را به هر\nیک از دو سو افزود.",
+      "after": "همچنین به چند قاعده نیاز داریم که امکان بازآرایی !!{sentence}s را در\nسمت چپ و راست رشته فراهم کنند. چون قواعد منطقی ایجاب می‌کنند که در\nمقدمه، !!{sentence}sیی که قاعده بر آن‌ها عمل می‌کند یا در منتهی‌الیه\nچپ باشند یا در منتهی‌الیه راست، به قاعدهٔ «تبادل» نیاز داریم تا\n!!{sentence}s را به جایگاه درست منتقل کنیم. گاهی نیز مهم است که بتوان\nاز میان !!{sentence}s، دو مورد یکسان را در یکی ادغام کرد و\n!!a{sentence} را به هر\nیک از دو سو افزود.",
+      "cumulative_before": "همچنین به چند قاعده نیاز داریم که امکان بازآرایی !!{sentence}s را در\r\nسمت چپ و راست دنباله فراهم کنند. چون قواعد منطقی ایجاب می‌کنند که در\r\nمقدمه، !!{sentence}sیی که قاعده بر آن‌ها عمل می‌کند یا در منتهی‌الیه\r\nچپ باشند یا در منتهی‌الیه راست، به قاعدهٔ «تبادل» نیاز داریم تا\r\n!!{sentence}s را به جایگاه درست منتقل کنیم. گاهی نیز مهم است که بتوان\r\nاز میان !!{sentence}s، دو مورد یکسان را در یکی ادغام کرد و\r\n!!a{sentence} را به هر\r\nیک از دو سو افزود.",
+      "cumulative_after": "همچنین به چند قاعده نیاز داریم که امکان بازآرایی !!{sentence}s را در\r\nسمت چپ و راست رشته فراهم کنند. چون قواعد منطقی ایجاب می‌کنند که در\r\nمقدمه، !!{sentence}sیی که قاعده بر آن‌ها عمل می‌کند یا در منتهی‌الیه\r\nچپ باشند یا در منتهی‌الیه راست، به قاعدهٔ «تبادل» نیاز داریم تا\r\n!!{sentence}s را به جایگاه درست منتقل کنیم. گاهی نیز مهم است که بتوان\r\nاز میان !!{sentence}s، دو مورد یکسان را در یکی ادغام کرد و\r\n!!a{sentence} را به هر\r\nیک از دو سو افزود.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ74-P06",
+      "unit": "OLP-0074",
+      "chunk": "c00160",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "\\begin{explain}\nگفتیم دنبالهٔ آغازین چه صورتی دارد و قواعد استنتاج را نیز به دست دادیم.\n!!^{derivation}s حساب دنباله‌ای به‌طور استقرایی از این‌ها ساخته می‌شوند:\nهر !!{derivation} یا به‌تنهایی دنباله‌ای آغازین است، یا از\n!!{derivation}s تشکیل می‌شود---یک یا دو مورد---که استنتاجی در پی دارند.\n\\end{explain}",
+      "after": "\\begin{explain}\nگفتیم رشتهٔ آغازین چه صورتی دارد و قواعد استنتاج را نیز به دست دادیم.\n!!^{derivation}s حساب رشته به‌طور استقرایی از این‌ها ساخته می‌شوند:\nهر !!{derivation} یا به‌تنهایی رشته‌ای آغازین است، یا از یک یا دو !!{derivation} تشکیل می‌شود که پس از آن‌ها یک گام\nاستنتاج می‌آید.\n\\end{explain}",
+      "cumulative_before": "\\begin{explain}\r\nگفتیم دنبالهٔ آغازین چه صورتی دارد و قواعد استنتاج را نیز به دست دادیم.\r\n!!^{derivation}s حساب دنباله‌ای به‌طور استقرایی از این‌ها ساخته می‌شوند:\r\nهر !!{derivation} یا به‌تنهایی دنباله‌ای آغازین است، یا از\r\n!!{derivation}s تشکیل می‌شود---یک یا دو مورد---که استنتاجی در پی دارند.\r\n\\end{explain}",
+      "cumulative_after": "\\begin{explain}\r\nگفتیم رشتهٔ آغازین چه صورتی دارد و قواعد استنتاج را نیز به دست دادیم.\r\n!!^{derivation}s حساب رشته به‌طور استقرایی از این‌ها ساخته می‌شوند:\r\nهر !!{derivation} یا به‌تنهایی رشته‌ای آغازین است، یا از یک یا دو !!{derivation} تشکیل می‌شود که پس از آن‌ها یک گام\r\nاستنتاج می‌آید.\r\n\\end{explain}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ74-P07",
+      "unit": "OLP-0074",
+      "chunk": "c00160",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "\\begin{defn}[$\\Log{LK}$ !!{derivation}]\n\\emph{!!{derivation} در $\\Log{LK}$} برای دنبالهٔ~$S$، درختی متناهی\nاز دنباله‌هاست که شرایط زیر را برآورده می‌کند:\n\\begin{enumerate}\n\\item بالاترین دنباله‌های درخت دنباله‌های آغازین‌اند.\n\\item پایین‌ترین دنبالهٔ درخت~$S$ است.\n\\item هر دنبالهٔ درخت جز $S$، مقدمهٔ کاربرد درستی از یک قاعدهٔ استنتاج\n  است که نتیجهٔ آن بی‌درنگ زیر آن دنباله در درخت قرار دارد.\n\\end{enumerate}\nسپس می‌گوییم $S$ \\emph{دنبالهٔ پایانیِ} !!{derivation} است و\n$S$ \\emph{در $\\Log{LK}$ !!{derivable} است} (یا در\n$\\Log{LK}$-!!{derivable} است).\n\\end{defn}",
+      "after": "\\begin{defn}[$\\Log{LK}$ !!{derivation}]\n\\emph{!!{derivation} در $\\Log{LK}$} برای رشتهٔ~$S$، درختی متناهی\nاز رشته‌هاست که شرایط زیر را برآورده می‌کند:\n\\begin{enumerate}\n\\item بالاترین رشته‌های درخت رشته‌های آغازین‌اند.\n\\item پایین‌ترین رشتهٔ درخت~$S$ است.\n\\item هر رشتهٔ درخت جز $S$، مقدمهٔ کاربرد درستی از یک قاعدهٔ استنتاج\n  است که نتیجهٔ آن بی‌درنگ زیر آن رشته در درخت قرار دارد.\n\\end{enumerate}\nسپس می‌گوییم $S$ \\emph{رشتهٔ پایانیِ} !!{derivation} است و\n$S$ \\emph{در $\\Log{LK}$ !!{derivable} است} (یا\n$\\Log{LK}$-!!{derivable}).\n\\end{defn}",
+      "cumulative_before": "\\begin{defn}[$\\Log{LK}$ !!{derivation}]\r\n\\emph{!!{derivation} در $\\Log{LK}$} برای دنبالهٔ~$S$، درختی متناهی\r\nاز دنباله‌هاست که شرایط زیر را برآورده می‌کند:\r\n\\begin{enumerate}\r\n\\item بالاترین دنباله‌های درخت دنباله‌های آغازین‌اند.\r\n\\item پایین‌ترین دنبالهٔ درخت~$S$ است.\r\n\\item هر دنبالهٔ درخت جز $S$، مقدمهٔ کاربرد درستی از یک قاعدهٔ استنتاج\r\n  است که نتیجهٔ آن بی‌درنگ زیر آن دنباله در درخت قرار دارد.\r\n\\end{enumerate}\r\nسپس می‌گوییم $S$ \\emph{دنبالهٔ پایانیِ} !!{derivation} است و\r\n$S$ \\emph{در $\\Log{LK}$ !!{derivable} است} (یا در\r\n$\\Log{LK}$-!!{derivable} است).\r\n\\end{defn}",
+      "cumulative_after": "\\begin{defn}[$\\Log{LK}$ !!{derivation}]\r\n\\emph{!!{derivation} در $\\Log{LK}$} برای رشتهٔ~$S$، درختی متناهی\r\nاز رشته‌هاست که شرایط زیر را برآورده می‌کند:\r\n\\begin{enumerate}\r\n\\item بالاترین رشته‌های درخت رشته‌های آغازین‌اند.\r\n\\item پایین‌ترین رشتهٔ درخت~$S$ است.\r\n\\item هر رشتهٔ درخت جز $S$، مقدمهٔ کاربرد درستی از یک قاعدهٔ استنتاج\r\n  است که نتیجهٔ آن بی‌درنگ زیر آن رشته در درخت قرار دارد.\r\n\\end{enumerate}\r\nسپس می‌گوییم $S$ \\emph{رشتهٔ پایانیِ} !!{derivation} است و\r\n$S$ \\emph{در $\\Log{LK}$ !!{derivable} است} (یا\r\n$\\Log{LK}$-!!{derivable}).\r\n\\end{defn}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ74-P08",
+      "unit": "OLP-0074",
+      "chunk": "c00160",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE",
+        "H15-WEAKEN"
+      ],
+      "before": "\\begin{ex}\nهر دنبالهٔ آغازین، برای نمونه $!C \\Sequent !C$، !!a{derivation} است.\nمی‌توانیم با اعمال مثلاً قاعدهٔ $\\LeftR{\\Weakening}$،\n\\begin{prooftree}\n\\Axiom$ \\Gamma \\fCenter \\Delta $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$\n\\end{prooftree}\n!!{derivation} تازه‌ای از آن به دست آوریم. بااین‌حال، مراد این است که\nقاعده عام باشد: می‌توان $!A$ را در قاعده با هر !!{sentence}، برای نمونه\nبا~$!D$، جایگزین کرد. اگر مقدمه با دنبالهٔ آغازینِ\n$!C \\Sequent !C$ منطبق باشد، این بدان معناست که هم $\\Gamma$ و هم\n$\\Delta$ صرفاً~$!C$ هستند و آنگاه نتیجه $!D, !C \\Sequent !C$ خواهد\nبود. بنابراین عبارت زیر !!a{derivation} است:\n\\begin{prooftree}\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\end{prooftree}\nاکنون می‌توانیم قاعده‌ای دیگر، مثلاً $\\LeftR{\\Exchange}$، را اعمال\nکنیم که اجازه می‌دهد در میان !!{sentence}s سمت چپ، دو مورد را جابه‌جا\nکنیم. پس عبارت\nزیر نیز !!{derivation} درستی است:\n\\begin{prooftree}\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ !C, !D \\fCenter !C$\n\\end{prooftree}\nدر این کاربرد قاعده که به صورت زیر داده شده بود،\n\\begin{prooftree}\n\\Axiom$ \\Gamma, !A, !B, \\Pi \\fCenter \\Delta $\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ \\Gamma, !B, !A, \\Pi \\fCenter \\Delta,$\n\\end{prooftree}\nهم $\\Gamma$ و هم $\\Pi$ تهی بودند، $\\Delta$ همان $!C$ است و نقش‌های\n$!A$ و $!B$ را به‌ترتیب $!D$ و~$!C$ بازی می‌کنند. تقریباً به همین\nشیوه می‌بینیم که\n\\begin{prooftree}\n\\Axiom$ !D \\fCenter !D $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !C, !D \\fCenter !D$\n\\end{prooftree}\nنیز !!a{derivation} است. اکنون می‌توانیم این !!{derivation}s، یعنی\nهر دو را،\nبرداریم و با استفاده از $\\RightR{\\land}$ ترکیب کنیم. آن قاعده چنین بود:\n\\begin{prooftree}\n\\Axiom$\\Gamma \\fCenter \\Delta, !A$\n\\Axiom$ \\Gamma \\fCenter \\Delta, !B$\n\\RightLabel{\\RightR{\\land}}\n\\BinaryInf$ \\Gamma \\fCenter \\Delta, !A \\land !B $\n\\end{prooftree}\nدر مورد ما، مقدمه‌ها باید با آخرین دنباله‌های !!{derivation}sی که به\nآن مقدمه‌ها ختم می‌شوند منطبق باشند. یعنی $\\Gamma$ همان $!C, !D$،\n$\\Delta$ تهی، $!A$ همان $!C$ و $!B$ همان $!D$ است. پس اگر استنتاج\nدرست باشد، نتیجه $!C, !D \\Sequent !C \\land !D$ است.\n\\begin{prooftree}\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ !C, !D \\fCenter !C$\n\\Axiom$ !D \\fCenter !D $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !C, !D \\fCenter !D$\n\\RightLabel{\\RightR{\\land}}\n\\BinaryInf$ !C, !D \\fCenter !C \\land !D $\n\\end{prooftree}\nالبته می‌توانیم ترتیب مقدمه‌ها را نیز وارونه کنیم؛ آنگاه $!A$ همان\n$!D$ و $!B$ همان~$!C$ خواهد بود.\n\\begin{prooftree}\n\\Axiom$ !D \\fCenter !D $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !C, !D \\fCenter !D$\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ !C, !D \\fCenter !C$\n\\RightLabel{\\RightR{\\land}}\n\\BinaryInf$ !C, !D \\fCenter !D \\land !C $\n\\end{prooftree}\n\\end{ex}",
+      "after": "\\begin{ex}\nهر رشتهٔ آغازین، برای نمونه $!C \\Sequent !C$، !!a{derivation} است.\nمی‌توانیم با اعمال مثلاً قاعدهٔ $\\LeftR{\\Weakening}$،\n\\begin{prooftree}\n\\Axiom$ \\Gamma \\fCenter \\Delta $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$\n\\end{prooftree}\n!!{derivation} تازه‌ای از آن به دست آوریم. بااین‌حال، مراد این است که\nقاعده عام باشد: می‌توان $!A$ را در قاعده با هر !!{sentence}، برای نمونه\nبا~$!D$، جایگزین کرد. اگر مقدمه با رشتهٔ آغازینِ\n$!C \\Sequent !C$ منطبق باشد، این بدان معناست که هم $\\Gamma$ و هم\n$\\Delta$ صرفاً~$!C$ هستند و آنگاه نتیجه $!D, !C \\Sequent !C$ خواهد\nبود. بنابراین عبارت زیر !!a{derivation} است:\n\\begin{prooftree}\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\end{prooftree}\nاکنون می‌توانیم قاعده‌ای دیگر، مثلاً $\\LeftR{\\Exchange}$، را اعمال\nکنیم که اجازه می‌دهد در میان !!{sentence}s سمت چپ، دو مورد را جابه‌جا\nکنیم. پس عبارت\nزیر نیز !!{derivation} درستی است:\n\\begin{prooftree}\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ !C, !D \\fCenter !C$\n\\end{prooftree}\nدر این کاربرد قاعده که به صورت زیر داده شده بود،\n\\begin{prooftree}\n\\Axiom$ \\Gamma, !A, !B, \\Pi \\fCenter \\Delta $\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ \\Gamma, !B, !A, \\Pi \\fCenter \\Delta,$\n\\end{prooftree}\nهم $\\Gamma$ و هم $\\Pi$ تهی بودند، $\\Delta$ همان $!C$ است و نقش‌های\n$!A$ و $!B$ را به‌ترتیب $!D$ و~$!C$ بازی می‌کنند. تقریباً به همین\nشیوه می‌بینیم که\n\\begin{prooftree}\n\\Axiom$ !D \\fCenter !D $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !C, !D \\fCenter !D$\n\\end{prooftree}\nنیز !!a{derivation} است. اکنون می‌توانیم این دو !!{derivation} را\nبا استفاده از $\\RightR{\\land}$ ترکیب کنیم. آن قاعده چنین بود:\n\\begin{prooftree}\n\\Axiom$\\Gamma \\fCenter \\Delta, !A$\n\\Axiom$ \\Gamma \\fCenter \\Delta, !B$\n\\RightLabel{\\RightR{\\land}}\n\\BinaryInf$ \\Gamma \\fCenter \\Delta, !A \\land !B $\n\\end{prooftree}\nدر مورد ما، مقدمه‌ها باید با آخرین رشته‌های !!{derivation}sی که به\nآن مقدمه‌ها ختم می‌شوند منطبق باشند. یعنی $\\Gamma$ همان $!C, !D$،\n$\\Delta$ تهی، $!A$ همان $!C$ و $!B$ همان $!D$ است. پس اگر استنتاج\nدرست باشد، نتیجه $!C, !D \\Sequent !C \\land !D$ است.\n\\begin{prooftree}\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ !C, !D \\fCenter !C$\n\\Axiom$ !D \\fCenter !D $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !C, !D \\fCenter !D$\n\\RightLabel{\\RightR{\\land}}\n\\BinaryInf$ !C, !D \\fCenter !C \\land !D $\n\\end{prooftree}\nالبته می‌توانیم ترتیب مقدمه‌ها را نیز وارونه کنیم؛ آنگاه $!A$ همان\n$!D$ و $!B$ همان~$!C$ خواهد بود.\n\\begin{prooftree}\n\\Axiom$ !D \\fCenter !D $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !C, !D \\fCenter !D$\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ !C, !D \\fCenter !C$\n\\RightLabel{\\RightR{\\land}}\n\\BinaryInf$ !C, !D \\fCenter !D \\land !C $\n\\end{prooftree}\n\\end{ex}",
+      "cumulative_before": "\\begin{ex}\r\nهر دنبالهٔ آغازین، برای نمونه $!C \\Sequent !C$، !!a{derivation} است.\r\nمی‌توانیم با اعمال مثلاً قاعدهٔ $\\LeftR{\\Weakening}$،\r\n\\begin{prooftree}\r\n\\Axiom$ \\Gamma \\fCenter \\Delta $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$\r\n\\end{prooftree}\r\n!!{derivation} تازه‌ای از آن به دست آوریم. بااین‌حال، مراد این است که\r\nقاعده عام باشد: می‌توان $!A$ را در قاعده با هر !!{sentence}، برای نمونه\r\nبا~$!D$، جایگزین کرد. اگر مقدمه با دنبالهٔ آغازینِ\r\n$!C \\Sequent !C$ منطبق باشد، این بدان معناست که هم $\\Gamma$ و هم\r\n$\\Delta$ صرفاً~$!C$ هستند و آنگاه نتیجه $!D, !C \\Sequent !C$ خواهد\r\nبود. بنابراین عبارت زیر !!a{derivation} است:\r\n\\begin{prooftree}\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\end{prooftree}\r\nاکنون می‌توانیم قاعده‌ای دیگر، مثلاً $\\LeftR{\\Exchange}$، را اعمال\r\nکنیم که اجازه می‌دهد در میان !!{sentence}s سمت چپ، دو مورد را جابه‌جا\r\nکنیم. پس عبارت\r\nزیر نیز !!{derivation} درستی است:\r\n\\begin{prooftree}\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ !C, !D \\fCenter !C$\r\n\\end{prooftree}\r\nدر این کاربرد قاعده که به صورت زیر داده شده بود،\r\n\\begin{prooftree}\r\n\\Axiom$ \\Gamma, !A, !B, \\Pi \\fCenter \\Delta $\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ \\Gamma, !B, !A, \\Pi \\fCenter \\Delta,$\r\n\\end{prooftree}\r\nهم $\\Gamma$ و هم $\\Pi$ تهی بودند، $\\Delta$ همان $!C$ است و نقش‌های\r\n$!A$ و $!B$ را به‌ترتیب $!D$ و~$!C$ بازی می‌کنند. تقریباً به همین\r\nشیوه می‌بینیم که\r\n\\begin{prooftree}\r\n\\Axiom$ !D \\fCenter !D $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !C, !D \\fCenter !D$\r\n\\end{prooftree}\r\nنیز !!a{derivation} است. اکنون می‌توانیم این !!{derivation}s، یعنی\r\nهر دو را،\r\nبرداریم و با استفاده از $\\RightR{\\land}$ ترکیب کنیم. آن قاعده چنین بود:\r\n\\begin{prooftree}\r\n\\Axiom$\\Gamma \\fCenter \\Delta, !A$\r\n\\Axiom$ \\Gamma \\fCenter \\Delta, !B$\r\n\\RightLabel{\\RightR{\\land}}\r\n\\BinaryInf$ \\Gamma \\fCenter \\Delta, !A \\land !B $\r\n\\end{prooftree}\r\nدر مورد ما، مقدمه‌ها باید با آخرین دنباله‌های !!{derivation}sی که به\r\nآن مقدمه‌ها ختم می‌شوند منطبق باشند. یعنی $\\Gamma$ همان $!C, !D$،\r\n$\\Delta$ تهی، $!A$ همان $!C$ و $!B$ همان $!D$ است. پس اگر استنتاج\r\nدرست باشد، نتیجه $!C, !D \\Sequent !C \\land !D$ است.\r\n\\begin{prooftree}\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ !C, !D \\fCenter !C$\r\n\\Axiom$ !D \\fCenter !D $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !C, !D \\fCenter !D$\r\n\\RightLabel{\\RightR{\\land}}\r\n\\BinaryInf$ !C, !D \\fCenter !C \\land !D $\r\n\\end{prooftree}\r\nالبته می‌توانیم ترتیب مقدمه‌ها را نیز وارونه کنیم؛ آنگاه $!A$ همان\r\n$!D$ و $!B$ همان~$!C$ خواهد بود.\r\n\\begin{prooftree}\r\n\\Axiom$ !D \\fCenter !D $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !C, !D \\fCenter !D$\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ !C, !D \\fCenter !C$\r\n\\RightLabel{\\RightR{\\land}}\r\n\\BinaryInf$ !C, !D \\fCenter !D \\land !C $\r\n\\end{prooftree}\r\n\\end{ex}",
+      "cumulative_after": "\\begin{ex}\r\nهر رشتهٔ آغازین، برای نمونه $!C \\Sequent !C$، !!a{derivation} است.\r\nمی‌توانیم با اعمال مثلاً قاعدهٔ $\\LeftR{\\Weakening}$،\r\n\\begin{prooftree}\r\n\\Axiom$ \\Gamma \\fCenter \\Delta $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$\r\n\\end{prooftree}\r\n!!{derivation} تازه‌ای از آن به دست آوریم. بااین‌حال، مراد این است که\r\nقاعده عام باشد: می‌توان $!A$ را در قاعده با هر !!{sentence}، برای نمونه\r\nبا~$!D$، جایگزین کرد. اگر مقدمه با رشتهٔ آغازینِ\r\n$!C \\Sequent !C$ منطبق باشد، این بدان معناست که هم $\\Gamma$ و هم\r\n$\\Delta$ صرفاً~$!C$ هستند و آنگاه نتیجه $!D, !C \\Sequent !C$ خواهد\r\nبود. بنابراین عبارت زیر !!a{derivation} است:\r\n\\begin{prooftree}\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\end{prooftree}\r\nاکنون می‌توانیم قاعده‌ای دیگر، مثلاً $\\LeftR{\\Exchange}$، را اعمال\r\nکنیم که اجازه می‌دهد در میان !!{sentence}s سمت چپ، دو مورد را جابه‌جا\r\nکنیم. پس عبارت\r\nزیر نیز !!{derivation} درستی است:\r\n\\begin{prooftree}\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ !C, !D \\fCenter !C$\r\n\\end{prooftree}\r\nدر این کاربرد قاعده که به صورت زیر داده شده بود،\r\n\\begin{prooftree}\r\n\\Axiom$ \\Gamma, !A, !B, \\Pi \\fCenter \\Delta $\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ \\Gamma, !B, !A, \\Pi \\fCenter \\Delta,$\r\n\\end{prooftree}\r\nهم $\\Gamma$ و هم $\\Pi$ تهی بودند، $\\Delta$ همان $!C$ است و نقش‌های\r\n$!A$ و $!B$ را به‌ترتیب $!D$ و~$!C$ بازی می‌کنند. تقریباً به همین\r\nشیوه می‌بینیم که\r\n\\begin{prooftree}\r\n\\Axiom$ !D \\fCenter !D $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !C, !D \\fCenter !D$\r\n\\end{prooftree}\r\nنیز !!a{derivation} است. اکنون می‌توانیم این دو !!{derivation} را\r\nبا استفاده از $\\RightR{\\land}$ ترکیب کنیم. آن قاعده چنین بود:\r\n\\begin{prooftree}\r\n\\Axiom$\\Gamma \\fCenter \\Delta, !A$\r\n\\Axiom$ \\Gamma \\fCenter \\Delta, !B$\r\n\\RightLabel{\\RightR{\\land}}\r\n\\BinaryInf$ \\Gamma \\fCenter \\Delta, !A \\land !B $\r\n\\end{prooftree}\r\nدر مورد ما، مقدمه‌ها باید با آخرین رشته‌های !!{derivation}sی که به\r\nآن مقدمه‌ها ختم می‌شوند منطبق باشند. یعنی $\\Gamma$ همان $!C, !D$،\r\n$\\Delta$ تهی، $!A$ همان $!C$ و $!B$ همان $!D$ است. پس اگر استنتاج\r\nدرست باشد، نتیجه $!C, !D \\Sequent !C \\land !D$ است.\r\n\\begin{prooftree}\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ !C, !D \\fCenter !C$\r\n\\Axiom$ !D \\fCenter !D $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !C, !D \\fCenter !D$\r\n\\RightLabel{\\RightR{\\land}}\r\n\\BinaryInf$ !C, !D \\fCenter !C \\land !D $\r\n\\end{prooftree}\r\nالبته می‌توانیم ترتیب مقدمه‌ها را نیز وارونه کنیم؛ آنگاه $!A$ همان\r\n$!D$ و $!B$ همان~$!C$ خواهد بود.\r\n\\begin{prooftree}\r\n\\Axiom$ !D \\fCenter !D $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !C, !D \\fCenter !D$\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ !C, !D \\fCenter !C$\r\n\\RightLabel{\\RightR{\\land}}\r\n\\BinaryInf$ !C, !D \\fCenter !D \\land !C $\r\n\\end{prooftree}\r\n\\end{ex}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ74-P06",
+      "unit": "OLP-0074",
+      "chunk": "c00355",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "\\begin{explain}\nگفتیم دنبالهٔ آغازین چه صورتی دارد و قواعد استنتاج را نیز به دست دادیم.\n!!^{derivation}s حساب دنباله‌ای به‌طور استقرایی از این‌ها ساخته می‌شوند:\nهر !!{derivation} یا به‌تنهایی دنباله‌ای آغازین است، یا از\n!!{derivation}s تشکیل می‌شود---یک یا دو مورد---که استنتاجی در پی دارند.\n\\end{explain}",
+      "after": "\\begin{explain}\nگفتیم رشتهٔ آغازین چه صورتی دارد و قواعد استنتاج را نیز به دست دادیم.\n!!^{derivation}s حساب رشته به‌طور استقرایی از این‌ها ساخته می‌شوند:\nهر !!{derivation} یا به‌تنهایی رشته‌ای آغازین است، یا از یک یا دو !!{derivation} تشکیل می‌شود که پس از آن‌ها یک گام\nاستنتاج می‌آید.\n\\end{explain}",
+      "cumulative_before": "\\begin{explain}\r\nگفتیم دنبالهٔ آغازین چه صورتی دارد و قواعد استنتاج را نیز به دست دادیم.\r\n!!^{derivation}s حساب دنباله‌ای به‌طور استقرایی از این‌ها ساخته می‌شوند:\r\nهر !!{derivation} یا به‌تنهایی دنباله‌ای آغازین است، یا از\r\n!!{derivation}s تشکیل می‌شود---یک یا دو مورد---که استنتاجی در پی دارند.\r\n\\end{explain}",
+      "cumulative_after": "\\begin{explain}\r\nگفتیم رشتهٔ آغازین چه صورتی دارد و قواعد استنتاج را نیز به دست دادیم.\r\n!!^{derivation}s حساب رشته به‌طور استقرایی از این‌ها ساخته می‌شوند:\r\nهر !!{derivation} یا به‌تنهایی رشته‌ای آغازین است، یا از یک یا دو !!{derivation} تشکیل می‌شود که پس از آن‌ها یک گام\r\nاستنتاج می‌آید.\r\n\\end{explain}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ74-P07",
+      "unit": "OLP-0074",
+      "chunk": "c00355",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "\\begin{defn}[$\\Log{LK}$ !!{derivation}]\n\\emph{!!{derivation} در $\\Log{LK}$} برای دنبالهٔ~$S$، درختی متناهی\nاز دنباله‌هاست که شرایط زیر را برآورده می‌کند:\n\\begin{enumerate}\n\\item بالاترین دنباله‌های درخت دنباله‌های آغازین‌اند.\n\\item پایین‌ترین دنبالهٔ درخت~$S$ است.\n\\item هر دنبالهٔ درخت جز $S$، مقدمهٔ کاربرد درستی از یک قاعدهٔ استنتاج\n  است که نتیجهٔ آن بی‌درنگ زیر آن دنباله در درخت قرار دارد.\n\\end{enumerate}\nسپس می‌گوییم $S$ \\emph{دنبالهٔ پایانیِ} !!{derivation} است و\n$S$ \\emph{در $\\Log{LK}$ !!{derivable} است} (یا در\n$\\Log{LK}$-!!{derivable} است).\n\\end{defn}",
+      "after": "\\begin{defn}[$\\Log{LK}$ !!{derivation}]\n\\emph{!!{derivation} در $\\Log{LK}$} برای رشتهٔ~$S$، درختی متناهی\nاز رشته‌هاست که شرایط زیر را برآورده می‌کند:\n\\begin{enumerate}\n\\item بالاترین رشته‌های درخت رشته‌های آغازین‌اند.\n\\item پایین‌ترین رشتهٔ درخت~$S$ است.\n\\item هر رشتهٔ درخت جز $S$، مقدمهٔ کاربرد درستی از یک قاعدهٔ استنتاج\n  است که نتیجهٔ آن بی‌درنگ زیر آن رشته در درخت قرار دارد.\n\\end{enumerate}\nسپس می‌گوییم $S$ \\emph{رشتهٔ پایانیِ} !!{derivation} است و\n$S$ \\emph{در $\\Log{LK}$ !!{derivable} است} (یا\n$\\Log{LK}$-!!{derivable}).\n\\end{defn}",
+      "cumulative_before": "\\begin{defn}[$\\Log{LK}$ !!{derivation}]\r\n\\emph{!!{derivation} در $\\Log{LK}$} برای دنبالهٔ~$S$، درختی متناهی\r\nاز دنباله‌هاست که شرایط زیر را برآورده می‌کند:\r\n\\begin{enumerate}\r\n\\item بالاترین دنباله‌های درخت دنباله‌های آغازین‌اند.\r\n\\item پایین‌ترین دنبالهٔ درخت~$S$ است.\r\n\\item هر دنبالهٔ درخت جز $S$، مقدمهٔ کاربرد درستی از یک قاعدهٔ استنتاج\r\n  است که نتیجهٔ آن بی‌درنگ زیر آن دنباله در درخت قرار دارد.\r\n\\end{enumerate}\r\nسپس می‌گوییم $S$ \\emph{دنبالهٔ پایانیِ} !!{derivation} است و\r\n$S$ \\emph{در $\\Log{LK}$ !!{derivable} است} (یا در\r\n$\\Log{LK}$-!!{derivable} است).\r\n\\end{defn}",
+      "cumulative_after": "\\begin{defn}[$\\Log{LK}$ !!{derivation}]\r\n\\emph{!!{derivation} در $\\Log{LK}$} برای رشتهٔ~$S$، درختی متناهی\r\nاز رشته‌هاست که شرایط زیر را برآورده می‌کند:\r\n\\begin{enumerate}\r\n\\item بالاترین رشته‌های درخت رشته‌های آغازین‌اند.\r\n\\item پایین‌ترین رشتهٔ درخت~$S$ است.\r\n\\item هر رشتهٔ درخت جز $S$، مقدمهٔ کاربرد درستی از یک قاعدهٔ استنتاج\r\n  است که نتیجهٔ آن بی‌درنگ زیر آن رشته در درخت قرار دارد.\r\n\\end{enumerate}\r\nسپس می‌گوییم $S$ \\emph{رشتهٔ پایانیِ} !!{derivation} است و\r\n$S$ \\emph{در $\\Log{LK}$ !!{derivable} است} (یا\r\n$\\Log{LK}$-!!{derivable}).\r\n\\end{defn}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ74-P08",
+      "unit": "OLP-0074",
+      "chunk": "c00355",
+      "audit_sha256": "643aeae87c45ec2423bd6530389e2adcf0c984beab3f46c8a19b7ac5ae612c27",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE",
+        "H15-WEAKEN"
+      ],
+      "before": "\\begin{ex}\nهر دنبالهٔ آغازین، برای نمونه $!C \\Sequent !C$، !!a{derivation} است.\nمی‌توانیم با اعمال مثلاً قاعدهٔ $\\LeftR{\\Weakening}$،\n\\begin{prooftree}\n\\Axiom$ \\Gamma \\fCenter \\Delta $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$\n\\end{prooftree}\n!!{derivation} تازه‌ای از آن به دست آوریم. بااین‌حال، مراد این است که\nقاعده عام باشد: می‌توان $!A$ را در قاعده با هر !!{sentence}، برای نمونه\nبا~$!D$، جایگزین کرد. اگر مقدمه با دنبالهٔ آغازینِ\n$!C \\Sequent !C$ منطبق باشد، این بدان معناست که هم $\\Gamma$ و هم\n$\\Delta$ صرفاً~$!C$ هستند و آنگاه نتیجه $!D, !C \\Sequent !C$ خواهد\nبود. بنابراین عبارت زیر !!a{derivation} است:\n\\begin{prooftree}\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\end{prooftree}\nاکنون می‌توانیم قاعده‌ای دیگر، مثلاً $\\LeftR{\\Exchange}$، را اعمال\nکنیم که اجازه می‌دهد در میان !!{sentence}s سمت چپ، دو مورد را جابه‌جا\nکنیم. پس عبارت\nزیر نیز !!{derivation} درستی است:\n\\begin{prooftree}\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ !C, !D \\fCenter !C$\n\\end{prooftree}\nدر این کاربرد قاعده که به صورت زیر داده شده بود،\n\\begin{prooftree}\n\\Axiom$ \\Gamma, !A, !B, \\Pi \\fCenter \\Delta $\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ \\Gamma, !B, !A, \\Pi \\fCenter \\Delta,$\n\\end{prooftree}\nهم $\\Gamma$ و هم $\\Pi$ تهی بودند، $\\Delta$ همان $!C$ است و نقش‌های\n$!A$ و $!B$ را به‌ترتیب $!D$ و~$!C$ بازی می‌کنند. تقریباً به همین\nشیوه می‌بینیم که\n\\begin{prooftree}\n\\Axiom$ !D \\fCenter !D $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !C, !D \\fCenter !D$\n\\end{prooftree}\nنیز !!a{derivation} است. اکنون می‌توانیم این !!{derivation}s، یعنی\nهر دو را،\nبرداریم و با استفاده از $\\RightR{\\land}$ ترکیب کنیم. آن قاعده چنین بود:\n\\begin{prooftree}\n\\Axiom$\\Gamma \\fCenter \\Delta, !A$\n\\Axiom$ \\Gamma \\fCenter \\Delta, !B$\n\\RightLabel{\\RightR{\\land}}\n\\BinaryInf$ \\Gamma \\fCenter \\Delta, !A \\land !B $\n\\end{prooftree}\nدر مورد ما، مقدمه‌ها باید با آخرین دنباله‌های !!{derivation}sی که به\nآن مقدمه‌ها ختم می‌شوند منطبق باشند. یعنی $\\Gamma$ همان $!C, !D$،\n$\\Delta$ تهی، $!A$ همان $!C$ و $!B$ همان $!D$ است. پس اگر استنتاج\nدرست باشد، نتیجه $!C, !D \\Sequent !C \\land !D$ است.\n\\begin{prooftree}\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ !C, !D \\fCenter !C$\n\\Axiom$ !D \\fCenter !D $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !C, !D \\fCenter !D$\n\\RightLabel{\\RightR{\\land}}\n\\BinaryInf$ !C, !D \\fCenter !C \\land !D $\n\\end{prooftree}\nالبته می‌توانیم ترتیب مقدمه‌ها را نیز وارونه کنیم؛ آنگاه $!A$ همان\n$!D$ و $!B$ همان~$!C$ خواهد بود.\n\\begin{prooftree}\n\\Axiom$ !D \\fCenter !D $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !C, !D \\fCenter !D$\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ !C, !D \\fCenter !C$\n\\RightLabel{\\RightR{\\land}}\n\\BinaryInf$ !C, !D \\fCenter !D \\land !C $\n\\end{prooftree}\n\\end{ex}",
+      "after": "\\begin{ex}\nهر رشتهٔ آغازین، برای نمونه $!C \\Sequent !C$، !!a{derivation} است.\nمی‌توانیم با اعمال مثلاً قاعدهٔ $\\LeftR{\\Weakening}$،\n\\begin{prooftree}\n\\Axiom$ \\Gamma \\fCenter \\Delta $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$\n\\end{prooftree}\n!!{derivation} تازه‌ای از آن به دست آوریم. بااین‌حال، مراد این است که\nقاعده عام باشد: می‌توان $!A$ را در قاعده با هر !!{sentence}، برای نمونه\nبا~$!D$، جایگزین کرد. اگر مقدمه با رشتهٔ آغازینِ\n$!C \\Sequent !C$ منطبق باشد، این بدان معناست که هم $\\Gamma$ و هم\n$\\Delta$ صرفاً~$!C$ هستند و آنگاه نتیجه $!D, !C \\Sequent !C$ خواهد\nبود. بنابراین عبارت زیر !!a{derivation} است:\n\\begin{prooftree}\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\end{prooftree}\nاکنون می‌توانیم قاعده‌ای دیگر، مثلاً $\\LeftR{\\Exchange}$، را اعمال\nکنیم که اجازه می‌دهد در میان !!{sentence}s سمت چپ، دو مورد را جابه‌جا\nکنیم. پس عبارت\nزیر نیز !!{derivation} درستی است:\n\\begin{prooftree}\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ !C, !D \\fCenter !C$\n\\end{prooftree}\nدر این کاربرد قاعده که به صورت زیر داده شده بود،\n\\begin{prooftree}\n\\Axiom$ \\Gamma, !A, !B, \\Pi \\fCenter \\Delta $\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ \\Gamma, !B, !A, \\Pi \\fCenter \\Delta,$\n\\end{prooftree}\nهم $\\Gamma$ و هم $\\Pi$ تهی بودند، $\\Delta$ همان $!C$ است و نقش‌های\n$!A$ و $!B$ را به‌ترتیب $!D$ و~$!C$ بازی می‌کنند. تقریباً به همین\nشیوه می‌بینیم که\n\\begin{prooftree}\n\\Axiom$ !D \\fCenter !D $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !C, !D \\fCenter !D$\n\\end{prooftree}\nنیز !!a{derivation} است. اکنون می‌توانیم این دو !!{derivation} را\nبا استفاده از $\\RightR{\\land}$ ترکیب کنیم. آن قاعده چنین بود:\n\\begin{prooftree}\n\\Axiom$\\Gamma \\fCenter \\Delta, !A$\n\\Axiom$ \\Gamma \\fCenter \\Delta, !B$\n\\RightLabel{\\RightR{\\land}}\n\\BinaryInf$ \\Gamma \\fCenter \\Delta, !A \\land !B $\n\\end{prooftree}\nدر مورد ما، مقدمه‌ها باید با آخرین رشته‌های !!{derivation}sی که به\nآن مقدمه‌ها ختم می‌شوند منطبق باشند. یعنی $\\Gamma$ همان $!C, !D$،\n$\\Delta$ تهی، $!A$ همان $!C$ و $!B$ همان $!D$ است. پس اگر استنتاج\nدرست باشد، نتیجه $!C, !D \\Sequent !C \\land !D$ است.\n\\begin{prooftree}\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ !C, !D \\fCenter !C$\n\\Axiom$ !D \\fCenter !D $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !C, !D \\fCenter !D$\n\\RightLabel{\\RightR{\\land}}\n\\BinaryInf$ !C, !D \\fCenter !C \\land !D $\n\\end{prooftree}\nالبته می‌توانیم ترتیب مقدمه‌ها را نیز وارونه کنیم؛ آنگاه $!A$ همان\n$!D$ و $!B$ همان~$!C$ خواهد بود.\n\\begin{prooftree}\n\\Axiom$ !D \\fCenter !D $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !C, !D \\fCenter !D$\n\\Axiom$ !C \\fCenter !C $\n\\RightLabel{\\LeftR{\\Weakening}}\n\\UnaryInf$ !D, !C \\fCenter !C$\n\\RightLabel{\\LeftR{\\Exchange}}\n\\UnaryInf$ !C, !D \\fCenter !C$\n\\RightLabel{\\RightR{\\land}}\n\\BinaryInf$ !C, !D \\fCenter !D \\land !C $\n\\end{prooftree}\n\\end{ex}",
+      "cumulative_before": "\\begin{ex}\r\nهر دنبالهٔ آغازین، برای نمونه $!C \\Sequent !C$، !!a{derivation} است.\r\nمی‌توانیم با اعمال مثلاً قاعدهٔ $\\LeftR{\\Weakening}$،\r\n\\begin{prooftree}\r\n\\Axiom$ \\Gamma \\fCenter \\Delta $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$\r\n\\end{prooftree}\r\n!!{derivation} تازه‌ای از آن به دست آوریم. بااین‌حال، مراد این است که\r\nقاعده عام باشد: می‌توان $!A$ را در قاعده با هر !!{sentence}، برای نمونه\r\nبا~$!D$، جایگزین کرد. اگر مقدمه با دنبالهٔ آغازینِ\r\n$!C \\Sequent !C$ منطبق باشد، این بدان معناست که هم $\\Gamma$ و هم\r\n$\\Delta$ صرفاً~$!C$ هستند و آنگاه نتیجه $!D, !C \\Sequent !C$ خواهد\r\nبود. بنابراین عبارت زیر !!a{derivation} است:\r\n\\begin{prooftree}\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\end{prooftree}\r\nاکنون می‌توانیم قاعده‌ای دیگر، مثلاً $\\LeftR{\\Exchange}$، را اعمال\r\nکنیم که اجازه می‌دهد در میان !!{sentence}s سمت چپ، دو مورد را جابه‌جا\r\nکنیم. پس عبارت\r\nزیر نیز !!{derivation} درستی است:\r\n\\begin{prooftree}\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ !C, !D \\fCenter !C$\r\n\\end{prooftree}\r\nدر این کاربرد قاعده که به صورت زیر داده شده بود،\r\n\\begin{prooftree}\r\n\\Axiom$ \\Gamma, !A, !B, \\Pi \\fCenter \\Delta $\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ \\Gamma, !B, !A, \\Pi \\fCenter \\Delta,$\r\n\\end{prooftree}\r\nهم $\\Gamma$ و هم $\\Pi$ تهی بودند، $\\Delta$ همان $!C$ است و نقش‌های\r\n$!A$ و $!B$ را به‌ترتیب $!D$ و~$!C$ بازی می‌کنند. تقریباً به همین\r\nشیوه می‌بینیم که\r\n\\begin{prooftree}\r\n\\Axiom$ !D \\fCenter !D $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !C, !D \\fCenter !D$\r\n\\end{prooftree}\r\nنیز !!a{derivation} است. اکنون می‌توانیم این !!{derivation}s، یعنی\r\nهر دو را،\r\nبرداریم و با استفاده از $\\RightR{\\land}$ ترکیب کنیم. آن قاعده چنین بود:\r\n\\begin{prooftree}\r\n\\Axiom$\\Gamma \\fCenter \\Delta, !A$\r\n\\Axiom$ \\Gamma \\fCenter \\Delta, !B$\r\n\\RightLabel{\\RightR{\\land}}\r\n\\BinaryInf$ \\Gamma \\fCenter \\Delta, !A \\land !B $\r\n\\end{prooftree}\r\nدر مورد ما، مقدمه‌ها باید با آخرین دنباله‌های !!{derivation}sی که به\r\nآن مقدمه‌ها ختم می‌شوند منطبق باشند. یعنی $\\Gamma$ همان $!C, !D$،\r\n$\\Delta$ تهی، $!A$ همان $!C$ و $!B$ همان $!D$ است. پس اگر استنتاج\r\nدرست باشد، نتیجه $!C, !D \\Sequent !C \\land !D$ است.\r\n\\begin{prooftree}\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ !C, !D \\fCenter !C$\r\n\\Axiom$ !D \\fCenter !D $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !C, !D \\fCenter !D$\r\n\\RightLabel{\\RightR{\\land}}\r\n\\BinaryInf$ !C, !D \\fCenter !C \\land !D $\r\n\\end{prooftree}\r\nالبته می‌توانیم ترتیب مقدمه‌ها را نیز وارونه کنیم؛ آنگاه $!A$ همان\r\n$!D$ و $!B$ همان~$!C$ خواهد بود.\r\n\\begin{prooftree}\r\n\\Axiom$ !D \\fCenter !D $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !C, !D \\fCenter !D$\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ !C, !D \\fCenter !C$\r\n\\RightLabel{\\RightR{\\land}}\r\n\\BinaryInf$ !C, !D \\fCenter !D \\land !C $\r\n\\end{prooftree}\r\n\\end{ex}",
+      "cumulative_after": "\\begin{ex}\r\nهر رشتهٔ آغازین، برای نمونه $!C \\Sequent !C$، !!a{derivation} است.\r\nمی‌توانیم با اعمال مثلاً قاعدهٔ $\\LeftR{\\Weakening}$،\r\n\\begin{prooftree}\r\n\\Axiom$ \\Gamma \\fCenter \\Delta $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !A, \\Gamma \\fCenter \\Delta$\r\n\\end{prooftree}\r\n!!{derivation} تازه‌ای از آن به دست آوریم. بااین‌حال، مراد این است که\r\nقاعده عام باشد: می‌توان $!A$ را در قاعده با هر !!{sentence}، برای نمونه\r\nبا~$!D$، جایگزین کرد. اگر مقدمه با رشتهٔ آغازینِ\r\n$!C \\Sequent !C$ منطبق باشد، این بدان معناست که هم $\\Gamma$ و هم\r\n$\\Delta$ صرفاً~$!C$ هستند و آنگاه نتیجه $!D, !C \\Sequent !C$ خواهد\r\nبود. بنابراین عبارت زیر !!a{derivation} است:\r\n\\begin{prooftree}\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\end{prooftree}\r\nاکنون می‌توانیم قاعده‌ای دیگر، مثلاً $\\LeftR{\\Exchange}$، را اعمال\r\nکنیم که اجازه می‌دهد در میان !!{sentence}s سمت چپ، دو مورد را جابه‌جا\r\nکنیم. پس عبارت\r\nزیر نیز !!{derivation} درستی است:\r\n\\begin{prooftree}\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ !C, !D \\fCenter !C$\r\n\\end{prooftree}\r\nدر این کاربرد قاعده که به صورت زیر داده شده بود،\r\n\\begin{prooftree}\r\n\\Axiom$ \\Gamma, !A, !B, \\Pi \\fCenter \\Delta $\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ \\Gamma, !B, !A, \\Pi \\fCenter \\Delta,$\r\n\\end{prooftree}\r\nهم $\\Gamma$ و هم $\\Pi$ تهی بودند، $\\Delta$ همان $!C$ است و نقش‌های\r\n$!A$ و $!B$ را به‌ترتیب $!D$ و~$!C$ بازی می‌کنند. تقریباً به همین\r\nشیوه می‌بینیم که\r\n\\begin{prooftree}\r\n\\Axiom$ !D \\fCenter !D $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !C, !D \\fCenter !D$\r\n\\end{prooftree}\r\nنیز !!a{derivation} است. اکنون می‌توانیم این دو !!{derivation} را\r\nبا استفاده از $\\RightR{\\land}$ ترکیب کنیم. آن قاعده چنین بود:\r\n\\begin{prooftree}\r\n\\Axiom$\\Gamma \\fCenter \\Delta, !A$\r\n\\Axiom$ \\Gamma \\fCenter \\Delta, !B$\r\n\\RightLabel{\\RightR{\\land}}\r\n\\BinaryInf$ \\Gamma \\fCenter \\Delta, !A \\land !B $\r\n\\end{prooftree}\r\nدر مورد ما، مقدمه‌ها باید با آخرین رشته‌های !!{derivation}sی که به\r\nآن مقدمه‌ها ختم می‌شوند منطبق باشند. یعنی $\\Gamma$ همان $!C, !D$،\r\n$\\Delta$ تهی، $!A$ همان $!C$ و $!B$ همان $!D$ است. پس اگر استنتاج\r\nدرست باشد، نتیجه $!C, !D \\Sequent !C \\land !D$ است.\r\n\\begin{prooftree}\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ !C, !D \\fCenter !C$\r\n\\Axiom$ !D \\fCenter !D $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !C, !D \\fCenter !D$\r\n\\RightLabel{\\RightR{\\land}}\r\n\\BinaryInf$ !C, !D \\fCenter !C \\land !D $\r\n\\end{prooftree}\r\nالبته می‌توانیم ترتیب مقدمه‌ها را نیز وارونه کنیم؛ آنگاه $!A$ همان\r\n$!D$ و $!B$ همان~$!C$ خواهد بود.\r\n\\begin{prooftree}\r\n\\Axiom$ !D \\fCenter !D $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !C, !D \\fCenter !D$\r\n\\Axiom$ !C \\fCenter !C $\r\n\\RightLabel{\\LeftR{\\Weakening}}\r\n\\UnaryInf$ !D, !C \\fCenter !C$\r\n\\RightLabel{\\LeftR{\\Exchange}}\r\n\\UnaryInf$ !C, !D \\fCenter !C$\r\n\\RightLabel{\\RightR{\\land}}\r\n\\BinaryInf$ !C, !D \\fCenter !D \\land !C $\r\n\\end{prooftree}\r\n\\end{ex}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ75-SEQUENT",
+      "unit": "OLP-0075",
+      "chunk": "c00162",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 27,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "دنباله",
+      "after": "رشته",
+      "cumulative_before": "دنباله",
+      "cumulative_after": "رشته",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 27,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ75-EXCHANGE-POSITION",
+      "unit": "OLP-0075",
+      "chunk": "c00162",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H14-SEQUENT"
+      ],
+      "before": "بیرونی‌ترین جای مقدم",
+      "after": "منتهی‌الیه چپِ مقدم",
+      "cumulative_before": "بیرونی‌ترین جای مقدم",
+      "cumulative_after": "منتهی‌الیه چپِ مقدم",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ75-MISSING-NEGATIONS",
+      "unit": "OLP-0075",
+      "chunk": "c00162",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 2,
+      "canon_passage_ids": [
+        "MT9-CONNECTIVES",
+        "H17-TREE"
+      ],
+      "before": "\\lnot !A \\lor !B \\Sequent \\quad",
+      "after": "\\lnot !A \\lor \\lnot !B \\Sequent \\quad",
+      "cumulative_before": "\\lnot !A \\lor !B \\Sequent \\quad",
+      "cumulative_after": "\\lnot !A \\lor \\lnot !B \\Sequent \\quad",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 2,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ75-SEQUENT",
+      "unit": "OLP-0075",
+      "chunk": "c00357",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 27,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "دنباله",
+      "after": "رشته",
+      "cumulative_before": "دنباله",
+      "cumulative_after": "رشته",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 27,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ75-EXCHANGE-POSITION",
+      "unit": "OLP-0075",
+      "chunk": "c00357",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H17-TREE",
+        "H14-SEQUENT"
+      ],
+      "before": "بیرونی‌ترین جای مقدم",
+      "after": "منتهی‌الیه چپِ مقدم",
+      "cumulative_before": "بیرونی‌ترین جای مقدم",
+      "cumulative_after": "منتهی‌الیه چپِ مقدم",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ75-MISSING-NEGATIONS",
+      "unit": "OLP-0075",
+      "chunk": "c00357",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 2,
+      "canon_passage_ids": [
+        "MT9-CONNECTIVES",
+        "H17-TREE"
+      ],
+      "before": "\\lnot !A \\lor !B \\Sequent \\quad",
+      "after": "\\lnot !A \\lor \\lnot !B \\Sequent \\quad",
+      "cumulative_before": "\\lnot !A \\lor !B \\Sequent \\quad",
+      "cumulative_after": "\\lnot !A \\lor \\lnot !B \\Sequent \\quad",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 2,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ76-SEQUENT",
+      "unit": "OLP-0076",
+      "chunk": "c00359",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 7,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "دنباله",
+      "after": "رشته",
+      "cumulative_before": "دنباله",
+      "cumulative_after": "رشته",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 7,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ76-SCHEMA-NOT-EVERY-INSTANCE",
+      "unit": "OLP-0076",
+      "chunk": "c00359",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "MT10-FREE-BOUND",
+        "H17-TREE"
+      ],
+      "before": "می‌رسیدیم که البته اشتقاق‌پذیر نیست.",
+      "after": "می‌رسیدیم که در حالت کلی اشتقاق‌پذیر نیست.",
+      "cumulative_before": "می‌رسیدیم که البته اشتقاق‌پذیر نیست.",
+      "cumulative_after": "می‌رسیدیم که در حالت کلی اشتقاق‌پذیر نیست.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ77-P04",
+      "unit": "OLP-0077",
+      "chunk": "c00164",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "\\begin{editorial}\n  این بخش تعریف‌های رابطهٔ اثبات‌پذیری و سازگاری را برای حساب دنباله‌ای\n  گرد می‌آورد.\n\\end{editorial}",
+      "after": "\\begin{editorial}\n  این بخش تعریف‌های رابطهٔ اثبات‌پذیری و سازگاری را برای حساب رشته\n  گرد می‌آورد.\n\\end{editorial}",
+      "cumulative_before": "\\begin{editorial}\r\n  این بخش تعریف‌های رابطهٔ اثبات‌پذیری و سازگاری را برای حساب دنباله‌ای\r\n  گرد می‌آورد.\r\n\\end{editorial}",
+      "cumulative_after": "\\begin{editorial}\r\n  این بخش تعریف‌های رابطهٔ اثبات‌پذیری و سازگاری را برای حساب رشته\r\n  گرد می‌آورد.\r\n\\end{editorial}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ77-SEMANTIC-CONTRAST",
+      "unit": "OLP-0077",
+      "chunk": "c00164",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "MT11-SAT",
+        "H16-COMPLETE",
+        "H14-SEQUENT"
+      ],
+      "before": "برخی دنباله‌ها",
+      "after": "برخی رشته‌ها",
+      "cumulative_before": "برخی دنباله‌ها",
+      "cumulative_after": "برخی رشته‌ها",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ77-P08",
+      "unit": "OLP-0077",
+      "chunk": "c00164",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "\\begin{defn}[قضایا]\n!!^a{sentence}~$!A$ \\emph{قضیه} است هرگاه در~$\\Log{LK}$،\n!!a{derivation}ی برای دنبالهٔ $\\quad \\Sequent !A$ وجود داشته باشد.\n$\\Proves !A$ می‌نویسیم اگر $!A$ قضیه باشد، و اگر قضیه نباشد\n$\\Proves/ !A$ می‌نویسیم.\n\\end{defn}",
+      "after": "\\begin{defn}[قضایا]\n!!^a{sentence}~$!A$ \\emph{قضیه} است هرگاه در~$\\Log{LK}$،\n!!a{derivation}ی برای رشتهٔ $\\quad \\Sequent !A$ وجود داشته باشد.\n$\\Proves !A$ می‌نویسیم اگر $!A$ قضیه باشد، و اگر قضیه نباشد\n$\\Proves/ !A$ می‌نویسیم.\n\\end{defn}",
+      "cumulative_before": "\\begin{defn}[قضایا]\r\n!!^a{sentence}~$!A$ \\emph{قضیه} است هرگاه در~$\\Log{LK}$،\r\n!!a{derivation}ی برای دنبالهٔ $\\quad \\Sequent !A$ وجود داشته باشد.\r\n$\\Proves !A$ می‌نویسیم اگر $!A$ قضیه باشد، و اگر قضیه نباشد\r\n$\\Proves/ !A$ می‌نویسیم.\r\n\\end{defn}",
+      "cumulative_after": "\\begin{defn}[قضایا]\r\n!!^a{sentence}~$!A$ \\emph{قضیه} است هرگاه در~$\\Log{LK}$،\r\n!!a{derivation}ی برای رشتهٔ $\\quad \\Sequent !A$ وجود داشته باشد.\r\n$\\Proves !A$ می‌نویسیم اگر $!A$ قضیه باشد، و اگر قضیه نباشد\r\n$\\Proves/ !A$ می‌نویسیم.\r\n\\end{defn}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ77-P10",
+      "unit": "OLP-0077",
+      "chunk": "c00164",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "به سبب قواعد انقباض، تضعیف و تبادل، ترتیب و شمار !!{sentence}s در\n~$\\Gamma_0'$ اهمیتی ندارد: اگر دنبالهٔ\n$\\Gamma_0' \\Sequent !A$ !!{derivable} باشد، آنگاه\n$\\Gamma_0'' \\Sequent !A$ نیز برای هر $\\Gamma_0''$ که همان\n!!{sentence}s موجود در~$\\Gamma_0'$ را دربر دارد چنین است.\nبرای نمونه، اگر $\\Gamma_0 = \\{!B, !C\\}$ باشد، آنگاه هم\n$\\Gamma_0' = \\tuple{!B, !B, !C}$ و هم\n$\\Gamma_0'' = \\tuple{!C, !C, !B}$ توالی‌هایی‌اند که دقیقاً\n!!{sentence}s موجود در~$\\Gamma_0$ را دربر دارند. اگر دنباله‌ای که\nیکی از آن‌ها را دربر دارد !!{derivable} باشد، دنبالهٔ دیگر نیز چنین\nاست؛ برای نمونه:\n\\begin{prooftree}\n  \\AxiomC{}\n  \\Deduce$!B, !B, !C \\fCenter !A$\n  \\RightLabel{\\LeftR{\\Contraction}}\n  \\UnaryInf$!B, !C \\fCenter !A$\n  \\RightLabel{\\LeftR{\\Exchange}}\n  \\UnaryInf$!C, !B \\fCenter !A$\n  \\RightLabel{\\LeftR{\\Weakening}}\n  \\UnaryInf$!C, !C, !B \\fCenter !A$\n\\end{prooftree}\nاز این پس می‌گوییم اگر $\\Gamma_0$ مجموعه‌ای متناهی از !!{sentence}s\nباشد، آنگاه $\\Gamma_0 \\Sequent !A$ هر دنباله‌ای است که مقدمش توالی‌ای\nاز !!{sentence}s موجود در~$\\Gamma_0$ باشد؛ و در صورت لزوم انقباض‌ها،\nتبادل‌ها و تضعیف‌ها را به‌طور ضمنی منظور می‌کنیم.",
+      "after": "به سبب قواعد انقباض، تضعیف و تبادل، ترتیب و شمار !!{sentence}s در\n~$\\Gamma_0'$ اهمیتی ندارد: اگر رشتهٔ\n$\\Gamma_0' \\Sequent !A$ !!{derivable} باشد، آنگاه\n$\\Gamma_0'' \\Sequent !A$ نیز برای هر $\\Gamma_0''$ که همان\n!!{sentence}s موجود در~$\\Gamma_0'$ را دربر دارد چنین است.\nبرای نمونه، اگر $\\Gamma_0 = \\{!B, !C\\}$ باشد، آنگاه هم\n$\\Gamma_0' = \\tuple{!B, !B, !C}$ و هم\n$\\Gamma_0'' = \\tuple{!C, !C, !B}$ توالی‌هایی‌اند که دقیقاً\n!!{sentence}s موجود در~$\\Gamma_0$ را دربر دارند. اگر رشته‌ای که\nیکی از آن‌ها را دربر دارد !!{derivable} باشد، رشتهٔ دیگر نیز چنین\nاست؛ برای نمونه:\n\\begin{prooftree}\n  \\AxiomC{}\n  \\Deduce$!B, !B, !C \\fCenter !A$\n  \\RightLabel{\\LeftR{\\Contraction}}\n  \\UnaryInf$!B, !C \\fCenter !A$\n  \\RightLabel{\\LeftR{\\Exchange}}\n  \\UnaryInf$!C, !B \\fCenter !A$\n  \\RightLabel{\\LeftR{\\Weakening}}\n  \\UnaryInf$!C, !C, !B \\fCenter !A$\n\\end{prooftree}\nاز این پس می‌گوییم اگر $\\Gamma_0$ مجموعه‌ای متناهی از !!{sentence}s\nباشد، آنگاه $\\Gamma_0 \\Sequent !A$ هر رشته‌ای است که مقدمش توالی‌ای\nاز !!{sentence}s موجود در~$\\Gamma_0$ باشد؛ و در صورت لزوم انقباض‌ها،\nتبادل‌ها و تضعیف‌ها را به‌طور ضمنی منظور می‌کنیم.",
+      "cumulative_before": "به سبب قواعد انقباض، تضعیف و تبادل، ترتیب و شمار !!{sentence}s در\r\n~$\\Gamma_0'$ اهمیتی ندارد: اگر دنبالهٔ\r\n$\\Gamma_0' \\Sequent !A$ !!{derivable} باشد، آنگاه\r\n$\\Gamma_0'' \\Sequent !A$ نیز برای هر $\\Gamma_0''$ که همان\r\n!!{sentence}s موجود در~$\\Gamma_0'$ را دربر دارد چنین است.\r\nبرای نمونه، اگر $\\Gamma_0 = \\{!B, !C\\}$ باشد، آنگاه هم\r\n$\\Gamma_0' = \\tuple{!B, !B, !C}$ و هم\r\n$\\Gamma_0'' = \\tuple{!C, !C, !B}$ توالی‌هایی‌اند که دقیقاً\r\n!!{sentence}s موجود در~$\\Gamma_0$ را دربر دارند. اگر دنباله‌ای که\r\nیکی از آن‌ها را دربر دارد !!{derivable} باشد، دنبالهٔ دیگر نیز چنین\r\nاست؛ برای نمونه:\r\n\\begin{prooftree}\r\n  \\AxiomC{}\r\n  \\Deduce$!B, !B, !C \\fCenter !A$\r\n  \\RightLabel{\\LeftR{\\Contraction}}\r\n  \\UnaryInf$!B, !C \\fCenter !A$\r\n  \\RightLabel{\\LeftR{\\Exchange}}\r\n  \\UnaryInf$!C, !B \\fCenter !A$\r\n  \\RightLabel{\\LeftR{\\Weakening}}\r\n  \\UnaryInf$!C, !C, !B \\fCenter !A$\r\n\\end{prooftree}\r\nاز این پس می‌گوییم اگر $\\Gamma_0$ مجموعه‌ای متناهی از !!{sentence}s\r\nباشد، آنگاه $\\Gamma_0 \\Sequent !A$ هر دنباله‌ای است که مقدمش توالی‌ای\r\nاز !!{sentence}s موجود در~$\\Gamma_0$ باشد؛ و در صورت لزوم انقباض‌ها،\r\nتبادل‌ها و تضعیف‌ها را به‌طور ضمنی منظور می‌کنیم.",
+      "cumulative_after": "به سبب قواعد انقباض، تضعیف و تبادل، ترتیب و شمار !!{sentence}s در\r\n~$\\Gamma_0'$ اهمیتی ندارد: اگر رشتهٔ\r\n$\\Gamma_0' \\Sequent !A$ !!{derivable} باشد، آنگاه\r\n$\\Gamma_0'' \\Sequent !A$ نیز برای هر $\\Gamma_0''$ که همان\r\n!!{sentence}s موجود در~$\\Gamma_0'$ را دربر دارد چنین است.\r\nبرای نمونه، اگر $\\Gamma_0 = \\{!B, !C\\}$ باشد، آنگاه هم\r\n$\\Gamma_0' = \\tuple{!B, !B, !C}$ و هم\r\n$\\Gamma_0'' = \\tuple{!C, !C, !B}$ توالی‌هایی‌اند که دقیقاً\r\n!!{sentence}s موجود در~$\\Gamma_0$ را دربر دارند. اگر رشته‌ای که\r\nیکی از آن‌ها را دربر دارد !!{derivable} باشد، رشتهٔ دیگر نیز چنین\r\nاست؛ برای نمونه:\r\n\\begin{prooftree}\r\n  \\AxiomC{}\r\n  \\Deduce$!B, !B, !C \\fCenter !A$\r\n  \\RightLabel{\\LeftR{\\Contraction}}\r\n  \\UnaryInf$!B, !C \\fCenter !A$\r\n  \\RightLabel{\\LeftR{\\Exchange}}\r\n  \\UnaryInf$!C, !B \\fCenter !A$\r\n  \\RightLabel{\\LeftR{\\Weakening}}\r\n  \\UnaryInf$!C, !C, !B \\fCenter !A$\r\n\\end{prooftree}\r\nاز این پس می‌گوییم اگر $\\Gamma_0$ مجموعه‌ای متناهی از !!{sentence}s\r\nباشد، آنگاه $\\Gamma_0 \\Sequent !A$ هر رشته‌ای است که مقدمش توالی‌ای\r\nاز !!{sentence}s موجود در~$\\Gamma_0$ باشد؛ و در صورت لزوم انقباض‌ها،\r\nتبادل‌ها و تضعیف‌ها را به‌طور ضمنی منظور می‌کنیم.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ77-P13",
+      "unit": "OLP-0077",
+      "chunk": "c00164",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "\\begin{proof}\nدنبالهٔ آغازینِ $!A \\Sequent !A$ !!{derivable} است و\n$\\{!A\\} \\subseteq \\Gamma$.\n\\end{proof}",
+      "after": "\\begin{proof}\nرشتهٔ آغازینِ $!A \\Sequent !A$ !!{derivable} است و\n$\\{!A\\} \\subseteq \\Gamma$.\n\\end{proof}",
+      "cumulative_before": "\\begin{proof}\r\nدنبالهٔ آغازینِ $!A \\Sequent !A$ !!{derivable} است و\r\n$\\{!A\\} \\subseteq \\Gamma$.\r\n\\end{proof}",
+      "cumulative_after": "\\begin{proof}\r\nرشتهٔ آغازینِ $!A \\Sequent !A$ !!{derivable} است و\r\n$\\{!A\\} \\subseteq \\Gamma$.\r\n\\end{proof}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ77-P23",
+      "unit": "OLP-0077",
+      "chunk": "c00164",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "\\begin{proof}\n  \\begin{enumerate}\n    \\item اگر $\\Gamma \\Proves !A$، آنگاه زیرمجموعهٔ متناهی\n      $\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که دنبالهٔ\n      $\\Gamma_0 \\Sequent !A$ دارای !!a{derivation} است. در نتیجه،\n      $\\Gamma_0 \\Proves !A$.\n    \\item اگر $\\Gamma$ ناسازگار باشد، زیرمجموعهٔ متناهی\n      ~$\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که $\\Log{LK}$،\n      $\\Gamma_0 \\Sequent \\quad$ را !!{derive}s می‌کند. اما در این صورت،\n      $\\Gamma_0$ زیرمجموعه‌ای متناهی و ناسازگار از~$\\Gamma$ است.\n  \\end{enumerate}\n\\end{proof}",
+      "after": "\\begin{proof}\n  \\begin{enumerate}\n    \\item اگر $\\Gamma \\Proves !A$، آنگاه زیرمجموعهٔ متناهی\n      $\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که رشتهٔ\n      $\\Gamma_0 \\Sequent !A$ دارای !!a{derivation} است. در نتیجه،\n      $\\Gamma_0 \\Proves !A$.\n    \\item اگر $\\Gamma$ ناسازگار باشد، زیرمجموعهٔ متناهی\n      ~$\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که $\\Log{LK}$،\n      $\\Gamma_0 \\Sequent \\quad$ را !!{derive}s می‌کند. اما در این صورت،\n      $\\Gamma_0$ زیرمجموعه‌ای متناهی و ناسازگار از~$\\Gamma$ است.\n  \\end{enumerate}\n\\end{proof}",
+      "cumulative_before": "\\begin{proof}\r\n  \\begin{enumerate}\r\n    \\item اگر $\\Gamma \\Proves !A$، آنگاه زیرمجموعهٔ متناهی\r\n      $\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که دنبالهٔ\r\n      $\\Gamma_0 \\Sequent !A$ دارای !!a{derivation} است. در نتیجه،\r\n      $\\Gamma_0 \\Proves !A$.\r\n    \\item اگر $\\Gamma$ ناسازگار باشد، زیرمجموعهٔ متناهی\r\n      ~$\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که $\\Log{LK}$،\r\n      $\\Gamma_0 \\Sequent \\quad$ را !!{derive}s می‌کند. اما در این صورت،\r\n      $\\Gamma_0$ زیرمجموعه‌ای متناهی و ناسازگار از~$\\Gamma$ است.\r\n  \\end{enumerate}\r\n\\end{proof}",
+      "cumulative_after": "\\begin{proof}\r\n  \\begin{enumerate}\r\n    \\item اگر $\\Gamma \\Proves !A$، آنگاه زیرمجموعهٔ متناهی\r\n      $\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که رشتهٔ\r\n      $\\Gamma_0 \\Sequent !A$ دارای !!a{derivation} است. در نتیجه،\r\n      $\\Gamma_0 \\Proves !A$.\r\n    \\item اگر $\\Gamma$ ناسازگار باشد، زیرمجموعهٔ متناهی\r\n      ~$\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که $\\Log{LK}$،\r\n      $\\Gamma_0 \\Sequent \\quad$ را !!{derive}s می‌کند. اما در این صورت،\r\n      $\\Gamma_0$ زیرمجموعه‌ای متناهی و ناسازگار از~$\\Gamma$ است.\r\n  \\end{enumerate}\r\n\\end{proof}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ77-P04",
+      "unit": "OLP-0077",
+      "chunk": "c00361",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT"
+      ],
+      "before": "\\begin{editorial}\n  این بخش تعریف‌های رابطهٔ اثبات‌پذیری و سازگاری را برای حساب دنباله‌ای\n  گرد می‌آورد.\n\\end{editorial}",
+      "after": "\\begin{editorial}\n  این بخش تعریف‌های رابطهٔ اثبات‌پذیری و سازگاری را برای حساب رشته\n  گرد می‌آورد.\n\\end{editorial}",
+      "cumulative_before": "\\begin{editorial}\r\n  این بخش تعریف‌های رابطهٔ اثبات‌پذیری و سازگاری را برای حساب دنباله‌ای\r\n  گرد می‌آورد.\r\n\\end{editorial}",
+      "cumulative_after": "\\begin{editorial}\r\n  این بخش تعریف‌های رابطهٔ اثبات‌پذیری و سازگاری را برای حساب رشته\r\n  گرد می‌آورد.\r\n\\end{editorial}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ77-SEMANTIC-CONTRAST",
+      "unit": "OLP-0077",
+      "chunk": "c00361",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "MT11-SAT",
+        "H16-COMPLETE",
+        "H14-SEQUENT"
+      ],
+      "before": "برخی دنباله‌ها",
+      "after": "برخی رشته‌ها",
+      "cumulative_before": "برخی دنباله‌ها",
+      "cumulative_after": "برخی رشته‌ها",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 1,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ77-P08",
+      "unit": "OLP-0077",
+      "chunk": "c00361",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "\\begin{defn}[قضایا]\n!!^a{sentence}~$!A$ \\emph{قضیه} است هرگاه در~$\\Log{LK}$،\n!!a{derivation}ی برای دنبالهٔ $\\quad \\Sequent !A$ وجود داشته باشد.\n$\\Proves !A$ می‌نویسیم اگر $!A$ قضیه باشد، و اگر قضیه نباشد\n$\\Proves/ !A$ می‌نویسیم.\n\\end{defn}",
+      "after": "\\begin{defn}[قضایا]\n!!^a{sentence}~$!A$ \\emph{قضیه} است هرگاه در~$\\Log{LK}$،\n!!a{derivation}ی برای رشتهٔ $\\quad \\Sequent !A$ وجود داشته باشد.\n$\\Proves !A$ می‌نویسیم اگر $!A$ قضیه باشد، و اگر قضیه نباشد\n$\\Proves/ !A$ می‌نویسیم.\n\\end{defn}",
+      "cumulative_before": "\\begin{defn}[قضایا]\r\n!!^a{sentence}~$!A$ \\emph{قضیه} است هرگاه در~$\\Log{LK}$،\r\n!!a{derivation}ی برای دنبالهٔ $\\quad \\Sequent !A$ وجود داشته باشد.\r\n$\\Proves !A$ می‌نویسیم اگر $!A$ قضیه باشد، و اگر قضیه نباشد\r\n$\\Proves/ !A$ می‌نویسیم.\r\n\\end{defn}",
+      "cumulative_after": "\\begin{defn}[قضایا]\r\n!!^a{sentence}~$!A$ \\emph{قضیه} است هرگاه در~$\\Log{LK}$،\r\n!!a{derivation}ی برای رشتهٔ $\\quad \\Sequent !A$ وجود داشته باشد.\r\n$\\Proves !A$ می‌نویسیم اگر $!A$ قضیه باشد، و اگر قضیه نباشد\r\n$\\Proves/ !A$ می‌نویسیم.\r\n\\end{defn}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ77-P10",
+      "unit": "OLP-0077",
+      "chunk": "c00361",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "به سبب قواعد انقباض، تضعیف و تبادل، ترتیب و شمار !!{sentence}s در\n~$\\Gamma_0'$ اهمیتی ندارد: اگر دنبالهٔ\n$\\Gamma_0' \\Sequent !A$ !!{derivable} باشد، آنگاه\n$\\Gamma_0'' \\Sequent !A$ نیز برای هر $\\Gamma_0''$ که همان\n!!{sentence}s موجود در~$\\Gamma_0'$ را دربر دارد چنین است.\nبرای نمونه، اگر $\\Gamma_0 = \\{!B, !C\\}$ باشد، آنگاه هم\n$\\Gamma_0' = \\tuple{!B, !B, !C}$ و هم\n$\\Gamma_0'' = \\tuple{!C, !C, !B}$ توالی‌هایی‌اند که دقیقاً\n!!{sentence}s موجود در~$\\Gamma_0$ را دربر دارند. اگر دنباله‌ای که\nیکی از آن‌ها را دربر دارد !!{derivable} باشد، دنبالهٔ دیگر نیز چنین\nاست؛ برای نمونه:\n\\begin{prooftree}\n  \\AxiomC{}\n  \\Deduce$!B, !B, !C \\fCenter !A$\n  \\RightLabel{\\LeftR{\\Contraction}}\n  \\UnaryInf$!B, !C \\fCenter !A$\n  \\RightLabel{\\LeftR{\\Exchange}}\n  \\UnaryInf$!C, !B \\fCenter !A$\n  \\RightLabel{\\LeftR{\\Weakening}}\n  \\UnaryInf$!C, !C, !B \\fCenter !A$\n\\end{prooftree}\nاز این پس می‌گوییم اگر $\\Gamma_0$ مجموعه‌ای متناهی از !!{sentence}s\nباشد، آنگاه $\\Gamma_0 \\Sequent !A$ هر دنباله‌ای است که مقدمش توالی‌ای\nاز !!{sentence}s موجود در~$\\Gamma_0$ باشد؛ و در صورت لزوم انقباض‌ها،\nتبادل‌ها و تضعیف‌ها را به‌طور ضمنی منظور می‌کنیم.",
+      "after": "به سبب قواعد انقباض، تضعیف و تبادل، ترتیب و شمار !!{sentence}s در\n~$\\Gamma_0'$ اهمیتی ندارد: اگر رشتهٔ\n$\\Gamma_0' \\Sequent !A$ !!{derivable} باشد، آنگاه\n$\\Gamma_0'' \\Sequent !A$ نیز برای هر $\\Gamma_0''$ که همان\n!!{sentence}s موجود در~$\\Gamma_0'$ را دربر دارد چنین است.\nبرای نمونه، اگر $\\Gamma_0 = \\{!B, !C\\}$ باشد، آنگاه هم\n$\\Gamma_0' = \\tuple{!B, !B, !C}$ و هم\n$\\Gamma_0'' = \\tuple{!C, !C, !B}$ توالی‌هایی‌اند که دقیقاً\n!!{sentence}s موجود در~$\\Gamma_0$ را دربر دارند. اگر رشته‌ای که\nیکی از آن‌ها را دربر دارد !!{derivable} باشد، رشتهٔ دیگر نیز چنین\nاست؛ برای نمونه:\n\\begin{prooftree}\n  \\AxiomC{}\n  \\Deduce$!B, !B, !C \\fCenter !A$\n  \\RightLabel{\\LeftR{\\Contraction}}\n  \\UnaryInf$!B, !C \\fCenter !A$\n  \\RightLabel{\\LeftR{\\Exchange}}\n  \\UnaryInf$!C, !B \\fCenter !A$\n  \\RightLabel{\\LeftR{\\Weakening}}\n  \\UnaryInf$!C, !C, !B \\fCenter !A$\n\\end{prooftree}\nاز این پس می‌گوییم اگر $\\Gamma_0$ مجموعه‌ای متناهی از !!{sentence}s\nباشد، آنگاه $\\Gamma_0 \\Sequent !A$ هر رشته‌ای است که مقدمش توالی‌ای\nاز !!{sentence}s موجود در~$\\Gamma_0$ باشد؛ و در صورت لزوم انقباض‌ها،\nتبادل‌ها و تضعیف‌ها را به‌طور ضمنی منظور می‌کنیم.",
+      "cumulative_before": "به سبب قواعد انقباض، تضعیف و تبادل، ترتیب و شمار !!{sentence}s در\r\n~$\\Gamma_0'$ اهمیتی ندارد: اگر دنبالهٔ\r\n$\\Gamma_0' \\Sequent !A$ !!{derivable} باشد، آنگاه\r\n$\\Gamma_0'' \\Sequent !A$ نیز برای هر $\\Gamma_0''$ که همان\r\n!!{sentence}s موجود در~$\\Gamma_0'$ را دربر دارد چنین است.\r\nبرای نمونه، اگر $\\Gamma_0 = \\{!B, !C\\}$ باشد، آنگاه هم\r\n$\\Gamma_0' = \\tuple{!B, !B, !C}$ و هم\r\n$\\Gamma_0'' = \\tuple{!C, !C, !B}$ توالی‌هایی‌اند که دقیقاً\r\n!!{sentence}s موجود در~$\\Gamma_0$ را دربر دارند. اگر دنباله‌ای که\r\nیکی از آن‌ها را دربر دارد !!{derivable} باشد، دنبالهٔ دیگر نیز چنین\r\nاست؛ برای نمونه:\r\n\\begin{prooftree}\r\n  \\AxiomC{}\r\n  \\Deduce$!B, !B, !C \\fCenter !A$\r\n  \\RightLabel{\\LeftR{\\Contraction}}\r\n  \\UnaryInf$!B, !C \\fCenter !A$\r\n  \\RightLabel{\\LeftR{\\Exchange}}\r\n  \\UnaryInf$!C, !B \\fCenter !A$\r\n  \\RightLabel{\\LeftR{\\Weakening}}\r\n  \\UnaryInf$!C, !C, !B \\fCenter !A$\r\n\\end{prooftree}\r\nاز این پس می‌گوییم اگر $\\Gamma_0$ مجموعه‌ای متناهی از !!{sentence}s\r\nباشد، آنگاه $\\Gamma_0 \\Sequent !A$ هر دنباله‌ای است که مقدمش توالی‌ای\r\nاز !!{sentence}s موجود در~$\\Gamma_0$ باشد؛ و در صورت لزوم انقباض‌ها،\r\nتبادل‌ها و تضعیف‌ها را به‌طور ضمنی منظور می‌کنیم.",
+      "cumulative_after": "به سبب قواعد انقباض، تضعیف و تبادل، ترتیب و شمار !!{sentence}s در\r\n~$\\Gamma_0'$ اهمیتی ندارد: اگر رشتهٔ\r\n$\\Gamma_0' \\Sequent !A$ !!{derivable} باشد، آنگاه\r\n$\\Gamma_0'' \\Sequent !A$ نیز برای هر $\\Gamma_0''$ که همان\r\n!!{sentence}s موجود در~$\\Gamma_0'$ را دربر دارد چنین است.\r\nبرای نمونه، اگر $\\Gamma_0 = \\{!B, !C\\}$ باشد، آنگاه هم\r\n$\\Gamma_0' = \\tuple{!B, !B, !C}$ و هم\r\n$\\Gamma_0'' = \\tuple{!C, !C, !B}$ توالی‌هایی‌اند که دقیقاً\r\n!!{sentence}s موجود در~$\\Gamma_0$ را دربر دارند. اگر رشته‌ای که\r\nیکی از آن‌ها را دربر دارد !!{derivable} باشد، رشتهٔ دیگر نیز چنین\r\nاست؛ برای نمونه:\r\n\\begin{prooftree}\r\n  \\AxiomC{}\r\n  \\Deduce$!B, !B, !C \\fCenter !A$\r\n  \\RightLabel{\\LeftR{\\Contraction}}\r\n  \\UnaryInf$!B, !C \\fCenter !A$\r\n  \\RightLabel{\\LeftR{\\Exchange}}\r\n  \\UnaryInf$!C, !B \\fCenter !A$\r\n  \\RightLabel{\\LeftR{\\Weakening}}\r\n  \\UnaryInf$!C, !C, !B \\fCenter !A$\r\n\\end{prooftree}\r\nاز این پس می‌گوییم اگر $\\Gamma_0$ مجموعه‌ای متناهی از !!{sentence}s\r\nباشد، آنگاه $\\Gamma_0 \\Sequent !A$ هر رشته‌ای است که مقدمش توالی‌ای\r\nاز !!{sentence}s موجود در~$\\Gamma_0$ باشد؛ و در صورت لزوم انقباض‌ها،\r\nتبادل‌ها و تضعیف‌ها را به‌طور ضمنی منظور می‌کنیم.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ77-P13",
+      "unit": "OLP-0077",
+      "chunk": "c00361",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "\\begin{proof}\nدنبالهٔ آغازینِ $!A \\Sequent !A$ !!{derivable} است و\n$\\{!A\\} \\subseteq \\Gamma$.\n\\end{proof}",
+      "after": "\\begin{proof}\nرشتهٔ آغازینِ $!A \\Sequent !A$ !!{derivable} است و\n$\\{!A\\} \\subseteq \\Gamma$.\n\\end{proof}",
+      "cumulative_before": "\\begin{proof}\r\nدنبالهٔ آغازینِ $!A \\Sequent !A$ !!{derivable} است و\r\n$\\{!A\\} \\subseteq \\Gamma$.\r\n\\end{proof}",
+      "cumulative_after": "\\begin{proof}\r\nرشتهٔ آغازینِ $!A \\Sequent !A$ !!{derivable} است و\r\n$\\{!A\\} \\subseteq \\Gamma$.\r\n\\end{proof}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ77-P23",
+      "unit": "OLP-0077",
+      "chunk": "c00361",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "\\begin{proof}\n  \\begin{enumerate}\n    \\item اگر $\\Gamma \\Proves !A$، آنگاه زیرمجموعهٔ متناهی\n      $\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که دنبالهٔ\n      $\\Gamma_0 \\Sequent !A$ دارای !!a{derivation} است. در نتیجه،\n      $\\Gamma_0 \\Proves !A$.\n    \\item اگر $\\Gamma$ ناسازگار باشد، زیرمجموعهٔ متناهی\n      ~$\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که $\\Log{LK}$،\n      $\\Gamma_0 \\Sequent \\quad$ را !!{derive}s می‌کند. اما در این صورت،\n      $\\Gamma_0$ زیرمجموعه‌ای متناهی و ناسازگار از~$\\Gamma$ است.\n  \\end{enumerate}\n\\end{proof}",
+      "after": "\\begin{proof}\n  \\begin{enumerate}\n    \\item اگر $\\Gamma \\Proves !A$، آنگاه زیرمجموعهٔ متناهی\n      $\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که رشتهٔ\n      $\\Gamma_0 \\Sequent !A$ دارای !!a{derivation} است. در نتیجه،\n      $\\Gamma_0 \\Proves !A$.\n    \\item اگر $\\Gamma$ ناسازگار باشد، زیرمجموعهٔ متناهی\n      ~$\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که $\\Log{LK}$،\n      $\\Gamma_0 \\Sequent \\quad$ را !!{derive}s می‌کند. اما در این صورت،\n      $\\Gamma_0$ زیرمجموعه‌ای متناهی و ناسازگار از~$\\Gamma$ است.\n  \\end{enumerate}\n\\end{proof}",
+      "cumulative_before": "\\begin{proof}\r\n  \\begin{enumerate}\r\n    \\item اگر $\\Gamma \\Proves !A$، آنگاه زیرمجموعهٔ متناهی\r\n      $\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که دنبالهٔ\r\n      $\\Gamma_0 \\Sequent !A$ دارای !!a{derivation} است. در نتیجه،\r\n      $\\Gamma_0 \\Proves !A$.\r\n    \\item اگر $\\Gamma$ ناسازگار باشد، زیرمجموعهٔ متناهی\r\n      ~$\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که $\\Log{LK}$،\r\n      $\\Gamma_0 \\Sequent \\quad$ را !!{derive}s می‌کند. اما در این صورت،\r\n      $\\Gamma_0$ زیرمجموعه‌ای متناهی و ناسازگار از~$\\Gamma$ است.\r\n  \\end{enumerate}\r\n\\end{proof}",
+      "cumulative_after": "\\begin{proof}\r\n  \\begin{enumerate}\r\n    \\item اگر $\\Gamma \\Proves !A$، آنگاه زیرمجموعهٔ متناهی\r\n      $\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که رشتهٔ\r\n      $\\Gamma_0 \\Sequent !A$ دارای !!a{derivation} است. در نتیجه،\r\n      $\\Gamma_0 \\Proves !A$.\r\n    \\item اگر $\\Gamma$ ناسازگار باشد، زیرمجموعهٔ متناهی\r\n      ~$\\Gamma_0 \\subseteq \\Gamma$ وجود دارد که $\\Log{LK}$،\r\n      $\\Gamma_0 \\Sequent \\quad$ را !!{derive}s می‌کند. اما در این صورت،\r\n      $\\Gamma_0$ زیرمجموعه‌ای متناهی و ناسازگار از~$\\Gamma$ است.\r\n  \\end{enumerate}\r\n\\end{proof}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ78-SEQUENT",
+      "unit": "OLP-0078",
+      "chunk": "c00166",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 2,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "دنباله",
+      "after": "رشته",
+      "cumulative_before": "دنباله",
+      "cumulative_after": "رشته",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 2,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ78-FINITE-P11",
+      "unit": "OLP-0078",
+      "chunk": "c00166",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE",
+        "MT11-SAT"
+      ],
+      "before": "\\begin{proof}\nنخست فرض کنید $\\Gamma \\Proves !A$؛ یعنی !!a{derivation}~$\\pi_0$\nبرای $\\Gamma \\Sequent !A$ وجود دارد. با افزودن قاعدهٔ\n$\\LeftR{\\lnot}$، !!a{derivation} برای\n~$\\lnot !A, \\Gamma \\Sequent \\quad$ به دست می‌آوریم؛ یعنی\n$\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار است.",
+      "after": "\\begin{proof}\nنخست فرض کنید $\\Gamma \\Proves !A$. زیرمجموعه‌ای متناهی\n$\\Gamma_0 \\subseteq \\Gamma$ و !!a{derivation}~$\\pi_0$ برای\n$\\Gamma_0 \\Sequent !A$ وجود دارند. با افزودن قاعدهٔ\n$\\LeftR{\\lnot}$، !!a{derivation} برای~$\\lnot !A, \\Gamma_0\n\\Sequent \\quad$ به دست می‌آوریم؛ پس $\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار است.",
+      "cumulative_before": "\\begin{proof}\r\nنخست فرض کنید $\\Gamma \\Proves !A$؛ یعنی !!a{derivation}~$\\pi_0$\r\nبرای $\\Gamma \\Sequent !A$ وجود دارد. با افزودن قاعدهٔ\r\n$\\LeftR{\\lnot}$، !!a{derivation} برای\r\n~$\\lnot !A, \\Gamma \\Sequent \\quad$ به دست می‌آوریم؛ یعنی\r\n$\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار است.",
+      "cumulative_after": "\\begin{proof}\r\nنخست فرض کنید $\\Gamma \\Proves !A$. زیرمجموعه‌ای متناهی\r\n$\\Gamma_0 \\subseteq \\Gamma$ و !!a{derivation}~$\\pi_0$ برای\r\n$\\Gamma_0 \\Sequent !A$ وجود دارند. با افزودن قاعدهٔ\r\n$\\LeftR{\\lnot}$، !!a{derivation} برای~$\\lnot !A, \\Gamma_0\r\n\\Sequent \\quad$ به دست می‌آوریم؛ پس $\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار است.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ78-FINITE-P12",
+      "unit": "OLP-0078",
+      "chunk": "c00166",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE",
+        "MT11-SAT"
+      ],
+      "before": "اگر $\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار باشد، !!a{derivation}~$\\pi_1$\nبرای $\\lnot !A, \\Gamma \\Sequent \\quad$ وجود دارد. عبارت زیر\n!!a{derivation} برای $\\Gamma \\Sequent !A$ است:\n\\begin{prooftree}\n  \\Axiom$!A \\fCenter !A$\n  \\RightLabel{\\RightR{\\lnot}}\n  \\UnaryInf$\\fCenter !A, \\lnot !A$\n  \\AxiomC{}\n  \\RightLabel{$\\pi_1$}\n  \\Deduce$\\lnot !A, \\Gamma \\fCenter$\n  \\RightLabel{\\Cut}\n  \\BinaryInf$\\Gamma \\fCenter !A$\n\\end{prooftree}\n\\end{proof}",
+      "after": "اگر $\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار باشد، زیرمجموعه‌ای متناهی\n$\\Gamma_0 \\subseteq \\Gamma$ و !!a{derivation}~$\\pi_1$ برای\n$\\lnot !A, \\Gamma_0 \\Sequent \\quad$ وجود دارند. عبارت زیر\n!!a{derivation} برای $\\Gamma_0 \\Sequent !A$ است:\n\\begin{prooftree}\n  \\Axiom$!A \\fCenter !A$\n  \\RightLabel{\\RightR{\\lnot}}\n  \\UnaryInf$\\fCenter !A, \\lnot !A$\n  \\AxiomC{}\n  \\RightLabel{$\\pi_1$}\n  \\Deduce$\\lnot !A, \\Gamma_0 \\fCenter$\n  \\RightLabel{\\Cut}\n  \\BinaryInf$\\Gamma_0 \\fCenter !A$\n\\end{prooftree}\nبنابراین $\\Gamma \\Proves !A$.\n\\end{proof}",
+      "cumulative_before": "اگر $\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار باشد، !!a{derivation}~$\\pi_1$\r\nبرای $\\lnot !A, \\Gamma \\Sequent \\quad$ وجود دارد. عبارت زیر\r\n!!a{derivation} برای $\\Gamma \\Sequent !A$ است:\r\n\\begin{prooftree}\r\n  \\Axiom$!A \\fCenter !A$\r\n  \\RightLabel{\\RightR{\\lnot}}\r\n  \\UnaryInf$\\fCenter !A, \\lnot !A$\r\n  \\AxiomC{}\r\n  \\RightLabel{$\\pi_1$}\r\n  \\Deduce$\\lnot !A, \\Gamma \\fCenter$\r\n  \\RightLabel{\\Cut}\r\n  \\BinaryInf$\\Gamma \\fCenter !A$\r\n\\end{prooftree}\r\n\\end{proof}",
+      "cumulative_after": "اگر $\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار باشد، زیرمجموعه‌ای متناهی\r\n$\\Gamma_0 \\subseteq \\Gamma$ و !!a{derivation}~$\\pi_1$ برای\r\n$\\lnot !A, \\Gamma_0 \\Sequent \\quad$ وجود دارند. عبارت زیر\r\n!!a{derivation} برای $\\Gamma_0 \\Sequent !A$ است:\r\n\\begin{prooftree}\r\n  \\Axiom$!A \\fCenter !A$\r\n  \\RightLabel{\\RightR{\\lnot}}\r\n  \\UnaryInf$\\fCenter !A, \\lnot !A$\r\n  \\AxiomC{}\r\n  \\RightLabel{$\\pi_1$}\r\n  \\Deduce$\\lnot !A, \\Gamma_0 \\fCenter$\r\n  \\RightLabel{\\Cut}\r\n  \\BinaryInf$\\Gamma_0 \\fCenter !A$\r\n\\end{prooftree}\r\nبنابراین $\\Gamma \\Proves !A$.\r\n\\end{proof}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ78-SEQUENT",
+      "unit": "OLP-0078",
+      "chunk": "c00363",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 2,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE"
+      ],
+      "before": "دنباله",
+      "after": "رشته",
+      "cumulative_before": "دنباله",
+      "cumulative_after": "رشته",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 2,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ78-FINITE-P11",
+      "unit": "OLP-0078",
+      "chunk": "c00363",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE",
+        "MT11-SAT"
+      ],
+      "before": "\\begin{proof}\nنخست فرض کنید $\\Gamma \\Proves !A$؛ یعنی !!a{derivation}~$\\pi_0$\nبرای $\\Gamma \\Sequent !A$ وجود دارد. با افزودن قاعدهٔ\n$\\LeftR{\\lnot}$، !!a{derivation} برای\n~$\\lnot !A, \\Gamma \\Sequent \\quad$ به دست می‌آوریم؛ یعنی\n$\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار است.",
+      "after": "\\begin{proof}\nنخست فرض کنید $\\Gamma \\Proves !A$. زیرمجموعه‌ای متناهی\n$\\Gamma_0 \\subseteq \\Gamma$ و !!a{derivation}~$\\pi_0$ برای\n$\\Gamma_0 \\Sequent !A$ وجود دارند. با افزودن قاعدهٔ\n$\\LeftR{\\lnot}$، !!a{derivation} برای~$\\lnot !A, \\Gamma_0\n\\Sequent \\quad$ به دست می‌آوریم؛ پس $\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار است.",
+      "cumulative_before": "\\begin{proof}\r\nنخست فرض کنید $\\Gamma \\Proves !A$؛ یعنی !!a{derivation}~$\\pi_0$\r\nبرای $\\Gamma \\Sequent !A$ وجود دارد. با افزودن قاعدهٔ\r\n$\\LeftR{\\lnot}$، !!a{derivation} برای\r\n~$\\lnot !A, \\Gamma \\Sequent \\quad$ به دست می‌آوریم؛ یعنی\r\n$\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار است.",
+      "cumulative_after": "\\begin{proof}\r\nنخست فرض کنید $\\Gamma \\Proves !A$. زیرمجموعه‌ای متناهی\r\n$\\Gamma_0 \\subseteq \\Gamma$ و !!a{derivation}~$\\pi_0$ برای\r\n$\\Gamma_0 \\Sequent !A$ وجود دارند. با افزودن قاعدهٔ\r\n$\\LeftR{\\lnot}$، !!a{derivation} برای~$\\lnot !A, \\Gamma_0\r\n\\Sequent \\quad$ به دست می‌آوریم؛ پس $\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار است.",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    },
+    {
+      "id": "FA-SEQ78-FINITE-P12",
+      "unit": "OLP-0078",
+      "chunk": "c00363",
+      "audit_sha256": "b65ffb64b6e765a811efaa3ab566ddf8c0b3e44d21b056bedcfe3f8d9b4763a7",
+      "occurrences": 1,
+      "canon_passage_ids": [
+        "H14-SEQUENT",
+        "H17-TREE",
+        "MT11-SAT"
+      ],
+      "before": "اگر $\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار باشد، !!a{derivation}~$\\pi_1$\nبرای $\\lnot !A, \\Gamma \\Sequent \\quad$ وجود دارد. عبارت زیر\n!!a{derivation} برای $\\Gamma \\Sequent !A$ است:\n\\begin{prooftree}\n  \\Axiom$!A \\fCenter !A$\n  \\RightLabel{\\RightR{\\lnot}}\n  \\UnaryInf$\\fCenter !A, \\lnot !A$\n  \\AxiomC{}\n  \\RightLabel{$\\pi_1$}\n  \\Deduce$\\lnot !A, \\Gamma \\fCenter$\n  \\RightLabel{\\Cut}\n  \\BinaryInf$\\Gamma \\fCenter !A$\n\\end{prooftree}\n\\end{proof}",
+      "after": "اگر $\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار باشد، زیرمجموعه‌ای متناهی\n$\\Gamma_0 \\subseteq \\Gamma$ و !!a{derivation}~$\\pi_1$ برای\n$\\lnot !A, \\Gamma_0 \\Sequent \\quad$ وجود دارند. عبارت زیر\n!!a{derivation} برای $\\Gamma_0 \\Sequent !A$ است:\n\\begin{prooftree}\n  \\Axiom$!A \\fCenter !A$\n  \\RightLabel{\\RightR{\\lnot}}\n  \\UnaryInf$\\fCenter !A, \\lnot !A$\n  \\AxiomC{}\n  \\RightLabel{$\\pi_1$}\n  \\Deduce$\\lnot !A, \\Gamma_0 \\fCenter$\n  \\RightLabel{\\Cut}\n  \\BinaryInf$\\Gamma_0 \\fCenter !A$\n\\end{prooftree}\nبنابراین $\\Gamma \\Proves !A$.\n\\end{proof}",
+      "cumulative_before": "اگر $\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار باشد، !!a{derivation}~$\\pi_1$\r\nبرای $\\lnot !A, \\Gamma \\Sequent \\quad$ وجود دارد. عبارت زیر\r\n!!a{derivation} برای $\\Gamma \\Sequent !A$ است:\r\n\\begin{prooftree}\r\n  \\Axiom$!A \\fCenter !A$\r\n  \\RightLabel{\\RightR{\\lnot}}\r\n  \\UnaryInf$\\fCenter !A, \\lnot !A$\r\n  \\AxiomC{}\r\n  \\RightLabel{$\\pi_1$}\r\n  \\Deduce$\\lnot !A, \\Gamma \\fCenter$\r\n  \\RightLabel{\\Cut}\r\n  \\BinaryInf$\\Gamma \\fCenter !A$\r\n\\end{prooftree}\r\n\\end{proof}",
+      "cumulative_after": "اگر $\\Gamma \\cup \\{\\lnot !A\\}$ ناسازگار باشد، زیرمجموعه‌ای متناهی\r\n$\\Gamma_0 \\subseteq \\Gamma$ و !!a{derivation}~$\\pi_1$ برای\r\n$\\lnot !A, \\Gamma_0 \\Sequent \\quad$ وجود دارند. عبارت زیر\r\n!!a{derivation} برای $\\Gamma_0 \\Sequent !A$ است:\r\n\\begin{prooftree}\r\n  \\Axiom$!A \\fCenter !A$\r\n  \\RightLabel{\\RightR{\\lnot}}\r\n  \\UnaryInf$\\fCenter !A, \\lnot !A$\r\n  \\AxiomC{}\r\n  \\RightLabel{$\\pi_1$}\r\n  \\Deduce$\\lnot !A, \\Gamma_0 \\fCenter$\r\n  \\RightLabel{\\Cut}\r\n  \\BinaryInf$\\Gamma_0 \\fCenter !A$\r\n\\end{prooftree}\r\nبنابراین $\\Gamma \\Proves !A$.\r\n\\end{proof}",
+      "literal_token_evidence": null,
+      "visible_preimage_occurrences": 0,
+      "projection_method": "pinned-existing-native-exporter"
+    }
+  ],
+  "source_units": 722,
+  "reading_occurrences": 774,
+  "chunks_count": 1695,
+  "math_structure_signatures_equal": false,
+  "math_structure_signatures_equal_after_explicit_errata": true,
+  "unchanged_chunk_count": 1679,
+  "changed_chunk_ids": [
+    "c00152",
+    "c00154",
+    "c00158",
+    "c00160",
+    "c00162",
+    "c00164",
+    "c00166",
+    "c00345",
+    "c00347",
+    "c00351",
+    "c00353",
+    "c00355",
+    "c00357",
+    "c00359",
+    "c00361",
+    "c00363"
+  ],
+  "source_witnesses_changed": false,
+  "active_exporter_changed": false,
+  "reader_builds": 0,
+  "tex_attempts": 0,
+  "published": false,
+  "full_corpus_linguistic_acceptance": false,
+  "native_projection": {
+    "exporter": {
+      "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-full-20260912/full_export.py",
+      "sha256": "b203e9a5cc41ea7423c66f3019de458ce14bfcd133d44536ac6329622805fc29"
+    },
+    "reference_run": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-proofsystems-reviewed-20261015/reference-run",
+    "inputs": [
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/open-logic-config.sty",
+        "sha256": "ab19be71b50b415738603290317b504d9fa6b82850fe640d585c62db1540ced3"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/source/locale/fa-IR/open-logic-config.sty",
+        "sha256": "c8df8c39abbd1ab36dbac380490b72e9b3c565bbd1ec3d1f1be88bdc300abd0b"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-proofsystems-reviewed-20261015/reference-run/primary/open-logic-standalone-fa-IR.aux",
+        "sha256": "1c7f8b37f0aff648bf998d6ed726324b781f59701e2d802d570b028021b02114"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/corpus/epub-production-proofsystems-reviewed-20261015/reference-run/primary/open-logic-standalone-fa-IR.bbl",
+        "sha256": "9333047b718ab11d8a4e9de4080d1797c395719a4daf124b79318372812561f8"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/build/check_functions_source_corrections.py",
+        "sha256": "464011b2fc6488690f50ecee189e406368e61f49fd7bbdc3940ce2e2b693968d"
+      },
+      {
+        "path": "C:/interlanguage-production/openlogic-fa-canon-integration/repo/build/make_standalone_ledger.py",
+        "sha256": "2bdba3b06743147ee833d772678272a638c14467f1c663f76a2d9ab545439414"
+      }
+    ]
+  },
+  "projection_replays": [
+    {
+      "chunk": "c00152",
+      "unit": "OLP-0069",
+      "old_block_sha256": "352ab3486ea27ae8610b162722d20a40e7ddd9dbbf2746e8747924bfa5ea9c38",
+      "new_block_sha256": "bb682dabd99914ba9ccc6d4ce94397fd890edb4780a21b7e511aa468b508e0d9",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00345",
+      "unit": "OLP-0069",
+      "old_block_sha256": "e01055a2bec38749639cf2f1bc0386c741b1ce651064c135dfd1eb3d7507e3f6",
+      "new_block_sha256": "20e5cbbde097ce21e80819117b0346e0443453271b5bd678f23c601f9066381e",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00154",
+      "unit": "OLP-0070",
+      "old_block_sha256": "293f67adca5c384d2afd085c9a4013a0780cd09534fc4cc5f488c6f7d54a0eac",
+      "new_block_sha256": "e3b30fff68e7ad81f8674b141185c26a1a6164944dfaba00bbe649b787768083",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00347",
+      "unit": "OLP-0070",
+      "old_block_sha256": "2453586bd658cdf544946c99b96df29b8d96a43543f8661fdfa89623a0ff101f",
+      "new_block_sha256": "f5b71b52eb870848441a98b05cd0bb1a7ade527e77e614a4f1cc3f38563adacb",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00351",
+      "unit": "OLP-0072",
+      "old_block_sha256": "5852d9fd26600953fceeb8f4787899ad468e13dd25a0df65b1b6ebd638f839a8",
+      "new_block_sha256": "68713a727235b906af1fe928b86ab328197f75aeeebe6deac4cff5755926ca03",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00158",
+      "unit": "OLP-0073",
+      "old_block_sha256": "f604789039691a16a83136eac15a2386e9b94b9f59fa42a1582ec1e3169301a7",
+      "new_block_sha256": "cefb12a5a9c11905bc72c89a42e98cc10e2db471eaf8ae2028603d558c1e518b",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00353",
+      "unit": "OLP-0073",
+      "old_block_sha256": "1c771af2b6fc388f6ba71cce80fc1ca859d1ca7f4608e89705c8c129a3754513",
+      "new_block_sha256": "9ca9a40dbc33f0c29b47ecad905892ff6a250113d9d2e574e9df98f7aca6570e",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00160",
+      "unit": "OLP-0074",
+      "old_block_sha256": "40c396e818ff2261c6cbe9c86d7750f76d884ff295c0afbae1303afcb8b2375f",
+      "new_block_sha256": "a92b500c19d9ba037f74b17bad087c02624042af23d61b63d3a653867b433c17",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00355",
+      "unit": "OLP-0074",
+      "old_block_sha256": "a976cbcd1f0c000c5a72be95b4beece3e5479bf306f8d43bd4cf810de6e6b7b8",
+      "new_block_sha256": "3827ea54ad1b7b8a3beb3426e61f98bb0fd8b21f21c59be03810db2d6951e3eb",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00162",
+      "unit": "OLP-0075",
+      "old_block_sha256": "42de27f66520b816e48044f0e7abcba04945c6908ac9228372a5061f7cc653c5",
+      "new_block_sha256": "5e5dce5b30be863bb8d1409a5112d6301f615b7718640509b0b7a796fdb675b7",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00357",
+      "unit": "OLP-0075",
+      "old_block_sha256": "6bedd02b1ea7b5688e8f58041b9e935bebeb68d7bd1e3432c951d9725a0fb231",
+      "new_block_sha256": "1c15cd5c8174b68c8e6d26c942e9825707c81c9f4b9d184f6b6cfefb03776a22",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00359",
+      "unit": "OLP-0076",
+      "old_block_sha256": "0c5456482a20169cb351eb8c6e2568855be0b4fd5b34006003765d1c82366779",
+      "new_block_sha256": "004b66a49edf859dfc6ae36e87a3085e36659e814fc7bc9e72d1d3ecc01ae153",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00164",
+      "unit": "OLP-0077",
+      "old_block_sha256": "27867b7e95f023c70e9d18074aeb6b38e84e2cb5f93dbb79801f5e7914fed3d5",
+      "new_block_sha256": "95291b5abe2c0c6ca83a7b330012f769e636424e01dfef5ffa719749e8c75bd6",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00361",
+      "unit": "OLP-0077",
+      "old_block_sha256": "83cdb1e3beabaee18aef7a2e678b9ba65aace392d1c1753f4ec392b0978b9714",
+      "new_block_sha256": "c87a05a62b9a2b51aa4255259888aa27a424a7321f553ac868d7daab4aa314ff",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00166",
+      "unit": "OLP-0078",
+      "old_block_sha256": "5cdf5a9bf67d4bdff9110720a711aeae983bf63e917089499328a595c46c6b4d",
+      "new_block_sha256": "8d6f625586a0fa394848a7c1be5598e0d2f19d46243186c6c30fa4628f3d98d9",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    },
+    {
+      "chunk": "c00363",
+      "unit": "OLP-0078",
+      "old_block_sha256": "6c08d77bb8506b8a84ff3fc3bb6f1dba741ba7fad566371b55d954de8a1842ba",
+      "new_block_sha256": "fceafa259aa7a137cc73b373d8b88d619e4f4262b7d90877bcd60358eef06e70",
+      "baseline_reproduced_exactly": true,
+      "raw_branch_occurrences_preserved": true,
+      "explicit_reference_repairs": []
+    }
+  ],
+  "next_action": "Accumulate subsequent reviewed changes, then integrate the exact batch into the existing native export recipe; reproduce, visually inspect and publish the full reader/source pair in its existing lineage. Never apply the effective-witness patch to the older native file."
+}
