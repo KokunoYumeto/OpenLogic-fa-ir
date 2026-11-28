@@ -1,0 +1,108 @@
+% Build fixes for the Persian readers, against lines, displays and boxes that ran into the margin
+% (28 Nov 2026; the build log of the revised edition had 228 overfull boxes in the complete reader, 52 of them over
+% 2pt and the widest 109pt, and 40 in the closure supplement). They change how the text is set, never the text.
+% Input by both drivers just before \begin{document}.
+
+% 1. Lines. A paragraph that cannot be broken within TeX's tolerance may take extra stretch rather than leave a
+%    line sticking out (the Telugu and Marathi builds do the same with 3em). Only such paragraphs change: TeX uses
+%    the extra stretch in a third pass that runs only when the first two find no breaks. Persian lines have few
+%    spaces, and a formula with its comma cannot be broken, so 3em left six lines out; a quarter of the text width
+%    sets them all.
+\setlength{\emergencystretch}{.25\textwidth}
+%    Six units set a smaller \emergencystretch for one paragraph each (1em to 15pt, fixes made for the text of
+%    October); in the body such a setting goes to a spare register, so the larger value applies there too.
+\newdimen\OLfaUnitEmergencystretch
+\AddToHook{begindocument/end}{\let\emergencystretch\OLfaUnitEmergencystretch}
+
+% 2. Displays. A \[ ... \] display wider than the line is scaled down to the width of the line; every other
+%    display is set exactly as before. The display is measured in a box first, then set by the \[ and \] in force
+%    at \begin{document} (ntheorem's, which place the end-of-proof marks), so nothing else changes. A display that
+%    ends a proof and carries its end mark is scaled to 3em less than the line, so the mark stays on its line (the
+%    test is ntheorem's own, made before its \[ makes it). The 889 \[ ... \] displays of the units hold no \tag,
+%    \label, \intertext or split, only cases, array, tikzpicture and tabular, which a box accepts.
+\makeatletter
+\newif\ifOLfa@endmark
+\newcommand*{\OLfa@checkendmark}{%
+  \OLfa@endmarkfalse
+  \ifdefined\InTheoType
+    \stepcounter{end\InTheoType ctr}%
+    \@ifundefined{mark\thm@romannum{curr\InTheoType ctr}\InTheoType\thm@romannum{end\InTheoType ctr}}{}%
+      {\expandafter\ifx\csname\InTheoType Symbol\endcsname\@empty\else\OLfa@endmarktrue\fi}%
+    \addtocounter{end\InTheoType ctr}{-1}%
+  \fi}
+\newcommand*{\OLfa@displaytarget}{\dimexpr\linewidth\ifOLfa@endmark-3em\fi\relax}
+\makeatother
+\ExplSyntaxOn
+\box_new:N \l__olfa_display_box
+\cs_new_protected:Npn \__olfa_display_open: { }
+\cs_new_protected:Npn \__olfa_display_close: { }
+\cs_new_protected:Npn \__olfa_display:w #1 \]
+  {
+    \hbox_set:Nn \l__olfa_display_box { $ \displaystyle #1 $ }
+    \dim_compare:nNnTF { \box_wd:N \l__olfa_display_box } > { \linewidth }
+      {
+        \use:c { OLfa@checkendmark }
+        \box_resize_to_wd:Nn \l__olfa_display_box { \use:c { OLfa@displaytarget } }
+        \__olfa_display_open: \box_use_drop:N \l__olfa_display_box \__olfa_display_close:
+      }
+      {
+        \box_clear:N \l__olfa_display_box
+        \__olfa_display_open: #1 \__olfa_display_close:
+      }
+  }
+\hook_gput_code:nnn { begindocument / end } { olfa }
+  {
+    \cs_gset_eq:NN \__olfa_display_open: \[
+    \cs_gset_eq:NN \__olfa_display_close: \]
+    \cs_gset_eq:NN \[ \__olfa_display:w
+  }
+\ExplSyntaxOff
+
+% 3. Signed formulas. \sFmla sets the sign in a box .8em wide; a sign with a subscript (S_1, S_n) is wider and stuck
+%    out of it by up to 2.9pt. The box now takes the sign's own width and a thin space when that is wider, and is
+%    .8em otherwise, as before.
+\newsavebox{\OLfaSignBox}
+\newcommand*{\OLfaSign}[1]{%
+  \sbox{\OLfaSignBox}{#1}%
+  \ifdim\wd\OLfaSignBox<.8em \hbox to.8em{\usebox{\OLfaSignBox}\hfil}\else\usebox{\OLfaSignBox}\,\fi}
+\DeclareDocumentCommand \sFmla { m m o }{%
+  \ensuremath{%
+    \IfNoValueTF{#3}{}{#3\,}%
+    \OLfaSign{\ensuremath{#1}} #2}}
+
+% 4. Page head. The running head in the Persian font is up to 0.5pt taller than the box LaTeX keeps for it. The box
+%    is made 1pt taller upward: the head's baseline and the text block stay exactly where they were.
+\addtolength{\headheight}{1pt}
+\addtolength{\topmargin}{-1pt}
+
+% 5. Tables. A tabular wider than the line is scaled down to the line; every other tabular is set as before. The
+%    tables of frame correspondences give their two columns .48 and .48 (or .50 and .43) of the text width and then
+%    add the column padding and rules, 4 to 14pt too wide (the English has the same tables). Only the outermost
+%    tabular is measured.
+\makeatletter
+\newcount\OLfa@tabdepth
+\newsavebox{\OLfa@tabbox}
+\AddToHook{env/tabular/before}{%
+  \global\advance\OLfa@tabdepth\@ne
+  \ifnum\OLfa@tabdepth=\@ne \setbox\OLfa@tabbox\hbox\bgroup\fi}
+\AddToHook{env/tabular/after}{%
+  \ifnum\OLfa@tabdepth=\@ne
+    \egroup
+    \leavevmode
+    \ifdim\wd\OLfa@tabbox>\linewidth
+      \resizebox{\linewidth}{!}{\usebox{\OLfa@tabbox}}%
+    \else
+      \usebox{\OLfa@tabbox}%
+    \fi
+  \fi
+  \global\advance\OLfa@tabdepth\m@ne}
+
+% 6. Code. The five verbatim blocks (all in the section on the fixed-point theorem) are set one size smaller: the
+%    longest program line, in a quotation, was 4.25pt wider than its line.
+\renewcommand*{\verbatim@font}{\normalfont\ttfamily\small}
+\makeatother
+
+% 7. Code direction. The program listings are set left to right, in English: in a right-to-left Persian paragraph
+%    the brackets and quotes closing a line were moved to its start and mirrored, so that print(diag('print(diag(x))'))
+%    printed as (('((print(diag('print(diag(x). Babel goes back to Persian after each listing (in the contents too).
+\AddToHook{env/verbatim/begin}{\selectlanguage{english}}
