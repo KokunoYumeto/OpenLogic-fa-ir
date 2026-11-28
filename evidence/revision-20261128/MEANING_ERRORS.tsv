@@ -1,0 +1,379 @@
+unit	English	old Persian	new Persian
+OLP-0003	basic naive set theory	مبانی نظریه‌ی طبیعی مجموعه‌ها	مبانی نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها
+OLP-0007	sets whose elements are mathematical objects	که در آن‌ها همه‌ی اعضای اشیای ریاضی‌اند	که اعضای آن‌ها اشیای ریاضی‌اند
+OLP-0007	infinite sequences of elements of A	دنباله‌هایی که از اعضای تشکیل می‌شوند و این اعضا به A تعلق دارند	دنباله‌های نامتناهیِ متشکل از اعضای A
+OLP-0008	objects which all elements of A have in common	اشیایی است که همه‌ی اعضای A در آنها مشترک‌اند	اشیایی است که عضو همه‌ی اعضای A هستند
+OLP-0009	sets have no order to their elements	اعضای یک مجموعه ترتیبی ندارند	خودِ مجموعه ترتیبی برای اعضایش تعیین نمی‌کند
+OLP-0009	a word over A is any sequence ... A* collects all words	هر دنباله‌ای از اعضای A ... raw unqualified union of codes	هر دنباله‌ی متناهی ... length-aware coding and explicit shorthand convention
+OLP-0010	outright contradictions	ناسازگاری‌های آشکار	تناقض‌های آشکار
+OLP-0010	The set theory sketched in this chapter	نظریه‌ی مجموعه‌هایی که در این فصل طرح شده	نظریه‌ی مجموعه‌ها، به شکلی که در این فصل طرح شده است
+OLP-0012	the order of elements [in an ordered pair]	ترتیب اعضا	ترتیب مؤلفه‌ها
+OLP-0717	isomorphism	هم‌ریختی	ایزومرفیسم; central canon distinguishes it from homomorphism=همریختی.
+OLP-0036	we can construct a set D	می‌توانیم مجموعه‌ای ... ساخت	می‌توانیم مجموعه‌ای ... بسازیم; completed the finite-person construction.
+OLP-0043	r≤s iff s−r is not negative, i.e. s−r has a nonnegative numerator and positive denominator.	Original Persian repeats $r - s$; candidate says قرینه‌ی $r - s$, retaining the obsolete formula.	Both differences are $s - r$, with direct Persian wording and exact updated formula.
+OLP-0044	a single property of the real numbers	خاصیتی یگانه از اعداد حقیقی	یک خاصیت اعداد حقیقی; avoids suggesting that this is their unique property.
+OLP-0045	Since S is non-empty, at least one cut is in S.	چون S کران بالا دارد، دست‌کم یک برش در S است.	چون S ناتهی است، دست‌کم یک برش در S وجود دارد.
+OLP-0045	an easy (but long-winded) demonstration	نمایشی آسان (اما طولانی)	با برهانی ساده (اما طولانی) نشان دهیم ...
+OLP-0045	a bunch of entities which satisfy the Completeness Property	مجموعه‌ای از موجودیت‌ها ... برآورده می‌کنند	مجموعه‌ای از اشیا ... خاصیت تمامیت دارد; property belongs to the ordered collection of cuts.
+OLP-0046	the subject matter of analysis	موضوع تحلیل	موضوع آنالیز; names the mathematical discipline, not general analytical activity.
+OLP-0046	working in a naive set theory	نظریه‌ی طبیعی مجموعه‌ها	نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها, canonical mathematical sense.
+OLP-0047	universal quantifiers restricted to S	کمیت‌گذارهای کلیِ محدود به S	سورهای عمومیِ محدود به S; central prescribed terminology.
+OLP-0047	initial segment / proper subset	پاره‌ی آغازین / زیرمجموعه‌ی حقیقی	بخش ابتدایی / زیرمجموعه‌ی سره; distinct from real-number terminology.
+OLP-0048	equivalence classes	رابطه‌های هم‌ارزی	رده‌های هم‌ارزی.
+OLP-0048	nonzero real class, current0_Real	\equivrep{f}{}\neq 0_\Rat	\equivrep{f}{}\neq 0_\Real
+OLP-0048	The equivalence classes ... constitute an ordered field.	دنباله‌های کوشی یک میدان مرتب تشکیل می‌دهند.	رده‌های هم‌ارزیِ دنباله‌های کوشی نسبت به Realequiv یک میدان مرتب تشکیل می‌دهند.
+OLP-0048	information can equally be encoded	به همان اندازه ... کدگذاری کرد	در دنباله‌ای از اعداد گویا نیز رمزگذاری کرد; equivalence of encoding, not an amount.
+OLP-0051	an injection / injective	نگاشت یک‌به‌یک mixed with تابع تزریقی / تزریقی	نگاشت یک‌به‌یک / یک‌به‌یک consistently.
+OLP-0051	f-closed / closed under successor	تحت f-بسته / تحت تابع جانشین بسته	نسبت به f بسته / نسبت به تابع جانشین بسته.
+OLP-0053	arithmetisation of analysis / algebra, analysis	حسابی‌سازیِ تحلیل / جبر، تحلیل	حسابی‌سازیِ آنالیز / جبر، آنالیز.
+OLP-0053	all Dedekind algebras are isomorphic	هم‌ریخت	ایزومرف; distinguished from homomorphic.
+OLP-0053	totality S / word totality	تمامیت S / «تمامیت»	مجموع ... S / «مجموع»; collective whole, not logical completeness.
+OLP-0053	naive simple set theory	نظریه‌ی طبیعی و ساده‌ی مجموعه‌ها	صورت ساده‌ای از نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها.
+OLP-0054	naive set theory / naive (but sophisticated!) proof	نظریه‌ی طبیعی مجموعه‌ها / برهان طبیعی	نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها / برهان با رویکرد ساده‌انگارانه; not natural.
+OLP-0055	truth-functional completeness	تمامیت نسبت به توابع ارزش	تمامیت تابع‌ارزشی; compound agreed by central terminology reviewer.
+OLP-0057	a set of formulas is satisfiable if some valuation satisfies all formulas in it at the same time	مجموعه‌ای از فرمول‌های ارضاپذیر است ...	مجموعه‌ای از فرمول‌ها ارضاپذیر است ...; joint satisfiability is a property of the set, not a modifier of each formula.
+OLP-0057	truth functions / tautology / entailment	توابع ارزش / همان‌گویی / استلزام معنایی and پیامد معنایی	تابع‌های صدق / همیشه‌درست / نتیجه‌ی منطقی; central mappings with argument direction retained.
+OLP-0058	propositional variables	Unexpanded multiline !!{propositional variable}s within emph.	متغیرهای گزاره‌ای, literal and correctly inflected.
+OLP-0058	The definition of formulas is an inductive definition.	تعریف فرمول‌های یک تعریف استقرایی است.	تعریف فرمول‌ها یک تعریف استقرایی است.
+OLP-0059	closed under the operators	تحت عملگرهای بسته است	نسبت به عملگرها بسته است; restores proper head/closure syntax.
+OLP-0059	propositional variable	!!{propositional variable} residual multiline token	متغیر گزاره‌ای.
+OLP-0061	either True or False as truth values	دو مقدار True یا False	دو ارزش True یا False; semantic truth values distinguished from numeric function outputs.
+OLP-0061	propositional variables occurring in A	residual multiline !!{propositional variable}s رخ‌داده	متغیرهای گزاره‌ایِ رخ‌داده.
+OLP-0062	tautology / Gamma entails A	همان‌گویی / Γ مستلزم A است	همیشه‌درست / Γ، A را نتیجه می‌دهد; central terminology and unchanged direction.
+OLP-0064	sequent calculus / sequent derivations	حساب دنباله‌ای / اشتقاق‌های دنباله‌ای	حساب سکوئنت / اشتقاق‌های سکوئنتی; distinct from sequence=دنباله.
+OLP-0064	complete derivation system	دستگاه تامِ اشتقاق / دستگاه تام	دستگاه اشتقاقِ کامل; fixed GLOSSARY complete.
+OLP-0065	sequent / sequence / sequent calculus	دنباله / توالی / حساب دنباله‌ای	سکوئنت / دنباله / حساب سکوئنت; these are distinct formal objects.
+OLP-0065	a derivation of Gamma0 sequent empty	اشتقاق از Γ0⇒	اشتقاقی برای سکوئنتِ Γ0⇒; proof of that end-sequent, not an inference whose premise is that sequent.
+OLP-0066	all assumptions are discharged	همه‌ی فرض‌ها رفع‌شده‌ی شده باشند	همه‌ی فرض‌ها رفع شده باشند; restores the complete discharge condition.
+OLP-0066	each undischarged leaf is in Gamma	هر برگِ رفع‌نشده‌ی در Γ	هر برگِ رفع‌نشده در Γ; removes hanging ezafe.
+OLP-0067	two added signed formulas	residual !!{signed formula} token	دو فرمول علامت‌دارِ افزوده‌شده.
+OLP-0067	a tableau is closed / every tableau has an open branch	هر تابلوی بسته است / هر تابلوی شاخه‌ای باز خواهد داشت	یک تابلو بسته است / هر تابلو شاخه‌ای باز خواهد داشت; complete subject-predicate grammar.
+OLP-0067	a condensed derivation in the sequent calculus	اشتقاقی فشرده‌ای در حساب دنباله‌ای	اشتقاقی فشرده در حساب سکوئنت.
+OLP-0068	Axiomatic derivations are ... systems (intended derivation systems)	اشتقاق‌های اصل‌موضوعی ... دستگاه‌ها ... هستند	دستگاه‌های اشتقاقِ اصل‌موضوعی ... هستند; distinguishes proof objects from systems.
+OLP-0068	premise set in definition of Gamma proves A	Γ مجموعه‌ی جمله‌هایی گرفته شود که در اشتقاق با بند2 توجیه شده‌اند.	هر جمله‌ای که با بند2 توجیه شده است، عضو Γ باشد; allowed premises can be a larger or infinite set.
+OLP-0068	sequences of sentences / derivations have a simple structure	توالی‌هایی / توالی‌ای از جمله‌های / اشتقاق‌های ساختاری ... دارند	دنباله‌هایی / دنباله‌ای از جمله‌ها / اشتقاق‌ها ساختاری ... دارند.
+OLP-0070	The logical rules are named for the main operator of the sentence containing A and/or B in the lower sequent.	به نام !!{main operator} آن جمله‌ی خوانده می‌شوند ...	نام هر قاعده‌ی منطقی از عملگر اصلیِ جمله‌ای گرفته می‌شود که در سکوئنت پایینی قرار دارد و A و/یا B را در بر دارد.
+OLP-0074	each derivation either is an initial sequent on its own, or consists of one or two derivations followed by an inference	از اشتقاق‌های تشکیل می‌شود---یک یا دو مورد---که استنتاجی در پی دارند	از یک یا دو اشتقاق تشکیل می‌شود که پس از آن‌ها یک استنتاج می‌آید; repaired broken nominal clause and order.
+OLP-0075	third example: the unchanged context is not-A or not-B	دو گزینه‌ی مقدماتی !A,¬!A∨!B و !B,¬!A∨!B	در هر دو گزینه، پیش از B در جمله‌ی فصلی، نفی بازگردانده شد.
+OLP-0075	two copies of a sentence / one of these two derivations	دو نسخه از جمله / یکی از اشتقاق‌ها زیر	دو نسخه از یک جمله / یکی از دو اشتقاق زیر
+OLP-0077	A sentence A is derivable from a set Gamma iff...	برای جمله‌ی A، عبارت اشتقاق‌پذیر از مجموعه‌ای از جمله‌های چون Γ ...	جمله‌ی A را اشتقاق‌پذیر از مجموعه‌ی جمله‌های Γ می‌نامیم ...; repaired definition grammar.
+OLP-0079	Both ... (formal claims)	چند بند گزاره بدون فعل پایان می‌یافت.	برای گزاره‌های صوری، «برقرار است/برقرارند» افزوده شد؛ فرمول‌ها تغییر نکردند.
+OLP-0081	if a set of sentences is inconsistent	اگر مجموعه‌ای از جمله‌های ناسازگار باشد	اگر مجموعه‌ای از جمله‌ها ناسازگار باشد; inconsistency belongs to the set collectively.
+OLP-0081	satisfies a sequent iff ...	برای ... ارضای دنباله ... برقرار است ...; several bare formula clauses	ساختار/ارزش‌گذاری سکوئنت را ارضا می‌کند ...; explicit predicates and correct existential witnesses.
+OLP-0081	closed term t / constant a	ترم بسته‌ی tای / ثابت aای	ترم بسته‌ای مانند t / ثابتی مانند a; indefinite suffix on the Persian noun.
+OLP-0085	Assumptions are discharged / an assumption may be discharged	فرض‌ها «رفع‌شده» می‌شوند / فرض رفع‌شده شود	قواعد ... فرض‌ها را «رفع» می‌کنند / فرض رفع شود.
+OLP-0085	topmost sentences are assumptions; a sentence follows correctly from one/two/three sentences	بالاترین جمله‌های فرض‌اند ... جمله زیر ... به‌درستی از یک قاعده ...	بالاترین جمله‌ها فرض‌اند ... جمله‌ای ... با کاربرد درست یک قاعده از آن‌ها به دست آید.
+OLP-0086	negated sentence / positive sentence (intended A itself)	جمله‌ی منفی / جمله‌ی مثبت	جمله‌ی نفی‌شده / خودِ جمله; A is arbitrary and can itself contain a leading negation.
+OLP-0088	derivation of A from Gamma	اشتقاق از A از Γ	اشتقاقی برای A از Γ; separates conclusion from premises.
+OLP-0088	Gamma its undischarged assumptions (after defining only membership)	Γ فرض‌های رفع‌نشده‌ی آن است	فرض‌های رفع‌نشده‌ی آن عضو Γ هستند; Γ is the allowed premise set.
+OLP-0088	one, two, or three derivations / any sentences / assumptions discharged	سه اشتقاق‌های / هر جمله‌های / رفع‌شده‌ی شده	سه اشتقاق / جمله‌های دلخواه / رفع شده
+OLP-0089	each may be derived in turn from another assumption, one disjunct	به‌ترتیب ... یکی از دو منفصل	جداگانه ... یکی از دو جزء فصلی; distinguishes separate branch derivations.
+OLP-0089	two incomplete derivations, middle and (misprinted) left	از A و B در سمت چپ	از A و B در سمت راست; agrees with actual tree and staged025/085.
+OLP-0089	intuitionistic logic allows only FalseInt of these two rules	منطق شهودی ... فقط FalseInt مجاز است	منطق شهودگرایانه ... از این دو قاعده فقط FalseInt مجاز است; narrows only to compared falsity rules.
+OLP-0091	derivable from Gamma / any undischarged assumption belongs to Gamma	اشتقاق‌پذیر است از ... / رفع‌شده‌ی شده	از Γ اشتقاق‌پذیر است / رفع شده; corrected predicate order and discharge grammar.
+OLP-0091	certain sentences / some sentence	چند جمله‌ها / برای یک جمله	جمله‌های معین / برای دست‌کم یک جمله‌ی ...; correct number and existential scope.
+OLP-0092	derivation of A from assumptions in Gamma	اشتقاق از A از فرض‌های رفع‌نشده‌ی Γ / با استفاده اشتقاق ... با استفاده ...	اشتقاقی برای A از فرض‌های رفع‌نشده در Γ / جمله‌ی دستوری کامل بدون تکرار «با استفاده».
+OLP-0093	derivation of falsity from undischarged assumptions / two derivations	اشتقاق از کذب از ... / دو اشتقاق‌ها	اشتقاقی برای کذب از ... / دو اشتقاق
+OLP-0095	premises are derived using subderivations	مقدمات ... اشتقاقd می‌شوند با استفاده از اشتقاق‌های فرعی ...	مقدمات ... با استفاده از اشتقاق‌های فرعی ... اشتقاق می‌شوند; stray token suffix removed and predicate placed correctly.
+OLP-0095	every derivable sentence / a set of sentences is inconsistent	هر اشتقاق‌پذیر جمله / مجموعه‌ای از جمله‌های ناسازگار	هر جمله‌ی اشتقاق‌پذیر / مجموعه‌ای از جمله‌ها ناسازگار; correct adjective attachment and collective scope.
+OLP-0095	B follows from assumptions, i.e. Gamma union {A} entails B	B از فرض‌های ... یعنی [entailment assertion]، نتیجه می‌شود	B از فرض‌ها نتیجه می‌شود؛ یعنی [entailment assertion] برقرار است; the whole entailment assertion is not itself a set of assumptions.
+OLP-0099	A tableau is a systematic survey ...	تابلوی بررسی ...; sentence read as a genitive fragment rather than the defined subject.	تابلو بررسیِ نظام‌مندِ حالت‌های ممکنی است ...; restored the subject and coherent definition.
+OLP-0099	sentences plus a truth value sign; a pair consisting of a truth value and a sentence	جمله‌های به‌همراه ... / و جمله	جمله‌هایی همراه با ... / و یک جمله; correct indefinite morphology.
+OLP-0102	a tableau results ... / n topmost signed formulas / one or more signed formulas	از تابلوی حاصل ... / n فرمول‌های ... / یک یا چند فرمول‌های ...	از تابلویی حاصل ... / n فرمول ... / یک یا چند فرمول ...; repaired indefinite and quantified noun morphology.
+OLP-0103	tableau / tableaux ...	بالای تابلوی آغاز / تابلوی بسته است / در این تابلوی دارای / تابلوهای با	بالای تابلو آغاز / تابلو بسته است / در این تابلو دارای / تابلوهایی با; removed spurious ezafe and repaired indefinite plural.
+OLP-0103	track which signed formulas we have applied their corresponding rules to	قاعده‌ی متناظر کدام فرمول‌های علامت‌دار را اعمال کرده‌ایم	قاعده‌ی متناظر را بر کدام فرمول‌های علامت‌دار اعمال کرده‌ایم; restored the rule as object and signed formula as target.
+OLP-0105	closed tableaux / proof-theoretic notions / entailment	تابلوx بسته / مفاهیم برهان‌نظری / استلزام	تابلوهای بسته / مفاهیم نظریه‌ی برهان / نتیجه‌ی منطقی; Persian inflection and settled terms.
+OLP-0105	Gamma inconsistent iff Gamma proves A for every sentence A	predicate omitted; universal quantifier placed after bare formula	برای هر جمله‌ی A، رابطه‌ی Gamma proves A برقرار باشد; full predicate with the correct universal scope.
+OLP-0109	if a set of sentences is inconsistent	اگر مجموعه‌ای از جمله‌های ناسازگار باشد	اگر مجموعه‌ای از جمله‌ها ناسازگار باشد; the inconsistency is a collective property of the set.
+OLP-0109	satisfies the signed formula iff ...	را ارضاکننده می‌نامیم ... followed by bare formulas	فرمول را ارضا می‌کند ... برقرار باشد; active standard term and complete predicates.
+OLP-0109	a constant / a structure / one or more signed formulas	ثابتای / Struct Mای / دو فرمول‌های	ثابتی / ساختاری مانند Struct M / دو فرمول; correct noun inflections.
+OLP-0109	no structure/valuation makes every B_i true	symbolای ... formula before trailing universal quantifier without a predicate	هیچ ساختاری/ارزش‌گذاری‌ای ... برای همه‌ی i ... رابطه برقرار باشد; quantifier and predicate scope explicit.
+OLP-0113	A derivation derives its last formula.	اشتقاق با اشتقاق، آخرین فرمول خود را نتیجه می‌دهد.	هر اشتقاق، اشتقاقی برای آخرین فرمول خود است.; the last formula is its conclusion.
+OLP-0113	some earlier formulas; finite sequence; for some j and k	یک یا چند فرمول‌های / دنباله‌ی متناهی / برای یک j و k	یک یا چند فرمول / دنباله‌ای متناهی / explicit existence of the earlier indices; repaired morphology and quantification.
+OLP-0116	with A being not-D, B being E and C being D→E	A به‌جای ¬D، B به‌جای E، C به‌جای D→E	A همان ¬D، B همان E، C همان D→E باشد; correct direction of instantiating the axiom metavariables.
+OLP-0116	a derivation / the B which MP would justify	اشتقاق برای / Bای که	اشتقاقی برای / فرمول B که; indefinite morphology belongs to the Persian noun.
+OLP-0118	monotonicity / corresponding proof-theoretic notions / entailment	یکنواختی / مفاهیم برهان‌نظری / استلزام	یکنوایی / مفاهیم نظریه‌ی برهان / نتیجه‌ی منطقی; canonical senses.
+OLP-0118	a derivation / some A_i which belong to Gamma	اشتقاق برای / A_iهایی	اشتقاقی برای / فرمول‌های A_i; Persian noun inflection and complete predicates.
+OLP-0119	such derivations / every derivation of length1 / a derivation of B	اشتقاق‌هاای / هر اشتقاق / اشتقاق برای	اشتقاق‌هایی / هر اشتقاقی / اشتقاقی برای; repaired indefinite noun forms.
+OLP-0119	if and only if / assertions expressed as bare formulas	هرگاه و تنها هرگاه; missing predicates	اگر و تنها اگر; all mathematical clauses have explicit برقرار است/باشد where needed.
+OLP-0121	Gamma proves B for every B in Gamma / every B in Gamma union {A}	bare provability clause with trailing universal quantifier and no verb	برای هر B ...، رابطه‌ی Gamma proves B برقرار است; exact quantified scope and full predicate.
+OLP-0714	maximal consistency: adjoining an absent formula gives a proper extension	امتدادی درست و سازگار	مجموعه‌ای سازگار که Gamma را به‌عنوان زیرمجموعه‌ی سره دربر دارد; proper means strictly larger, not correct.
+OLP-0714	deductively closed, for every A	استنتاجاً بسته; trailing for-every phrase after a bare formula	بسته نسبت به استنتاج; quantifier precedes complete conditional clauses.
+OLP-0124	if a set of formulas Gamma is inconsistent	اگر مجموعه‌ی Gamma از فرمول‌های ناسازگار باشد	اگر مجموعه‌ی Gamma از فرمول‌ها ناسازگار باشد; the set is collectively inconsistent.
+OLP-0124	assignment / truth tables / tautologies	تخصیص / جدول ارزش / همان‌گویی	انتساب / جدول صدق / همیشه‌درست; canonical terms.
+OLP-0124	a derivation consisting of sentences / a structure M	اشتقاق که ... جمله‌های تشکیل / ساختار Mای	اشتقاقی که ... جمله‌ها تشکیل / ساختاری مانند M; corrected indefinite/plural morphology.
+OLP-0127	every consistent set of sentences is satisfiable / a derivation / a satisfiable set of sentences has a model	از جمله‌های ارضاپذیر / اشتقاق نیز / از جمله‌های مدلی	Corrected dangling plural ezafe and indefinite nouns; satisfiability belongs to the whole set.
+OLP-0127	semantic consequence	استلزام معنایی / پیامد	Used the prescribed نتیجه‌ی منطقی consistently, retaining the semantic qualification.
+OLP-0128	After all / potentially forever	سرانجام / احتمالاً تا بی‌نهایت	چراکه / حتی اگر لازم باشد بی‌نهایت بار تکرارش کنیم; explanatory and possibility senses restored.
+OLP-0128	a complete consistent set / assignment of functions to function symbols / constants	کامل مجموعه‌ی سازگار / به تابع‌های روشن است / ثابت‌های داشته باشیم	Repaired adjective order and plural morphology; distinguished the function symbols from their interpreting functions.
+OLP-0128	the set is also the value of all the terms in it	همین مجموعه مقدار همه‌ی ترم‌ها	همین مجموعه ارزش همه‌ی ترم‌ها; canonical semantic term-value sense.
+OLP-0128	the [FOL saturated] consistent set Γ	shared را که followed by an FOL-only clause	Placed که inside the FOL branch so the PL sentence remains grammatical.
+OLP-0129	a complete consistent set / suitably expanded by constants	کامل مجموعه‌ی سازگار / با ثابت‌های گسترش یافته	یک مجموعه‌ی سازگار کامل / با ثابت‌ها بسط یافته; repaired token adjective order and plural morphology.
+OLP-0129	axiomatizable / monotonicity / proof	اصول‌موضوعه‌پذیر / یکنواختی / اثبات as proof object	اصل‌موضوعی‌پذیر / یکنوایی / برهان; canonical distinctions.
+OLP-0129	Suppose to the contrary that A is not in Γ / conditional forward direction	خلاف آن را فرض کنید immediately after a different premise	برای برهان خلف فرض کنید ...; identifies the displayed counterassumption without falsely presenting it as the negation of the previous premise.
+OLP-0131	a complete and consistent set / one sentence at a time	کامل مجموعه‌ی سازگار / هر بار یک جمله‌ی پیش می‌رود	مجموعه‌ی کامل و سازگار / هر بار یک جمله پیش می‌رود; corrected term insertion morphology.
+OLP-0132	not every element ... is the value of a closed term	هر عضو ... مقدار یک ترم بسته نیست	برخی از اعضای ... ممکن است ارزش هیچ ترم بسته‌ای نباشند; repaired the negation/quantifier scope and canonical semantic-value sense.
+OLP-0132	a complete consistent saturated set / a structure / a predicate / a function symbol	کامل مجموعه‌ی ... / ساختارای / محمولای / تابعای	مجموعه‌ای کامل، سازگار و اشباع‌شده / ساختاری / محمولی / نماد تابعی; corrected token morphology and symbol/function distinction.
+OLP-0132	variable assignment / universally quantified sentence	گمارش متغیر / جمله‌ی کلیِ مسور	انتساب متغیر / جمله‌ای با سور عمومی; canonical terminology.
+OLP-0134	By contraposition	با نقیض‌گیری	با گرفتن عکس نقیض; negating a statement differs from passing to its contrapositive.
+OLP-0134	The Γs ... are universally quantified	به‌طور کلی سوربندی شده‌اند	بر Γها سور عمومی بسته شده است; preserved the explicit universal scope.
+OLP-0134	Are any of these rules not used anywhere in the proof?	آیا هیچ‌یک از این قواعد در هیچ جای اثبات به کار نرفته‌اند؟	آیا قاعده‌ای از میان آن‌ها هست که در هیچ جای برهان به کار نرفته باشد؟; makes existence of an unused rule explicit in both FOL and PL exercises.
+OLP-0135	every finite subset of a set of sentences is satisfiable / a set of sentences entails something	از جمله‌های ارضاپذیر باشد / از جمله‌های چیزی	Removed dangling plural ezafe so satisfiability and consequence concern the sentence set.
+OLP-0135	an element / a constant / function symbols / reduct	عضو از / ثابت باشد که / تابع for symbol / تحویل	عضوی از / ثابتی باشد که / نماد تابع / فروکاست; repaired morphology and canonical concepts.
+OLP-0136	a direct proof / proof of completeness / complete proof of the Truth Lemma	اثبات as a proof object	برهان; process verbs remain اثبات کردن.
+OLP-0136	a consistent set of sentences / a complete set of sentences	از جمله‌های آغاز / از جمله‌های گسترش	از جمله‌ها آغاز / از جمله‌ها گسترش; repaired dangling plural ezafe.
+OLP-0138	This part covers the metatheory of first-order logic through completeness.	فرامنطق منطق مرتبه‌ی اول	فرانظریه‌ی منطق مرتبه‌ی اول
+OLP-0140	sentences of English; symbolize sentences of English in first-order logic	جمله‌های زبان طبیعی (two occurrences)	جمله‌های زبان انگلیسی
+OLP-0140	a formal !!{derivation} of $\lexists[x][!B(x)]$ from premises	اشتقاق صوری از B با مقدمات	اشتقاق صوریِ B از مقدمات
+OLP-0141	you can read $\Atom{\Obj P}{\Obj a}$ as a sentence of English	زبان طبیعی	زبان انگلیسی
+OLP-0141	we can give mathematical proofs about \emph{all} !!{sentence}s	درباره‌ی همه‌ی جمله‌های برهان‌های ریاضی بیاوریم	درباره‌ی همه‌ی جمله‌ها برهان‌های ریاضی ارائه کنیم
+OLP-0142	we will also consider !!{function}s which can be combined with !!{constant}s and !!{variable}s to form “terms.”	تابع‌ها ... ثابت‌ها و متغیرهای ترکیب کرد	نمادهای تابع ... ثابت‌ها و متغیرها
+OLP-0142	define what !!a{sentence} is; prove things about !!{formula}s; all !!{formula}s are inductively generated	جمله‌ی چیست / درباره‌ی فرمول‌های اثبات / همه‌ی فرمول‌های به‌طور	جمله چیست / درباره‌ی فرمول‌ها اثبات / همه‌ی فرمول‌ها به‌طور
+OLP-0143	what !!{formula}s are; !!{formula}s that don’t contain !!{variable}s; what to do about !!{variable}s; !!{element}s of~$\Domain{M}$; all !!{formula}s	فرمول‌های چیستند / فرمول‌های که / متغیرهای چه / اعضای از / فرمول‌های لازم	فرمول‌ها چیستند / فرمول‌هایی که / متغیرها چه / اعضایی از / فرمول‌ها لازم
+OLP-0143	!!{variable} \emph{assignments}; !!^a{variable} assignment	متغیر گمارش / گمارش‌های متغیر	انتساب متغیر / انتساب‌های متغیر
+OLP-0143	for some value of~$\Obj v_0$; $s$ assigns values to all variables	برای یک مقدار v0 / مقادیری که انتساب می‌دهد	برای دست‌کم یک ارزشِ v0 / ارزش‌هایی که انتساب می‌دهد
+OLP-0144	!!{structure}s and !!{formula}s; what are !!{sentence}s?; In !!{formula}s it was not required; take !!{sentence}s to be all those !!{formula}s	فرمول‌های داریم / جمله‌های چه هستند / در فرمول‌های لازم / جمله‌ی خواهیم گرفت	فرمول‌ها داریم / جمله‌ها چه هستند / در فرمول‌ها لازم / جمله در نظر می‌گیریم
+OLP-0144	!!a{variable} assignment; its “scope”	متغیر گمارش / دامنه‌ی سور	انتساب متغیر / دامنه‌ی اثر سور
+OLP-0145	let $s$ assign values to all !!{variable}s; !!{sentence}s have no free variables; !!{formula}s are inductively defined	همه‌ی متغیرهای مقدار دهد / جمله‌های متغیر آزاد ندارند / فرمول‌های تعریف شده	همه‌ی متغیرها ارزش می‌دهد / جمله‌ها متغیر آزاد ندارند / فرمول‌ها تعریف شده
+OLP-0145	a set of !!{sentence}s is satisfiable if some !!{structure} satisfies all !!{sentence}s in it at the same time.	مجموعه‌ای از جمله‌های ارضاپذیر است	مجموعه‌ای از جمله‌ها ارضاپذیر است
+OLP-0146	whenever you have derived ...	اشتقاقd باشید	اشتقاق کرده باشید
+OLP-0146	constants are terms ... constants and functions	ثابت‌های ترم‌اند / ثابت‌ها و تابع‌ها	ثابت‌ها ترم هستند / ثابت‌ها و نمادهای تابع
+OLP-0147	what structures make all the sentences true?; collection of structures; are there sentences	کدام ساختارهای همه‌ی / ساختارهای آغاز / جمله‌های وجود	کدام ساختارها همه‌ی / ساختارها آغاز / جمله‌هایی وجود
+OLP-0147	the first-order language with just P as predicate	در زبان مرتبه‌ی اولی با تنها P به‌عنوان محمول	در زبان مرتبه‌ی اولی ... که تنها محمولش P است
+OLP-0147	contains exactly n elements; infinitely many sentences; domain is infinite	دامنه‌ی دقیقاً n اعضا / بی‌نهایت جمله‌ها / دامنه‌ی نامتناهی	دامنه دقیقاً n عضو / بی‌نهایت جمله / دامنه نامتناهی
+OLP-0148	if there is a derivation; derivations are always finite arrangements	اگر اشتقاق ... / اشتقاق‌های همیشه	اگر اشتقاقی ... / اشتقاق‌ها همیشه
+OLP-0148	a minimal requirement	شرطی کمینه	حداقل شرط
+OLP-0148	which sets of sentences have models? all and only consistent sets do.	مجموعه‌های جمله‌های مدل دارند؟ پاسخ: دقیقاً همه‌ی مجموعه‌های سازگار.	مجموعه‌های جمله‌ها مدل دارند؟ ... دقیقاً مجموعه‌های سازگار مدل دارند.
+OLP-0150	the theory and metatheory of first-order logic	نظریه و فرامنطق منطق مرتبه‌ی اول	نظریه و فرانظریه‌ی منطق مرتبه‌ی اول
+OLP-0150	formed from predicates together with terms (these form the smallest, atomic formulas)	محمول‌های ... (این‌ها ساده‌ترین فرمول‌ها ... را تشکیل می‌دهند)	محمول‌ها ... (فرمول‌های حاصل، ساده‌ترین فرمول‌ها هستند ... )
+OLP-0645	terms ... variables, constants, functions; formulae ... predicates together with terms	تابعها / محمولها ... این‌ها کوچک‌ترین فرمولها	نمادهای تابع / محمول‌ها ... فرمول‌های حاصل، ساده‌ترین فرمول‌ها
+OLP-0645	the quantifiers are interpreted as ranging over this domain	سورها ... بر این دامنه تغییر کنند	سورها را چنان تفسیر می‌کنیم که متغیرهای آن‌ها روی این دامنه تغییر کنند
+OLP-0645	a domain is a non-empty set; relations on the domain; the domain together with assignments	دامنه‌ی مجموعه‌ای / بر دامنه‌ی / این دامنه‌ی همراه	دامنه مجموعه‌ای / روی دامنه / این دامنه همراه
+OLP-0645	truth tables; entailment; semantic notions	جدول‌های ارزش / پیامد / مفاهیم معناشناختی	جدول‌های صدق / نتیجه‌ی منطقی / مفاهیم معنایی
+OLP-0151	predicates are names ... constants are names ... functions are names	محمول‌های نام / ثابت‌های نام / تابع‌های نام	محمول‌ها نام / ثابت‌ها نام / نمادهای تابع نام ... هستند
+OLP-0151	the full standard language	زبان استاندارد کامل	کل زبان استاندارد
+OLP-0151	truth functionally complete; expressively complete	تام از نظر تابع ارزش / تام از نظر قدرت بیان	دارای تمامیت تابع‌ارزشی / کامل از نظر قدرت بیان
+OLP-0152	the set of terms; the set of formulas; both ... inductive definitions	مجموعه‌ی ترم‌های Trm[L] زبان L / مجموعه‌ی فرمول‌های هر دو	مجموعه‌ی ترم‌ها، Trm[L]، در زبان L / مجموعه‌ی فرمول‌ها هر دو
+OLP-0152	function symbols in term construction and infix notation	تابع / تابع جانشین / تابع‌های nجایگاهی	نماد تابع / نماد تابع جانشین / نمادهای تابع nموضعی
+OLP-0152	to count as a formula/formulas	یک فرمول ... به شمار آیند (singular branch)	فرمول به شمار آید / فرمول به شمار آیند
+OLP-0153	ambiguous formulas, i.e., formulas that have more than one reading	فرمول‌های با بیش از یک خوانش	فرمول‌هایی با بیش از یک خوانش
+OLP-0153	If A is a formula ... ; every formula that starts ...	اگر A یک فرمول و ... / هر فرمول که	اگر A فرمول باشد و ... / هر فرمولی که
+OLP-0154	defined operators do not officially appear in formulas; proofs about all formulas	فرمول‌های ظاهر / همه‌ی فرمول‌های لازم	فرمول‌ها ظاهر / همه‌ی فرمول‌ها لازم
+OLP-0155	formulas that make up a given formula; its subformulas	فرمول‌های سخن ... / زیرفرمول‌ها آن فرمول	فرمول‌هایی سخن ... / زیرفرمول‌های آن فرمول
+OLP-0155	the cases mirror the inductive definition; all formulas	فرمول‌های هم‌ساخت‌اند / فرمول‌های پیروی کرده‌ایم	فرمول‌ها ... متناظرند / فرمول‌ها پیروی کرده‌ایم
+OLP-0155	values of the function for arguments that come before the one we are defining	آرگومان در حال تعریف	آرگومانی که مقدار تابع را برای آن تعریف می‌کنیم
+OLP-0156	a k-ary function of the language	تابع kجایگاهی	نماد تابع kموضعی
+OLP-0156	formulas which are redundant; elements	فرمول‌های که / عناصر / عناصری	فرمول‌هایی که / اعضا / اعضایی
+OLP-0157	the free variable occurrences of (B*C) are those in B together with those in C	رخدادهای موجود در B ... رخدادهای موجود در C	رخدادهای آزاد در B ... رخدادهای آزاد در C
+OLP-0157	along the lines of the free-occurrence definition	در امتداد ... رخدادهای متغیر مقید	مشابه ... رخدادهای مقید متغیرها
+OLP-0158	free for x in A (all examples and A(t) convention)	آزاد است / آزاد نیست / ترمی آزاد برای x	آزاد برای جانشانی به‌جای x
+OLP-0158	A is a formula, x is a variable and t is a term free for x in A	اگر A یک فرمول، x یک متغیر و t ترمی ... باشد	اگر A یک فرمول باشد، x یک متغیر باشد و t ترمی باشد که ...
+OLP-0160	domain is a non-empty set; constants assigned elements; predicate symbols assigned relations	دامنه‌ی مجموعه‌ای / ثابت‌های عناصری / به محمول‌های روابطی روی دامنه‌ی	دامنه مجموعه‌ای / به ثابت‌ها اعضایی / به نمادهای محمول، روابطی روی دامنه
+OLP-0160	variable assignment; truth tables of logical connectives; semantic notions	گمارش / جدول‌های ارزش پیوندگرها / مفاهیم معناشناختی	انتساب / جدول‌های صدق رابط‌ها / مفاهیم معنایی
+OLP-0160	a sentence is valid; it is entailed by a set of sentences; a set is satisfiable	جمله‌ی معتبر / جمله‌های آن را مستلزم / جمله‌های ارضاپذیر / ساختارای	یک جمله معتبر / نتیجه‌ی منطقی مجموعه‌ای از جمله‌ها / جمله‌ها ارضاپذیر / ساختاری
+OLP-0161	constants, function symbols and predicate symbols are uninterpreted	ثابت‌ها، تابع‌ها و محمول‌های / ثابت‌های برمی‌گزینند / ساختارهای مبنای	ثابت‌ها، نمادهای تابع و نمادهای محمول / ثابت‌ها ارجاع می‌دهند / ساختارها مبنای
+OLP-0161	the language L_Z of set theory	زبان L_Z نظریه‌ی مجموعه‌ها	زبان نظریه‌ی مجموعه‌ها، L_Z،
+OLP-0162	a term contains no variables	متغیرای	متغیری
+OLP-0162	function and relation symbols of the language	تابع‌ها / محمول / نماد رابطه‌ی دوموضعی	نمادهای تابع / نماد محمول / نماد رابطه‌ی دودویی
+OLP-0163	value is an element of a structure; a variable assignment maps variables to domain elements	عضو از ساختار / عضو از Domain / متغیر انتساب	عضوی از دامنه‌ی ساختار / عضوی از Domain / انتساب متغیر
+OLP-0163	language function/predicate symbols; values assigned to variables	تابع‌های ساخته / به تابع‌های نسبت / در مقداری که به x	نمادهای تابع / به نمادهای تابع / در ارزشی که به x
+OLP-0163	is satisfied iff ... (recursive clauses and variant propositions)	formula fragments بدون فعل کامل؛ واریانت xای	برقرار است اگر و تنها اگر ... برقرار باشد؛ انتسابی که واریانت x باشد
+OLP-0164	all variables; semantic values; sentences have no free variables	متغیرهای ارزش / مقادیری / جمله‌های هیچ	متغیرها ارزش / ارزش‌هایی / جمله‌ها هیچ
+OLP-0164	constants not in A	نمادهای ثابت ناموجود در A	نمادهای ثابت متمایزی که در A رخ نمی‌دهند
+OLP-0164	the value and satisfaction properties and their cases	bare formal fragments with deferred/missing predicates	complete برقرار است/باشد and full conditional predicates
+OLP-0165	symbols/elements of the language and function symbols	عناصر زبان / تابع f	نمادهای زبان / نماد تابع f
+OLP-0165	proof/corollary/substitution equivalences	بگذارید ...؛ فرمول‌های بدون فعل کامل	فرض کنید ...؛ برقرار است/باشد
+OLP-0166	semantic notions, interpretations, variable assignments	معناشناختی / تعبیر / گمارش / استلزام (heading)	معنایی / تفسیر / انتساب / نتیجه‌ی منطقی
+OLP-0166	all proof conditions and conclusions	بگذارید and incomplete formal predicates; Mای suffixes	فرض کنید, full predicates, ساختاری مانند M
+OLP-0168	may lead us to add axioms	ممکن است ما را به افزودن اصول موضوعی وادارد	ممکن است باعث شود اصول موضوعی بیفزاییم
+OLP-0168	systems satisfying the axioms; axiomatized by; consequence	برآورده می‌کنند؛ اصل‌موضوع‌بندی شده است؛ پیامد	ارضا می‌کنند؛ اصل‌بندی می‌کند؛ نتیجه‌ی منطقی
+OLP-0169	there is no sentence ... which is only true in M if Domain M=Nat	تنها در ساختار چون M صادق باشد اگر Domain M=Nat	هیچ جمله‌ی ارضاپذیری ... که از صدق آن ... الزاماً Domain M=Nat نتیجه شود
+OLP-0169	collections of structures	مجموعه‌های ساختارها	گردایه‌های ساختارها
+OLP-0169	anti-symmetric; interpretation	پادتقارن؛ تعبیر	پادمتقارن؛ تفسیر
+OLP-0170	constant; two-place function (in the language)	ثابت؛ تابع دوموضعی	نماد ثابت؛ نماد تابع دوموضعی
+OLP-0170	naive comprehension scheme; urelements	طرح‌واره‌ی مجموعه‌سازی ساده‌انگارانه؛ فرد اولیه	شِمای ادراک ساده‌انگارانه؛ اورعنصر
+OLP-0170	The last axiom is an explicit definition of <	اصل موضوع آخر یک تعریف صریح از < است	اصل موضوع مربوط به <، این رابطه را به‌صورت صریح تعریف می‌کند
+OLP-0170	minimal in this respect, followed by the least-upper-bound formula	از این حیث کمینه است	نسبت به رابطه‌ی جزءبودن، کوچک‌ترین چنین شیئی است
+OLP-0171	constants, functions and predicates are interpreted	ثابت‌ها، تابع‌ها و محمول‌های ... تعبیر می‌شوند	نمادهای ثابت، تابع و محمول ... تفسیر می‌شوند
+OLP-0171	successor relation; predecessor relation; inverse	رابطه‌ی جانشینی؛ رابطه‌ی پیشینی؛ وارون	رابطه‌ی جانشین؛ رابطه‌ی پیشین؛ معکوس
+OLP-0172	no constants/functions; introduce a function (as syntax)	هیچ ثابت یا تابعی؛ تابع معرفی کنیم	هیچ نماد ثابت یا تابعی؛ نماد تابعی معرفی کنیم
+OLP-0172	functional relations; functional graph condition	روابط تابعی؛ تک‌مقداری	روابط تک‌مقداری؛ تک‌مقداری
+OLP-0172	comprehension principle; separation principle; power set	اصل مجموعه‌سازی؛ اصل جداسازی؛ مجموعه‌ی توانی	اصل ادراک؛ اصل تصریح؛ مجموعه‌ی توان
+OLP-0172	extensionality implies there is only one empty set	اصل گسترش مستلزم آن است که تنها یک مجموعه‌ی تهی وجود داشته باشد	اصل گسترش تضمین می‌کند هر دو مجموعه‌ی تهی با هم برابر باشند
+OLP-0173	n elements	n اعضای	n عضو
+OLP-0173	Final exact-cardinality line ends with two closing parentheses in the English display.	\lforall[y][(\eq[y][x_1] \lor \dots \lor \eq[y][x_n])]	\lforall[y][(\eq[y][x_1] \lor \dots \lor \eq[y][x_n])])
+OLP-0072	sequent	دنباله	سکوئنت
+OLP-0072	no restrictions on t, following the explicit closed-term restriction	هیچ محدودیتی بر ترم t وجود ندارد	جز بسته‌بودن، محدودیت دیگری بر ترم t وجود ندارد
+OLP-0072	the following would be allowed (two proof trees)	استنتاج زیر مجاز می‌بود	استنتاج‌های زیر مجاز می‌بودند
+OLP-0076	sequent; LK-derivation; give derivations	دنباله؛ LK-اشتقاق؛ به دست دهید	سکوئنت؛ اشتقاقی در LK؛ ارائه کنید
+OLP-0080	LK derivation ... for some finite Gamma0 subset Gamma	π0 یک LK-اشتقاق ... و یک Γ0⊆Γ متناهی باشد	π0 اشتقاقی در LK ... که در آن Γ0⊆Γ یک زیرمجموعه‌ی متناهی است
+OLP-0080	sequent calculus; sequent	حساب دنباله‌ای؛ دنباله	حساب سکوئنتی؛ سکوئنت
+OLP-0082	sequent; substitutability of identicals	دنباله؛ جانشینی همانی‌ها	سکوئنت؛ جانشین‌پذیریِ اشیای این‌همان
+OLP-0083	initial sequents; satisfaction and valuation conditions throughout the proof	دنباله‌های آغازین؛ formula-only clauses without Persian predicates	سکوئنت‌های آغازین؛ explicit برقرار است/باشد predicates
+OLP-0087	closed term; exact eigenvariable restrictions; sound derivability from undischarged assumptions	"در \Intro{\lexists} و \Elim{\lforall} هیچ محدودیتی وجود ندارد و
+ترم~$t$ می‌تواند هر چیزی باشد؛ پس لازم نیست نگران هیچ شرطی باشیم. ایجاب می‌کند که ثابت~$a$ هیچ‌جا در نتیجه یا در یک فرض
+رفع‌نشده‌ی رخ ندهد. این شرط برای تضمین صحت دستگاه ضروری است؛ یعنی
+در آن فقط اشتقاق کردنِ جمله‌ها از فرض‌های رفع‌نشدهی
+مجاز باشد که آن جمله‌ها از آن‌ها نتیجه می‌شوند. بدون این شرط، عبارت زیر
+مجاز می‌بود:"	"در \Intro{\lexists} و \Elim{\lforall}، ترم~$t$ می‌تواند هر ترم
+بسته‌ای باشد؛ در این دو قاعده شرط متغیر ویژه نداریم. برای ثابت~$a$ باید مطابق توضیح‌های بالا رعایت شود. این شرط
+برای تضمین صحت دستگاه ضروری است؛ یعنی دستگاه تنها جمله‌هایی را از
+فرض‌های رفع‌نشده اشتقاق کند که از آن فرض‌ها نتیجه می‌شوند. بدون این
+شرط، اشتقاق زیر مجاز می‌بود:"
+OLP-0087	formula; constant	فرمول باشد؛ ثابت است که	فرمولی باشد؛ ثابتی است که
+OLP-0090	derivation of a formula; derivation may use the assumption; undischarged assumptions on which the inference conclusion depends	اشتقاق از فرمول؛ تناقض فرض را دربر گیرد؛ فرض‌هایی که به آن‌ها وابسته است	اشتقاقی برای فرمول؛ در اشتقاق تناقض از فرض استفاده کنیم؛ فرض‌های رفع‌نشده‌ای که نتیجه‌ی استنتاج به آن‌ها وابسته است
+OLP-0090	universally quantified x; instantiate x with a	x با سور همگانی؛ x را با a نمونه‌سازی کنیم	x که زیر سور عمومی است؛ به‌جای x، ثابت a را بگذاریم
+OLP-0094	derivation of A(c) from Gamma; following derivation of ...	اشتقاق از A(c) از Γ؛ عبارت زیر اشتقاق از ...	اشتقاقی برای A(c) از Γ؛ درخت زیر اشتقاقی برای ...
+OLP-0096	identity statement; substitutability of identicals	گزاره‌ی همانی؛ اصل جانشینی همانی‌ها	جمله‌ی همانی؛ اصل جانشین‌پذیریِ اشیای این‌همان
+OLP-0096	two separate derivations; derivation of a formula	دو اشتقاق‌های؛ اشتقاق‌های از فرمول‌ها	دو اشتقاق؛ اشتقاق‌هایی برای فرمول‌های
+OLP-0097	are derived from undischarged assumptions Gamma1 and Gamma2, respectively	به‌ترتیب ~اشتقاقd شده‌اند از فرض‌های ...	به‌ترتیب از فرض‌های ... اشتقاق شده‌اند
+OLP-0097	satisfaction equivalence chain	... هرگاه و تنها هرگاه ...، اگر و تنها اگر ... (without predicates)	شرط‌های ... با هم هم‌ارزند
+OLP-0101	the closed term t has no additional eigenvariable restriction	هیچ محدودیتی بر ترم t وجود ندارد	جز بسته‌بودن، محدودیت دیگری ... وجود ندارد
+OLP-0101	branch above the respective inference	شاخه‌های بالای استنتاج مربوط	شاخه‌ی بالای استنتاج مربوط
+OLP-0104	a tableau; both new signed formulas; tableau closes	تابلو برای ...؛ هر دو فرمول‌های ...؛ تابلوی بسته می‌شود	تابلویی برای ...؛ هر دو فرمولِ ...؛ تابلو بسته می‌شود
+OLP-0104	proof-search recommendations to prefer eigenvariable rules and delay arbitrary instantiation	همواره باید ...؛ نتیجه‌ی فرعیِ قاعده ...؛ به سود کاربرد ...	بهتر است ...؛ توصیه‌ی راهبرد ...؛ اجرای آن را به تعویق می‌اندازیم و ...
+OLP-0108	there are B1,...,Bn in Gamma and a closed tableau	B1,...,Bn∈Γ و تابلوی بسته‌ای ... وجود دارند	جمله‌هایی مانند B1,...,Bn∈Γ وجود دارند و تابلویی بسته ... داریم
+OLP-0110	two signed formulas; the first prerequisite formula	دو فرمول‌های؛ نخستین پیش‌شرط فرمول	دو فرمولِ؛ نخستین مقدمه‌ی قاعده
+OLP-0110	substitutability of identicals	جانشینی این‌همان‌ها	جانشین‌پذیریِ اشیای این‌همان
+OLP-0111	identity; variable assignment	این‌همانی؛ تخصیص متغیر	همانی؛ انتساب متغیر
+OLP-0111	a tableau has a satisfiable branch; a structure satisfying Gamma	تابلوی شاخه‌ای ...؛ ساختار ارضاکننده	تابلویی شاخه‌ای ...؛ ساختاری باشد که ... را ارضا می‌کند
+OLP-0115	for any closed term t	برای هر ترم بسته‌ی t (fragment after display)	برای هر ترم بسته‌ی t، ... اصول موضوع ... هستند (before display)
+OLP-0115	a does not occur in Gamma or B (insufficient source condition)	"و $a$ در
+  ~$\Gamma$ یا~$!B$ رخ ندهد"	"و ثابتِ $a$ در
+  ~$\Gamma$، ~$!B$ یا~$!A(x)$ رخ ندهد"
+OLP-0117	give a derivation of ...; is an instance of ...	اشتقاق برای ... ارائه کنیم؛ نمونه‌ای از ax:q1 (without verb)	اشتقاقی برای ... ارائه می‌کنیم؛ نمونه‌ای از ax:q1 است
+OLP-0120	If Γ∪{A}⊢B, then Γ⊢A→B; i.e. Γ⊢A→B.	اگر ...، آنگاه ...؛ یعنی ... (bare formulas)	اگر ... برقرار باشد، آنگاه ... برقرار است؛ یعنی ... برقرار است
+OLP-0123	The completeness theorem also requires that axiomatic deductions yield the facts about provability established in this section.	قضیه‌ی تمامیت همچنین مستلزم آن است ...	برای اثبات قضیه‌ی تمامیت، به این نیز نیاز داریم ...
+OLP-0123	If c is a constant ...	ثابتای	ثابتی
+OLP-0643	free for c	برای c ... آزاد (in the free-for lemma hypothesis)	برای c ... آزاد برای جانشانی
+OLP-0643	scope of a quantifier	دامنه‌ی یک سور	دامنه‌ی اثر یک سور
+OLP-0643	Properties of derivability	ویژگی‌های اشتقاق‌پذیری	خواص اشتقاق‌پذیری
+OLP-0125	For any closed term t and set Γ, Γ⊢t=t. If t1,t2 are closed ... then Γ⊢A(t2).	Bare provability formulas, with the second closed-term condition appended after the conclusion.	Both propositions have full predicates; closed-term conditions precede the second premise list.
+OLP-0644	language suitably expanded by constants; construct a structure	با ثابت‌ها ... گسترش یافته؛ ساختار بسازیم	با ثابت‌ها ... بسط یافته؛ ساختاری بسازیم
+OLP-0644	Complete the proof	اثبات ... را کامل کنید	برهان ... را کامل کنید
+OLP-0130	a denumerable set of new constants	شمارای نامتناهی مجموعه از ثابت‌های جدید	مجموعه‌ای شمارای نامتناهی از ثابت‌های جدید
+OLP-0130	Henkin expansion; expanding the language	گسترش هنکینی؛ گسترش زبان	بسط هنکین؛ بسط زبان
+OLP-0130	Nested \iftag{prvAll} selects the primitive-universal derivation; else universal is defined by existential.	Target nested \iftag{prvEx} inside an outer prvEx branch.	Restored nested \iftag{prvAll} exactly as current English.
+OLP-0133	value of a term in the term model	مقدار؛ مقادیرشان	ارزش؛ ارزش‌هایشان
+OLP-0133	elements; equivalence classes	عناصر؛ کلاس‌های هم‌ارزی	اعضا؛ رده‌های هم‌ارزی
+OLP-0133	iff (rendered mathematical intertext)	iff	اگر و تنها اگر
+OLP-0137	an enumerable model, i.e. a structure whose domain is either finite or denumerable	شمارای مدل دارد؛ در ساختار ...	مدلی شمارا دارد؛ در ساختاری ...
+OLP-0137	element; power set	عنصری؛ مجموعه‌ی توانی	عضوی؛ مجموعه‌ی توان
+OLP-0137	Zermelo–Fraenkel set theory ZFC	نظریه‌ی مجموعه‌های زرملو--فرانکل ZFC	نظریه‌ی مجموعه‌های زرملو--فرانکل با اصل انتخاب، یعنی ZFC
+OLP-0175	Quine, whose ontology does not admit “propositions” as legitimate objects of discourse	"کواین،
+که هستی‌شناسی‌اش «قضایا» را اشیای مشروع گفت‌وگو نمی‌پذیرد"	"کواین (Quine)، که در هستی‌شناسی خود «گزاره‌ها» را
+اشیایی مجاز برای بحث نمی‌داند"
+OLP-0176	asserts that if any French person is married to a German, either the French person drinks wine or the German does not eat wurst.	"می‌گوید اگر هر فرانسوی‌ای با یک آلمانی ازدواج کرده باشد، یا آن شخص
+فرانسوی شراب می‌نوشد یا آن شخص آلمانی سوسیس آلمانی نمی‌خورد."	"می‌گوید برای هر شهروند فرانسوی و هر شهروند آلمانی، اگر این دو با هم
+ازدواج کرده باشند، آن شهروند فرانسوی شراب می‌نوشد یا آن شهروند آلمانی
+سوسیس آلمانی نمی‌خورد."
+OLP-0177	Modulo the translations back and forth	با صرف نظر از ترجمه‌های رفت‌وبرگشتی	با در نظر گرفتن این ترجمه‌های رفت‌وبرگشتی
+OLP-0178	Modulo the natural identifications, this difference is inessential.	با صرف نظر از یکی‌گرفتن‌های طبیعی، این تفاوت اساسی نیست.	با در نظر گرفتن تناظرهای طبیعی میان این دو، این تفاوت اساسی نیست.
+OLP-0180	an “intensional” logic, as opposed to an “extensional” one	منطقی «شدتی» ... منطقی «مصداقی»	منطقی «مفهومی»، در مقابل منطق «مصداقی»
+OLP-0700	A sequent is a pair of sequences or multisets of formulas.	هر دنباله جفتی از رشته‌ها یا چندمجموعه‌های فرمول‌ها است.	هر سکوئنت جفتی از دنباله‌ها یا چندمجموعه‌هایی از فرمول‌هاست.
+OLP-0711	t is a closed term, i.e., a term without variables.	t جمله‌ای بسته، یعنی جمله‌ای بدون متغیر، است.	t ترمی بسته، یعنی ترمی بدون متغیر، است.
+OLP-0699	neither A nor B is true	نه A و نه B صادق نباشند	هیچ‌یک از A و B صادق نباشد
+OLP-0703	t is a term	t جمله‌ای باشد	t ترمی بسته باشد (closed-term restriction separately justified as NEW-0703-01)
+OLP-0703	immediate sub-proof	برهان بی‌واسطه	زیربرهان بی‌واسطه
+OLP-0658	the term t can only be a constant	ترم t یا متغیر است یا ثابت ... متغیر عضو زبان نیست	ترم‌های نمونه در قواعد این حساب بسته‌اند، پس در زبان بدون تابع t ثابت است.
+OLP-0662	detour	میان‌بُرِ اضافی	مسیر اضافی
+OLP-0671	multiset concatenation versus labelled set union	در همه‌جا بافت‌ها را با پیوستن، نه با اجتماع مجموعه‌ای، ترکیب می‌کنیم	بافت‌های N2 مجموعه‌اند؛ بافت‌های G2 چندمجموعه‌اند و تکرار برچسب مشترک با انقباض حذف می‌شود.
+OLP-0677	major premise	مقدمه‌ی اصلی	مقدمه‌ی عمده
+OLP-0675	Length comparison is a maximal-cut argument.	این نتیجه برای هر برهان برقرار است.	Removed the unsupported universal assertion; explicitly qualified maximality and unchanged rank.
+OLP-0680	sound	درست	صحیح
+OLP-0679	if it aborts or never halts	اگر متوقف شود یا هرگز پایان نیابد	اگر بدون موفقیت متوقف شود یا هرگز پایان نیابد
+OLP-0679	sound/soundness	درست/درستی	صحیح/صحت
+OLP-0686	If a → introduction is followed immediately by a → elimination	اگر یک قاعده‌ی معرفی بی‌درنگ در پی یک قاعده‌ی حذف بیاید	اگر یک قاعده‌ی حذف بی‌درنگ پس از یک قاعده‌ی معرفی بیاید
+OLP-0188	it has an enumerable model, say S	شمارای مدل، مثلاً S، دارد	مدلی شمارا مانند S دارد
+OLP-0653	the average … possibly remainder1	عنصر u میانگین x و y است	عنصر u خارج‌قسمت صحیح تقسیم مجموع x و y بر دو است؛ فاصله‌ی غیرمتناهی استانداردِ آن دو، قرارگرفتن اکید میانشان را تضمین می‌کند.
+OLP-0192	a Gödel number of a derivation of a contradiction from PA	عدد گودلِ اشتقاق از تناقض بر پایه‌ی PA	عضوی که این مدل آن را عدد گودل برای اشتقاق تناقض از PA تشخیص می‌دهد
+OLP-0194	TA has an enumerable non-standard model	TA شمارای مدل نااستاندارد دارد	TA مدلی شمارا و نااستاندارد دارد
+OLP-0195	or PA for that matter	یا، به طریق اولی، مدل PA	یا مدل PA
+OLP-0195	0 is not a successor in K	صفر جانشینِ نَس‌ساک نیست	صفر جانشین هیچ عضوی نسبت به تابع جانشین نیست
+OLP-0196	rules out simple structures (in which these sentences are false) as models of PA	این گزاره‌ها جمله‌های ساده‌ای را ... از مدل بودن خارج می‌کنند	ساختارهای ساده‌ای که این جمله‌ها در آن‌ها کاذب‌اند نمی‌توانند مدل PA باشند
+OLP-0201	If the inseparable extension is accepted, add A_n and, if existential, its witness.	در غیر این صورت follows the nested existential condition, ambiguously resetting accepted nonexistential additions.	The unchanged-stage clause explicitly applies when the initial pair is separable.
+OLP-0205	the expansion property comes down to extensionality	ویژگی بسط به اصل گسترش فروکاسته می‌شود	ویژگی بسط از متناهی‌بودن جمله و مصداقی‌بودن معنا، یعنی وابستگی ارزش صدق به تفسیر نمادهای به‌کاررفته، نتیجه می‌شود
+OLP-0206	partially isomorphic	تا حدی همریخت	به‌طور جزئی ایزومرف
+OLP-0206	has an enumerable model	شمارای مدل داشته باشد	مدلی شمارا داشته باشد
+OLP-0223	if i codes such a notation [for a unary primitive recursive function]	تابع ... که اگر i کد یک نمادگذاری است، آن نمادگذاری با i کد شده است	اگر i کد نمادگذاریِ یک تابع یک‌موضعی و بازگشتی اولیه باشد، f_i همان تابع است؛ در غیر این صورت تابع ثابت0.
+OLP-0229	Rigorously; fully rigorous definitions	به‌طور صوری؛ تعریف‌های کاملاً صوری	با تعریف دقیق؛ تعریف‌های کامل و دقیق
+OLP-0230	record of the computation of a function given by some definition for a given input	محاسبه‌ی تابعی را که با تعریفی معین روی ورودی معینی داده شده است	محاسبه‌ی تابعی را برای یک تعریف معین و ورودی معین
+OLP-0232	prepends the fixed inputs to the input string	نخست ... را به رشته‌ی ورودی می‌افزاید	... را به ابتدای رشته‌ی ورودی می‌افزاید
+OLP-0243	answers to whether or not elements are in B ... in A	پرسش‌های عضویت اعضای در ...	پرسش‌های عضویت در ... (does not presuppose that queried numbers are already members).
+OLP-0244	as hard or harder than A	هم‌اندازه‌ی A یا دشوارتر از آن	به‌اندازه‌ی A دشوار یا از آن دشوارتر
+OLP-0244	more liberal than many-one reducibility, in which (1)...(2)...	این مفهوم ... آزادانه‌تر است؛ در آن ... (ambiguous antecedent to Turing reducibility)	این مفهوم محدودیت کمتری ... دارد. در کاهش‌پذیری چندبه‌یک، ...
+OLP-0248	whether or not h_x(y)≈h(x,y) is inC (function defined by the equation)	عضویت یا عدم عضویت h_x(y)≈h(x,y) درC (reads as membership of an equation)	عضویت یا عدم عضویت تابعی ... که با h_x(y)≈h(x,y) تعریف می‌شود، درC
+OLP-0254	head moves left, right, or stays put	به چپ، راست یا هیچ‌جا حرکت می‌کند	به‌ترتیب به چپ یا راست حرکت می‌کند یا سر جایش می‌ماند
+OLP-0254	one of a finite number of states	یکی از شمار متناهی حالت‌ها	یکی از حالت‌های خود است که تعدادشان متناهی است
+OLP-0256	You can simply be careful ... never overwrites	مراقب باشید هرگز ... (unqualified command despite permissive convention)	می‌توانید ... مراقب باشید که هرگز ...
+OLP-0259	it is ready to accept input (on finishing its computation)	آماده‌ی پذیرفتن ورودی است (can read as receiving a newinput)	ورودی را پذیرفته است
+OLP-0265	not every function ... can be computable	هر تابعی ... نمی‌تواند محاسبه‌پذیر باشد (ambiguous universal negation)	همه‌ی توابع ... محاسبه‌پذیر نیستند (not all)
+OLP-0265	the set ... is only denumerable	شمارای نامتناهی.	شمارای نامتناهی است.
+OLP-0265	given ... a first-order formula, is guaranteed to halt	یک فرمول ... تضمین شود متوقف شود	هر فرمول ... حتماً متوقف شود
+OLP-0276	is viewed as posing overly severe restrictions	محدودیت‌هایی ... تحمیل می‌کند (unqualified authorial assertion)	چنین ارزیابی می‌شود که ... (preserves attributed evaluation)
+OLP-0276	a combinatorial problem	مسئله‌ای ترکیبی	مسئله‌ای ترکیبیاتی
+OLP-0276	finitary methods	روش‌های متناهی	روش‌های متناهی‌گرایانه
+OLP-0277	defining when a set (e.g., a set of sentences) is decidable	تعریف زمان جمله‌هابودن یک مجموعه (مثلاً مجموعه‌ای از تصمیم‌پذیرها)	تعریف تصمیم‌پذیریِ یک مجموعه، مثلاً مجموعه‌ای از جمله‌ها
+OLP-0277	The natural language in which to express	زبان طبیعیِ بیان	زبان مناسب برای بیان (a suitable formal language, not a natural language)
+OLP-0277	enumeration; computable enumeration	برشمردنی؛ برشمردنی محاسبه‌پذیر	شمارش؛ شمارشی محاسبه‌پذیر, while preserving glossary c.e. compound
+OLP-0278	that it represents all computable functions	یعنی بازنمایی می‌کند همه‌ی ...	یعنی بازنماییِ همه‌ی ...
+OLP-0278	our goal is to represent these functions	هدف ما بازنمایی می‌کنند این توابع	هدف ما بازنماییِ این توابع
+OLP-0279	represents every decidable relation/property	هر رابطه را بازنمایی می‌کند و آن رابطه تصمیم‌پذیر است (repeated across theorem/proof/corollary)	هر رابطه/ویژگیِ تصمیم‌پذیر را بازنمایی می‌کند/کند
+OLP-0279	the sentence it derives	جملهای را که اشتقاق	جمله‌ای را که نتیجه‌ی آن است
+OLP-0281	infinitely many function [symbols] of each arity n	برای هر آریتیِ n بی‌نهایت تابع‌ها	برای هر تعداد موضعِ n بی‌نهایت نماد تابعی
+OLP-0284	formation sequence of formulas	از فرمولها ... بدون تکرار ... در این صورت هر s_i زیرفرمولی ...	دنباله‌ای از رخدادهای زیرفرمول‌ها با ترتیب وابستگی؛ صرف نبود تکرار کافی نیست
+OLP-0288	by the deduction theorem, this is the case if ...	این درست است هرگاه ... (one-direction wording in an equivalence argument)	این هم‌ارز است با اینکه ... برقرار باشد (both directions verified)
+OLP-0288	formulas ... derivations are primitive recursive	گودل اشتقاق‌های بازگشتی اولیه‌اند	گودل اشتقاق‌ها بازگشتی اولیه‌اند
+OLP-0648	projections	تصویرها	افکنش‌ها
+OLP-0647	projections	تصویرها	افکنش‌ها
+OLP-0647	weaker than saying that Q proves ... (which is false)	زیرا گزاره‌ی اخیر کاذب است.	ادعای اثبات‌پذیریِ این فرمول در این نظریه نادرست است.
+OLP-0311	The procedure is computationally infeasible	این روش از نظر محاسباتی شدنی نیست.	این روش از نظر هزینه‌ی محاسباتی عملی نیست.
+OLP-0314	since diag is computable, it is representable in Q	چون diag محاسبه‌پذیر و بازنمایی‌پذیر است، بازنمایی آن انجام می‌شود	چون diag محاسبه‌پذیر است، در Q با فرمول مشخص بازنمایی‌پذیر است.
+OLP-0318	tedious and uninteresting	ملال‌آور و بی‌فایده	خسته‌کننده و کم‌جاذبه
+OLP-0716	every arity n	با هر مرتبه‌ی n	با تعداد موضعِ دلخواه n
+OLP-0328	for some c1,...,ck	برای c1,...,ck داشته باشیم	عناصری مانند c1,...,ck وجود داشته باشند که
+OLP-0335	sentences with denumerable but no nonenumerable models	جمله‌هایی که شمارای نامتناهی مدل دارند	جمله‌هایی که مدل شمارای نامتناهی دارند
+OLP-0368			
+OLP-0421	But here we have just a single instance of T that fails in M; other instances, e.g. Box not p→not p are true.	اینجا فقط یک نمونه‌ی~\Ax{T} در~$\mModel{M}$ شکست می‌خورد	اینجا فقط کاذب بودن یک نمونه‌ی~\Ax{T} در~$\mModel{M}$ را نشان داده‌ایم
+OLP-0422	not every model in which T is true is reflexive	هر مدلی که~\Ax{T} در آن صادق است بازتابی نیست	مدلی که~\Ax{T} در آن صادق است لزوماً بازتابی نیست
+OLP-0423	We prove the contrapositive / We proceed contrapositively.	نقیض حکم را اثبات می‌کنیم / به شیوه‌ی نقیض پیش می‌رویم	عکس نقیض حکم را اثبات می‌کنیم.
+OLP-0425	not every equivalence relation is universal	هر رابطه‌ی هم‌ارزی کلی نیست	هر رابطه‌ی هم‌ارزی لزوماً کلی نیست
+OLP-0425	For the other direction, we argue contrapositively.	برای جهت دیگر، به نقیض استدلال می‌کنیم	برای جهت دیگر، عکس نقیض را اثبات می‌کنیم.
+OLP-0426	Not every frame property definable by modal formulas is first-order definable.	هر خاصیت قاب که با فرمول‌های موجهاتی تعریف‌پذیر است، تعریف‌پذیر مرتبه‌ی اول نیست.	برخی خواص قاب‌ها که با فرمول‌های موجهاتی تعریف‌پذیرند، در مرتبه‌ی اول تعریف‌پذیر نیستند.
+OLP-0426	not every monadic second-order sentence of the form A-prime is equivalent to a first-order sentence	هر جمله‌ی مرتبه‌ی دوم یکانی به‌صورت A-prime با یک جمله‌ی مرتبه‌ی اول هم‌ارز نیست	چنین نیست که هر جمله‌ی مرتبه‌ی دوم یکانی به صورت A-prime با یک جمله‌ی مرتبه‌ی اول هم‌ارز باشد
+OLP-0428	a derivation of a formula is a sequence of formulas	اشتقاق از فرمول دنباله‌ای از فرمولهاست	اشتقاقِ یک فرمول دنباله‌ای از فرمول‌هاست
+OLP-0428	the set of derivable formulas forms a normal modal logic, and any derivable formula...	مجموعه‌ی اشتقاق‌پذیرها ... و هر اشتقاق‌پذیر فرمول	مجموعه‌ی فرمول‌های اشتقاق‌پذیر ... و هر فرمول اشتقاق‌پذیر
+OLP-0430	a Sigma-derivation ofB	یک Sigma-اشتقاق ازB	اشتقاقی درSigma برایB
+OLP-0430	Combine the derivation ofC with that ofC→B.	اشتقاقC را با اثباتC→B ترکیب کنید	اشتقاقC را با اشتقاقC→B ترکیب کنید
+OLP-0434	denoted by a subscripted diamond	با لوزیِ زیرنویس‌دار نشان داده می‌شود	با نوشتن لوزی در زیرنویس نشان داده می‌شود
+OLP-0436	A derivation system is called sound	اشتقاق دستگاه هنگامی صحیح نامیده می‌شود	دستگاه اشتقاق هنگامی صحیح نامیده می‌شود
+OLP-0440	Proceed contrapositively	به نقیض پیش بروید	عکس نقیض این بند را ثابت می‌کنیم.
+OLP-0442	complete	تمام‌بودن / تمام است	کامل‌بودن / کامل است
+OLP-0442	contrapositive	نقیض آن	عکس نقیض این حکم
+OLP-0442	countermodel	مثال نقض / مثالی نقض	پادمدل / پادمدلی
+OLP-0445	valuation/assignment V^Sigma in the modal model	تخصیص	ارزش‌گذاری
+OLP-0449	The symmetry proof has a complete direct definition in the Diamond-only branch.	The Persian places هم‌ارز است outside theBox switch, leaving theDiamond-only branch without the other side of an equivalence.	Both branches now explicitly relate the desired reversed accessibility condition toDiamondDelta⊆Delta prime.
+OLP-0451	We cannot obviously test whether a modal formula is true in all models.	اما آشکارا نمی‌توانیم بیازماییم	اما هنوز روشن نیست چگونه باید بیازماییم
+OLP-0461	If every branch in a tableau is closed, the entire tableau is closed. A closed tableau constitutes a derivation.	اگر همه‌ی شاخه‌های تابلوی بسته باشند، کل تابلوی بسته است. تابلوی بسته، اشتقاقای است	اگر همه‌ی شاخه‌های یک تابلو بسته باشند، کل تابلو بسته است. تابلوی بسته اشتقاقی است
+OLP-0510	The current English display groups the class argument as [{[w]}].	Repeated [[w]] and [[v]] optional world arguments in the expanded Persian proof.	[{[w]}] and [{[v]}], preserving each full equivalence-class argument.
+OLP-0520	contingently true or contingently false	به‌طور ممکن صادق یا به‌طور ممکن کاذب	عبارت‌هایی که صدق یا کذبشان ضروری نیست
+OLP-0527	is a communist, and not a traitor	کمونیست و خائن نیست	کمونیست است و خائن نیست
+OLP-0538	for any sets which were formed before stage S	هر مجموعه‌ای از مجموعه‌هایی که ...	هر انتخابی از مجموعه‌هایی که ...؛ collection is not presupposed to be a set.
+OLP-0551	the least element of A such that b≠f(b)	b یک عضو کمینه‌ی A باشد که b≠f(b)	b is the least member of the set of moved points, with all earlier members fixed.
+OLP-0572	We define a term μ	جمله‌ی μ را ...	ترم μ را ...
+OLP-0596	The no-stop argument only needs an injection of every ordinal into a fixed set.	$\cardless{\alpha}{A}$	$\cardle{\alpha}{A}$; a nonsurjective injection need not establish strict cardinal inequality.
+OLP-0603	a natural deduction or Fitch style derivation system	دستگاهِ اشتقاق طبیعی	دستگاه استنتاج طبیعی
+OLP-0605	distinguish and match the variables in the definition and the terms in the claim	متغیرهای تعریف و جمله‌های موجود در ادعای مورد اثبات	متغیرهای تعریف و ترم‌های موجود در ادعای مورد اثبات
+OLP-0605	we abbreviate this to “iff”	این را کوتاه می‌کنیم و «اگر و تنها اگر» می‌گوییم	در انگلیسی «اگر و تنها اگر» را به‌اختصار «iff» می‌نویسیم
+OLP-0607	You might think that this amounts to there being three possibilities	شاید تصور کنید این سخن سه امکان می‌دهد	شاید تصور کنید این دو فصل با این ادعای سه‌حالتی هم‌ارزند
+OLP-0611	feel like giving up	احساس می‌کنیم باید تسلیم شویم	احساس می‌کنیم دیگر نمی‌خواهیم ادامه دهیم
+OLP-0623	Duco cement (a clear glue)	سیمان دوکو، نوعی چسب شفاف	چسب شفاف دوکو (Duco)
+OLP-0627	in 1937 she became an editor for the Journal of Symbolic Logic	در 1937 سردبیر … شد	در سال ۱۹۳۷ به عضویت هیئت تحریریه‌ی … درآمد
+OLP-0627	the ghetto was cut off from the rest of the city and attended by armed guards	این محله از بقیه‌ی شهر جدا و با نگهبانان مسلح محاصره شد	این محله از بقیه‌ی شهر جدا بود و نگهبانان مسلح از آن مراقبت می‌کردند
+OLP-0628	she continued to audit mathematics classes	آزادانه در کلاس‌های ریاضی حاضر می‌شد	به‌صورت مستمع آزاد در کلاس‌های ریاضی شرکت می‌کرد
+OLP-0628	thousands of miles apart	با وجود هزاران کیلومتر فاصله	با وجود هزاران مایل فاصله
+OLP-0630	Tarski had a thirst for knowledge from a young age	تارسکی از جوانی تشنه‌ی دانش بود	تارسکی از سنین کم علاقه‌ی زیادی به یادگیری داشت
+OLP-0631	Turing developed (what is now called) the Turing machine as an attempt to precisely define the notion of a computable function	چیزی را ساخت که امروزه «ماشین تورینگ» نامیده می‌شود	مدلی را ارائه کرد که امروزه «ماشین تورینگ» نامیده می‌شود
+OLP-0633	Tim Button's Open Set Theory text	نظریه‌ی مجموعه‌های باز	متن آزاد نظریه‌ی مجموعه‌ها (Open Set Theory)
+OLP-0634	This is not an anachronistic concern	این نگرانی ناهم‌زمان با تاریخ نیست	این ایراد را فقط با نگاه امروزی مطرح نمی‌کنیم
+OLP-0720	basic naive set theory	نظریه‌ی مقدماتی مجموعه‌های ساده	مبانی نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها

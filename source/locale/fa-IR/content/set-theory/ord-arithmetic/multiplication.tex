@@ -4,9 +4,9 @@
 
 \olfileid{sth}{ord-arithmetic}{mult}
 
-\olsection{ضربِ ترتیبی}
+\olsection{ضرب اردینال‌ها}
 
-اکنون به ضرب ترتیبی می‌پردازیم و آن را تقریباً همانند جمع ترتیبی
+اکنون به ضرب اردینال‌ها می‌پردازیم و آن را تقریباً همانند جمع اردینال‌ها
 بررسی می‌کنیم. فرض کنید می‌خواهیم $\alpha$ را در~$\beta$ ضرب کنیم.
 برای این کار می‌توانید شبکه‌ای مستطیلی با پهنای $\alpha$ و ارتفاع
 $\beta$ تصور کنید؛ حاصل‌ضربِ $\alpha$ و $\beta$ با پیمودن هر سطر و
@@ -19,62 +19,65 @@ $\beta$ تصور کنید؛ حاصل‌ضربِ $\alpha$ و $\beta$ با پیم�
 ضرب دکارتیِ $\alpha$ و $\beta$ به کار ببریم:
 
 \begin{defn}
-برای هر دو عدد ترتیبیِ $\alpha, \beta$، حاصل‌ضرب آن‌ها برابر است با
+برای هر دو اردینال $\alpha, \beta$، حاصل‌ضرب آن‌ها با رابطه‌ی
 $\alpha \ordtimes \beta =
-\ordtype{\alpha \times \beta, \rlexless}$.
+\ordtype{\alpha \times \beta, \rlexless}$ تعریف می‌شود.
 \end{defn}
 \noindent
 باز باید تأیید کنیم که این تعریف خوش‌صورت است:
 
 \begin{lem}\ollabel{ordtimeslessiswo}
-$\tuple{\alpha \times \beta, \rlexless}$ برای هر دو عدد ترتیبیِ
-$\alpha$ و $\beta$ یک خوش‌ترتیب است.
+$\tuple{\alpha \times \beta, \rlexless}$ برای هر دو اردینال
+$\alpha$ و $\beta$ یک خوش‌ترتیبی است.
 \end{lem}
 
 \begin{proof}
-دقیقاً مانند \olref[add]{ordsumlessiswo}.
+برهان دقیقاً مانند برهان~\olref[add]{ordsumlessiswo} است.
 \end{proof}
 \noindent
 اثبات رفتار بازگشتی زیر نیز دشوار نیست:
 
 \begin{lem}\ollabel{ordtimesrecursion}
-برای هر دو عدد ترتیبیِ $\alpha, \beta$:
+برای هر دو اردینال $\alpha, \beta$، روابط زیر برقرارند:
 \begin{align*}
 	\alpha \ordtimes 0 &= 0\\
 	\alpha \ordtimes (\beta \ordplus 1) &=
 		(\alpha \ordtimes \beta) \ordplus \alpha\\
 	\alpha  \ordtimes \beta &=
-		\supstrict_{\delta < \beta}(\alpha \ordtimes \delta) &&
-		\text{هرگاه $\beta$ عدد ترتیبیِ حدی باشد}.
+		\bigcup_{\delta < \beta}(\alpha \ordtimes \delta) &&
+		\text{هرگاه $\beta$ اردینال حدی باشد}.
 \end{align*}
 \end{lem}
+اگر عامل نخست صفر باشد، همه‌ی حاصل‌ضرب‌های پیشین صفرند و اجتماع آن‌ها
+نیز صفر است. اگر عامل نخست ناصفر باشد، این حاصل‌ضرب‌ها اکیداً صعودی‌اند
+و در ورودی حدی، اجتماع آن‌ها با کمترین کران بالای اکیدشان برابر است.
 
 \begin{proof}
 به‌عنوان تمرین واگذار می‌شود.
 \end{proof}
 
-در واقع، درست مانند حالت جمع، می‌توانستیم ضرب ترتیبی را با این
+در واقع، درست مانند حالت جمع، می‌توانستیم ضرب اردینال‌ها را با این
 معادلات بازگشتی تعریف کنیم، نه با یک تعریف مستقیم. باز هم مانند جمع،
 برخی رفتارها آشنا هستند:
 
 \begin{lem}\ollabel{ordinalmultiplicationisnice}
-اگر $\alpha, \beta, \gamma$ اعداد ترتیبی باشند، آن‌گاه:
+اگر $\alpha, \beta, \gamma$ اردینال باشند، روابط زیر برقرارند:
 \begin{enumerate}
 	\item\ollabel{ordtimes1} اگر $\alpha \neq 0$ و
 	$\beta < \gamma$، آن‌گاه
-	$\alpha \ordtimes \beta < \alpha \ordtimes \gamma$؛
+	$\alpha \ordtimes \beta < \alpha \ordtimes \gamma$ برقرار است؛
 	\item\ollabel{ordtimes2} اگر $\alpha \neq 0$ و
 	$\alpha \ordtimes \beta = \alpha\ordtimes\gamma$، آن‌گاه
-	$\beta = \gamma$؛
+	$\beta = \gamma$ برقرار است؛
 	\item\ollabel{ordtimes3}
 	$\alpha \ordtimes (\beta \ordtimes \gamma) =
-	(\alpha \ordtimes \beta) \ordtimes \gamma$؛
+	(\alpha \ordtimes \beta) \ordtimes \gamma$ برقرار است؛
 	\item\ollabel{ordtimes4} اگر $\alpha \leq \beta$، آن‌گاه
-	$\alpha \ordtimes \gamma \leq \beta \ordtimes \gamma$؛
+	$\alpha \ordtimes \gamma \leq \beta \ordtimes \gamma$ برقرار است؛
 	\item\ollabel{ordtimes5}
 	$\alpha \ordtimes (\beta \ordplus \gamma) =
 	(\alpha \ordtimes \beta )\ordplus
-	(\alpha\ordtimes \gamma)$.
+	(\alpha\ordtimes \gamma)$ برقرار است.
 \end{enumerate}
 \end{lem}
 
@@ -84,27 +87,27 @@ $\alpha$ و $\beta$ یک خوش‌ترتیب است.
 
 می‌توانید نتایج دیگری را به دلخواه اثبات کنید (یا در منابع
 بیابید). اما با توجه به
-\olref[ord-arithmetic][add]{ordsumnotcommute}، نتیجهٔ زیر نباید
+\olref[ord-arithmetic][add]{ordsumnotcommute}، نتیجه‌ی زیر نباید
 غافلگیرکننده باشد:
 
 \begin{prop}
-ضرب ترتیبی جابجایی‌پذیر نیست:
-$2 \ordtimes \omega = \omega < \omega \ordtimes 2$
+ضرب اردینال‌ها جابجایی‌پذیر نیست:
+$2 \ordtimes \omega = \omega < \omega \ordtimes 2$ برقرار است.
 \end{prop}
 
 \begin{proof}
 $2 \ordtimes \omega = \supstrict_{n < \omega}(2\ordtimes n) =
 \omega \in \supstrict_{n < \omega}(\omega \ordplus n) =
-\omega \ordplus \omega = \omega \ordtimes 2$.
+\omega \ordplus \omega = \omega \ordtimes 2$ برقرار است.
 \end{proof}
 \noindent
-دلیل شهودی باز هم کاملاً سرراست است. برای محاسبهٔ
+دلیل شهودی باز هم کاملاً سرراست است. برای محاسبه‌ی
 $2 \ordtimes \omega$، هر عدد طبیعی را با دو شیء جایگزین می‌کنید.
-اگر صرفاً همهٔ عددهای «نیمه» را میان اعداد طبیعی درج کنید نیز همان
-نوع ترتیب را به دست می‌آورید؛ یعنی ترتیب طبیعی روی
+اگر صرفاً همه‌ی عددهای «نیمه» را میان اعداد طبیعی درج کنید نیز همان
+نوع ترتیبی را به دست می‌آورید؛ یعنی ترتیب طبیعی روی
 $\Setabs{\nicefrac{n}{2}}{n \in \omega}$ را در نظر بگیرید. با این
-بیان، آشکار است که نوع ترتیب با نوع ترتیبِ خودِ $\omega$ یکسان است.
-اما برای محاسبهٔ $\omega \ordtimes 2$، دو نسخه از $\omega$ را
+بیان، آشکار است که نوع ترتیبی با نوع ترتیبیِ خودِ $\omega$ یکسان است.
+اما برای محاسبه‌ی $\omega \ordtimes 2$، دو نسخه از $\omega$ را
 یکی پس از دیگری می‌گذارید.
 
 \begin{prob}

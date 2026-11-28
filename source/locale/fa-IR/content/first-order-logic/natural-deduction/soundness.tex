@@ -13,53 +13,52 @@
 \olsection{صحت}
 
 \begin{explain}
-دستگاه !!^a{derivation}، مانند استنتاج طبیعی، \emph{صحیح} است اگر
-نتواند چیزهایی را که در واقع نتیجه نمی‌شوند !!{derive} کند. بنابراین،
-صحت نوعی خاصیت ایمنی تضمین‌شده برای دستگاه‌های !!{derivation} است.
-بسته به اینکه کدام خاصیت برهان‌نظری محل بحث باشد، برای نمونه می‌خواهیم
+دستگاه اشتقاق، مانند استنتاج طبیعی، \emph{صحیح} است اگر
+نتواند چیزهایی را که در واقع نتیجه نمی‌شوند اشتقاق کند. بنابراین،
+صحت نوعی تضمین برای درستی عملکرد دستگاه‌های اشتقاق است.
+بسته به اینکه کدام خاصیتِ مربوط به نظریه‌ی برهان محل بحث باشد، برای نمونه می‌خواهیم
 بدانیم که
 \begin{enumerate}
-\item هر !!{derivable}~!!{sentence}، \iftag{FOL}{معتبر}{همان‌گو} است؛
-\item اگر !!a{sentence} از چند جملهٔ دیگر !!{derivable} باشد، پیامد
+\item هر جمله‌ی اشتقاق‌پذیر، \iftag{FOL}{معتبر}{همیشه‌درست} است؛
+\item اگر جمله‌ای از چند جمله‌ی دیگر اشتقاق‌پذیر باشد، نتیجه‌ی منطقیِ
   آن‌ها نیز هست؛
-\item اگر مجموعه‌ای از !!{sentence}s ناسازگار باشد، ارضاناپذیر است.
+\item اگر مجموعه‌ای از جمله‌ها ناسازگار باشد، ارضاناپذیر است.
 \end{enumerate}
-این‌ها خواص مهم دستگاه !!a{derivation} هستند. اگر هر یک از آن‌ها برقرار
-نباشد، دستگاه !!{derivation} معیوب است---زیرا بیش از اندازه !!{derive}
-می‌کند. ازاین‌رو، اثبات صحت دستگاه !!{derivation} اهمیتی اساسی دارد.
+این‌ها خواص مهم دستگاه اشتقاق هستند. اگر هر یک از آن‌ها برقرار
+نباشد، دستگاه اشتقاق معیوب است، زیرا بیش از اندازه اشتقاق
+می‌کند. ازاین‌رو، اثبات صحت دستگاه اشتقاق اهمیتی اساسی دارد.
 \end{explain}
 
 \begin{thm}[صحت]
 \ollabel{thm:soundness}
-اگر $!A$~!!{derivable} باشد از فرض‌های !!{undischarged}~$\Gamma$، آنگاه
-$\Gamma \Entails !A$.
+اگر $!A$ از فرض‌های رفع‌نشده در~$\Gamma$ اشتقاق‌پذیر باشد، آنگاه
+$\Gamma \Entails !A$ برقرار است.
 \end{thm}
 
 \begin{proof}
-فرض کنید $\delta$ یک !!a{derivation} از $!A$ باشد. با استقرا بر تعداد
+فرض کنید $\delta$ اشتقاقی برای $!A$ باشد. با استقرا بر تعداد
 استنتاج‌ها در~$\delta$ پیش می‌رویم.
 
-برای پایهٔ استقرا، ادعا را هنگامی نشان می‌دهیم که تعداد استنتاج‌ها~$0$
-است. در این حالت، $\delta$ تنها از یک !!{sentence}~$!A$، یعنی یک فرض،
-تشکیل می‌شود. آن فرض !!{undischarged} است، زیرا فرض‌ها تنها به‌وسیلهٔ
-استنتاج‌ها !!{discharged} می‌شوند و هیچ استنتاجی وجود ندارد. پس هر
-\iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-که همهٔ فرض‌های !!{undischarged} برهان را ارضا کند، ~$!A$ را نیز ارضا
+برای پایه‌ی استقرا، ادعا را هنگامی نشان می‌دهیم که تعداد استنتاج‌ها~$0$
+است. در این حالت، $\delta$ تنها از یک جمله‌ی~$!A$، یعنی یک فرض،
+تشکیل می‌شود. آن فرض رفع‌نشده است، زیرا تنها استنتاج‌ها می‌توانند فرض‌ها را رفع کنند و هیچ استنتاجی وجود ندارد. پس هر
+\iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$}
+که همه‌ی فرض‌های رفع‌نشده‌ی برهان را ارضا کند، ~$!A$ را نیز ارضا
 می‌کند.
 
 اکنون به گام استقرا می‌پردازیم. فرض کنید $\delta$ شامل~$n$ استنتاج
-باشد. مقدمه یا مقدمات پایین‌ترین استنتاج !!{derive}d می‌شوند با استفاده
-از !!{derivation}s فرعی‌ای که هر یک کمتر از~$n$ استنتاج دارند. فرض
+باشد. مقدمه یا مقدمات پایین‌ترین استنتاج با استفاده از
+اشتقاق‌های فرعی‌ای اشتقاق می‌شوند که هر یک کمتر از~$n$ استنتاج دارند. فرض
 استقرا را می‌پذیریم: مقدمات پایین‌ترین استنتاج از فرض‌های
-!!{undischarged}~!!{derivation}s فرعی‌ای نتیجه می‌شوند که به آن مقدمات ختم
-می‌شوند. باید نشان دهیم نتیجهٔ~$!A$ از فرض‌های !!{undischarged} کل
+رفع‌نشده‌ی~اشتقاق‌های فرعی‌ای نتیجه می‌شوند که به آن مقدمات ختم
+می‌شوند. باید نشان دهیم نتیجه‌ی~$!A$ از فرض‌های رفع‌نشده‌ی کل
 برهان نتیجه می‌شود.
 
 حالت‌ها را برحسب نوع پایین‌ترین استنتاج متمایز می‌کنیم. نخست استنتاج‌های
 ممکن با تنها یک مقدمه را بررسی می‌کنیم.
 
 \begin{enumerate}
-\item فرض کنید آخرین استنتاج \Intro{\lnot} باشد: !!{derivation} صورت
+\item فرض کنید آخرین استنتاج \Intro{\lnot} باشد: اشتقاق صورت
   زیر را دارد:
   \begin{prooftree}
     \AxiomC{$\Gamma, \Discharge{!A}{n}$}
@@ -68,22 +67,22 @@ $\Gamma \Entails !A$.
     \DischargeRule{\Intro{\lnot}}{n}
     \UnaryInfC{$\lnot !A$}
   \end{prooftree}
-  بنا بر فرض استقرا، $\lfalse$ از فرض‌های !!{undischarged}
+  بنا بر فرض استقرا، $\lfalse$ از فرض‌های رفع‌نشده‌ی
   $\Gamma \cup \{!A\}$ در~$\delta_1$ نتیجه می‌شود. یک
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+  \iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$}
   را در نظر بگیرید. باید نشان دهیم اگر
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$، آنگاه
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$. برای برهان خلف فرض کنید
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$، اما
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$؛ یعنی
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. این بدان معنا می‌بود که
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma \cup \{!A\}}$. این امر با فرض
-  استقرای ما منافات دارد. پس
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$.
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ برقرار باشد، آنگاه
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$ برقرار است. برای برهان خلف فرض کنید
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ برقرار باشد، اما
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$ نیز برقرار باشد؛ یعنی
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ برقرار باشد. در این صورت
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma \cup \{!A\}}$ برقرار است. این امر با فرض
+  استقرا تناقض دارد. پس
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$ برقرار است.
 
 \item آخرین استنتاج \Elim{\land} است: دو صورت وجود دارد؛ می‌توان $!A$
-  یا $!B$ را از مقدمهٔ $!A \land !B$ استنتاج کرد. حالت نخست را در نظر
-  بگیرید. !!{derivation}~$\delta$ چنین است:
+  یا $!B$ را از مقدمه‌ی $!A \land !B$ استنتاج کرد. حالت نخست را در نظر
+  بگیرید. اشتقاق~$\delta$ چنین است:
   \begin{prooftree}
     \AxiomC{$\Gamma$}
     \RightLabel{$\delta_1$}
@@ -91,23 +90,23 @@ $\Gamma \Entails !A$.
     \RightLabel{\Elim{\land}}
     \UnaryInfC{$!A$}
   \end{prooftree}
-  بنا بر فرض استقرا، $!A \land !B$ از فرض‌های !!{undischarged}
+  بنا بر فرض استقرا، $!A \land !B$ از فرض‌های رفع‌نشده‌ی
   ~$\Gamma$ در~$\delta_1$ نتیجه می‌شود. یک
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+  \iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$}
   را در نظر بگیرید. باید نشان دهیم اگر
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$، آنگاه
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. فرض کنید
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$. بنا بر فرض استقرایمان
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ برقرار باشد، آنگاه
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ برقرار است. فرض کنید
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ برقرار باشد. بنا بر فرض استقرا
   ($\Gamma \Entails !A \land !B$)، می‌دانیم که
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$. بنا بر تعریف،
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ هرگاه و تنها هرگاه
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ و
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. (حالت استنتاج $!B$ از
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ برقرار است. بنا بر تعریف،
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ برقرار است اگر و تنها اگر
+  هر دو رابطه‌ی $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ و
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ برقرار باشند. (حالت استنتاج $!B$ از
   $!A \land !B$ نیز به همین صورت بررسی می‌شود.)
 
 \item آخرین استنتاج \Intro{\lor} است: دو صورت وجود دارد؛ می‌توان
-  $!A \lor !B$ را از مقدمهٔ~$!A$ یا مقدمهٔ~$!B$ استنتاج کرد. حالت نخست
-  را در نظر بگیرید. !!{derivation} صورت زیر را دارد:
+  $!A \lor !B$ را از مقدمه‌ی~$!A$ یا مقدمه‌ی~$!B$ استنتاج کرد. حالت نخست
+  را در نظر بگیرید. اشتقاق صورت زیر را دارد:
   \begin{prooftree}
     \AxiomC{$\Gamma$}
     \RightLabel{$\delta_1$}
@@ -115,20 +114,20 @@ $\Gamma \Entails !A$.
     \RightLabel{\Intro{\lor}}
     \UnaryInfC{$!A \lor !B$}
   \end{prooftree}
-  بنا بر فرض استقرا، $!A$ از فرض‌های !!{undischarged}~$\Gamma$ در
+  بنا بر فرض استقرا، $!A$ از فرض‌های رفع‌نشده‌ی~$\Gamma$ در
   ~$\delta_1$ نتیجه می‌شود. یک
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+  \iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$}
   را در نظر بگیرید. باید نشان دهیم اگر
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$، آنگاه
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$. فرض کنید
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$؛ آنگاه
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$، زیرا $\Gamma \Entails !A$
-  (فرض استقرا). پس باید
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ برقرار باشد، آنگاه
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$ برقرار است. فرض کنید
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ برقرار باشد؛ آنگاه
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ برقرار است، زیرا بنا بر فرض استقرا
+  $\Gamma \Entails !A$ برقرار است. پس باید
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$ نیز برقرار باشد. (حالت
   استنتاج $!A \lor !B$ از~$!B$ نیز به همین صورت بررسی می‌شود.)
 
 \item آخرین استنتاج \Intro{\lif} است: $!A \lif !B$ از زیربرهانی با
-  فرض~$!A$ و نتیجهٔ~$!B$ استنتاج می‌شود؛ یعنی:
+  فرض~$!A$ و نتیجه‌ی~$!B$ استنتاج می‌شود؛ یعنی:
   \begin{prooftree}
     \AxiomC{$\Gamma, \Discharge{!A}{n}$}
     \RightLabel{$\delta_1$}
@@ -136,20 +135,20 @@ $\Gamma \Entails !A$.
     \DischargeRule{\Intro{\lif}}{n}
     \UnaryInfC{$!A \lif !B$}
   \end{prooftree}
-  بنا بر فرض استقرا، $!B$ از فرض‌های !!{undischarged} در~$\delta_1$،
-  یعنی $\Gamma \cup \{!A\} \Entails !B$، نتیجه می‌شود. یک
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
-  را در نظر بگیرید. فرض‌های !!{undischarged} در~$\delta$ فقط $\Gamma$
+  بنا بر فرض استقرا، $!B$ از فرض‌های رفع‌نشده در~$\delta_1$
+  نتیجه می‌شود؛ یعنی $\Gamma \cup \{!A\} \Entails !B$ برقرار است. یک
+  \iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$}
+  را در نظر بگیرید. فرض‌های رفع‌نشده در~$\delta$ همان $\Gamma$
   هستند، زیرا $!A$ در آخرین استنتاج رفع می‌شود. پس باید نشان دهیم
-  $\Gamma \Entails !A \lif !B$. برای برهان خلف، فرض کنید برای یک
-  \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}،
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ اما
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$. پس
+  $\Gamma \Entails !A \lif !B$ برقرار است. برای برهان خلف، فرض کنید برای یک
+  \iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$}،
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ برقرار باشد، اما
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$ نیز برقرار باشد. پس
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ و
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$. اما بنا بر فرض، $!B$ پیامد
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$ برقرارند. اما بنا بر فرض، $!B$ نتیجه‌ی منطقیِ
   $\Gamma \cup \{!A\}$ است؛ یعنی
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$، که تناقض است. پس
-  $\Gamma \Entails !A \lif !B$.
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ برقرار است، که به تناقض می‌انجامد. پس
+  $\Gamma \Entails !A \lif !B$ برقرار است.
 
 \item آخرین استنتاج \FalseInt است: در اینجا $\delta$ به صورت زیر پایان
   می‌یابد:
@@ -160,15 +159,15 @@ $\Gamma \Entails !A$.
     \RightLabel{\FalseInt}
     \UnaryInfC{$!A$}
   \end{prooftree}
-  بنا بر فرض استقرا، $\Gamma \Entails \lfalse$. باید نشان دهیم
-  $\Gamma \Entails !A$. خلاف آن را فرض کنید؛ آنگاه برای یک
+  بنا بر فرض استقرا، $\Gamma \Entails \lfalse$ برقرار است. باید نشان دهیم
+  $\Gamma \Entails !A$ برقرار است. خلاف آن را فرض کنید؛ آنگاه برای یک
   ~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ داریم
     $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ و
     $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$. اما همواره
-    $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$؛ پس این بدان معناست که
-    $\Gamma \Entails/ \lfalse$، برخلاف فرض استقرا.
+    $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$ برقرار است؛ پس
+    $\Gamma \Entails/ \lfalse$ برقرار خواهد بود، که با فرض استقرا تناقض دارد.
 
-\item آخرین استنتاج \FalseCl است: تمرین.
+\item آخرین استنتاج \FalseCl است. این حالت را به‌عنوان تمرین اثبات کنید.
 
 \iftag{FOL}{
 \item آخرین استنتاج \Intro{\lforall} است: در این صورت $\delta$ صورت
@@ -180,35 +179,35 @@ $\Gamma \Entails !A$.
     \RightLabel{\Intro{\lforall}}
     \UnaryInfC{$\lforall[x][!A(x)]$}
   \end{prooftree}
-  بنا بر فرض استقرا، مقدمهٔ $!A(a)$ پیامد فرض‌های !!{undischarged}
-  ~$\Gamma$ است. یک ساختار، یعنی $\Struct{M}$، را در نظر بگیرید که
-  $\Sat{M}{\Gamma}$. باید نشان دهیم $\Sat{M}{\lforall[x][!A(x)]}$.
-  چون $\lforall[x][!A(x)]$~!!a{sentence} است، باید نشان دهیم برای هر
-  انتساب متغیری~$s$، $\Sat{M}{!A(x)}[s]$
+  بنا بر فرض استقرا، مقدمه‌ی $!A(a)$ نتیجه‌ی منطقیِ فرض‌های رفع‌نشده‌ی
+  ~$\Gamma$ است. ساختاری مانند $\Struct{M}$ را در نظر بگیرید که
+  $\Sat{M}{\Gamma}$ برقرار باشد. باید نشان دهیم $\Sat{M}{\lforall[x][!A(x)]}$ برقرار است.
+  چون $\lforall[x][!A(x)]$ یک جمله است، باید نشان دهیم برای هر
+  انتساب متغیری~$s$، رابطه‌ی $\Sat{M}{!A(x)}[s]$ برقرار است
   (\olref[syn][ass]{prop:sat-quant}). چون $\Gamma$ سراسر از جمله‌ها
-  تشکیل می‌شود، $\Sat{M}{!B}[s]$ برای همهٔ $!B \in \Gamma$، بنا بر
-  \olref[syn][sat]{defn:satisfaction}. فرض کنید $\Struct{M'}$
-  مانند $\Struct{M}$ باشد جز آنکه $\Assign{a}{M'} = s(x)$. چون $a$ در
-  ~$\Gamma$ رخ نمی‌دهد، $\Sat{M'}{\Gamma}$ بنا بر
-  \olref[syn][ext]{cor:extensionality-sent}. چون
-  $\Gamma \Entails !A(a)$، داریم $\Sat{M'}{!A(a)}$. چون
-  $!A(a)$~!!a{sentence} است، $\Sat{M'}{!A(a)}[s]$ بنا بر
-  \olref[syn][ass]{prop:sentence-sat-true}.
-  $\Sat{M'}{!A(x)}[s]$ هرگاه و تنها هرگاه $\Sat{M'}{!A(a)}$ بنا بر
-  \olref[syn][ext]{prop:ext-formulas} (به یاد آورید $!A(a)$ فقط
-  $\Subst{!A(x)}{a}{x}$ است). پس $\Sat{M'}{!A(x)}[s]$. چون $a$ در
+  تشکیل می‌شود، بنا بر \olref[syn][sat]{defn:satisfaction}، برای همه‌ی $!B \in \Gamma$،
+  رابطه‌ی $\Sat{M}{!B}[s]$ برقرار است. فرض کنید $\Struct{M'}$
+  مانند $\Struct{M}$ باشد، جز آنکه $\Assign{a}{M'} = s(x)$ برقرار باشد. چون $a$ در
+  ~$\Gamma$ رخ نمی‌دهد، بنا بر \olref[syn][ext]{cor:extensionality-sent}،
+  رابطه‌ی $\Sat{M'}{\Gamma}$ برقرار است. چون
+  $\Gamma \Entails !A(a)$ برقرار است، داریم $\Sat{M'}{!A(a)}$. چون
+  $!A(a)$ یک جمله است، بنا بر \olref[syn][ass]{prop:sentence-sat-true}،
+  رابطه‌ی $\Sat{M'}{!A(a)}[s]$ برقرار است.
+  بنا بر \olref[syn][ext]{prop:ext-formulas}، رابطه‌ی $\Sat{M'}{!A(x)}[s]$
+  برقرار است اگر و تنها اگر $\Sat{M'}{!A(a)}$ برقرار باشد (به یاد آورید $!A(a)$ همان
+  $\Subst{!A(x)}{a}{x}$ است). پس $\Sat{M'}{!A(x)}[s]$ برقرار است. چون $a$ در
   ~$!A(x)$ رخ نمی‌دهد، بنا بر \olref[syn][ext]{prop:extensionality}،
-  $\Sat{M}{!A(x)}[s]$. اما $s$ انتساب متغیری دلخواه بود، پس
-  $\Sat{M}{\lforall[x][!A(x)]}$.
+  رابطه‌ی $\Sat{M}{!A(x)}[s]$ برقرار است. اما $s$ انتساب متغیری دلخواه بود، پس
+  $\Sat{M}{\lforall[x][!A(x)]}$ برقرار است.
 
-\item آخرین استنتاج \Intro{\lexists} است: تمرین.
+\item آخرین استنتاج \Intro{\lexists} است. این حالت را به‌عنوان تمرین اثبات کنید.
 
-\item آخرین استنتاج \Elim{\forall} است: تمرین.
+\item آخرین استنتاج \Elim{\forall} است. این حالت را به‌عنوان تمرین اثبات کنید.
 }{}
 \end{enumerate}
 
 اکنون استنتاج‌های ممکن با چند مقدمه را بررسی می‌کنیم:
-\Elim{\lor}، \Intro{\land}، \iftag{FOL}{\Elim{\lif} و
+\Elim{\lor}، \Intro{\land}، \Elim{\lnot}، \iftag{FOL}{\Elim{\lif} و
   \Elim{\lexists}}{و \Elim{\lif}}.
 \begin{enumerate}
 
@@ -224,23 +223,23 @@ $\Gamma \Entails !A$.
     \RightLabel{\Intro{\land}}
     \BinaryInfC{$!A \land !B$}
   \end{prooftree}
-  بنا بر فرض استقرا، $!A$ از فرض‌های !!{undischarged}~$\Gamma_1$ در
-  ~$\delta_1$ و $!B$ از فرض‌های !!{undischarged}~$\Gamma_2$ در
-  ~$\delta_2$ نتیجه می‌شود. فرض‌های !!{undischarged} در~$\delta$ برابر
+  بنا بر فرض استقرا، $!A$ از فرض‌های رفع‌نشده‌ی~$\Gamma_1$ در
+  ~$\delta_1$ و $!B$ از فرض‌های رفع‌نشده‌ی~$\Gamma_2$ در
+  ~$\delta_2$ نتیجه می‌شود. فرض‌های رفع‌نشده در~$\delta$ همان
   $\Gamma_1 \cup \Gamma_2$ هستند، پس باید نشان دهیم
-  $\Gamma_1 \cup \Gamma_2 \Entails !A \land !B$. یک
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
-  را با $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$ در
-  نظر بگیرید. چون $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1}$، باید
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$، زیرا $\Gamma_1 \Entails !A$؛
-  و چون $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_2}$، داریم
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$، زیرا $\Gamma_2 \Entails !B$.
-  در مجموع، $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$.
+  $\Gamma_1 \cup \Gamma_2 \Entails !A \land !B$ برقرار است. یک
+  \iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$}
+  را در نظر بگیرید که $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$ برقرار باشد.
+  چون $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1}$ برقرار است، باید
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ برقرار باشد، زیرا $\Gamma_1 \Entails !A$ برقرار است؛
+  و چون $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_2}$ برقرار است، داریم
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$، زیرا $\Gamma_2 \Entails !B$ برقرار است.
+  در نتیجه، $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ برقرار است.
 
-\item آخرین استنتاج \Elim{\lor} است: تمرین.
+\item آخرین استنتاج \Elim{\lor} است. این حالت را به‌عنوان تمرین اثبات کنید.
 
 \item آخرین استنتاج \Elim{\lif} است. $!B$ از مقدمات $!A \lif !B$ و
-  ~$!A$ استنتاج می‌شود. !!{derivation}~$\delta$ چنین است:
+  ~$!A$ استنتاج می‌شود. اشتقاق~$\delta$ چنین است:
   \begin{prooftree}
     \AxiomC{$\Gamma_1$}
     \RightLabel{$\delta_1$}
@@ -251,44 +250,44 @@ $\Gamma \Entails !A$.
     \RightLabel{\Elim{\lif}}
     \BinaryInfC{$!B$}
   \end{prooftree}
-  بنا بر فرض استقرا، $!A \lif !B$ از فرض‌های !!{undischarged}
+  بنا بر فرض استقرا، $!A \lif !B$ از فرض‌های رفع‌نشده‌ی
   ~$\Gamma_1$ در~$\delta_1$ نتیجه می‌شود و $!A$ از فرض‌های
-  !!{undischarged}~$\Gamma_2$ در~$\delta_2$ نتیجه می‌شود. یک
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
+  رفع‌نشده‌ی~$\Gamma_2$ در~$\delta_2$ نتیجه می‌شود. یک
+  \iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$}
   را در نظر بگیرید. باید نشان دهیم اگر
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup
-    \Gamma_2}$، آنگاه $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. فرض کنید
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$. چون
-  $\Gamma_1 \Entails !A \lif !B$،
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$. چون
-  $\Gamma_2 \Entails !A$، داریم $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
-  این بدان معناست که $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ (زیرا اگر
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$، چون
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$، می‌داشتیم
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$، برخلاف
-  ~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$).
+    \Gamma_2}$ برقرار باشد، آنگاه $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ برقرار است. فرض کنید
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$ برقرار باشد. چون
+  $\Gamma_1 \Entails !A \lif !B$ برقرار است،
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$ نیز برقرار است. چون
+  $\Gamma_2 \Entails !A$ برقرار است، داریم $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
+  این بدان معناست که $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ برقرار است (زیرا اگر
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$ برقرار باشد، چون
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ برقرار است، خواهیم داشت
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$، که با
+  ~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$ تناقض دارد).
 
-\item آخرین استنتاج \Elim{\lnot} است: تمرین.
+\item آخرین استنتاج \Elim{\lnot} است. این حالت را به‌عنوان تمرین اثبات کنید.
 
-\tagitem{FOL}{آخرین استنتاج \Elim{\lexists} است: تمرین.}{}
+\tagitem{FOL}{آخرین استنتاج \Elim{\lexists} است. این حالت را به‌عنوان تمرین اثبات کنید.}{}
 \end{enumerate}
 \end{proof}
 
 \tagprob{FOL}
 \begin{prob}
-اثبات \olref[fol][ntd][sou]{thm:soundness} را کامل کنید.
+برهان \olref[fol][ntd][sou]{thm:soundness} را کامل کنید.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-اثبات \olref[pl][ntd][sou]{thm:soundness} را کامل کنید.
+برهان \olref[pl][ntd][sou]{thm:soundness} را کامل کنید.
 \end{prob}
 \tagendprob
 
 \begin{cor}
 \ollabel{cor:weak-soundness}
-اگر $\Proves !A$، آنگاه $!A$~\iftag{FOL}{معتبر}{همان‌گو} است.
+اگر $\Proves !A$ برقرار باشد، آنگاه $!A$~\iftag{FOL}{معتبر}{همیشه‌درست} است.
 \end{cor}
 
 \begin{cor}
@@ -298,13 +297,13 @@ $\Gamma \Entails !A$.
 
 \begin{proof}
 عکس نقیض را ثابت می‌کنیم. فرض کنید $\Gamma$ سازگار نباشد. در این صورت
-$\Gamma \Proves \lfalse$؛ یعنی !!a{derivation} از $\lfalse$ از فرض‌های
-!!{undischarged} در~$\Gamma$ وجود دارد. بنا بر \olref{thm:soundness}،
-هر \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-که $\Gamma$ را ارضا کند باید $\lfalse$ را ارضا کند. چون
-$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$ برای هر
-\iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}، هیچ
-\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}ی نمی‌تواند $\Gamma$ را ارضا
+$\Gamma \Proves \lfalse$ برقرار است؛ یعنی اشتقاقی برای $\lfalse$ از فرض‌های
+رفع‌نشده در~$\Gamma$ وجود دارد. بنا بر \olref{thm:soundness}،
+هر \iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$}
+که $\Gamma$ را ارضا کند باید $\lfalse$ را ارضا کند. چون برای هر
+\iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$}، رابطه‌ی
+$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$ برقرار است، هیچ
+\iftag{FOL}{ساختاری مانند $\Struct{M}$}{ارزش‌گذاری‌ای مانند $\pAssign{v}$} نمی‌تواند $\Gamma$ را ارضا
 کند؛ یعنی $\Gamma$ ارضاپذیر نیست.
 \end{proof}
 

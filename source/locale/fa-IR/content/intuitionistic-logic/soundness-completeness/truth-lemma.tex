@@ -10,74 +10,74 @@
 
 \olsection{لم صدق}
 
-لم زیر ارضا در مدل کانونی را به اینکه کدام !!{formula}ها
-!!{element}های مجموعهٔ اول~$\Delta$ هستند مرتبط می‌کند.
+لم زیر صدق در مدل کانونی را به عضویت فرمول‌ها در مجموعه‌های اولی که از
+$\Delta$ می‌سازیم مرتبط می‌کند.
 
 \begin{lem}\ollabel{lem:truth}
   اگر~$\Delta$ اول باشد، آنگاه~$\mSat{M(\Delta)}{!A}[\sigma]$ اگر و تنها
-  اگر~$\Delta(\sigma) \Proves !A$.
+  اگر~$\Delta(\sigma) \Proves !A$ برقرار است.
 \end{lem}
 
 \begin{proof}
-  با استقرا بر~$!A$.
+  برهان را با استقرا بر~$!A$ پیش می‌بریم.
   \begin{enumerate}
     \item \indcase{!A}{\lfalse}{چون~$\Delta(\sigma)$ اول است، سازگار
-      است، پس~$\Delta(\sigma) \Proves/ \indfrm$. بنا بر تعریف،
-      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}
-    \item \indcase{!A}{p}{بنا بر تعریف~$\mSat{{}}{}$،
+      است، پس~$\Delta(\sigma) \Proves/ \indfrm$ برقرار است. بنا بر تعریف،
+      $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.}
+    \item \indcase{!A}{p}{بنا بر تعریف~$\mSat{{}}{}$ و ارزش‌گذاری و بسته‌بودن مجموعه‌ی اول نسبت به اشتقاق،
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$ اگر و تنها اگر
-      $\sigma \in V(p)$؛ یعنی~$\Delta(\sigma) \Proves \indfrm$.}
+      $\sigma \in V(p)$؛ یعنی~$\Delta(\sigma) \Proves \indfrm$ برقرار است.}
     \item \indcase{!A}{\lnot !B}{این حالت همان حالت شرطی با
       $!C = \lfalse$ است. اگر~$\Delta(\sigma) \Proves/ \lnot !B$،
-      آنگاه~$\Delta(\sigma) \cup \{!B\} \Proves/ \lfalse$. برای~$n$
+      آنگاه~$\Delta(\sigma) \cup \{!B\} \Proves/ \lfalse$ برقرار است. برای~$n$
       چنان‌که~$\tuple{!B_n,!C_n}=\tuple{!B,\lfalse}$، جهان~$\sigma.n$
       امتدادی است که در آن~$\Delta(\sigma.n) \Proves !B$ و
-      $\Delta(\sigma.n) \Proves/ \lfalse$. بنا بر فرض استقرا،
+      $\Delta(\sigma.n) \Proves/ \lfalse$ برقرار است. بنا بر فرض استقرا،
       $\mSat{M(\Delta)}{!B}[\sigma.n]$؛ پس
-      $\mSat/{M(\Delta)}{\lnot !B}[\sigma]$. برعکس، اگر
+      $\mSat/{M(\Delta)}{\lnot !B}[\sigma]$ برقرار است. برعکس، اگر
       $\Delta(\sigma) \Proves \lnot !B$ و~$R\sigma\sigma'$، آنگاه
       $\Delta(\sigma) \subseteq \Delta(\sigma')$؛ بنابراین
       $\Delta(\sigma') \Proves/ !B$، زیرا~$\Delta(\sigma')$ سازگار
-      است. بنا بر فرض استقرا، $\mSat/{M(\Delta)}{!B}[\sigma']$. پس
-      $\mSat{M(\Delta)}{\lnot !B}[\sigma]$.}
+      است. بنا بر فرض استقرا، $\mSat/{M(\Delta)}{!B}[\sigma']$ برقرار است. پس
+      $\mSat{M(\Delta)}{\lnot !B}[\sigma]$ برقرار است.}
     \item \indcase{!A}{!B \land
       !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ اگر و تنها اگر
       $\mSat{M(\Delta)}{!B}[\sigma]$ و
-      $\mSat{M(\Delta)}{!C}[\sigma]$. بنا بر فرض استقرا،
+      $\mSat{M(\Delta)}{!C}[\sigma]$ برقرار است. بنا بر فرض استقرا،
       $\mSat{M(\Delta)}{!B}[\sigma]$ اگر و تنها اگر
       $\Delta(\sigma) \Proves !B$، و برای~$!C$ نیز به همین ترتیب.
       اما~$\Delta(\sigma) \Proves !B$ و
       $\Delta(\sigma) \Proves !C$ اگر و تنها اگر
-      $\Delta(\sigma) \Proves \indfrm$.}
+      $\Delta(\sigma) \Proves \indfrm$ برقرار است.}
     \item \indcase{!A}{!B \lor
       !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ اگر و تنها اگر
       $\mSat{M(\Delta)}{!B}[\sigma]$ یا
-      $\mSat{M(\Delta)}{!C}[\sigma]$. بنا بر فرض استقرا، این شرط اگر
+      $\mSat{M(\Delta)}{!C}[\sigma]$ برقرار است. بنا بر فرض استقرا، این شرط برقرار است اگر
       و تنها اگر~$\Delta(\sigma) \Proves !B$ یا
-      $\Delta(\sigma) \Proves !C$. باید نشان دهیم این شرط به نوبهٔ خود
-      اگر و تنها اگر~$\Delta(\sigma) \Proves \indfrm$. جهت چپ به راست
+      $\Delta(\sigma) \Proves !C$ برقرار است. باید نشان دهیم این شرط به نوبه‌ی خود
+      برقرار است اگر و تنها اگر~$\Delta(\sigma) \Proves \indfrm$ برقرار است. جهت چپ به راست
       روشن است. جهت راست به چپ از اول‌بودن~$\Delta(\sigma)$ نتیجه
       می‌شود.}
     \item \indcase{!A}{!B \lif !C}{نخست عکس نقیضِ جهت چپ به راست را
-      ثابت می‌کنیم. فرض کنید~$\Delta(\sigma) \Proves/ !B \lif !C$.
-      آنگاه~$\Delta(\sigma) \cup \{!B\} \Proves/ !C$ نیز. چون برای
+      ثابت می‌کنیم. فرض کنید~$\Delta(\sigma) \Proves/ !B \lif !C$ برقرار باشد.
+      آنگاه~$\Delta(\sigma) \cup \{!B\} \Proves/ !C$ نیز برقرار است. چون برای
       یک~$n$، $\tuple{!B, !C}$ همان~$\tuple{!B_n, !C_n}$ است، داریم
       $\Delta(\sigma.n) = (\Delta(\sigma) \cup \{!B\})^*$، و
       $\Delta(\sigma.n) \Proves !B$ اما
-      $\Delta(\sigma.n) \Proves/ !C$. بنا بر فرض استقرا،
+      $\Delta(\sigma.n) \Proves/ !C$ برقرار است. بنا بر فرض استقرا،
       $\mSat{M(\Delta)}{!B}[\sigma.n]$ و
-      $\mSat/{M(\Delta)}{!C}[\sigma.n]$. چون~$R\sigma(\sigma.n)$، این
-      یعنی~$\mSat/{M(\Delta)}{\indfrm}[\sigma]$.
+      $\mSat/{M(\Delta)}{!C}[\sigma.n]$ برقرار است. چون~$R\sigma(\sigma.n)$، این
+      یعنی~$\mSat/{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.
 
       اکنون فرض کنید~$\Delta(\sigma) \Proves !B \lif !C$ و
-      $R\sigma\sigma'$. چون~$\Delta(\sigma) \subseteq
+      $R\sigma\sigma'$ برقرار باشد. چون~$\Delta(\sigma) \subseteq
       \Delta(\sigma')$، اگر~$\Delta(\sigma') \Proves !B$، آنگاه
-      $\Delta(\sigma') \Proves !C$. به بیان دیگر، برای هر~$\sigma'$
+      $\Delta(\sigma') \Proves !C$ برقرار است. به بیان دیگر، برای هر~$\sigma'$
       با~$R\sigma\sigma'$، یا~$\Delta(\sigma') \Proves/ !B$ یا
-      $\Delta(\sigma') \Proves !C$. بنا بر فرض استقرا، یعنی هرگاه
+      $\Delta(\sigma') \Proves !C$ برقرار است. بنا بر فرض استقرا، یعنی هرگاه
       $R\sigma\sigma'$، یا~$\mSat/{M(\Delta)}{!B}[\sigma']$ یا
       $\mSat{M(\Delta)}{!C}[\sigma']$؛ یعنی
-      $\mSat{M(\Delta)}{\indfrm}[\sigma]$.}
+      $\mSat{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.}
   \end{enumerate}
 \end{proof}
 

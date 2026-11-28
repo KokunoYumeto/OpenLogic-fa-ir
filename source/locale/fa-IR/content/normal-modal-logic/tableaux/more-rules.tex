@@ -8,10 +8,12 @@
 
 \olfileid{nml}{tab}{mru}
 
-\olsection{قواعد برای دیگر روابط دسترسی‌پذیری}
+\olsection{قواعد برای رابطه‌های دسترسیِ دیگر}
 
-برای پرداختن به منطق‌هایی که با روابط دسترسی‌پذیری ویژه تعیین می‌شوند،
-قواعد افزودهٔ~\olref{tab:more-rules} را در نظر می‌گیریم.
+برای پرداختن به منطق‌هایی که با رابطه‌های دسترسیِ خاص تعیین می‌شوند،
+قواعد افزوده‌ی~\olref{tab:more-rules} را در نظر می‌گیریم.
+اگر یکی از دو عملگر موجهاتی را با دیگری تعریف کرده باشیم، کاربرد قواعد مربوط
+به آن را با تعریف دوگانه و قواعد نقیض بسط می‌دهیم.
 
 \begin{table}
   \begin{center}
@@ -96,7 +98,7 @@
 \end{table}
 
 افزودن این قواعد، دستگاه‌هایی به دست می‌دهد که برای منطق‌های مذکور در
-\olref{tab:logics-rules} درست و کامل‌اند.
+\olref{tab:logics-rules} صحیح و کامل‌اند.
 
 \begin{table}
   \begin{center}
@@ -109,7 +111,7 @@
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}
       \\ \hline
-      $\Log{D} = \Log{KD}$ & سریال &
+      $\Log{D} = \Log{KD}$ & مسلسل &
       \iftag{prvBox}{D$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{D$\Diamond$}{}
@@ -152,14 +154,14 @@
       \\ \hline
     \end{tabular}
   \end{center}
-  \caption{قواعد !!^{tableau} برای منطق‌های موجهاتی گوناگون.}
+  \caption{قواعد تابلو برای منطق‌های موجهاتی گوناگون.}
   \ollabel{tab:logics-rules}
 \end{table}
 
 
 \begin{ex}
   تابلویی بسته ارائه می‌کنیم که نشان می‌دهد
-  $\Log{S5} \Proves \Box!A \lif \Box\Diamond!A$.
+  $\Log{S5} \Proves \Box!A \lif \Box\Diamond!A$ برقرار است.
   \begin{oltableau}
     [\pFmla{\False}{\Box\formula{A} \lif \Box\Diamond \formula{A}}{1},
       just = \TAss
@@ -184,7 +186,11 @@
 \end{ex}
 
 \begin{prob}
-!!{tableau}های بسته‌ای ارائه کنید که موارد زیر را نشان دهند:
+تابلوهای بسته‌ای ارائه کنید که موارد زیر را نشان دهند.
+برای تعیین قواعدِ قابل‌استفاده، از هم‌ارزی‌های اثبات‌شده‌ی دستگاه‌ها در
+\olref[prf][prs]{sec} و خاصیت‌های رده‌ی قاب‌های متناظر استفاده کنید.
+در هر مورد می‌توانید تمام قواعدِ مجاز برای آن رده را به کار ببرید؛
+برای دستگاه‌های هم‌ارز با~\Log{S5}، مجموعه‌قواعد کاملِ آن در جدول بالا منظور است.
   \begin{enumerate}
   \item $\Log{KT5} \Proves \Ax{B}$؛
   \item $\Log{KT5} \Proves \Ax{4}$؛

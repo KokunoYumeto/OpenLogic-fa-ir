@@ -11,41 +11,43 @@
 
 \olfileid{fol}{axd}{qpr}
 
-\olsection{\usetoken{S}{derivability} و سورها}
+\olsection{اشتقاق‌پذیری و سورها}
 
 \begin{explain}
-  قضیهٔ تمامیت همچنین مستلزم آن است که اشتقاق‌های اصل‌موضوعی واقعیت‌های
-  مربوط به~$\Proves$ را که در این بخش اثبات شده‌اند به دست دهند.
+  برای اثبات قضیه‌ی تمامیت، به این نیز نیاز داریم که بتوانیم خواصِ
+  مربوط به~$\Proves$ را که در این بخش می‌آوریم، برای اشتقاق‌های اصل‌موضوعی اثبات کنیم.
 \end{explain}
 
 \begin{thm}
-\ollabel{thm:strong-generalization} اگر $c$~!!a{constant}ای باشد که در
-$\Gamma$ یا $!A(x)$ رخ نمی‌دهد و $\Gamma \Proves !A(c)$، آنگاه
-$\Gamma \Proves \lforall[x][!A(x)]$.
+\ollabel{thm:strong-generalization} اگر $c$ ثابتی باشد که در
+$\Gamma$ یا $!A(x)$ رخ نمی‌دهد و $\Gamma \Proves !A(c)$ برقرار باشد، آنگاه
+$\Gamma \Proves \lforall[x][!A(x)]$ برقرار است.
 \end{thm}
 
 \begin{proof}
-بنا بر قضیهٔ استنتاج، $\Gamma \Proves \ltrue \lif !A(c)$. چون $c$ در
-$\Gamma$ یا~$\ltrue$ رخ نمی‌دهد، به دست می‌آوریم
-$\Gamma \Proves \ltrue \lif \lforall[x][!A(x)]$. همچنین
-$\Gamma \Proves \ltrue$؛ پس بنا بر \olref[ded]{prop:mp}،
-$\Gamma \Proves \lforall[x][!A(x)]$.
+اگر نماد صدق اختصاری باشد، در این برهان آن را با استفاده از فرمولی
+همیشه‌درست تعریف می‌کنیم که ثابت ویژه در آن رخ ندهد. بنا بر یکنوایی و
+قضیه‌ی استنتاج، $\Gamma \Proves \ltrue \lif !A(c)$ برقرار است. چون $c$ در
+$\Gamma$، صورت بازشده‌ی~$\ltrue$ یا ماتریسِ سور رخ نمی‌دهد، می‌توانیم قاعده‌ی سور را به کار ببریم و نتیجه بگیریم که
+$\Gamma \Proves \ltrue \lif \lforall[x][!A(x)]$ برقرار است. همچنین بنا بر
+\olref[prp]{ax:ltrue}، $\Gamma \Proves \ltrue$ برقرار است؛ پس بنا بر \olref[ded]{prop:mp}،
+$\Gamma \Proves \lforall[x][!A(x)]$ برقرار است.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
-برای هر ترم بستهٔ $t$:
+برای هر ترم بسته‌ی $t$:
 \begin{tagenumerate}{prvEx,prvAll}
-\tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
+\tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$ برقرار است.}{}
 
-\tagitem{prvAll}{$\lforall[x][!A(x)] \Proves !A(t)$.}{}
+\tagitem{prvAll}{$\lforall[x][!A(x)] \Proves !A(t)$ برقرار است.}{}
 \end{tagenumerate}
 \end{prop}
 
 \begin{proof}
 \begin{tagenumerate}{prvEx,prvAll}
-\tagitem{prvEx}{بنا بر \olref[qua]{ax:q2} و قضیهٔ استنتاج.}{}
-\tagitem{prvAll}{بنا بر \olref[qua]{ax:q1} و قضیهٔ استنتاج.}{}
+\tagitem{prvEx}{این حکم بنا بر \olref[qua]{ax:q2} و قضیه‌ی استنتاج برقرار است.}{}
+\tagitem{prvAll}{این حکم بنا بر \olref[qua]{ax:q1} و قضیه‌ی استنتاج برقرار است.}{}
 \end{tagenumerate}
 \end{proof}
 

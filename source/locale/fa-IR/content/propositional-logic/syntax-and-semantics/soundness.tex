@@ -8,22 +8,22 @@
 
 \olfileid{pl}{prp}{snd}
 
-\olsection{درستی منطق گزاره‌ای}
+\olsection{صحت منطق گزاره‌ای}
 
-\begin{thm}[درستی] 
+\begin{thm}[صحت] 
 \ollabel{thm:soundness} 
-اگر~$\Gamma\Proves!A$، آنگاه
-$\Gamma \Entails !A$. 
+اگر~$\Gamma\Proves!A$ برقرار باشد، آنگاه
+$\Gamma \Entails !A$ برقرار است. 
 \end{thm}
 
 \begin{proof} 
-بر اشتقاق~$!A$ از~$\Gamma$ استقرا می‌کنیم. اگر~$!A$ یک اصل باشد، آنگاه
-$\Entails !A$ و بنابراین، به طریق اولی، $\Gamma \Entails!A$. همچنین اگر
-$!A \in \Gamma$، آنگاه~$\Gamma \Entails!A$. برای گام استقرا، فرض کنید
+بر طول اشتقاق~$!A$ از~$\Gamma$ استقرا می‌کنیم. اگر~$!A$ یک اصل موضوع باشد، آنگاه
+$\Entails !A$ برقرار است و بنابراین، به طریق اولی، $\Gamma \Entails!A$ برقرار است. همچنین اگر
+$!A \in \Gamma$ برقرار باشد، آنگاه~$\Gamma \Entails!A$ برقرار است. برای گام استقرا، فرض کنید
 $!A$ با \emph{وضع مقدم} از~$!C$ و~$!C\lif!A$ به دست آمده باشد. فرض‌های
-استقرا به‌صراحت عبارت‌اند از~$\Gamma\Entails !C$ و
+استقرا عبارت‌اند از~$\Gamma\Entails !C$ و
 $\Gamma\Entails (!C\lif !A)$. بند سومِ
-\olref[sem]{prop:semanticalfacts} نتیجهٔ مطلوب را می‌دهد. 
+\olref[sem]{prop:semanticalfacts} نتیجه‌ی مطلوب را می‌دهد. 
 \end{proof}
 
 \begin{cor} 

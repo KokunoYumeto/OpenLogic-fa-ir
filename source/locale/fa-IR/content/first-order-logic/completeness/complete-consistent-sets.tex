@@ -14,75 +14,75 @@
       {\olfileid{fol}{com}{ccs}}
       {\olfileid{pl}{com}{ccs}}
 
-\olsection{مجموعه‌های کامل و سازگارِ \usetoken{P}{sentence}}
+\olsection{مجموعه‌های کامل و سازگار از جمله‌ها}
 
-\begin{defn}[مجموعهٔ کامل]
-\ollabel{def:complete-set} مجموعهٔ~$\Gamma$ از !!{sentence}s
-\emph{!!{complete}} است هرگاه و تنها هرگاه برای هر !!{sentence}~$!A$،
-یا $!A \in \Gamma$ یا $\lnot !A \in \Gamma$.
+\begin{defn}[مجموعه‌ی کامل]
+\ollabel{def:complete-set} مجموعه‌ی~$\Gamma$ از جمله‌ها
+\emph{کامل} است اگر و تنها اگر برای هر جمله‌ی~$!A$،
+دست‌کم یکی از دو رابطه‌ی $!A \in \Gamma$ و $\lnot !A \in \Gamma$ برقرار باشد.
 \end{defn}
 
 \begin{explain}
-مجموعه‌های !!^{complete} جمله‌ها هیچ پرسشی را بی‌پاسخ نمی‌گذارند. برای
-هر !!{sentence}~$!A$، مجموعهٔ~$\Gamma$ «می‌گوید» که $!A$ صادق است یا
-کاذب. اهمیت مجموعه‌های !!{complete} فراتر از اثبات قضیهٔ تمامیت است.
-برای نمونه، هر نظریه‌ای که !!{complete} و اصول‌موضوعه‌پذیر باشد همواره
+مجموعه‌های کامل از جمله‌ها هیچ پرسشی را بی‌پاسخ نمی‌گذارند. برای
+هر جمله‌ی~$!A$، مجموعه‌ی~$\Gamma$ «می‌گوید» که $!A$ صادق است یا
+کاذب. اهمیت مجموعه‌های کامل به برهان قضیه‌ی تمامیت محدود نمی‌شود.
+برای نمونه، هر نظریه‌ای که کامل و اصل‌موضوعی‌پذیر باشد همواره
 تصمیم‌پذیر است.
 \end{explain}
 
 \begin{explain}
-مجموعه‌های سازگارِ !!^{complete} در اثبات تمامیت اهمیت دارند، زیرا
-می‌توانیم تضمین کنیم که هر مجموعهٔ سازگارِ !!{sentence}s، یعنی
-$\Gamma$، در !!a{complete} مجموعهٔ سازگار~$\Gamma^*$ گنجانده می‌شود.
-!!^a{complete} مجموعهٔ سازگار برای هر !!{sentence}~$!A$ یا خود~$!A$ را
+مجموعه‌های سازگارِ کامل در برهان تمامیت اهمیت دارند، زیرا
+می‌توانیم تضمین کنیم که هر مجموعه‌ی سازگارِ جمله‌ها، یعنی
+$\Gamma$، در یک مجموعه‌ی سازگار کامل~$\Gamma^*$ گنجانده می‌شود.
+یک مجموعه‌ی سازگار کامل برای هر جمله‌ی~$!A$ یا خود~$!A$ را
 دربر دارد یا نقیض آن~$\lnot !A$ را، اما نه هر دو را. این امر به‌ویژه
-دربارهٔ \iftag{FOL}{!!{sentence}s اتمی}{متغیرهای گزاره‌ای} صادق است؛
-پس از !!a{complete} مجموعهٔ سازگار\iftag{FOL}{ در زبانی که به‌گونه‌ای
-مناسب با !!{constant}s گسترش یافته است}{}، می‌توانیم
-\iftag{FOL}{!!a{structure}}{!!a{valuation}} بسازیم که در آن
-\iftag{FOL}{تعبیر !!{predicate}s}{ارزش صدقِ نسبت‌داده‌شده به متغیرهای
-گزاره‌ای} بر پایهٔ این تعریف می‌شود که کدام
-\iftag{FOL}{!!{sentence}s اتمی}{!!{propositional variable}s}
+درباره‌ی \iftag{FOL}{جمله‌های اتمی}{متغیرهای گزاره‌ای} صادق است؛
+پس از یک مجموعه‌ی سازگار کامل\iftag{FOL}{ در زبانی که به‌گونه‌ای
+مناسب با ثابت‌ها بسط یافته است}{}، می‌توانیم
+\iftag{FOL}{ساختاری}{ارزش‌گذاری‌ای} بسازیم که در آن
+\iftag{FOL}{تفسیر محمول‌ها}{ارزش صدقِ نسبت‌داده‌شده به متغیرهای
+گزاره‌ای} بر پایه‌ی این تعریف می‌شود که کدام
+\iftag{FOL}{جمله‌های اتمی}{متغیرهای گزاره‌ای}
 در~$\Gamma^*$ هستند. سپس می‌توان نشان داد که این
-\iftag{FOL}{!!{structure}}{!!{valuation}} همهٔ !!{sentence}s
-در~$\Gamma^*$ (و ازاین‌رو همهٔ جمله‌های در~$\Gamma$) را صادق می‌سازد.
-اثبات این امر اخیر مستلزم آن است که $\lnot !A \in \Gamma^*$ هرگاه و
-تنها هرگاه $!A \notin \Gamma^*$، و $(!A \lor !B) \in \Gamma^*$ هرگاه
-و تنها هرگاه $!A \in \Gamma^*$ یا $!B \in \Gamma^*$، و جز این‌ها.
+\iftag{FOL}{ساختار}{ارزش‌گذاری} همه‌ی جمله‌های
+در~$\Gamma^*$ (و ازاین‌رو همه‌ی جمله‌های در~$\Gamma$) را صادق می‌سازد.
+برای اثبات این امر اخیر به این خواص نیاز داریم: $\lnot !A \in \Gamma^*$ برقرار است اگر و
+تنها اگر $!A \notin \Gamma^*$ برقرار باشد؛ $(!A \lor !B) \in \Gamma^*$ برقرار است اگر
+و تنها اگر $!A \in \Gamma^*$ یا $!B \in \Gamma^*$ برقرار باشد؛ و جز این‌ها.
 \end{explain}
 
-در ادامه، غالباً خواص بازتابی‌بودن، یکنواختی و تعدیِ~$\Proves$ را
-تلویحاً به کار خواهیم برد (بنگرید به
+در ادامه، غالباً خواص بازتابی‌بودن، یکنوایی و تعدیِ~$\Proves$ را
+تلویحاً به کار خواهیم برد (ببینید
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ptn:sec},prfND/{fol:ntd:ptn:sec},prfAX/{fol:axd:ptn:sec},prfTab/{fol:tab:ptn:sec}}}{%
   \tagrefs{prfSC/{pl:seq:ptn:sec},prfND/{pl:ntd:ptn:sec},prfAX/{pl:axd:ptn:sec},prfTab/{pl:tab:ptn:sec}}}).
 
 \begin{prop}
 \ollabel{prop:ccs}
-فرض کنید $\Gamma$ !!{complete} و سازگار باشد. آنگاه:
+فرض کنید $\Gamma$ کامل و سازگار باشد. آنگاه احکام زیر برای جمله‌ها برقرارند:
 \begin{enumerate}
-\item \ollabel{prop:ccs-prov-in} اگر $\Gamma \Proves !A$، آنگاه
-$!A \in \Gamma$.
+\item \ollabel{prop:ccs-prov-in} اگر $\Gamma \Proves !A$ برقرار باشد، آنگاه
+$!A \in \Gamma$ برقرار است.
 
-\tagitem{prvAnd}{\ollabel{prop:ccs-and} $!A \land !B \in \Gamma$
-  هرگاه و تنها هرگاه هم $!A \in \Gamma$ و هم $!B \in \Gamma$.}{}
+\tagitem{prvAnd}{\ollabel{prop:ccs-and} $!A \land !B \in \Gamma$ برقرار است
+  اگر و تنها اگر هر دو رابطه‌ی $!A \in \Gamma$ و $!B \in \Gamma$ برقرار باشند.}{}
 
-\tagitem{prvOr}{\ollabel{prop:ccs-or} $!A \lor !B \in \Gamma$ هرگاه و
-  تنها هرگاه یا $!A \in \Gamma$ یا $!B \in \Gamma$.}{}
+\tagitem{prvOr}{\ollabel{prop:ccs-or} $!A \lor !B \in \Gamma$ برقرار است اگر و
+  تنها اگر $!A \in \Gamma$ یا $!B \in \Gamma$ برقرار باشد.}{}
 
-\tagitem{prvIf}{\ollabel{prop:ccs-if} $!A \lif !B \in \Gamma$ هرگاه و
-  تنها هرگاه یا $!A \notin \Gamma$ یا $!B \in \Gamma$.}{}
+\tagitem{prvIf}{\ollabel{prop:ccs-if} $!A \lif !B \in \Gamma$ برقرار است اگر و
+  تنها اگر $!A \notin \Gamma$ یا $!B \in \Gamma$ برقرار باشد.}{}
 \end{enumerate}
 \end{prop}
 
 \begin{proof}
-در همهٔ موارد زیر فرض می‌کنیم $\Gamma$ !!{complete} و سازگار است.
+در همه‌ی موارد زیر فرض می‌کنیم $\Gamma$ کامل و سازگار است.
 \begin{enumerate}
-\item اگر $\Gamma \Proves !A$، آنگاه $!A \in \Gamma$.
+\item اگر $\Gamma \Proves !A$ برقرار باشد، آنگاه $!A \in \Gamma$ برقرار است.
 
-فرض کنید $\Gamma \Proves !A$. خلاف آن را فرض کنید، یعنی
-$!A \notin \Gamma$. چون $\Gamma$ !!{complete} است،
-$\lnot !A \in \Gamma$. بنا بر
+فرض کنید $\Gamma \Proves !A$ برقرار باشد. برای برهان خلف فرض کنید
+$!A \notin \Gamma$ برقرار باشد. چون $\Gamma$ کامل است،
+$\lnot !A \in \Gamma$ برقرار است. بنا بر
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:prv:prop:explicit-inc},
     prfND/{fol:ntd:prv:prop:explicit-inc},
@@ -93,14 +93,14 @@ $\lnot !A \in \Gamma$. بنا بر
     prfAX/{pl:axd:prv:prop:explicit-inc},
     prfTab/{pl:tab:prv:prop:explicit-inc}}}،
 $\Gamma$ ناسازگار است. این با فرض سازگاربودن~$\Gamma$ تناقض دارد.
-پس نمی‌تواند $!A \notin \Gamma$ باشد؛ بنابراین $!A \in \Gamma$.
+پس $!A \notin \Gamma$ نمی‌تواند برقرار باشد؛ بنابراین $!A \in \Gamma$ برقرار است.
 
 \tagitem{defAnd}{}{%
 \iftag{probAnd}{تمرین.}{%
-$!A \land !B \in \Gamma$ هرگاه و تنها هرگاه هم $!A \in \Gamma$ و هم
-$!B \in \Gamma$:
+$!A \land !B \in \Gamma$ برقرار است اگر و تنها اگر هر دو رابطه‌ی $!A \in \Gamma$ و
+$!B \in \Gamma$ برقرار باشند:
 
-برای جهت رو به جلو، فرض کنید $!A \land !B \in \Gamma$. آنگاه بنا بر
+برای جهت رو به جلو، فرض کنید $!A \land !B \in \Gamma$ برقرار باشد. آنگاه بنا بر
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-land},
     prfND/{fol:ntd:ppr:prop:provability-land},
@@ -110,11 +110,11 @@ $!B \in \Gamma$:
     prfND/{pl:ntd:ppr:prop:provability-land},
     prfAX/{pl:axd:ppr:prop:provability-land},
     prfTab/{pl:tab:ppr:prop:provability-land}}}، مورد~(1)،
-$\Gamma \Proves !A$ و $\Gamma \Proves !B$. بنا بر
-\olref{prop:ccs-prov-in}، $!A \in \Gamma$ و $!B \in \Gamma$، چنان‌که
+$\Gamma \Proves !A$ و $\Gamma \Proves !B$ برقرارند. بنا بر
+\olref{prop:ccs-prov-in}، $!A \in \Gamma$ و $!B \in \Gamma$ برقرارند، چنان‌که
 لازم بود.
 
-برای جهت عکس، بگذارید $!A \in \Gamma$ و $!B \in \Gamma$. بنا بر
+برای جهت عکس، فرض کنید $!A \in \Gamma$ و $!B \in \Gamma$ برقرار باشند. بنا بر
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-land},
     prfND/{fol:ntd:ppr:prop:provability-land},
@@ -124,16 +124,16 @@ $\Gamma \Proves !A$ و $\Gamma \Proves !B$. بنا بر
     prfND/{pl:ntd:ppr:prop:provability-land},
     prfAX/{pl:axd:ppr:prop:provability-land},
     prfTab/{pl:tab:ppr:prop:provability-land}}}، مورد~(2)،
-$\Gamma \Proves !A \land !B$. بنا بر \olref{prop:ccs-prov-in}،
-$!A \land !B \in \Gamma$.}}
+$\Gamma \Proves !A \land !B$ برقرار است. بنا بر \olref{prop:ccs-prov-in}،
+$!A \land !B \in \Gamma$ برقرار است.}}
 
 \tagitem{defOr}{}{%
 \iftag{probOr}{تمرین.}{%
-نخست نشان می‌دهیم اگر $!A \lor !B \in \Gamma$، آنگاه یا
-$!A \in \Gamma$ یا $!B \in \Gamma$. فرض کنید
-$!A \lor !B \in \Gamma$، اما $!A \notin \Gamma$ و
-$!B \notin \Gamma$. چون $\Gamma$ !!{complete} است،
-$\lnot !A \in \Gamma$ و $\lnot !B \in \Gamma$. بنا بر
+نخست نشان می‌دهیم اگر $!A \lor !B \in \Gamma$ برقرار باشد، آنگاه
+$!A \in \Gamma$ یا $!B \in \Gamma$ برقرار است. فرض کنید
+$!A \lor !B \in \Gamma$ برقرار باشد، اما هر دو رابطه‌ی $!A \notin \Gamma$ و
+$!B \notin \Gamma$ نیز برقرار باشند. چون $\Gamma$ کامل است،
+$\lnot !A \in \Gamma$ و $\lnot !B \in \Gamma$ برقرارند. بنا بر
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},
     prfND/{fol:ntd:ppr:prop:provability-lor},
@@ -144,9 +144,9 @@ $\lnot !A \in \Gamma$ و $\lnot !B \in \Gamma$. بنا بر
     prfAX/{pl:axd:ppr:prop:provability-lor},
     prfTab/{pl:tab:ppr:prop:provability-lor}}}،
 مورد~(1)، $\Gamma$ ناسازگار است، که تناقض است. پس یا
-$!A \in \Gamma$ یا $!B \in \Gamma$.
+$!A \in \Gamma$ یا $!B \in \Gamma$ برقرار است.
 
-برای جهت عکس، فرض کنید $!A \in \Gamma$ یا $!B \in \Gamma$. بنا بر
+برای جهت عکس، فرض کنید $!A \in \Gamma$ یا $!B \in \Gamma$ برقرار باشد. بنا بر
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},
     prfND/{fol:ntd:ppr:prop:provability-lor},
@@ -156,14 +156,14 @@ $!A \in \Gamma$ یا $!B \in \Gamma$.
     prfND/{pl:ntd:ppr:prop:provability-lor},
     prfAX/{pl:axd:ppr:prop:provability-lor},
     prfTab/{pl:tab:ppr:prop:provability-lor}}}، مورد~(2)،
-$\Gamma \Proves !A \lor !B$. بنا بر \olref{prop:ccs-prov-in}،
-$!A \lor !B \in \Gamma$، چنان‌که لازم بود.}}
+$\Gamma \Proves !A \lor !B$ برقرار است. بنا بر \olref{prop:ccs-prov-in}،
+$!A \lor !B \in \Gamma$ برقرار است، چنان‌که لازم بود.}}
 
 \tagitem{defIf}{}{%
 \iftag{probIf}{تمرین.}{%
-برای جهت رو به جلو، فرض کنید $!A \lif !B \in \Gamma$، و خلاف آن را
-فرض کنید، یعنی $!A \in \Gamma$ و $!B \notin \Gamma$. بنا بر این
-فرض‌ها، $!A \lif !B \in \Gamma$ و $!A \in \Gamma$. بنا بر
+برای جهت رو به جلو، فرض کنید $!A \lif !B \in \Gamma$ برقرار باشد. برای برهان خلف
+فرض کنید $!A \in \Gamma$ و $!B \notin \Gamma$ برقرار باشند. بنا بر این
+فرض‌ها، $!A \lif !B \in \Gamma$ و $!A \in \Gamma$ برقرارند. بنا بر
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif},
     prfND/{fol:ntd:ppr:prop:provability-lif},
@@ -173,11 +173,11 @@ $!A \lor !B \in \Gamma$، چنان‌که لازم بود.}}
     prfND/{pl:ntd:ppr:prop:provability-lif},
     prfAX/{pl:axd:ppr:prop:provability-lif},
     prfTab/{pl:tab:ppr:prop:provability-lif}}}، مورد~(1)،
-$\Gamma \Proves !B$. اما آنگاه بنا بر \olref{prop:ccs-prov-in}،
-$!B \in \Gamma$؛ و این با فرض $!B \notin \Gamma$ تناقض دارد.
+$\Gamma \Proves !B$ برقرار است. اما آنگاه بنا بر \olref{prop:ccs-prov-in}،
+$!B \in \Gamma$ برقرار است؛ و این با فرض $!B \notin \Gamma$ تناقض دارد.
 
-برای جهت عکس، نخست حالتی را در نظر بگیرید که $!A \notin \Gamma$.
-چون $\Gamma$ !!{complete} است، $\lnot !A \in \Gamma$. بنا بر
+برای جهت عکس، نخست حالتی را در نظر بگیرید که $!A \notin \Gamma$ برقرار است.
+چون $\Gamma$ کامل است، $\lnot !A \in \Gamma$ برقرار است. بنا بر
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif},
     prfND/{fol:ntd:ppr:prop:provability-lif},
@@ -187,10 +187,10 @@ $!B \in \Gamma$؛ و این با فرض $!B \notin \Gamma$ تناقض دارد.
     prfND/{pl:ntd:ppr:prop:provability-lif},
     prfAX/{pl:axd:ppr:prop:provability-lif},
     prfTab/{pl:tab:ppr:prop:provability-lif}}}، مورد~(2)،
-$\Gamma \Proves !A \lif !B$. باز بنا بر \olref{prop:ccs-prov-in}،
-به‌دست می‌آوریم که $!A \lif !B \in \Gamma$، چنان‌که لازم بود.
+$\Gamma \Proves !A \lif !B$ برقرار است. باز بنا بر \olref{prop:ccs-prov-in}،
+نتیجه می‌گیریم که $!A \lif !B \in \Gamma$ برقرار است، چنان‌که لازم بود.
 
-اکنون حالتی را در نظر بگیرید که $!B \in \Gamma$. بنا بر
+اکنون حالتی را در نظر بگیرید که $!B \in \Gamma$ برقرار است. بنا بر
 \iftag{FOL}{%
   \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif},
     prfND/{fol:ntd:ppr:prop:provability-lif},
@@ -200,20 +200,20 @@ $\Gamma \Proves !A \lif !B$. باز بنا بر \olref{prop:ccs-prov-in}،
     prfND/{pl:ntd:ppr:prop:provability-lif},
     prfTab/{pl:tab:ppr:prop:provability-lif},
     prfAX/{pl:axd:ppr:prop:provability-lif}}}،
-بار دیگر مورد~(2)، $\Gamma \Proves !A \lif !B$. بنا بر
-\olref{prop:ccs-prov-in}، $!A \lif !B \in \Gamma$.}}
+بار دیگر مورد~(2)، $\Gamma \Proves !A \lif !B$ برقرار است. بنا بر
+\olref{prop:ccs-prov-in}، $!A \lif !B \in \Gamma$ برقرار است.}}
 \end{enumerate}
 \end{proof}
 
 \tagprob{FOL}
 \begin{prob}
-اثبات \olref[fol][com][ccs]{prop:ccs} را کامل کنید.
+برهان \olref[fol][com][ccs]{prop:ccs} را کامل کنید.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-اثبات \olref[pl][com][ccs]{prop:ccs} را کامل کنید.
+برهان \olref[pl][com][ccs]{prop:ccs} را کامل کنید.
 \end{prob}
 \tagendprob
 

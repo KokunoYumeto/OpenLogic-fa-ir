@@ -8,10 +8,10 @@
 
 \olfileid{nml}{seq}{mru}
 
-\olsection{قواعد برای دیگر روابط دسترسی‌پذیری}
+\olsection{قواعد برای دیگر روابط دسترسی}
 
-برای پرداختن به منطق‌هایی که با روابط دسترسی‌پذیری ویژه تعیین می‌شوند،
-قواعد افزودهٔ~\olref{tab:more-rules} را در نظر می‌گیریم.
+برای پرداختن به منطق‌هایی که با روابط دسترسی ویژه تعیین می‌شوند،
+قواعد افزوده‌ی~\olref{tab:more-rules} را در نظر می‌گیریم.
 
 \iftag{prvBox}{\iftag{prvDiamond}{% [] and <> primitive
 \begin{table}
@@ -74,7 +74,7 @@
     \hline
     \end{tabular}
   \end{center}
-  \caption{قواعد موجهاتی بیشتر.}
+  \caption{قواعد موجهاتی دیگر.}
   \ollabel{tab:more-rules}
 \end{table}
 }{ % only [] primitive
@@ -115,7 +115,7 @@
     \hline
     \end{tabular}
   \end{center}
-  \caption{قواعد موجهاتی بیشتر.}
+  \caption{قواعد موجهاتی دیگر.}
   \ollabel{tab:more-rules}
 \end{table}
 }}{% only <> primitive
@@ -157,13 +157,13 @@
     \hline
     \end{tabular}
   \end{center}
-  \caption{قواعد موجهاتی بیشتر.}
+  \caption{قواعد موجهاتی دیگر.}
   \ollabel{tab:more-rules}
 \end{table}
 }
 
-افزودن این قواعد، دستگاه‌هایی به دست می‌دهد که برای منطق‌های مذکور در
-\olref{tab:logics-rules} درست و کامل‌اند.
+با افزودن این قواعد، دستگاه‌هایی حاصل می‌شوند که برای منطق‌های مذکور در
+\olref{tab:logics-rules} صحیح و کامل‌اند.
 
 \begin{table}
   \begin{center}
@@ -171,21 +171,21 @@
       \hline
       منطق & $R$ چنین است: & قواعد\\
       \hline
-      $\Log{T} = \Log{KT}$ & بازتابی & $\Box$,
+      $\Log{T} = \Log{KT}$ & بازتابی & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{، }\iftag{prvDiamond}{$\Diamond$}{}،
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}
       \\ \hline
-      $\Log{D} = \Log{KD}$ & سریال & $\Box$,
+      $\Log{D} = \Log{KD}$ & مسلسل & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{، }\iftag{prvDiamond}{$\Diamond$}{}،
       \iftag{prvBox}{%
         \iftag{prvDiamond}{D}{D$\Box$}}{D$\Diamond$}
       \\ \hline
-      $\Log{K4}$ & متعدی & $\Box$,
+      $\Log{K4}$ & متعدی & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{، }\iftag{prvDiamond}{$\Diamond$}{}،
       \iftag{prvBox}{4$\Box$}{}% 
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{4$\Diamond$}{}
       \\ \hline
-      $\Log{B} = \Log{KTB}$ & بازتابی، & $\Box$,
+      $\Log{B} = \Log{KTB}$ & بازتابی، & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{، }\iftag{prvDiamond}{$\Diamond$}{}،
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -194,7 +194,7 @@
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{B$\Diamond$}{}
       \\ \hline
-      $\Log{S4} = \Log{KT4}$ & بازتابی، & $\Box$,
+      $\Log{S4} = \Log{KT4}$ & بازتابی، & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{، }\iftag{prvDiamond}{$\Diamond$}{}،
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -203,7 +203,7 @@
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{4$\Diamond$}{}
       \\ \hline
-      $\Log{S5} = \Log{KT5}$ & بازتابی، & $\Box$,
+      $\Log{S5} = \Log{KT5}$ & بازتابی، & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{، }\iftag{prvDiamond}{$\Diamond$}{}،
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -221,7 +221,7 @@
 
 \iftag{prvBox}{
 \begin{ex}
-  یک !!{derivation} سکوئنت ارائه می‌کنیم که نشان می‌دهد
+  یک اشتقاق سکوئنت ارائه می‌کنیم که نشان می‌دهد
   $\Log{K4} \Proves \Ax{4}$؛ یعنی~$\Box!A \lif \Box\Box!A$.
   \begin{prooftree}
     \Axiom$\Box!A \fCenter \Box!A$
@@ -233,7 +233,7 @@
 \end{ex}
 }{\iftag{prvDiamond}{
 \begin{ex}
-  یک !!{derivation} سکوئنت ارائه می‌کنیم که نشان می‌دهد
+  یک اشتقاق سکوئنت ارائه می‌کنیم که نشان می‌دهد
   $\Log{K4} \Proves \Ax{4}$؛ یعنی~$\Diamond\Diamond!A \lif \Diamond!A$.
   \begin{prooftree}
     \Axiom$\Diamond!A \fCenter \Diamond!A$
@@ -247,7 +247,7 @@
 
 \iftag{prvBox}{\iftag{prvDiamond}{% <> and [] primitive
 \begin{ex}
-  یک !!{derivation} سکوئنت ارائه می‌کنیم که نشان می‌دهد
+  یک اشتقاق سکوئنت ارائه می‌کنیم که نشان می‌دهد
   $\Log{S5} \Proves \Ax{5}$؛ یعنی~$\Diamond!A \lif \Box\Diamond!A$.
   \begin{prooftree}
     \Axiom$\Diamond!A \fCenter \Diamond!A$
@@ -259,7 +259,7 @@
 \end{ex}
 }{% only Box primitive
 \begin{ex}
-  یک !!{derivation} سکوئنت ارائه می‌کنیم که نشان می‌دهد
+  یک اشتقاق سکوئنت ارائه می‌کنیم که نشان می‌دهد
   $\Log{S5} \Proves \Ax{5}$؛ یعنی~$\Diamond!A \lif \Box\Diamond!A$.
   \begin{prooftree}
     \Axiom$\Box\lnot!A \fCenter \Box\lnot!A$
@@ -275,7 +275,7 @@
 \end{ex}
 }}{% only <> prmitive
 \begin{ex}
-  یک !!{derivation} سکوئنت ارائه می‌کنیم که نشان می‌دهد
+  یک اشتقاق سکوئنت ارائه می‌کنیم که نشان می‌دهد
   $\Log{S5} \Proves \Ax{5}$؛ یعنی~$\Diamond!A \lif \Box\Diamond!A$.
   \begin{prooftree}
     \Axiom$\Diamond!A \fCenter\Diamond!A$
@@ -291,10 +291,10 @@
 \end{ex}
 }
 \begin{ex}
-حساب سکوئنت برای~\Log{S5} بدون قاعدهٔ~\Cut{} کامل نیست؛ برای نمونه،
+حساب سکوئنت ارائه‌شده برای~\Log{S5} بدون قاعده‌ی~\Cut{} کامل نیست؛ برای نمونه،
 \iftag{prvBox}{$\Diamond\Box !A \lif !A$}{$!A \lif
-\Box\Diamond !A$}، که در~$\Log{S5}$ معتبر است، بدون~\Cut{} اثباتی
-ندارد. این یک !!a{derivation} با استفاده از~\Cut{} است:
+\Box\Diamond !A$}، که در~$\Log{S5}$ معتبر است، بدون~\Cut{} برهانی
+ندارد. اشتقاق زیر از~\Cut{} استفاده می‌کند:
 \begin{prooftree}
 \iftag{prvBox}{\iftag{prvDiamond}{% both [] and <> primitive
 \Axiom$\Box !A \fCenter \Box!A$
@@ -336,7 +336,7 @@
 \UnaryInf$\lnot\Diamond!A , \Diamond!A \fCenter$
 \RightLabel{5$\Diamond$}
 \UnaryInf$\Diamond\lnot\Diamond!A , \Diamond!A\fCenter$
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$\Diamond!A, \Diamond\lnot\Diamond!A\fCenter $
 
 \RightLabel{\Cut}
@@ -350,7 +350,7 @@
 \end{ex}
 
 \begin{prob}
-!!{derivation}های سکوئنتی ارائه کنید که موارد زیر را نشان دهند:
+اشتقاق‌های سکوئنتی ارائه کنید که موارد زیر را نشان دهند:
   \begin{enumerate}
   \item $\Log{KT5} \Proves \Ax{B}$؛
   \item $\Log{KT5} \Proves \Ax{4}$؛

@@ -11,7 +11,7 @@
 \olsection{وارون‌پذیری قواعد}
 
 \begin{defn}
-قاعدهٔ~$R$،
+قاعده‌ی~$R$،
 \[
 \AxiomC{$S_1$}
 \AxiomC{$\dots$}
@@ -21,84 +21,84 @@
 \DisplayProof
 \]
 در یک دستگاه \emph{وارون‌پذیر} است هرگاه از~$\Proves S$ بتوان برای هر
-$i = 1$، \dots،~$n$ نتیجه گرفت که~$\Proves S_i$. این قاعده در دستگاه
-\emph{وارون‌پذیر با حفظ !!{height}} (یا
-\emph{!!{hp}-وارون‌پذیر}) است هرگاه از~$\Proves[n] S$ بتوان برای هر
-$i = 1$، \dots،~$n$ نتیجه گرفت که~$\Proves[n] S_i$.
+$i = 1$، \dots،~$n$ نتیجه گرفت که~$\Proves S_i$ برقرار است. این قاعده در دستگاه
+\emph{وارون‌پذیر با حفظ ارتفاع} (یا
+\emph{hp-وارون‌پذیر}) است هرگاه برای هر ارتفاع~$h$، از~$\Proves[h] S$ بتوان برای هر
+$i = 1$، \dots،~$n$ نتیجه گرفت که~$\Proves[h] S_i$ برقرار است.
 \end{defn}
 
 \begin{lem}\ollabel{lem:G3c-invert}
 قواعد~\Log{G3c} برای~$\lnot$، $\land$، $\lor$ و~$\lif$ با حفظ
-!!{height} وارون‌پذیرند؛ یعنی:
+ارتفاع وارون‌پذیرند؛ یعنی:
 \begin{enumerate}
   \item \RightR{\lnot}: اگر~$\Log{G3c} \Proves[n] \Gamma \Sequent
   \Delta, \lnot !A$، آنگاه~$\Log{G3c} \Proves[n] !A, \Gamma \Sequent
-  \Delta$.
+  \Delta$ برقرار است.
   \item \LeftR{\lnot}: اگر~$\Log{G3c} \Proves[n] \Gamma, \lnot !A
   \Sequent \Delta$، آنگاه~$\Log{G3c} \Proves[n] \Gamma \Sequent \Delta,
-  !A$.
+  !A$ برقرار است.
   \item \RightR{\land}: اگر~$\Log{G3c} \Proves[n] \Gamma \Sequent
   \Delta, !A \land !B$، آنگاه~$\Log{G3c} \Proves[n] \Gamma \Sequent
   \Delta, !A$ و~$\Log{G3c} \Proves[n] \Gamma \Sequent
-  \Delta, !B$.
+  \Delta, !B$ برقرارند.
   \item \LeftR{\land}: اگر~$\Log{G3c} \Proves[n] \Gamma, !A \land !B
   \Sequent \Delta$، آنگاه~$\Log{G3c} \Proves[n] !A, !B, \Gamma \Sequent
-  \Delta$.
+  \Delta$ برقرار است.
   \item \RightR{\lor}: اگر~$\Log{G3c} \Proves[n] \Gamma \Sequent
   \Delta, !A \lor !B$، آنگاه~$\Log{G3c} \Proves[n] \Gamma \Sequent
-  \Delta, !A, !B$.
+  \Delta, !A, !B$ برقرار است.
   \item \LeftR{\lor}: اگر~$\Log{G3c} \Proves[n] !A \lor !B, \Gamma
   \Sequent \Delta$، آنگاه~$\Log{G3c} \Proves[n] !A, \Gamma \Sequent
   \Delta$ و~$\Log{G3c} \Proves[n] !B, \Gamma \Sequent
-  \Delta$.
+  \Delta$ برقرارند.
   \item \RightR{\lif}: اگر~$\Log{G3c} \Proves[n] \Gamma \Sequent
   \Delta, !A \lif !B$، آنگاه~$\Log{G3c} \Proves[n] !A, \Gamma \Sequent
-  \Delta, !B$.
+  \Delta, !B$ برقرار است.
   \item \LeftR{\lif}: اگر~$\Log{G3c} \Proves[n] !A \lif !B, \Gamma
   \Sequent \Delta$، آنگاه~$\Log{G3c} \Proves[n] \Gamma \Sequent \Delta,
-  !A$ و~$\Log{G3c} \Proves[n] !B, \Gamma \Sequent \Delta$.
+  !A$ و~$\Log{G3c} \Proves[n] !B, \Gamma \Sequent \Delta$ برقرارند.
 \end{enumerate}
 \end{lem}
 
 \begin{proof}
-باید نشان دهیم برای هر قاعدهٔ~$R$ در~\Log{G3c}، اگر !!a{proof}~$\pi$
-از نتیجهٔ~$S$ قاعدهٔ~$R$ وجود داشته باشد، !!{proof}s~$\pi_i$ از مقدمات
+باید نشان دهیم برای هر قاعده‌ی مورد بحث~$R$ در~\Log{G3c}، اگر برهان~$\pi$
+برای نتیجه‌ی~$S$ قاعده‌ی~$R$ وجود داشته باشد، برهان‌های~$\pi_i$ برای مقدمات
 $S_i$ نیز وجود دارند، به‌طوری‌که
-$\pheight{\pi_i} \le \pheight{\pi}$. قاعدهٔ~\LeftR{\land} را در نظر
-بگیرید: فرض کنید !!a{proof}~$\pi$ با دنبالهٔ پایانی به صورت
+$\pheight{\pi_i} \le \pheight{\pi}$ برقرار باشد. قاعده‌ی~\LeftR{\land} را در نظر
+بگیرید: فرض کنید برهان~$\pi$ با سکوئنت پایانی به صورت
 $!A \land !B, \Gamma \Sequent \Delta$ وجود دارد. باید نشان دهیم
-!!a{proof}~$\pi'$ از~$!A, !B, \Gamma \Sequent \Delta$ وجود دارد که
-$\pheight{\pi'} \le \pheight{\pi}$. بر~$n = \pheight{\pi}$ استقرا
+برهان~$\pi'$ برای~$!A, !B, \Gamma \Sequent \Delta$ وجود دارد که
+$\pheight{\pi'} \le \pheight{\pi}$ برقرار باشد. بر~$n = \pheight{\pi}$ استقرا
 می‌کنیم.
 
-اگر~$n = 0$، $\pi$ تنها از یک اصل~$!A \land !B, \Gamma
-\Sequent \Delta$ تشکیل می‌شود. اصول~\Log{G3c} یا از صورت
-$!C, \Gamma \Sequent \Delta, !C$ با~$!C$ اتمی‌اند، یا اصلِ دارای
+اگر~$n = 0$، $\pi$ تنها از یک اصل موضوع~$!A \land !B, \Gamma
+\Sequent \Delta$ تشکیل می‌شود. اصول موضوع~\Log{G3c} یا از صورت
+$!C, \Gamma \Sequent \Delta, !C$ با~$!C$ اتمی‌اند، یا اصل موضوعِ دارای
 $\lfalse$ در سمت چپ‌اند. در صورت نخست،~$!C$ نمی‌تواند~$!A \land !B$
-باشد؛ پس یک~$!C$ اتمی !!a{element} از هر دو~$\Gamma$ و~$\Delta$ است و
-$!A, !B, \Gamma \Sequent \Delta$ نیز اصل است. در صورت دوم نیز افزودن
-$!A$ و~$!B$ آن اصل را حفظ می‌کند. بنابراین !!{proof}~$\pi'$
-را یافته‌ایم که آن هم !!{height}~$0$ دارد.
+باشد؛ پس یک~$!C$ اتمی عضو هر دو~$\Gamma$ و~$\Delta$ است و
+$!A, !B, \Gamma \Sequent \Delta$ نیز اصل موضوع است. در صورت دوم نیز افزودن
+$!A$ و~$!B$ آن اصل موضوع را حفظ می‌کند. بنابراین برهان~$\pi'$
+را یافته‌ایم که آن هم ارتفاع~$0$ دارد.
 
 اگر~$n>0$، $\pi$ به استنتاجی ختم می‌شود. باید ادعا را برای~$n$ ثابت
-کنیم، اما می‌توانیم در مورد هر !!{proof} با ارتفاع کمتر از~$n$، حتی با
+کنیم، اما می‌توانیم در مورد هر برهانی با ارتفاع کمتر از~$n$، حتی با
 بافتی متفاوت، آن را فرض کنیم. به بیان دیگر، برای هر~$k<n$ و هر~$\Pi$
-و~$\Lambda$، اگر~$!A \land !B, \Pi \Sequent \Lambda$ !!a{proof} با
-!!{height}~$k$ داشته باشد، آنگاه~$!A, !B, \Pi \Sequent \Lambda$
-!!a{proof} با~!!{height}~$\le k$ دارد.
+و~$\Lambda$، اگر~$!A \land !B, \Pi \Sequent \Lambda$ برهانی با
+ارتفاع~$k$ داشته باشد، آنگاه~$!A, !B, \Pi \Sequent \Lambda$
+برهانی با ارتفاع~$\le k$ دارد.
 
 دو حالت داریم: یا~$!A \land !B$ در سمت چپ اصلی است یا نیست. اگر اصلی
-باشد، استنتاج پایانی~\LeftR{\land} است و زیر-!!{proof} بی‌واسطهٔ
+باشد، استنتاج پایانی~\LeftR{\land} است و زیربرهان بی‌واسطه‌ی
 $\pi_1$ به~$!A, !B, \Gamma \Sequent \Delta$ ختم می‌شود. در این حالت
-نتیجه برقرار است، زیرا~$\pheight{\pi_1} < \pheight{\pi}$.
+نتیجه برقرار است، زیرا~$\pheight{\pi_1} < \pheight{\pi}$ برقرار است.
 
-اگر~$!A \land !B$ اصلی نباشد، !!{formula} دیگری اصلی است و
+اگر~$!A \land !B$ اصلی نباشد، فرمول دیگری اصلی است و
 $!A \land !B$ در بافتِ استنتاج پایانی قرار دارد. در این صورت فرض استقرا
-بر زیر-!!{proof}s بی‌واسطهٔ قاعدهٔ پایانی~$R$ اعمال می‌شود و یک
-!!a{proof}~$\pi_1'$ یا دو~!!{proof}s~$\pi_1'$ و~$\pi_2'$ می‌دهد که
-!!{height} آن‌ها از ارتفاع زیر-!!{proof}s بی‌واسطهٔ~$\pi$ بیشتر نیست.
-دنباله‌های پایانی~$\pi_1'$ و~$\pi_2'$ به‌جای~$!A \land !B$ در بافت چپ،
-$!A, !B$ دارند. با اعمال قاعدهٔ~$R$، برهان~$\pi'$ را به دست
+بر زیربرهان‌های بی‌واسطه‌ی قاعده‌ی پایانی~$R$ اعمال می‌شود و یک
+برهان~$\pi_1'$ یا دو برهان~$\pi_1'$ و~$\pi_2'$ می‌دهد که
+ارتفاع آن‌ها از ارتفاع زیربرهان‌های بی‌واسطه‌ی~$\pi$ بیشتر نیست.
+سکوئنت‌های پایانی~$\pi_1'$ و~$\pi_2'$ به‌جای~$!A \land !B$ در بافت چپ،
+$!A, !B$ دارند. با اعمال قاعده‌ی~$R$، برهان~$\pi'$ را به دست
 می‌آوریم. برای نمونه، فرض کنید~$\pi$ به~\LeftR{\lif} ختم شود:
 \[
 \AxiomC{}
@@ -112,11 +112,11 @@ $!A, !B$ دارند. با اعمال قاعدهٔ~$R$، برهان~$\pi'$ را �
 \DisplayProof
 \]
 در اینجا~$!C \lif !D$ در سمت چپ اصلی است و بافت چپ
-$!A \land !B, \Gamma'$ است؛ یعنی~$\Gamma = \Gamma', !C \lif !D$.
-فرض استقرا به‌ترتیب !!{proof}s~$\pi_1'$ و~$\pi_2'$ را از
+$!A \land !B, \Gamma'$ است؛ یعنی~$\Gamma = \Gamma', !C \lif !D$ برقرار است.
+فرض استقرا به‌ترتیب برهان‌های~$\pi_1'$ و~$\pi_2'$ را از
 $!A, !B, \Gamma' \Sequent \Delta, !C$ و
-$!A, !B, \Gamma', !D \Sequent \Delta$ می‌دهد. این دو دنباله بار دیگر
-مقدمات قاعدهٔ~\LeftR{\lif} می‌شوند تا~$\pi'$ به دست آید:
+$!A, !B, \Gamma', !D \Sequent \Delta$ می‌دهد. این دو سکوئنت بار دیگر
+مقدمات قاعده‌ی~\LeftR{\lif} می‌شوند تا~$\pi'$ به دست آید:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
@@ -146,7 +146,7 @@ $!A, !B, \Gamma', !D \Sequent \Delta$ می‌دهد. این دو دنباله ب
 
 \begin{lem}\ollabel{lem:invert-quant}
 قواعد~\RightR{\lforall} و~\LeftR{\lexists} به معنای زیر با حفظ
-!!{height} وارون‌پذیرند:
+ارتفاع وارون‌پذیرند:
 \begin{enumerate}
   \item اگر~$\Log{G3c} \Proves[n] \Gamma \Sequent \Delta,
   \lforall[x][!A(x)]$، آنگاه~$\Log{G3c} \Proves[n] \Gamma \Sequent
@@ -154,27 +154,28 @@ $!A, !B, \Gamma', !D \Sequent \Delta$ می‌دهد. این دو دنباله ب
   \item اگر~$\Log{G3c} \Proves[n] \lexists[x][!A(x)], \Gamma \Sequent
   \Delta$، آنگاه~$\Log{G3c} \Proves[n] !A(c), \Gamma \Sequent \Delta$،
 \end{enumerate}
-برای هر~$c$ که به‌ترتیب در~$\Gamma$، $\Delta$ و فرمول کمیت‌گذاری‌شدهٔ
+برای هر~$c$ که به‌ترتیب در~$\Gamma$، $\Delta$ و فرمول سوردارِ
 $\lforall[x][!A(x)]$ یا~$\lexists[x][!A(x)]$ رخ ندهد.
 \end{lem}
 
 \begin{proof}
-  بند~(1) را نشان می‌دهیم و بند~(2) را به‌عنوان تمرین واگذار می‌کنیم.
+  بند~(1) را نشان می‌دهیم و بند~(2) را به‌عنوان مسئله به خواننده واگذار می‌کنیم.
   استدلال شبیه برهان~\olref{lem:G3c-invert} است. در گام استقرا باز دو
-  حالت داریم. اگر~$\lforall[x][!A(x)]$ اصلی باشد، کار سریع است: مقدمهٔ
+  حالت داریم. اگر~$\lforall[x][!A(x)]$ اصلی باشد، کار ساده است: مقدمه‌ی
   آخرین استنتاج~$\RightR{\lforall}$ به صورت مطلوب
-  $\Gamma \Sequent \Delta, !A(a)$ است و زیر-!!{proof} بی‌واسطهٔ~$\pi_1$
+  $\Gamma \Sequent \Delta, !A(a)$ است و زیربرهان بی‌واسطه‌ی~$\pi_1$
   که به آن ختم می‌شود،~$\pheight{\pi_1} < \pheight{\pi}$ دارد. افزون
   بر این، شرط متغیر ویژه می‌گوید~$a$ در~$\Gamma$، $\Delta$ یا
-  $\lforall[x][!A(x)]$ رخ نمی‌دهد. چون می‌توان فرض کرد~$\pi_1$ منظم
-  است، بنا بر~\olref[qua]{lem:subst-regular}،
-  $\Subst{\pi_1}{c}{a}$ !!a{proof} با همان !!{height} از
+  $\lforall[x][!A(x)]$ رخ نمی‌دهد. می‌توان~$\pi_1$ را منظم گرفت و متغیرهای ویژه‌ی آن را، بدون تغییر
+  ارتفاع، چنان تغییر نام داد که با~$c$ متفاوت باشند. همچنین~$a$
+  در~$\pi_1$ متغیر ویژه نیست. پس بنا بر~\olref[qua]{lem:subst-regular}،
+  $\Subst{\pi_1}{c}{a}$ برهانی با همان ارتفاع برای
   $\Gamma \Sequent \Delta, !A(c)$ است.
 
   در حالت دوم،~$\lforall[x][!A(x)]$ در استنتاج پایانی اصلی نیست و
   فرمول دیگری اصلی است. بار دیگر یک حالت را به‌عنوان نمونه بررسی می‌کنیم.
-  فرض کنید استنتاج پایانی~\RightR{\land} باشد. !!{formula}ی در~$\Delta$ به
-  صورت~$!B \land !C$ و اصلی است. !!{proof}~$\pi$ چنین پایان می‌یابد:
+  فرض کنید استنتاج پایانی~\RightR{\land} باشد. فرمولی در~$\Delta$ به
+  صورت~$!B \land !C$ و اصلی است. برهان~$\pi$ چنین پایان می‌یابد:
   \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -186,14 +187,14 @@ $\lforall[x][!A(x)]$ یا~$\lexists[x][!A(x)]$ رخ ندهد.
 \BinaryInf$\Gamma \fCenter \Delta', \lforall[x][!A(x)], !B \land !C$
 \DisplayProof
 \]
-که در آن~$\Delta = \Delta', !B \land !C$. !!a{constant}~$c$ را چنان
+که در آن~$\Delta = \Delta', !B \land !C$ برقرار است. ثابت~$c$ را چنان
 برگزینید
 که در~$\Gamma$، $\Delta$ و~$\lforall[x][!A(x)]$ رخ ندهد؛ پس به‌روشنی
 در~$\Delta', !B$ و~$\Delta', !C$ نیز رخ نمی‌دهد. بنابراین فرض استقرا
-بر~$\pi_1$ و~$\pi_2$ اعمال می‌شود؛ !!{proof}s~$\pi_1'$ و~$\pi_2'$
+بر~$\pi_1$ و~$\pi_2$ اعمال می‌شود؛ برهان‌های~$\pi_1'$ و~$\pi_2'$
 داریم که
 $\pheight{\pi_1'} \le \pheight{\pi_1}$ و
-$\pheight{\pi_2'} \le \pheight{\pi_2}$. !!{proof} مطلوب~$\pi'$ از
+$\pheight{\pi_2'} \le \pheight{\pi_2}$ برقرار باشند. برهان مورد نظر~$\pi'$ از
 $\Gamma \Sequent \Delta, !A(c)$ چنین است:
 \[
 \AxiomC{}
@@ -208,45 +209,45 @@ $\Gamma \Sequent \Delta, !A(c)$ چنین است:
 \]
 و
 $\pheight{\pi'} = \max(\pheight{\pi_1'}, \pheight{\pi_2'})+1
-\le \pheight{\pi}$.
+\le \pheight{\pi}$ برقرار است.
 \end{proof}
 
-\Olref{lem:G3c-invert} در برهان قضیهٔ حذف برش نقش مهمی دارد، اما برای
-نشان‌دادن نتیجهٔ زیر نیز به کار می‌رود:
+\Olref{lem:G3c-invert} در برهان قضیه‌ی حذف برش نقش مهمی دارد، اما برای
+نشان‌دادن نتیجه‌ی زیر نیز به کار می‌رود:
 
 \begin{prop}\ollabel{prop:G3c-cont-adm}
 قواعد انقباض~\LeftR{\Contraction} و~\RightR{\Contraction} در~\Log{G1c}،
-در~\Log{G3c} با حفظ !!{height} پذیرفتنی‌اند.
+در~\Log{G3c} با حفظ ارتفاع پذیرفتنی‌اند.
 \end{prop}
 
 \begin{proof}
 استدلال~\RightR{\Contraction} و~\LeftR{\Contraction} را هم‌زمان
-می‌آوریم. فرض کنید~$\pi$ در~\Log{G3c} !!a{proof} از
+می‌آوریم. فرض کنید~$\pi$ در~\Log{G3c} برهانی برای
 $\Gamma \Sequent \Delta, !A, !A$ یا
-$!A, !A, \Gamma \Sequent \Delta$ باشد. باید نشان دهیم !!{proof}
-~\Log{G3c} به نام~$\pi'$ به‌ترتیب از
+$!A, !A, \Gamma \Sequent \Delta$ باشد. باید نشان دهیم برهانی در
+~\Log{G3c} مانند~$\pi'$ به‌ترتیب برای
 $\Gamma \Sequent \Delta, !A$ یا~$!A, \Gamma \Sequent \Delta$ وجود دارد
-که~$\pheight{\pi'} \le \pheight{\pi}$. بر
+که~$\pheight{\pi'} \le \pheight{\pi}$ برقرار باشد. بر
 $n = \pheight{\pi}$ استقرا می‌کنیم.
 
-اگر~$n=0$، $\pi$ فقط یک اصل است. اگر
-$\Gamma \Sequent \Delta, !A, !A$ اصل~\Log{G3c} باشد،
-$\Gamma \Sequent \Delta, !A$ نیز اصل است: یا یک~$!C$ اتمی
-!!a{element} از هر دو~$\Gamma$ و~$\Delta$ است، یا~$!A$ اتمی
-و~!!a{element} از~$\Gamma$ است،
-یا مقدم دارای~$\lfalse$ است. همین استدلال برای دنبالهٔ پایانی
+اگر~$n=0$، $\pi$ فقط یک اصل موضوع است. اگر
+$\Gamma \Sequent \Delta, !A, !A$ اصل موضوع~\Log{G3c} باشد،
+$\Gamma \Sequent \Delta, !A$ نیز اصل موضوع است: یا یک~$!C$ اتمی
+عضو هر دو~$\Gamma$ و~$\Delta$ است، یا~$!A$ اتمی
+و~عضو~$\Gamma$ است،
+یا مقدم دارای~$\lfalse$ است. همین استدلال برای سکوئنت پایانی
 $!A, !A, \Gamma \Sequent \Delta$ نیز برقرار است.
 
-اگر~$n>0$، $\pi$ به قاعده‌ای چون~$R$ ختم می‌شود. اگر~$!A$ در این
+اگر~$n>0$، $\pi$ به قاعده‌ای مانند~$R$ ختم می‌شود. اگر~$!A$ در این
 استنتاج پایانی اصلی نباشد، همانند برهان~\olref{lem:G3c-invert}،
-!!a{proof}~$\pi'$ را با اعمال فرض استقرا بر زیر-!!{proof}s بی‌واسطهٔ
-$\pi$ و سپس اعمال همان قاعدهٔ~$R$ بر !!{proof}(s) حاصل به دست می‌آوریم.
-فرض استقرا این است که اگر~$k<n$ و !!a{proof} با !!{height}~$k$ از
+برهان~$\pi'$ را با اعمال فرض استقرا بر زیربرهان‌های بی‌واسطه‌ی
+$\pi$ و سپس اعمال همان قاعده‌ی~$R$ بر برهان یا برهان‌های حاصل به دست می‌آوریم.
+فرض استقرا این است که اگر~$k<n$ و برهانی با ارتفاع~$k$ از
 $\Pi \Sequent \Lambda, !D, !D$ یا
 $!D, !D, \Pi \Sequent \Lambda$ وجود داشته باشد، آنگاه به‌ترتیب
-!!a{proof} با~!!{height}~$\le k$ از
+برهانی با ارتفاع~$\le k$ از
 $\Pi \Sequent \Lambda, !D$ یا~$!D, \Pi \Sequent \Lambda$ وجود دارد.
-(توجه کنید فرض استقرا حتی وقتی بافت‌ها یا !!{formula} منقبض‌شونده با
+(توجه کنید فرض استقرا حتی وقتی بافت‌ها یا فرمول منقبض‌شونده با
 $\Gamma$، $\Delta$ یا~$!A$ متفاوت‌اند نیز اعمال می‌شود.)
 
 برای نمونه، فرض کنید~$R$ همان~$\RightR{\land}$ باشد و~$\pi$ چنین پایان
@@ -262,12 +263,12 @@ $\Gamma$، $\Delta$ یا~$!A$ متفاوت‌اند نیز اعمال می‌ش�
 \BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !A, !A$
 \DisplayProof
 \]
-که در آن~$\Delta = \Delta', !B \land !C$. فرض استقرا !!{proof}s
+که در آن~$\Delta = \Delta', !B \land !C$ برقرار است. فرض استقرا برهان‌های
 $\pi_1'$ و~$\pi_2'$ را به‌ترتیب از
 $\Gamma \fCenter \Delta', !B, !A$ و
-$\Gamma \fCenter \Delta', !C, !A$ می‌دهد، با
+$\Gamma \fCenter \Delta', !C, !A$ می‌دهد، به‌طوری‌که
 $\pheight{\pi_1'} \le \pheight{\pi_1}$ و
-$\pheight{\pi_2'} \le \pheight{\pi_2}$. !!{proof}~$\pi'$ چنین است:
+$\pheight{\pi_2'} \le \pheight{\pi_2}$ برقرار باشند. برهان~$\pi'$ چنین است:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
@@ -281,9 +282,9 @@ $\pheight{\pi_2'} \le \pheight{\pi_2}$. !!{proof}~$\pi'$ چنین است:
 \]
 
 اگر~$!A$ در استنتاج پایانی اصلی باشد، لم وارون‌سازی
-(~\olref{lem:G3c-invert}) را بر زیر-!!{proof}s بی‌واسطهٔ~$\pi$ اعمال
-می‌کنیم، سپس فرض استقرا و بعد دوباره قاعدهٔ~$R$ را. برای نمونه، فرض کنید
-$\pi$ دنبالهٔ~$\Gamma \Sequent \Delta, !A, !A$ را اثبات کند،
+(~\olref{lem:G3c-invert}) را بر زیربرهان‌های بی‌واسطه‌ی~$\pi$ اعمال
+می‌کنیم، سپس فرض استقرا و بعد دوباره قاعده‌ی~$R$ را. برای نمونه، فرض کنید
+$\pi$ سکوئنت~$\Gamma \Sequent \Delta, !A, !A$ را اثبات کند،
 $!A \ident (!B \land !C)$ باشد و در استنتاج پایانی اصلی باشد. آنگاه
 $\pi$ چنین است:
 \[
@@ -297,20 +298,20 @@ $\pi$ چنین است:
 \BinaryInf$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$
 \DisplayProof
 \]
-با اعمال~\olref{lem:G3c-invert} بر~$\pi_1$، !!a{proof}~$\pi_1'$ از
-$\Gamma \Sequent \Delta, !B, !B$ می‌گیریم. (این لم !!a{proof}ی از
+با اعمال~\olref{lem:G3c-invert} بر~$\pi_1$، برهان~$\pi_1'$ برای
+$\Gamma \Sequent \Delta, !B, !B$ می‌گیریم. (این لم برهانی از
 $\Gamma \Sequent \Delta, !C, !B$ نیز می‌دهد که به آن نیاز نداریم.)
 به همین ترتیب، اعمال~\olref{lem:G3c-invert} بر~$\pi_2$،
-!!a{proof}~$\pi_2'$ از~$\Gamma \Sequent \Delta, !C, !C$ می‌دهد. چون
-وارون‌سازی~\RightR{\land} !!{height} را حفظ می‌کند،
+برهان~$\pi_2'$ برای~$\Gamma \Sequent \Delta, !C, !C$ می‌دهد. چون
+وارون‌سازی~\RightR{\land} ارتفاع را حفظ می‌کند،
 $\pheight{\pi_1'} \le \pheight{\pi_1} < \pheight{\pi}$ و
-$\pheight{\pi_2'} \le \pheight{\pi_2} < \pheight{\pi}$. پس فرض استقرا
-بر~$\pi_1'$ و~$\pi_2'$ اعمال می‌شود: !!{proof}s~$\pi_1''$ و~$\pi_2''$
+$\pheight{\pi_2'} \le \pheight{\pi_2} < \pheight{\pi}$ برقرارند. پس فرض استقرا
+بر~$\pi_1'$ و~$\pi_2'$ اعمال می‌شود: برهان‌های~$\pi_1''$ و~$\pi_2''$
 به‌ترتیب از~$\Gamma \Sequent \Delta, !B$ و
-$\Gamma \Sequent \Delta, !C$ وجود دارند، با
+$\Gamma \Sequent \Delta, !C$ وجود دارند، به‌طوری‌که
 $\pheight{\pi_1''} \le \pheight{\pi_1'} \le \pheight{\pi_1}$ و
-$\pheight{\pi_2''} \le \pheight{\pi_2'} \le \pheight{\pi_2}$.
-آنگاه !!{proof}~$\pi'$ چنین است:
+$\pheight{\pi_2''} \le \pheight{\pi_2'} \le \pheight{\pi_2}$ برقرار باشند.
+آنگاه برهان~$\pi'$ چنین است:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
@@ -322,9 +323,9 @@ $\pheight{\pi_2''} \le \pheight{\pi_2'} \le \pheight{\pi_2}$.
 \BinaryInf$\Gamma \fCenter \Delta, !B \land !C$
 \DisplayProof
 \]
-و~$\pheight{\pi'} \le \pheight{\pi}$.
+و~$\pheight{\pi'} \le \pheight{\pi}$ برقرار است.
 
-در حالت‌هایی که !!{formula} کمیت‌گذار و اصلی است باید دقت ویژه‌ای به خرج
+در حالت‌هایی که فرمول اصلی سوردار است باید دقت ویژه‌ای به خرج
 دهیم.
 
 فرض کنید~$!A \ident \lforall[x][!B(x)]$ در سمت راست اصلی باشد. آنگاه
@@ -338,15 +339,16 @@ $\pi$ چنین پایان می‌یابد:
 \DisplayProof
 \]
 بنا بر~\olref{lem:invert-quant}، برای هر~$c$ که در~$\Gamma$، $\Delta$،
-$\lforall[x][!B(x)]$ و~$!B(a)$ رخ ندهد، !!a{proof}~$\pi_1'$ از
-$\Gamma \fCenter \Delta, !B(c), !B(a)$ با !!{height}~$\le$
-$\pheight{\pi_1}$ وجود دارد. می‌توان فرض کرد~$\pi_1'$ منظم است؛ پس بنا
-بر~\olref[qua]{lem:subst-regular}، !!{proof}
-$\Subst{\pi_1'}{a}{c}$، !!a{proof} از
+$\lforall[x][!B(x)]$ و~$!B(a)$ رخ ندهد، برهان~$\pi_1'$ برای
+$\Gamma \fCenter \Delta, !B(c), !B(a)$ با ارتفاع~$\le$
+$\pheight{\pi_1}$ وجود دارد. می‌توان~$\pi_1'$ را منظم گرفت و متغیرهای ویژه‌ی آن را، با حفظ ارتفاع،
+چنان تغییر نام داد که با~$a$ و~$c$ متفاوت باشند. پس بنا
+بر~\olref[qua]{lem:subst-regular}، برهان
+$\Subst{\pi_1'}{a}{c}$، برهانی برای
 $\Gamma \fCenter \Delta, !B(a), !B(a)$ با
-!!{height}~$\le \pheight{\pi_1}$ است. اکنون فرض استقرا اعمال می‌شود و
-!!a{proof}~$\pi_1''$ از~$\Gamma \fCenter \Delta, !B(a)$ می‌دهد. با
-قاعدهٔ~\RightR{\lforall}، $\pi'$ را می‌گیریم:
+ارتفاع~$\le \pheight{\pi_1}$ است. اکنون فرض استقرا اعمال می‌شود و
+برهان~$\pi_1''$ برای~$\Gamma \fCenter \Delta, !B(a)$ می‌دهد. با
+قاعده‌ی~\RightR{\lforall}، $\pi'$ را می‌گیریم:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
@@ -355,7 +357,7 @@ $\Gamma \fCenter \Delta, !B(a), !B(a)$ با
 \UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!B(x)]$
 \DisplayProof
 \]
-و~$\pheight{\pi'} \le \pheight{\pi}$.
+و~$\pheight{\pi'} \le \pheight{\pi}$ برقرار است.
 
 اکنون فرض کنید~$!A \ident \lexists[x][!B(x)]$ و در سمت راست اصلی باشد.
 آنگاه~$\pi$ چنین است:
@@ -367,9 +369,9 @@ $\Gamma \fCenter \Delta, !B(a), !B(a)$ با
 \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!B(x)], \lexists[x][!B(x)]$
 \DisplayProof
 \]
-فرض استقرا بر~$\pi_1$ اعمال می‌شود و !!a{proof}~$\pi_1'$ از
+فرض استقرا بر~$\pi_1$ اعمال می‌شود و برهان~$\pi_1'$ برای
 $\Gamma \Sequent \Delta, \lexists[x][!B(x)], !B(t)$ وجود دارد.
-(اینجا به هیچ لم وارون‌سازی نیاز نیست.) آنگاه !!{proof}~$\pi'$ چنین است:
+(اینجا به هیچ لم وارون‌سازی نیاز نیست.) آنگاه برهان~$\pi'$ چنین است:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
@@ -378,19 +380,19 @@ $\Gamma \Sequent \Delta, \lexists[x][!B(x)], !B(t)$ وجود دارد.
 \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!B(x)]$
 \DisplayProof
 \]
-و~$\pheight{\pi'} \le \pheight{\pi}$.
+و~$\pheight{\pi'} \le \pheight{\pi}$ برقرار است.
 \end{proof}
 
 \begin{prob}
 برهان~\olref{prop:G3c-cont-adm} را برای~\LeftR{\Contraction} طرح کنید.
-حالت‌هایی را شرح دهید که~$!A \ident (!B \land !C)$ و
-$!A \ident (!B \lif !C)$.
+حالت‌های~$!A \ident (!B \land !C)$ و
+$!A \ident (!B \lif !C)$ را شرح دهید.
 \end{prob}
 
 \begin{prob}
 برهان~\olref{prop:G3c-cont-adm} را برای~\LeftR{\Contraction} در حالت‌های
-کمیت‌گذارِ باقی‌مانده طرح کنید؛ یعنی وقتی~$!A \ident
-\lforall[x][!B(x)]$ و~$!A \ident \lexists[x][!B(x)]$.
+مربوط به سورها طرح کنید؛ یعنی حالت‌های~$!A \ident
+\lforall[x][!B(x)]$ و~$!A \ident \lexists[x][!B(x)]$ را بررسی کنید.
 \end{prob}
 
 

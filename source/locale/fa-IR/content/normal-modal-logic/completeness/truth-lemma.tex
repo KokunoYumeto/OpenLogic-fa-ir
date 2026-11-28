@@ -11,39 +11,41 @@
 \olsection{لم صدق}
 
 مدل کانونی~$\mModel{M^\Sigma}$ چنان تعریف شده است که
-$\mSat{M^\Sigma}{!A}[\Delta]$ اگر و تنها اگر~$!A \in \Delta$. برای
-!!{propositional variable}ها، تعریف~$V^\Sigma$ این نتیجه را بی‌واسطه
-به دست می‌دهد. بااین‌حال، باید بررسی کنیم این هم‌ارزی برای همهٔ
-!!{formula}ها برقرار است. این کار را با استقرا انجام می‌دهیم. گام
-استقرا مستلزم اثبات هم‌ارزی برای !!{formula}های دارای عملگرهای گزاره‌ای
+$\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A \in \Delta$ برقرار باشد. برای
+متغیرهای گزاره‌ای، این نتیجه مستقیماً از تعریف~$V^\Sigma$
+حاصل می‌شود. با این حال، باید بررسی کنیم این هم‌ارزی برای همه‌ی
+فرمول‌ها برقرار است. این کار را با استقرا انجام می‌دهیم. گام
+استقرا مستلزم اثبات هم‌ارزی برای فرمول‌های دارای عملگرهای گزاره‌ای
 (با استفاده از \olref[ccs]{prop:ccs-properties}) و عملگرهای موجهاتی
 (با به‌کارگیری نتایج \olref[mod]{sec}) است.
 
 \begin{prop}[لم صدق]
   \ollabel{prop:truthlemma}
-  برای هر !!{formula}~$!A$، $\mSat{M^\Sigma}{!A}[\Delta]$ اگر و تنها اگر
-  $!A \in \Delta$.
+  برای هر فرمولِ~$!A$ و هر جهانِ~$\Delta \in W^\Sigma$،
+  $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر
+  $!A \in \Delta$ برقرار باشد.
 \end{prop}
 
 \begin{proof}
-  با استقرا بر~$!A$.
+  از استقرا بر ساختِ~$!A$ استفاده می‌کنیم.
   \begin{enumerate}
     \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\mSat/{M^\Sigma}{\lfalse}[\Delta]$
-        بنا بر \olref[syn][trw]{defn:mmodels}، و $\lfalse \notin \Delta$
-        بنا بر
-        \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lfalse}.}}{}
+        بنا بر \olref[syn][trw]{defn:mmodels} برقرار است و $\lfalse \notin \Delta$
+        نیز بنا بر
+        \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lfalse} برقرار است.}}{}
 
     \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\mSat{M^\Sigma}{\ltrue}[\Delta]$
-        بنا بر \olref[syn][trw]{defn:mmodels}، و $\ltrue \in \Delta$ بنا بر
-        \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-ltrue}.}}{}
+        بنا بر \olref[syn][trw]{defn:mmodels} برقرار است و $\ltrue \in \Delta$ نیز بنا بر
+        \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-ltrue} برقرار است.}}{}
 
-    \item \indcase{!A}{p}{$\mSat{M^\Sigma}{p}[\Delta]$ اگر و تنها اگر
-      $\Delta \in V^\Sigma(p)$، بنا بر \olref[syn][trw]{defn:mmodels}.
-      همچنین، بنا به تعریف~$V^\Sigma$، $\Delta \in V^\Sigma(p)$ اگر و
-      تنها اگر~$p \in \Delta$.}
+    \item \indcase{!A}{p}{بنا بر \olref[syn][trw]{defn:mmodels}،
+      $\mSat{M^\Sigma}{p}[\Delta]$ برقرار است اگر و تنها اگر
+      $\Delta \in V^\Sigma(p)$ برقرار باشد.
+      همچنین، بنا به تعریف~$V^\Sigma$، $\Delta \in V^\Sigma(p)$ برقرار است اگر و
+      تنها اگر~$p \in \Delta$ برقرار باشد.}
 
     \tagitem{prvNot}{\indcase{!A}{\lnot !B}{%
-        \iftag{probNot}{تمرین.}{$\mSat{M^\Sigma}{\lnot !B}[\Delta]$
+        \iftag{probNot}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{\lnot !B}[\Delta]$
           اگر و تنها اگر~$\mSat/{M^\Sigma}{!B}[\Delta]$
           (\olref[syn][trw]{defn:mmodels})، اگر و تنها اگر~$!B \notin
           \Delta$ (بنا بر فرض استقرا)، اگر و تنها اگر~$\lnot !B \in
@@ -51,7 +53,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ اگر و تنها اگر~$!A \in \Delta$. برا�
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lnot}).}}}{}
 
     \tagitem{prvAnd}{\indcase{!A}{!B \land !C}{%
-        \iftag{probAnd}{تمرین.}{$\mSat{M^\Sigma}{!B \land
+        \iftag{probAnd}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{!B \land
             !C}[\Delta]$ اگر و تنها اگر~$\mSat{M^\Sigma}{!B}[\Delta]$
           و~$\mSat{M^\Sigma}{!C}[\Delta]$ (بنا بر
           \olref[syn][trw]{defn:mmodels})، اگر و تنها اگر~$!B \in
@@ -60,7 +62,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ اگر و تنها اگر~$!A \in \Delta$. برا�
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-land}).}}}{}
 
     \tagitem{prvOr}{\indcase{!A}{!B \lor !C}{%
-        \iftag{probOr}{تمرین.}{$\mSat{M^\Sigma}{!B \lor
+        \iftag{probOr}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{!B \lor
             !C}[\Delta]$ اگر و تنها اگر~$\mSat{M^\Sigma}{!B}[\Delta]$
           یا~$\mSat{M^\Sigma}{!C}[\Delta]$ (بنا بر
           \olref[syn][trw]{defn:mmodels})، اگر و تنها اگر~$!B \in
@@ -69,7 +71,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ اگر و تنها اگر~$!A \in \Delta$. برا�
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lor}).}}}{}
 
     \tagitem{prvIf}{\indcase{!A}{!B \lif !C}{%
-        \iftag{probIf}{تمرین.}{$\mSat{M^\Sigma}{!B \lif
+        \iftag{probIf}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{!B \lif
             !C}[\Delta]$ اگر و تنها اگر~$\mSat/{M^\Sigma}{!B}[\Delta]$
           یا~$\mSat{M^\Sigma}{!C}[\Delta]$ (بنا بر
           \olref[syn][trw]{defn:mmodels})، اگر و تنها اگر~$!B \notin
@@ -78,7 +80,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ اگر و تنها اگر~$!A \in \Delta$. برا�
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lif}).}}}{}
 
     \tagitem{prvIff}{\indcase{!A}{!B \liff !C}{%
-        \iftag{probIff}{تمرین.}{$\mSat{M^\Sigma}{!B \liff
+        \iftag{probIff}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{!B \liff
             !C}[\Delta]$ اگر و تنها اگر یا~$\mSat{M^\Sigma}{!B}[\Delta]$
           و~$\mSat{M^\Sigma}{!C}[\Delta]$، یا
           $\mSat/{M^\Sigma}{!B}[\Delta]$ و
@@ -90,62 +92,63 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ اگر و تنها اگر~$!A \in \Delta$. برا�
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-liff}).}}}{}
 
     \tagitem{prvBox}{\indcase{!A}{\Box !B}{%
-        \iftag{probBox}{تمرین.}{نخست فرض کنید
-          $\mSat{M^\Sigma}{\Box !B}[\Delta]$. بنا بر
+        \iftag{probBox}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{نخست فرض کنید
+          $\mSat{M^\Sigma}{\Box !B}[\Delta]$ برقرار باشد. بنا بر
           \olref[syn][trw]{defn:mmodels}، برای هر~$\Delta' \in W^\Sigma$
-          چنان‌که~$R^\Sigma \Delta\Delta'$،
-          $\mSat{M^\Sigma}{!B}[\Delta']$. بنا بر فرض استقرا، برای هر
-          $\Delta' \in W^\Sigma$ چنان‌که~$R^\Sigma \Delta\Delta'$،
-          $!B \in \Delta'$. بنا به تعریف~$R^\Sigma$، برای هر
-          $\Delta' \in W^\Sigma$ چنان‌که~$\Box^{-1} \Delta \subseteq
-          \Delta'$، $!B \in \Delta'$. بنا بر \olref[mod]{prop:box}،
-          $\Box !B \in \Delta$.
+          که~$R^\Sigma \Delta\Delta'$ برقرار است،
+          $\mSat{M^\Sigma}{!B}[\Delta']$ برقرار است. بنا بر فرض استقرا، برای هر
+          $\Delta' \in W^\Sigma$ که~$R^\Sigma \Delta\Delta'$ برقرار است،
+          $!B \in \Delta'$ برقرار است. بنا به تعریف~$R^\Sigma$، برای هر
+          $\Delta' \in W^\Sigma$ که~$\Box^{-1} \Delta \subseteq
+          \Delta'$ برقرار است، $!B \in \Delta'$ برقرار است. بنا بر \olref[mod]{prop:box}،
+          $\Box !B \in \Delta$ برقرار است.
 
-          اکنون فرض کنید~$\Box !B \in \Delta$. بگذارید
-          $\Delta' \in W^\Sigma$ چنان باشد که~$R^\Sigma
-          \Delta\Delta'$؛ یعنی~$\Box^{-1}\Delta \subseteq \Delta'$.
-          چون~$\Box !B \in \Delta$، داریم~$!B \in \Box^{-1}
-          \Delta$. در نتیجه~$!B \in \Delta'$. بنا بر فرض استقرا،
-          $\mSat{M^\Sigma}{!B}[\Delta']$. چون~$\Delta'$ در میان
-          جهان‌های دارای~$R^\Sigma \Delta\Delta'$ دلخواه است، برای
-          همهٔ~$\Delta' \in W^\Sigma$ چنان‌که~$R^\Sigma
-          \Delta\Delta'$، $\mSat{M^\Sigma}{!B}[\Delta']$. بنا بر
+          اکنون فرض کنید~$\Box !B \in \Delta$ برقرار باشد. جهان دلخواهی مانند
+          $\Delta' \in W^\Sigma$ را در نظر بگیرید که~$R^\Sigma
+          \Delta\Delta'$، یعنی~$\Box^{-1}\Delta \subseteq \Delta'$، برقرار باشد.
+          چون~$\Box !B \in \Delta$ برقرار است، $!B \in \Box^{-1}
+          \Delta$ برقرار است. در نتیجه~$!B \in \Delta'$ برقرار است. بنا بر فرض استقرا،
+          $\mSat{M^\Sigma}{!B}[\Delta']$ برقرار است. چون~$\Delta'$ را در میان
+          جهان‌هایی که~$R^\Sigma \Delta\Delta'$ برقرار است دلخواه انتخاب کردیم، برای
+          همه‌ی~$\Delta' \in W^\Sigma$ که~$R^\Sigma
+          \Delta\Delta'$ برقرار است، $\mSat{M^\Sigma}{!B}[\Delta']$ برقرار است. بنا بر
           \olref[syn][trw]{defn:mmodels}، $\mSat{M^\Sigma}{\Box
-            !B}[\Delta]$.}}}{}
+            !B}[\Delta]$ برقرار است.}}}{}
 
     \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{%
-        \iftag{probDiamond}{تمرین.}{نخست فرض کنید
-          $\mSat{M^\Sigma}{\Diamond !B}[\Delta]$. بنا بر
-          \olref[syn][trw]{defn:mmodels}، برای یک~$\Delta' \in W^\Sigma$
-          چنان‌که~$R^\Sigma \Delta\Delta'$،
-          $\mSat{M^\Sigma}{!B}[\Delta']$. بنا بر فرض استقرا، برای یک
-          $\Delta' \in W^\Sigma$ چنان‌که~$R^\Sigma \Delta\Delta'$،
-          $!B \in \Delta'$. بنا به تعریف~$R^\Sigma$،\iftag{prvBox}{
-            برای یک~$\Delta' \in W^\Sigma$ چنان‌که
-            $\Box^{-1} \Delta \subseteq \Delta'$، $!B \in \Delta'$.
-            بنا بر \olref[mod]{prop:diamond}،}{} برای یک
-          $\Delta' \in W^\Sigma$ چنان‌که~$\Diamond \Delta' \subseteq
-          \Delta$، $!B \in \Delta'$. چون~$!B \in \Delta'$،
-          $\Diamond !B \in \Diamond \Delta'$؛ پس~$\Diamond !B \in
-          \Delta$.
+        \iftag{probDiamond}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{نخست فرض کنید
+          $\mSat{M^\Sigma}{\Diamond !B}[\Delta]$ برقرار باشد. بنا بر
+          \olref[syn][trw]{defn:mmodels}، برای دست‌کم یک~$\Delta' \in W^\Sigma$
+          که~$R^\Sigma \Delta\Delta'$ برقرار است،
+          $\mSat{M^\Sigma}{!B}[\Delta']$ برقرار است. بنا بر فرض استقرا، برای دست‌کم یک
+          $\Delta' \in W^\Sigma$ که~$R^\Sigma \Delta\Delta'$ برقرار است،
+          $!B \in \Delta'$ برقرار است. بنا به تعریف~$R^\Sigma$،\iftag{prvBox}{
+            برای دست‌کم یک~$\Delta' \in W^\Sigma$ که
+            $\Box^{-1} \Delta \subseteq \Delta'$ برقرار است، $!B \in \Delta'$ برقرار است.
+            بنا بر \olref[mod]{lem:box-iff-diamond}،}{} برای دست‌کم یک
+          $\Delta' \in W^\Sigma$ که~$\Diamond \Delta' \subseteq
+          \Delta$ برقرار است، $!B \in \Delta'$ برقرار است. چون~$!B \in \Delta'$
+          برقرار است، $\Diamond !B \in \Diamond \Delta'$ و بنابراین~$\Diamond !B \in
+          \Delta$ برقرارند.
 
-          اکنون فرض کنید~$\Diamond !B \in \Delta$. بنا بر
-          \olref[mod]{prop:diamond}، مجموعهٔ کاملِ~$\Sigma$-سازگار
-          $\Delta' \in W^\Sigma$ای وجود دارد چنان‌که
+          اکنون فرض کنید~$\Diamond !B \in \Delta$ برقرار باشد. بنا بر
+          \olref[mod]{prop:diamond}، مجموعه‌ای کامل و $\Sigma$-سازگار مانند
+          $\Delta' \in W^\Sigma$ وجود دارد چنان‌که
           $\Diamond \Delta' \subseteq \Delta$ و~$!B \in
-          \Delta'$.\iftag{prvBox}{ بنا بر
-            \olref[mod]{lem:box-iff-diamond}، $\Delta' \in W^\Sigma$ای
-            وجود دارد چنان‌که~$\Box^{-1} \Delta \subseteq \Delta'$ و
-            $!B \in \Delta'$.}{} بنا به تعریف~$R^\Sigma$،
-          $R^\Sigma \Delta\Delta'$؛ پس~$\Delta' \in W^\Sigma$ای وجود
-          دارد چنان‌که~$R^\Sigma \Delta\Delta'$ و~$!B \in \Delta'$.
+          \Delta'$ برقرار باشند.\iftag{prvBox}{ بنا بر
+            \olref[mod]{lem:box-iff-diamond}، برای همین~$\Delta' \in W^\Sigma$،
+            $\Box^{-1} \Delta \subseteq \Delta'$ و
+            $!B \in \Delta'$ برقرارند.}{} بنا به تعریف~$R^\Sigma$،
+          $R^\Sigma \Delta\Delta'$ برقرار است؛ پس جهانی مانند~$\Delta' \in W^\Sigma$ وجود
+          دارد که~$R^\Sigma \Delta\Delta'$ و~$!B \in \Delta'$ برقرارند.
+          بنا بر فرض استقرا، $\mSat{M^\Sigma}{!B}[\Delta']$ برقرار است. بنابراین،
           بنا بر \olref[syn][trw]{defn:mmodels}،
-          $\mSat{M^\Sigma}{\Diamond !B}[\Delta]$.}}}{}
+          $\mSat{M^\Sigma}{\Diamond !B}[\Delta]$ برقرار است.}}}{}
   \end{enumerate}
 \end{proof}
 
 \begin{probtag}{probFalse,probTrue,probNot,probAnd,probOr,probIf,probIff,probBox,probDiamond}
-  اثبات \olref[nml][com][tru]{prop:truthlemma} را کامل کنید.
+  برهانِ \olref[nml][com][tru]{prop:truthlemma} را کامل کنید.
 \end{probtag}
 
 \end{document}

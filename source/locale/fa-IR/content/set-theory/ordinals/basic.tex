@@ -3,42 +3,42 @@
 \begin{document}
 
 \olfileid{sth}{ordinals}{basic}
-\olsection{ویژگی‌های بنیادی اعداد ترتیبی}
+\olsection{خاصیت‌های بنیادی اردینال‌ها}
 
-دیدیم که نخستین چند عدد ترتیبی همان اعداد طبیعی‌اند. دلیل اصلی پروراندن
-نظریه‌ای دربارهٔ اعداد ترتیبی، گسترش اصل استقرایی است که دربارهٔ اعداد
+دیدیم که اعداد طبیعی، اردینال‌های آغازین‌اند. دلیل اصلی پروراندن
+نظریه‌ای درباره‌ی اردینال‌ها، گسترش اصل استقرایی است که درباره‌ی اعداد
 طبیعی برقرار است. با دنباله‌ای از نتایج مقدماتی به‌تدریج به این هدف
 خواهیم رسید.
 
 \begin{lem}\ollabel{ordmemberord}
-هر~!!{element} یک عدد ترتیبی، خود عدد ترتیبی است.
+هر عضوِ یک اردینال، خود اردینال است.
 \end{lem}
 
 \begin{proof}
-فرض کنید~$\alpha$ عدد ترتیبی و~$b \in \alpha$ باشد. چون~$\alpha$ متعدی
-است، $b \subseteq \alpha$. پس همان‌گونه که~$\in$، $\alpha$ را خوش‌ترتیب
+فرض کنید~$\alpha$ اردینال و~$b \in \alpha$ باشد. چون~$\alpha$ متعدی
+است، $b \subseteq \alpha$ برقرار است. پس همان‌گونه که~$\in$، $\alpha$ را خوش‌ترتیب
 می‌کند، $b$ را نیز خوش‌ترتیب می‌کند.
 
-برای دیدن اینکه~$b$ متعدی است، فرض کنید~$x \in c \in b$. چون
-$b \subseteq \alpha$، داریم~$c \in \alpha$. باز چون~$\alpha$ متعدی
-است، $c \subseteq \alpha$ و در نتیجه~$x \in \alpha$. پس
-$x,c,b \in \alpha$. اما~$\in$، $\alpha$ را خوش‌ترتیب می‌کند؛ بنابراین
+برای دیدن اینکه~$b$ متعدی است، فرض کنید~$x \in c \in b$ برقرار باشد. چون
+$b \subseteq \alpha$، $c \in \alpha$ برقرار است. باز چون~$\alpha$ متعدی
+است، $c \subseteq \alpha$ و در نتیجه~$x \in \alpha$ برقرار است. پس
+$x,c,b \in \alpha$ برقرار است. اما~$\in$، $\alpha$ را خوش‌ترتیب می‌کند؛ بنابراین
 بنا بر~\olref[sth][ordinals][wo]{wo:strictorder}، $\in$ رابطه‌ای متعدی
-روی~$\alpha$ است. پس از~$x \in c \in b$ نتیجه می‌شود~$x \in b$. با
-تعمیم، $c \subseteq b$.
+روی~$\alpha$ است. پس از~$x \in c \in b$ نتیجه می‌شود که~$x \in b$ برقرار است. با
+تعمیم، $c \subseteq b$ برقرار است.
 \end{proof}
 
 \begin{cor}\ollabel{ordissetofsmallerord}
-برای هر عدد ترتیبی~$\alpha$،
-$\alpha = \Setabs{\beta \in \alpha}{\beta \text{ یک عدد ترتیبی است}}$.
+برای هر اردینال~$\alpha$،
+$\alpha = \Setabs{\beta \in \alpha}{\beta \text{ یک اردینال است}}$ برقرار است.
 \end{cor}
 
 \begin{proof}
 بی‌درنگ از~\olref{ordmemberord} نتیجه می‌شود.
 \end{proof}
 
-مضمون تقریبی دو نتیجهٔ اصلی بعدی، یعنی~\olref{ordinductionschema} و
-\olref{ordtrichotomy}، این است که خود اعداد ترتیبی با عضویت خوش‌ترتیب
+مضمون تقریبی دو نتیجه‌ی اصلی بعدی، یعنی~\olref{ordinductionschema} و
+\olref{ordtrichotomy}، این است که خود اردینال‌ها با عضویت خوش‌ترتیب
 شده‌اند:
 
 \begin{thm}[استقرای ترامتناهی]\ollabel{ordinductionschema}
@@ -47,20 +47,20 @@ $\alpha = \Setabs{\beta \in \alpha}{\beta \text{ یک عدد ترتیبی است
 	\text{اگر }\exists \alpha \phi(\alpha)\text{، آنگاه }\exists \alpha(\phi(\alpha)
 	\land (\forall \beta \in \alpha) \lnot \phi(\beta))
 \]
-که در آن، سورهای نمایش‌داده‌شده به‌طور ضمنی به اعداد ترتیبی محدودند.
+که در آن، سورهای نمایش‌داده‌شده به‌طور ضمنی به اردینال‌ها محدودند.
 \end{thm}
 
 \begin{proof}
 %\olref{ordinductionschema1}.
-فرض کنید~$\phi(\alpha)$ برای یک عدد ترتیبی~$\alpha$. اگر
+فرض کنید~$\phi(\alpha)$ برای یک اردینال~$\alpha$ برقرار باشد. اگر
 $(\forall \beta \in \alpha)\lnot\phi(\beta)$، کار تمام است. در غیر این
-صورت، مجموعهٔ
+صورت، مجموعه‌ی
 $X=\Setabs{\beta\in\alpha}{\phi(\beta)}$ ناتهی است. چون~$\in$،
-$\alpha$ را خوش‌ترتیب می‌کند، $X$ یک~!!{element}~$\in$-کمینه مانند
-$\gamma$ دارد. بنا بر~\olref{ordmemberord}، $\gamma$ عدد ترتیبی است؛ و
-چون~$\gamma\in X$، داریم~$\phi(\gamma)$. همچنین کمینگی~$\gamma$ و تعدی
-$\alpha$ نتیجه می‌دهند
-$(\forall\beta\in\gamma)\lnot\phi(\beta)$. پس~$\gamma$ همان عدد ترتیبی
+$\alpha$ را خوش‌ترتیب می‌کند، $X$ نسبت به~$\in$ عضو ابتدا دارد؛ این عضو را
+$\gamma$ بنامید. بنا بر~\olref{ordmemberord}، $\gamma$ اردینال است؛ و
+چون~$\gamma\in X$، $\phi(\gamma)$ برقرار است. همچنین این‌که~$\gamma$ عضو ابتدای این مجموعه است، همراه با تعدی
+$\alpha$، نتیجه می‌دهد که
+$(\forall\beta\in\gamma)\lnot\phi(\beta)$ برقرار است. پس~$\gamma$ همان اردینال
 مطلوب است.
 %	\olref{ordinductionschema2}. فرض کنید یک عدد ترتیبی~$\gamma$ وجود دارد
 %	به‌طوری‌که $\lnot\phi(\gamma)$. آنگاه بنا بر
@@ -70,44 +70,41 @@ $(\forall\beta\in\gamma)\lnot\phi(\beta)$. پس~$\gamma$ همان عدد ترت�
 \end{proof}
 \noindent
 توجه کنید که~\olref{ordinductionschema} را به‌طور هم‌ارز می‌توان به صورت
-طرحوارهٔ زیر بیان کنیم؛ کافی است~$\lnot\phi(\alpha)$ را
+شِمای زیر بیان کرد؛ کافی است~$\lnot\phi(\alpha)$ را
 در~\olref{ordinductionschema} قرار دهیم و سپس دستکاری‌های مقدماتی منطقی انجام دهیم:
 \[
 \text{اگر }\forall \alpha((\forall \beta \in \alpha)\phi(\beta) \lif
 \phi(\alpha))\text{، آنگاه }\forall \alpha\phi(\alpha).
 \]
 
-\begin{thm}[سه‌شقی]\ollabel{ordtrichotomy}
-برای هر دو عدد ترتیبی~$\alpha$ و~$\beta$،
-$\alpha \in \beta \lor \alpha = \beta \lor \beta \in \alpha$.
+\begin{thm}[سه‌شقی‌بودن]\ollabel{ordtrichotomy}
+برای هر دو اردینال~$\alpha$ و~$\beta$،
+$\alpha \in \beta \lor \alpha = \beta \lor \beta \in \alpha$ برقرار است.
 \end{thm}
 
 \begin{proof}
-اثبات با استقرای دوگانه است؛ یعنی دو بار از~\olref{ordinductionschema}
+برهان با استقرای دوگانه است؛ یعنی دو بار از~\olref{ordinductionschema}
 استفاده می‌کنیم. می‌گوییم~$x$ با~$y$ \emph{قابل مقایسه} است اگر و تنها
-اگر~$x \in y \lor x=y \lor y \in x$.
+اگر~$x \in y \lor x=y \lor y \in x$ برقرار است.
 
-برای استقرا، فرض کنید هر عدد ترتیبیِ عضو~$\alpha$ با \emph{هر} عدد
-ترتیبی قابل مقایسه باشد. برای استقرای دوم، فرض کنید~$\alpha$ با هر عدد
-ترتیبیِ عضو~$\beta$ قابل مقایسه باشد. نشان خواهیم داد~$\alpha$ با~$\beta$
+برای استقرا، فرض کنید هر اردینال عضو~$\alpha$ با \emph{هر} اردینال قابل مقایسه باشد. برای استقرای دوم، فرض کنید~$\alpha$ با هر اردینال عضو~$\beta$ قابل مقایسه باشد. نشان خواهیم داد~$\alpha$ با~$\beta$
 قابل مقایسه است. با استقرا روی~$\beta$ نتیجه خواهد شد که~$\alpha$ با هر
-عدد ترتیبی قابل مقایسه است؛ و سپس با استقرا روی~$\alpha$، \emph{هر} عدد
-ترتیبی با \emph{هر} عدد ترتیبی قابل مقایسه خواهد بود، چنان‌که مطلوب است.
+اردینال قابل مقایسه است؛ و سپس با استقرا روی~$\alpha$، \emph{هر} اردینال با \emph{هر} اردینال قابل مقایسه خواهد بود، چنان‌که مطلوب است.
 کافی است فرض کنیم~$\alpha \notin \beta$ و~$\beta \notin \alpha$ و نشان
-دهیم~$\alpha=\beta$.
+دهیم~$\alpha=\beta$ برقرار است.
 
 برای نشان‌دادن~$\alpha \subseteq \beta$، یک~$\gamma \in \alpha$ ثابت
-بگیرید؛ بنا بر~\olref{ordmemberord}، $\gamma$ عدد ترتیبی است. پس بنا بر
+بگیرید؛ بنا بر~\olref{ordmemberord}، $\gamma$ اردینال است. پس بنا بر
 فرض استقرای نخست، $\gamma$ با~$\beta$ قابل مقایسه است. اما اگر
 $\gamma=\beta$ یا~$\beta \in \gamma$، آنگاه~$\beta \in \alpha$ (در صورت
-لزوم با استفاده از تعدی~$\alpha$)، برخلاف فرض ما. پس~$\gamma \in \beta$.
-با تعمیم، $\alpha \subseteq \beta$.
+لزوم با استفاده از تعدی~$\alpha$)، برخلاف فرض ما. پس~$\gamma \in \beta$ برقرار است.
+با تعمیم، $\alpha \subseteq \beta$ برقرار است.
 
-استدلالی کاملاً مشابه با استفاده از فرض استقرای دوم نشان می‌دهد
-$\beta \subseteq \alpha$. پس~$\alpha=\beta$.
+استدلالی کاملاً مشابه با استفاده از فرض استقرای دوم نشان می‌دهد که
+$\beta \subseteq \alpha$ برقرار است. پس~$\alpha=\beta$ برقرار است.
 \end{proof}\noindent
 ازاین‌رو گاه به‌جای~$\alpha \in \beta$ می‌نویسیم~$\alpha<\beta$، زیرا
-$\in$ مانند یک رابطهٔ ترتیب رفتار می‌کند. جز آشنایی و این واقعیت که نوشتن
+$\in$ مانند یک رابطه‌ی ترتیب رفتار می‌کند. جز آشنایی و این واقعیت که نوشتن
 $\alpha \leq \beta$ از~$\alpha \in \beta \lor \alpha=\beta$ آسان‌تر
 است، دلیل ژرفی برای این کار وجود ندارد.\footnote{می‌توانستیم بنویسیم
 $\alpha \mathrel{\underline{\in}} \beta$، اما این نمادگذاری کاملاً
@@ -119,9 +116,9 @@ $\alpha \mathrel{\underline{\in}} \beta$، اما این نمادگذاری کا
 \begin{cor}\ollabel{ordordered}
 اگر~$\exists \alpha\phi(\alpha)$، آنگاه
 $\exists \alpha(\phi(\alpha) \land \forall \beta(\phi(\beta) \lif
-\alpha \leq \beta))$. افزون بر این، برای هر اعداد ترتیبی
+\alpha \leq \beta))$ برقرار است. افزون بر این، برای هر سه اردینال
 $\alpha,\beta,\gamma$، هم~$\alpha \notin \alpha$ و هم
-$\alpha \in \beta \in \gamma \lif \alpha \in \gamma$.
+$\alpha \in \beta \in \gamma \lif \alpha \in \gamma$ برقرار است.
 \end{cor}
 
 \begin{proof}
@@ -129,92 +126,90 @@ $\alpha \in \beta \in \gamma \lif \alpha \in \gamma$.
 \end{proof}
 
 \begin{prob}
-«استدلال کاملاً مشابه» در اثبات
+«استدلال کاملاً مشابه» در برهان
 \olref[sth][ordinals][basic]{ordtrichotomy} را کامل کنید.
 \end{prob}
 
 \begin{cor}\ollabel{corordtransitiveord}
-$A$ عدد ترتیبی است اگر و تنها اگر مجموعه‌ای متعدی از اعداد ترتیبی باشد.
+$A$ اردینال است اگر و تنها اگر مجموعه‌ای متعدی از اردینال‌ها باشد.
 \end{cor}
 
 \begin{proof}
 \emph{از چپ به راست.} بنا بر~\olref{ordmemberord}.
-\emph{از راست به چپ.} اگر~$A$ مجموعه‌ای متعدی از اعداد ترتیبی باشد، آنگاه
-بنا بر~\olref{ordinductionschema} و~\olref{ordtrichotomy}، $\in$ مجموعهٔ
+\emph{از راست به چپ.} اگر~$A$ مجموعه‌ای متعدی از اردینال‌ها باشد، آنگاه
+بنا بر~\olref{ordinductionschema} و~\olref{ordtrichotomy}، $\in$ مجموعه‌ی
 $A$ را خوش‌ترتیب می‌کند.
 \end{proof}
 
 اکنون~\olref{ordinductionschema} و~\olref{ordtrichotomy} را چنین تفسیر
-کردیم که~$\in$ اعداد ترتیبی را خوش‌ترتیب می‌کند. اما بنا بر نتیجهٔ زیر،
-باید دربارهٔ چنین ادعایی \emph{بسیار محتاط} باشیم:
+کردیم که~$\in$ اردینال‌ها را خوش‌ترتیب می‌کند. اما بنا بر نتیجه‌ی زیر،
+باید درباره‌ی چنین ادعایی \emph{بسیار محتاط} باشیم:
 
 \begin{thm}[پارادوکس بورالی--فورتی]\ollabel{buraliforti}
-هیچ مجموعه‌ای از همهٔ اعداد ترتیبی وجود ندارد.
+هیچ مجموعه‌ای از همه‌ی اردینال‌ها وجود ندارد.
 \end{thm}
 
 \begin{proof}
-برای برهان خلف، فرض کنید~$O$ مجموعهٔ همهٔ اعداد ترتیبی باشد. اگر
+برای برهان خلف، فرض کنید~$O$ مجموعه‌ی همه‌ی اردینال‌ها باشد. اگر
 $\alpha \in \beta \in O$، آنگاه بنا بر~\olref{ordmemberord}، $\alpha$
-عدد ترتیبی است و بنابراین~$\alpha \in O$. پس~$O$ متعدی است و در نتیجه
-بنا بر~\olref{corordtransitiveord}، $O$ یک عدد ترتیبی است. ازاین‌رو
+اردینال است و بنابراین~$\alpha \in O$ برقرار است. پس~$O$ متعدی است و در نتیجه
+بنا بر~\olref{corordtransitiveord}، $O$ یک اردینال است. ازاین‌رو
 $O \in O$، برخلاف~\olref{ordordered}.
 \end{proof}
 \noindent
 این نتیجه به نام~\citeauthor{Burali-Forti1897} نام‌گذاری شده است. اما
-کانتور بود که در سال ۱۸۹۹---در نامه‌ای به ددکیند---نخستین بار
-\emph{تناقض} موجود در فرض مجموعه‌ای از همهٔ اعداد ترتیبی را به‌روشنی دید.
-چنان‌که فان هاینورت توضیح می‌دهد:
+کانتور (Cantor) بود که در سال ۱۸۹۹---در نامه‌ای به ددکیند (Dedekind)---نخستین بار
+\emph{تناقض} موجود در فرض مجموعه‌ای از همه‌ی اردینال‌ها را به‌روشنی دید.
+چنان‌که فان هاینورت (van Heijenoort) توضیح می‌دهد:
 \begin{quote}
-  خود بورالی--فورتی تناقض را مؤید این نتیجه می‌دانست که ترتیب طبیعی اعداد
-  ترتیبی صرفاً ترتیبی جزئی است، و این نتیجه را با \emph{برهان خلف} به دست
+  خود بورالی--فورتی تناقض را مؤید این نتیجه می‌دانست که ترتیب طبیعی اردینال‌ها صرفاً ترتیبی جزئی است، و این نتیجه را با \emph{برهان خلف} به دست
   می‌آورد.
   \citep[p.~105]{Heijenoort1967}
 \end{quote}
 اگر اشتباه بورالی--فورتی را کنار بگذاریم، می‌توانیم مطالب پیشین را چنین
-خلاصه کنیم: اعداد ترتیبی مجموعه‌هایی‌اند که به‌طور منفرد با عضویت
+خلاصه کنیم: اردینال‌ها مجموعه‌هایی‌اند که به‌طور منفرد با عضویت
 خوش‌ترتیب شده‌اند و در مجموع نیز با عضویت خوش‌ترتیب‌اند (بی‌آنکه در مجموع
 یک مجموعه را تشکیل دهند).
 
-برای تکمیل بحث، چند ویژگی بنیادی دیگر اعداد ترتیبی را می‌آوریم که از
+برای تکمیل بحث، چند خاصیت بنیادی دیگر اردینال‌ها را می‌آوریم که از
 \olref{ordinductionschema} و~\olref{ordtrichotomy} نتیجه می‌شوند.
 
 \begin{prop}
-هر دنبالهٔ اکیداً نزولی از اعداد ترتیبی متناهی است.
+هر دنباله‌ی اکیداً نزولی از اردینال‌ها متناهی است.
 \end{prop}
 
 \begin{proof}
-هر دنبالهٔ نامتناهی و اکیداً نزولی از اعداد ترتیبی
+هر دنباله‌ی نامتناهی و اکیداً نزولی از اردینال‌ها
 $\alpha_0>\alpha_1>\alpha_2>\ldots$ هیچ عضو~$<$-مینیمالی ندارد، برخلاف
 \olref{ordinductionschema}.
 \end{proof}
 
 \begin{prop}\ollabel{ordinalsaresubsets}
-برای هر دو عدد ترتیبی~$\alpha,\beta$،
-$\alpha \subseteq \beta \lor \beta \subseteq \alpha$.
+برای هر دو اردینال~$\alpha,\beta$،
+$\alpha \subseteq \beta \lor \beta \subseteq \alpha$ برقرار است.
 \end{prop}
 
 \begin{proof}
 اگر~$\alpha \in \beta$، چون~$\beta$ متعدی است،
-$\alpha \subseteq \beta$. به همین ترتیب، اگر~$\beta \in \alpha$، آنگاه
-$\beta \subseteq \alpha$. و اگر~$\alpha=\beta$، آنگاه هم
-$\alpha \subseteq \beta$ و هم~$\beta \subseteq \alpha$. پس با
+$\alpha \subseteq \beta$ برقرار است. به همین ترتیب، اگر~$\beta \in \alpha$، آنگاه
+$\beta \subseteq \alpha$ برقرار است. و اگر~$\alpha=\beta$، آنگاه هم
+$\alpha \subseteq \beta$ و هم~$\beta \subseteq \alpha$ برقرار است. پس با
 \olref{ordtrichotomy} کار تمام است.
 \end{proof}
 
 \begin{prop}\ollabel{ordisoidentity}
-برای هر دو عدد ترتیبی~$\alpha,\beta$، $\alpha=\beta$ اگر و تنها اگر
-$\ordeq{\alpha}{\beta}$.
+برای هر دو اردینال~$\alpha,\beta$، $\alpha=\beta$ اگر و تنها اگر
+$\ordeq{\alpha}{\beta}$ برقرار باشد.
 \end{prop}
 
 \begin{proof}
-اعداد ترتیبی خوش‌ترتیب‌اند؛ پس این نتیجه بی‌درنگ از سه‌شقی
+اردینال‌ها خوش‌ترتیب‌اند؛ پس این نتیجه بی‌درنگ از سه‌شقی‌بودن
 (\olref[basic]{ordtrichotomy}) و~\olref[iso]{wellordnotinitial} به دست
 می‌آید.
 \end{proof}
 
 \begin{prob}\ollabel{probunionordinalsordinal}
-اثبات کنید اگر هر عضو~$X$ یک عدد ترتیبی باشد، آنگاه~$\bigcup X$ یک عدد
-ترتیبی است.
+اثبات کنید اگر هر عضو~$X$ یک اردینال باشد، آنگاه~$\bigcup X$ یک اردینال است.
 \end{prob}
 
 \end{document}

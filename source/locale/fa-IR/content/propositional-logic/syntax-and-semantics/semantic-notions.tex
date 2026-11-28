@@ -8,34 +8,34 @@
 
 \olfileid{pl}{syn}{sem}
 
-\olsection{مفاهیم معناشناختی}
+\olsection{مفاهیم معنایی}
 
-مفاهیم معناشناختی زیر را تعریف می‌کنیم:
+مفاهیم معنایی زیر را تعریف می‌کنیم:
 
 \begin{defn}
 \begin{enumerate}
-\item !!^a{formula}~$!A$ \emph{ارضاپذیر} است هرگاه
-  برای دست‌کم یک~$\pAssign{v}$، رابطهٔ $\pSat{v}{!A}$ برقرار باشد؛ و
-  \emph{ارضاناپذیر} است هرگاه برای هیچ $\pAssign{v}$، رابطهٔ $\pSat{v}{!A}$
+\item فرمول~$!A$ \emph{ارضاپذیر} است هرگاه
+  برای دست‌کم یک ارزش‌گذاری~$\pAssign{v}$، رابطه‌ی $\pSat{v}{!A}$ برقرار باشد؛ و
+  \emph{ارضاناپذیر} است هرگاه برای هیچ ارزش‌گذاری $\pAssign{v}$، رابطه‌ی $\pSat{v}{!A}$
   برقرار نباشد؛
-\item !!^a{formula}~$!A$ یک \emph{همان‌گویی} است هرگاه
-  $\pSat{v}{!A}$ برای همهٔ !!{valuation}s~$\pAssign{v}$ برقرار باشد؛
-\item !!^a{formula}~$!A$ را \emph{ممکن} می‌نامیم هرگاه ارضاپذیر باشد،
-  اما همان‌گویی نباشد؛
-\item اگر $\Gamma$ مجموعه‌ای از !!{formula}s باشد، $\Gamma \Entails !A$
-  («$\Gamma$ مستلزم $!A$ است») اگر و تنها اگر رابطهٔ $\pSat{v}{!A}$ برای
-  هر !!{valuation}~$\pAssign{v}$ که در آن $\pSat{v}{\Gamma}$ برقرار است،
+\item فرمول~$!A$ \emph{همیشه‌درست} است هرگاه
+  $\pSat{v}{!A}$ برای همه‌ی ارزش‌گذاری‌های~$\pAssign{v}$ برقرار باشد؛
+\item فرمول~$!A$ را \emph{ممکن} می‌نامیم هرگاه ارضاپذیر باشد،
+  اما همیشه‌درست نباشد؛
+\item اگر $\Gamma$ مجموعه‌ای از فرمول‌ها باشد، می‌گوییم «$\Gamma$،
+  $!A$ را نتیجه می‌دهد» و می‌نویسیم $\Gamma \Entails !A$ اگر و تنها اگر رابطه‌ی $\pSat{v}{!A}$ برای
+  هر ارزش‌گذاری~$\pAssign{v}$ که در آن $\pSat{v}{\Gamma}$ برقرار است،
   برقرار باشد.
-\item اگر $\Gamma$ مجموعه‌ای از !!{formula}s باشد، $\Gamma$
-  \emph{ارضاپذیر} است هرگاه !!a{valuation}~$\pAssign{v}$ وجود داشته باشد
+\item اگر $\Gamma$ مجموعه‌ای از فرمول‌ها باشد، $\Gamma$
+  \emph{ارضاپذیر} است هرگاه ارزش‌گذاری~$\pAssign{v}$ وجود داشته باشد
   که در آن $\pSat{v}{\Gamma}$ برقرار باشد؛ و در غیر این صورت $\Gamma$
   \emph{ارضاناپذیر} است.
 \end{enumerate}
 \end{defn}
 
 \begin{prob}
- !!{formula}s در چهار موردِ زیر آمده‌اند. برای هر یک، جداگانه تعیین کنید که
- (الف)~ارضاپذیر است یا نه، (ب)~همان‌گویی است یا نه، و
+ برای هر یک از چهار فرمول زیر، جداگانه تعیین کنید که
+ (الف)~ارضاپذیر است یا نه، (ب)~همیشه‌درست است یا نه، و
  (ج)~ممکن به‌شمار می‌آید یا نه.
 \begin{enumerate}
   \item \( ( \Obj p_0 \lif ( \lnot \Obj p_1 \lif \lnot \Obj p_0 ) ) \).
@@ -48,11 +48,11 @@
 \begin{prop}
 \ollabel{prop:semanticalfacts}
 \begin{enumerate}
-\item $!A$ همان‌گویی است اگر و تنها اگر
-  $\emptyset \Entails !A$؛
+\item $!A$ همیشه‌درست است اگر و تنها اگر
+  $\emptyset \Entails !A$ برقرار باشد؛
 \item اگر $\Gamma \Entails !A$ و $\Gamma \Entails !A \lif !B$، آنگاه
-  $\Gamma \Entails !B$؛
-\item اگر $\Gamma$ ارضاپذیر باشد، هر زیرمجموعهٔ متناهیِ $\Gamma$ نیز
+  $\Gamma \Entails !B$ برقرار است؛
+\item اگر $\Gamma$ ارضاپذیر باشد، هر زیرمجموعه‌ی متناهیِ $\Gamma$ نیز
   ارضاپذیر است؛
 \item \ollabel{def:monotonicity} یکنوایی: اگر $\Gamma \subseteq \Delta$
   و $\Gamma \Entails !A$، آنگاه $\Delta \Entails !A$ نیز برقرار است؛
@@ -71,7 +71,7 @@
 \end{prob}
 
 \begin{prop}\ollabel{prop:entails-unsat}
-  $\Gamma \Entails !A$ اگر و تنها اگر $\Gamma \cup \{\lnot !A\}$
+  رابطه‌ی $\Gamma \Entails !A$ برقرار است اگر و تنها اگر $\Gamma \cup \{\lnot !A\}$
   ارضاناپذیر باشد.
 \end{prop}
 
@@ -83,9 +83,9 @@
 \olref[pl][syn][sem]{prop:entails-unsat} را ثابت کنید.
 \end{prob}
 
-\begin{thm}[قضیهٔ استنتاج معنایی]
-  \ollabel{thm:sem-deduction} $\Gamma \Entails !A \lif !B$ اگر و تنها
-  اگر $\Gamma \cup \{!A\} \Entails !B$.
+\begin{thm}[قضیه‌ی استنتاج معنایی]
+  \ollabel{thm:sem-deduction} رابطه‌ی $\Gamma \Entails !A \lif !B$ برقرار است اگر و تنها
+  اگر $\Gamma \cup \{!A\} \Entails !B$ برقرار باشد.
 \end{thm}
 
 \begin{proof}

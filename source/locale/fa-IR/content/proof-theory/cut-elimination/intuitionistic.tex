@@ -1,14 +1,17 @@
+در این حالت از حساب تک‌تالیِ~\Log{G3i} استفاده می‌کنیم؛ $\Lambda$
+تهی است یا یک فرمول دارد.
+
 اگر $!A \ident (!B \lif !C)$، آنگاه $\pi$ چنین پایان می‌یابد:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
-\Deduce$!B, \Gamma \fCenter \Delta, !C$
+\Deduce$!B, \Gamma \fCenter !C$
 \RightLabel{\RightR{\lif}}
-\UnaryInf$\Gamma \fCenter \Delta, !B \lif !C$
+\UnaryInf$\Gamma \fCenter !B \lif !C$
 \LeftSubproofLabel{$\pi_1$}
 \AxiomC{}
 \RightLabel{$\pi_2'$}
-\Deduce$!B \lif !C, \Pi \fCenter \Lambda, !B$
+\Deduce$!B \lif !C, \Pi \fCenter !B$
 \AxiomC{}
 \RightLabel{$\pi_2''$}
 \Deduce$!C, \Pi \fCenter \Lambda$
@@ -16,56 +19,57 @@
 \BinaryInf$!B \lif !C, \Pi \fCenter \Lambda$
 \RightSubproofLabel{$\pi_2$}
 \RightLabel{\Cut}
-\BinaryInf$\Gamma, \Pi \fCenter \Delta, \Lambda$
+\BinaryInf$\Gamma, \Pi \fCenter \Lambda$
 \DisplayProof
 \]
-!!{proof} زیر که به \Cut پایان می‌یابد،
+برهان زیر که به \Cut پایان می‌یابد،
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
-\Deduce$!B, \Gamma \fCenter \Delta, !C$
+\Deduce$!B, \Gamma \fCenter !C$
 \RightLabel{\RightR{\lif}}
-\UnaryInf$\Gamma \fCenter \Delta, !B \lif !C$
+\UnaryInf$\Gamma \fCenter !B \lif !C$
 \LeftSubproofLabel{$\pi_1$}
 \AxiomC{}
 \RightLabel{$\pi_2'$}
-\Deduce$!B \lif !C, \Pi \fCenter \Lambda, !B$
+\Deduce$!B \lif !C, \Pi \fCenter !B$
 \RightLabel{\Cut}
-\BinaryInf$\Gamma, \Pi \fCenter \Delta, \Lambda, !B$
+\BinaryInf$\Gamma, \Pi \fCenter !B$
 \DisplayProof
 \]
-!!{height} برش کمتری از~$\pi$ دارد. فرض استقرا !!a{proof}~$\pi_1''$
-برای $\Gamma, \Pi \fCenter \Delta, \Lambda, !B$ به دست می‌دهد.
-!!{proof} زیر نیز به \Cut پایان می‌یابد:
+ارتفاع برش کمتری از~$\pi$ دارد. فرض استقرا برهان~$\pi_1''$
+برای $\Gamma, \Pi \fCenter !B$ ارائه می‌کند.
+برهان زیر نیز به \Cut پایان می‌یابد:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
-\Deduce$!B, \Gamma \fCenter \Delta, !C$
+\Deduce$!B, \Gamma \fCenter !C$
 \AxiomC{}
 \RightLabel{$\pi_2''$}
 \Deduce$!C, \Pi \fCenter \Lambda$
 \RightLabel{\Cut}
-\BinaryInf$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$
+\BinaryInf$!B, \Gamma, \Pi \fCenter \Lambda$
 \DisplayProof
 \]
-هم رتبهٔ برش و هم !!{height} برش آن از رتبه و !!{height} برش~$\pi$
-کمتر است؛ پس فرض استقرا یک \Log{G3c}-!!{proof}~$\pi_2'''$ برای
-$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$ به دست می‌دهد. اکنون فرض
-استقرا را بر !!{proof} زیر که به \Cut پایان می‌یابد اعمال کنید:
+هم رتبه‌ی برش و هم ارتفاع برش آن از رتبه و ارتفاع برش~$\pi$
+کمتر است؛ پس فرض استقرا برهانی مانند~$\pi_2'''$ در~\Log{G3i} برای
+$!B, \Gamma, \Pi \fCenter \Lambda$ ارائه می‌کند. اکنون فرض
+استقرا را بر برهان زیر که به \Cut پایان می‌یابد اعمال کنید:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
-\Deduce$\Gamma, \Pi \fCenter \Delta, \Lambda, !B$
+\Deduce$\Gamma, \Pi \fCenter !B$
 \AxiomC{}
 \RightLabel{$\pi_2'''$}
-\Deduce$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$
+\Deduce$!B, \Gamma, \Pi \fCenter \Lambda$
 \RightLabel{\Cut}
 \BinaryInf$\Gamma, \Gamma, \Pi, \Pi \fCenter
-  \Delta, \Delta, \Lambda, \Lambda$
+  \Lambda$
 \DisplayProof
 \]
-(رتبهٔ برش آن $< \cutrank{\pi}$ است) تا !!a{proof}ی برای
-$\Gamma, \Gamma, \Pi, \Pi \fCenter \Delta, \Delta, \Lambda, \Lambda$
-به دست آید. با اعمال \olref[seq][inv]{prop:G3c-cont-adm} و انقباض،
-!!{proof}~$\pi'$ برای $\Gamma, \Pi \fCenter \Delta, \Lambda$ را
+(رتبه‌ی برش آن $< \cutrank{\pi}$ است) تا برهانی برای
+$\Gamma, \Gamma, \Pi, \Pi \fCenter \Lambda$
+به دست آید. با استدلال انقباضِ متناظر با \olref[seq][inv]{prop:G3c-cont-adm}
+برای حساب تک‌تالی،
+برهان~$\pi'$ برای $\Gamma, \Pi \fCenter \Lambda$ را
 به دست می‌آوریم.

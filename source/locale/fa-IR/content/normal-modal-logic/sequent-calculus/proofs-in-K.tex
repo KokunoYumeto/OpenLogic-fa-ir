@@ -8,13 +8,13 @@
 
 \olfileid{nml}{seq}{prk}
 
-\olsection{\usetoken{P}{derivation}های سکوئنت برای~\Log{K}}
+\olsection{اشتقاق‌های سکوئنت برای~\Log{K}}
 
 \iftag{prvBox}{
 
 \begin{ex}
-  یک !!{derivation} در حساب سکوئنت ارائه می‌کنیم که نشان می‌دهد
-  $\Proves (\Box!A \land \Box!B) \lif \Box (!A \land !B)$.
+  یک اشتقاق در حساب سکوئنت ارائه می‌کنیم که نشان می‌دهد که
+  $\Proves (\Box!A \land \Box!B) \lif \Box (!A \land !B)$ برقرار است.
   \begin{prooftree}
     \Axiom$!A \fCenter !A$
     \doubleLine
@@ -46,8 +46,8 @@
 
 \iftag{prvDiamond}{
   \begin{ex}
-    یک !!{derivation} در حساب سکوئنت ارائه می‌کنیم که نشان می‌دهد
-    $\Proves \Diamond(!A \lor !B) \lif (\Diamond !A \lor \Diamond!B)$.
+    یک اشتقاق در حساب سکوئنت ارائه می‌کنیم که نشان می‌دهد که
+    $\Proves \Diamond(!A \lor !B) \lif (\Diamond !A \lor \Diamond!B)$ برقرار است.
     \begin{prooftree}
       \Axiom$!A \fCenter !A$
       \doubleLine
@@ -79,7 +79,7 @@
 }{}
 
 \iftag{notprvBox,notprvDiamond}{}{
-  این یک !!a{derivation} برای~\Dual{} است.
+  اشتقاق زیر~\Dual{} را نشان می‌دهد.
   \begin{prooftree}
     \Axiom$!A \fCenter !A$
     \RightLabel{\LeftR{\lnot}}
@@ -109,13 +109,13 @@
 
 % this does not work if problems are deferred
 % \begin{prob}
-%     Give !!a{derivation} of $\Diamond!A \liff \lnot\Box\lnot !A$
+%     Give اشتقاق of $\Diamond!A \liff \lnot\Box\lnot !A$
 %     in~$\Log{K}$.
 % \end{prob}
 }
 
 \begin{prob}
-  برای !!{formula}های زیر، اثبات‌هایی در حساب سکوئنتِ~$\Log{K}$ بیابید:
+  برای فرمول‌های زیر، برهان‌هایی در حساب سکوئنتِ~$\Log{K}$ پیدا کنید:
   \begin{enumerate}
     \item $\Box \lnot p \lif \Box(p \lif q)$
     \item $(\Box p \lor \Box q) \lif \Box(p \lor q)$

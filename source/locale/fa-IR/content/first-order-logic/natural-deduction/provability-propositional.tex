@@ -13,27 +13,27 @@
       {\olfileid{fol}{ntd}{ppr}}
       {\olfileid{pl}{ntd}{ppr}}
 
-\olsection{\usetoken{S}{derivability} و رابط‌های گزاره‌ای}
+\olsection{اشتقاق‌پذیری و رابط‌های گزاره‌ای}
 
 \begin{explain}
-  ثابت می‌کنیم رابطهٔ !!{derivability}~$\Proves$ در استنتاج طبیعی
+  ثابت می‌کنیم رابطه‌ی اشتقاق‌پذیری~$\Proves$ در استنتاج طبیعی
   به‌اندازه‌ای قوی است که برخی واقعیت‌های بنیادیِ مربوط به رابط‌های
   گزاره‌ای، مانند $!A \land !B \Proves !A$ و
   $!A, !A \lif !B \Proves !B$ (وضع مقدم)، را اثبات کند. این واقعیت‌ها
-  برای اثبات قضیهٔ تمامیت لازم‌اند.
+  برای اثبات قضیه‌ی تمامیت لازم‌اند.
 \end{explain}
 
 \begin{prop}\ollabel{prop:provability-land}
   \begin{enumerate}
   \item \ollabel{prop:provability-land-left} هم $!A \land !B \Proves
-    !A$ و هم $!A \land !B \Proves !B$.
-  \item \ollabel{prop:provability-land-right} $!A, !B \Proves !A \land !B$.
+    !A$ و هم $!A \land !B \Proves !B$ برقرارند.
+  \item \ollabel{prop:provability-land-right} $!A, !B \Proves !A \land !B$ برقرار است.
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
   \begin{enumerate}
-  \item هر دو مورد زیر را می‌توانیم !!{derive} کنیم:
+  \item هر دو مورد زیر را می‌توانیم اشتقاق کنیم:
     \begin{prooftree}
       \AxiomC{$!A \land !B$}
       \RightLabel{\Elim{\land}}
@@ -43,7 +43,7 @@
       \RightLabel{\Elim{\land}}
       \UnaryInfC{$!B$}
     \end{prooftree}
-  \item عبارت زیر را می‌توانیم !!{derive} کنیم:
+  \item اشتقاق زیر را داریم:
     \begin{prooftree}
       \AxiomC{$!A$}
       \AxiomC{$!B$}
@@ -57,13 +57,13 @@
 \begin{prop}\ollabel{prop:provability-lor}
   \begin{enumerate}
   \item $!A \lor !B, \lnot !A, \lnot !B$ ناسازگار است.
-  \item هم $!A \Proves !A \lor !B$ و هم $!B \Proves !A \lor !B$.
+  \item هم $!A \Proves !A \lor !B$ و هم $!B \Proves !A \lor !B$ برقرارند.
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
   \begin{enumerate}
-  \item !!{derivation} زیر را در نظر بگیرید:
+  \item اشتقاق زیر را در نظر بگیرید:
     \begin{prooftree}
       \AxiomC{$!A \lor !B$}
       \AxiomC{$\lnot !A$}
@@ -77,9 +77,9 @@
       \DischargeRule{\Elim{\lor}}{1}
       \TrinaryInfC{$\lfalse$}
     \end{prooftree}
-    این !!a{derivation} از~$\lfalse$ از فرض‌های !!{undischarged}
+    این اشتقاقی برای~$\lfalse$ از فرض‌های رفع‌نشده‌ی
     $!A \lor !B$، $\lnot !A$ و $\lnot !B$ است.
-  \item هر دو مورد زیر را می‌توانیم !!{derive} کنیم:
+  \item هر دو مورد زیر را می‌توانیم اشتقاق کنیم:
     \begin{prooftree}
       \AxiomC{$!A$}
       \RightLabel{\Intro{\lor}}
@@ -94,15 +94,15 @@
 
 \begin{prop}\ollabel{prop:provability-lif}
   \begin{enumerate}
-  \item \ollabel{prop:provability-lif-left}  $!A, !A \lif !B \Proves !B$.
+  \item \ollabel{prop:provability-lif-left}  $!A, !A \lif !B \Proves !B$ برقرار است.
   \item \ollabel{prop:provability-lif-right}
-    هم $\lnot !A \Proves !A \lif !B$ و هم $!B \Proves !A \lif !B$.
+    هم $\lnot !A \Proves !A \lif !B$ و هم $!B \Proves !A \lif !B$ برقرارند.
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
   \begin{enumerate}
-  \item عبارت زیر را می‌توانیم !!{derive} کنیم:
+  \item اشتقاق زیر را داریم:
     \begin{prooftree}
       \AxiomC{$!A \lif !B$}
       \AxiomC{$!A$}
@@ -110,7 +110,7 @@
       \BinaryInfC{$!B$}
     \end{prooftree}
 
-  \item این مطلب را دو !!{derivation}s زیر نشان می‌دهند:
+  \item این مطلب را دو اشتقاق زیر نشان می‌دهند:
     \begin{prooftree}
       \AxiomC{$\lnot !A$}
       \AxiomC{$\Discharge{!A}{1}$}
@@ -125,7 +125,7 @@
       \RightLabel{\Intro{\lif}}
       \UnaryInfC{$!A \lif !B$}
     \end{prooftree}
-    توجه کنید که $\Intro{\lif}$ می‌تواند فرض~$!A$ را !!{discharge}
+    توجه کنید که $\Intro{\lif}$ می‌تواند فرض~$!A$ را رفع
     کند، اما الزامی به این کار ندارد.
   \end{enumerate}
 \end{proof}

@@ -1,6 +1,6 @@
 % Complete Iranian-Persian reader for the frozen Open Logic Project release.
 % English source authority: OpenLogicProject/OpenLogic
-% 9620cc73f9c8e0ad003c514a5d3748f29611c4c0.
+% 2e19d0957dca5effe1e739efb13018573bbc41ce.
 
 \documentclass[openany]{memoir}
 
@@ -23,12 +23,16 @@
 \babelfont{rm}[Ligatures=TeX]{TeX Gyre Pagella}
 \babelfont{sf}[Ligatures=TeX]{TeX Gyre Heros}
 \babelfont{tt}{Latin Modern Mono}
+% the revised units (28 Nov 2026) write Latin letters the Persian font lacks (Ł, ł, ś in Łukasiewicz): their
+% glyphs come from the document's Latin font, inside the same word (a font fallback keeps the bidi run whole)
+\directlua{luaotfload.add_fallback("olpfalatin", {"TeX Gyre Pagella:mode=harf;"})}
 \babelfont[persian]{rm}[
   Path=../../../00_control/fonts/scheherazade-2.100/,
   UprightFont=Scheherazade-Regular.ttf,
   BoldFont=Scheherazade-Bold.ttf,
   AutoFakeSlant=0.15,
   Renderer=HarfBuzz,
+  RawFeature={fallback=olpfalatin},
   Scale=1.08
 ]{Scheherazade-Regular.ttf}
 \babelfont[persian]{sf}[
@@ -37,12 +41,29 @@
   BoldFont=Scheherazade-Bold.ttf,
   AutoFakeSlant=0.15,
   Renderer=HarfBuzz,
+  RawFeature={fallback=olpfalatin},
   Scale=1.08
 ]{Scheherazade-Regular.ttf}
 
 \input{\olpath/sty/open-logic.sty}
 \input{\olpath/locale/\ollangid/open-logic-locale.sty}
 \input{\olpath/sty/open-logic-defer.sty}
+\providecommand*{\lr}[1]{\babelsublr{#1}}% the revised units (28 Nov 2026) write left-to-right runs with xepersian's \lr
+% maxwidth, which the English of 2e19d095 defines with adjustbox (max width=\textwidth); here the body is set
+% in a saved box and scaled down only when wider than the line, because adjustbox reads the body as an argument
+% and breaks under Persian babel's active characters.
+\ifcsname maxwidth\endcsname\else
+\newsavebox{\OLMaxWidthBox}
+\newenvironment{maxwidth}
+  {\begin{center}\begin{lrbox}{\OLMaxWidthBox}}
+  {\end{lrbox}%
+   \ifdim\wd\OLMaxWidthBox>\linewidth
+     \scalebox{\fpeval{\linewidth/\wd\OLMaxWidthBox}}{\usebox{\OLMaxWidthBox}}%
+   \else
+     \usebox{\OLMaxWidthBox}%
+   \fi
+   \end{center}}
+\fi
 
 % Keep Polish names in the Latin font even inside Persian prose. The pinned
 % Scheherazade release intentionally has no L-with-stroke glyphs.
@@ -111,10 +132,10 @@
 \newcommand*{\OLReleaseRepository}{https://github.com/KokunoYumeto/OpenLogic-fa-ir}
 
 \makeatletter
-\renewcommand*{\@gitFootRev}{بازبینی منبع: 9620cc7 (2026-07-12)}
+\renewcommand*{\@gitFootRev}{بازبینی منبع: 2e19d09 (2026-11-24)}
 \makeatother
 \renewcommand*{\ifgitinfo}{\sffamily\footnotesize
-  بازبینی منبع: \babelsublr{\texttt{9620cc7}} (2026-07-12)}
+  بازبینی منبع: \babelsublr{\texttt{2e19d09}} (2026-11-24)}
 
 \includeenv{editorial}
 \problemsperchapter
@@ -134,10 +155,9 @@
 {\Large فارسی معیار دانشگاهی ایران — \babelsublr{fa-IR}\par}
 \vspace{1.5cm}
 {\large منبع: پروژهٔ منطق باز، تعهد
-\babelsublr{\texttt{9620cc73f9c8e0ad003c514a5d3748f29611c4c0}}\par}
+\babelsublr{\texttt{2e19d0957dca5effe1e739efb13018573bbc41ce}}\par}
 \vspace{0.8cm}
 {\large مخزن: \href{\OLReleaseRepository}{\babelsublr{OpenLogic-fa-ir}}\par}
-\OLReleaseDOIBlock
 \end{center}
 
 \vfill
@@ -154,6 +174,7 @@
 \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}
 عرضه می‌شود. اثر اصلی به پروژهٔ منطق باز منسوب است و این انتشار به معنای
 تأیید آن پروژه نیست. بازبینی انسانیِ فارسی برای این انتشار انجام نشده است.
+بازبینی کامل این ترجمه در برابر متن انگلیسی کنونی (تعهد \babelsublr{\texttt{2e19d09}}) در ۲۸ نوامبر ۲۰۲۶ با \babelsublr{GPT-6 Astra} (حالت \babelsublr{Pro} در \babelsublr{ChatGPT}) انجام شد.
 
 \end{titlingpage}
 

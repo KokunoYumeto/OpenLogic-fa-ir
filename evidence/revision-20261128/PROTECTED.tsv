@@ -1,0 +1,152 @@
+unit	correction id	disposition	new wording or reason
+OLP-0005	SF-0005-PERFECT-DOMAIN	wording improved	Positive integer domain and positive proper divisors retained; remaining/remainder spelling updated.
+OLP-0005	SF-0005-EXTENSIONALITY-EXISTENCE	kept	At most one set, explicitly conditional on existence; all formulas retained.
+OLP-0006	FA0006-COUNT-001	kept	Singular عضو after n and 2^n retained.
+OLP-0009	SF-0009-COUNT-PRODUCT-HYPOTHESES	kept	Singular counted-member form retained; all associated formulas unchanged.
+OLP-0009	SF-0009-COUNT-PRODUCT-FIBRE	wording improved	Singular counted-member form retained; all associated formulas unchanged.
+OLP-0009	SF-0009-COUNT-PRODUCT-CONCLUSION	kept	Singular counted-member form retained; all associated formulas unchanged.
+OLP-0009	SF-0009-COUNT-POWER-EXERCISE	kept	Singular counted-member form retained; all associated formulas unchanged.
+OLP-0014	FA0014-HYPHENATION	kept	Preserved unsplit پادمتقارن; no discretionary English hyphenation commands.
+OLP-0014	FA0014-IRREFLEXIVE-HEADING	kept	Preserved پادبازتابی consistently in heading/definition and the negated self-relation condition.
+OLP-0014	FA0014-IRREFLEXIVE-DEFINITION	wording improved	Preserved پادبازتابی consistently in heading/definition and the negated self-relation condition.
+OLP-0014	FA0014-CONNECTIVITY-EXPLANATION	wording improved	Preserved explicit comparability of every two distinct domain members, improving wording only.
+OLP-0014	FA0014-IRREFLEXIVE-PARAGRAPH	wording improved	Retained two-element domain condition and nonempty-domain qualification. English defect persists and is listed as EFL-307; no duplicate new erratum.
+OLP-0015	SF-0015-COUNT-QUOTIENT	kept	Singular عضو retained after explicit n in quotient example and exercise.
+OLP-0015	FA0015-TWO-ELEMENTS	wording improved	دو عضو retained in definition; x,y need not be distinct.
+OLP-0015	FA0015-MODULAR-SCOPE	wording improved	Natural-number domain for a,b includes zero, modulus remains positive; EFL-303. Retain corrected prose without obsolete editorial notice; current PROTECTED DISCLOSE-SCOPE row itself has identical before/after text.
+OLP-0015	FA0015-DISCLOSE-SCOPE	kept	Natural-number domain for a,b includes zero, modulus remains positive; EFL-303. Retain corrected prose without obsolete editorial notice; current PROTECTED DISCLOSE-SCOPE row itself has identical before/after text.
+OLP-0016	FA0016-IRREFLEXIVE-DEF	wording improved	Preserved پادبازتابی across definition and proofs; transitive adjective follows glossary متعدی and let construction فرض کنید.
+OLP-0016	FA0016-IRREFLEXIVE-PROOF	wording improved	Preserved پادبازتابی across definition and proofs; transitive adjective follows glossary متعدی and let construction فرض کنید.
+OLP-0016	FA0016-IRREFLEXIVE-EXT	wording improved	Preserved پادبازتابی across definition and proofs; transitive adjective follows glossary متعدی and let construction فرض کنید.
+OLP-0016	FA0016-LINEAR-COMPARABILITY	wording improved	Preserved explicit comparability of any two distinct elements for linear and strict linear orders.
+OLP-0016	FA0016-STRICT-COMPARABILITY	wording improved	Preserved explicit comparability of any two distinct elements for linear and strict linear orders.
+OLP-0016	FA0016-PREFIX-SCOPE	wording improved	At-least-two alphabet hypothesis retained; empty or singleton alphabets yield linear prefix order. EFL-304 covers source defect. No redundant editorial notice reinstated.
+OLP-0016	FA0016-PREFIX-NOTE	wording improved	At-least-two alphabet hypothesis retained; empty or singleton alphabets yield linear prefix order. EFL-304 covers source defect. No redundant editorial notice reinstated.
+OLP-0017	FA0017-VERTEX-PLURAL-NOTE	wording improved	Retained English vertices/vertex morphology note, which translates source content and is not an optional addition; old contrary classification rejected.
+OLP-0017	FA0017-IDIOM	wording improved	Retained natural بسیار سودمندند wording while improving full paragraph grammar.
+OLP-0018	FA0018-BRANCH-DOMAIN	made unnecessary by the English, kept	Current English changes X to A; Persian already contained protected A. Kept corrected formula and removed no source content; obsolete disclosure not added.
+OLP-0018	FA0018-BRANCH-NOTE	made unnecessary by the English, kept	Current English changes X to A; Persian already contained protected A. Kept corrected formula and removed no source content; obsolete disclosure not added.
+OLP-0018	FA0018-NONEMPTY-SUBTREE	wording improved	Nonempty prefix-closed subtree restriction retained, EFL-308; empty set lacks required root. No old inline audit notice reintroduced.
+OLP-0018	FA0018-SUBTREE-NOTE	wording improved	Nonempty prefix-closed subtree restriction retained, EFL-308; empty set lacks required root. No old inline audit notice reintroduced.
+OLP-0019	FA0019-RESTRICTION-CONVENTION	preserved	Both coordinates remain in A; the candidate explanation and R intersection A squared are retained.
+OLP-0019	FA0019-APPLICATION-IMAGE	preserved with wording revised	Image meaning and the exact existential formula are preserved; تصویر رابطه replaces the ambiguous heading اعمال under the manager reconciliation.
+OLP-0021	OLFUN-002	preserved	Nonnegative square root preserved: Nat includes zero, so positive alone does not define a total selector. EFL-295 already present.
+OLP-0021	OLFUN-003	preserved	Input x remains consistent with g(x) and x+1. EFL-293 already present.
+OLP-0021	FA0021-FUNCTION-ASSIGNMENT	preserved	Definition retains exactly one output for each domain member.
+OLP-0021	FA0021-MEMBERS-IDIOM	preserved	Idiomatic اعضای A retained.
+OLP-0021	FA0021-DEFINITE-VALUE	preserved	Definite آن عضو preserved in the value definition.
+OLP-0021	FA0021-CAPTION-ARTICLE	preserved	Caption retains explicit single member and argument-to-value arrow.
+OLP-0021	FA0021-RANGE-ALL-VALUES	preserved	Range comprises all function values, not an arbitrary selection of some arguments.
+OLP-0022	FA0022-ONTO-INTRO	preserved	Every codomain member remains a value for at least one input; wording and value=ارزش normalized.
+OLP-0022	FA0022-ONTO-CAPTION	preserved	Caption retains every codomain member and at least one input; value=ارزش applied.
+OLP-0022	FA0022-ONTO-DEFINITION	preserved	Codomain equals range and quantified existence condition preserved exactly.
+OLP-0022	FA0022-INDUCED-ONTO	preserved	Construction of the surjection onto the range, its formula and explanatory reason preserved; ساخت clarifies construction.
+OLP-0022	FA0022-INJECTIVE-CAPTION	preserved	Distinct inputs remain unable to have the same value; ورودی retained.
+OLP-0022	FA0022-MEMBER-EZAFE	preserved	Effective text already says اعضای دامنه; preserved correct grammar, not the obsolete macro-level replacement.
+OLP-0022	FA0022-SUCCESSOR-CONSISTENCY	preserved	تابع جانشین retained consistently with the previous unit.
+OLP-0023	OLFUN-004	preserved	Graph remains a relation contained in A times B, not a relation on A times B; EFL-296 already corrected.
+OLP-0023	OLFUN-005	preserved	Explicit distinction between first-coordinate function restriction and both-coordinate relation restriction retained; EFL-297 already corrected.
+OLP-0023	FA0023-INTRODUCTION	preserved	Idiomatic members-of-A/B and taking functions as relations preserved without a metaphysical identity claim.
+OLP-0023	FA0023-ATTESTED-GRAPH	preserved	نمودار retained for graph of a function, distinct from graph theory گراف.
+OLP-0023	FA0023-EXTENSIONALITY	preserved	Common domain/codomain plus identical values at each input retained.
+OLP-0023	FA0023-FUNCTIONAL-DOMAIN	preserved	At-most-one output condition and actual relation domain are explicit.
+OLP-0023	FA0023-PROPOSITION-GRAPH	preserved	نمودار used consistently in the proposition.
+OLP-0023	FA0023-EXISTENCE-EXPLICIT	preserved	Proof explicitly invokes its second hypothesis for output existence, then the first for uniqueness.
+OLP-0024	OLFUN-001-THEOREM	preserved	Nonempty domain, counterexample with empty domain/nonempty codomain and both-empty exception retained.
+OLP-0024	OLFUN-001-PROOF	preserved	Nonempty domain and fixed chosen element a retained; uniqueness branch and all formulas unchanged.
+OLP-0024	FA0024-SUCCESSOR	preserved	جانشین retained for successor.
+OLP-0024	FA0024-UNDO-INTUITION	preserved	Returning the output to the original input, rather than an ambiguous cancellation metaphor, retained.
+OLP-0024	FA0024-INVERSE-CANON-SYNONYM	preserved with canonical terminology	Protected inverse meaning retained; single canonical معکوس replaces paired وارون (معکوس), per central canon-priority decision and one-term requirement.
+OLP-0024	FA0024-NATURAL-CANDIDATE	preserved	Natural proposal and cautiously quoted definition retained in idiomatic prose.
+OLP-0024	FA0024-DEFINITION-CAUTION	preserved	Precisely-one-preimage requirement and not valid in all cases caution retained.
+OLP-0024	FA0024-NO-X-SUFFIX	preserved	No Persian indefinite suffix attached to mathematical x.
+OLP-0024	FA0024-LEFT-UNDO	preserved	Correct composition order: g restores input after f.
+OLP-0024	FA0024-RIGHT-FUNCTION-NOUN	preserved	تابع h retained without affixing a Persian suffix to h.
+OLP-0024	FA0024-RIGHT-UNDO	preserved	Correct composition order: f restores input after h.
+OLP-0024	FA0024-CHOICE-NOT-IGNORED	preserved	Choice assumed, with detail deferred rather than assumption ignored; both conditional text branches retained.
+OLP-0024	FA0024-INVERSE-ON-RANGE	preserved	Corestriction to the range retained, with f-prime domain/codomain/formula intact; EFL-298 adds correct uniqueness reference.
+OLP-0025	FA0025-INVERSE-GRAMMAR	preserved	f inverse is explicitly the inverse of the bijection f, not the inverse of f inverse; grammatical relation retained with canonical معکوس.
+OLP-0025	FA0025-ASSIGNMENT-CONSTRUCTION	preserved	Each A-member assigned one C-member, with first f then g application and exact formulas preserved.
+OLP-0025	FA0025-CAPTION	preserved	Caption correctly identifies g circle f as the composition.
+OLP-0025	FA0025-SUCCESSOR	preserved	جانشین retained before doubling.
+OLP-0025	FA0025-GRAPH	preserved	نمودار retained for function graph in the final exercise.
+OLP-0026	FA0026-GRAPH-DEFINITION	preserved	نمودار remains the term for function graph, with exact relation formula and uniqueness condition unchanged.
+OLP-0026	FA0026-GRAPH-PROPOSITION	preserved	نمودار remains the term for function graph, with exact relation formula and uniqueness condition unchanged.
+OLP-0027	FA0027-FINITE-ALT	preserved	Abstract version includes bijections with finite initial segments as well as Nat; protected finite case retained.
+OLP-0027	FA0027-BOOK-TITLE	preserved	Protected book identity Open Set Theory retained verbatim beside correct Persian title نظریه‌ی بازِ مجموعه‌ها; does not misdescribe topology of open sets.
+OLP-0027	FA0027-ENUM-CONSISTENCY	preserved	شمارایی retained consistently, with شمارش for enumeration.
+OLP-0027	FA0027-INITIAL-SEGMENT	preserved	بخش ابتدایی retained as central canonical term.
+OLP-0028	FA0028-INFINITY-NOUN	preserved	بی‌نهایت بالفعل retained as a noun; historical/philosophical claim translated from supplied English only.
+OLP-0028	FA0028-ENUM-GLOSS	preserved	Definition gloss یعنی فهرست‌کردن اعضا retained, with later canonical شمارش rather than obsolete برشماری.
+OLP-0029	OLSIZ-001	preserved	Table contains f(7)=-3, with sharp ceiling definition as least integer at least x. Existing protected math preserved. Historical adjacent correction-note request is superseded by current PROTECTED text, which includes correction without such a note.
+OLP-0029	FA0029-INITIAL-SEGMENT	preserved	بخش ابتدایی retained.
+OLP-0029	FA0029-FINITE-POSITION	preserved	Independent finite-position requirement explicitly retained, not inferred from predecessor condition. Current protected explanatory text retained without an extra editorial label.
+OLP-0029	FA0029-LIST-VS-FORMAL	preserved	Repetition-removal proposition explicitly restricted to informal lists.
+OLP-0029	FA0029-NATURAL-EQUIVALENCE	preserved	Formal/informal equivalence explicitly restricted to nonempty sets; empty-list exception explained.
+OLP-0029	FA0029-COUNTABLE-CONVENTION	preserved	Terminology note preserves finite, empty and countably infinite cases under شمارا.
+OLP-0029	FA0029-UNION-EMPTY-GRAMMAR	preserved	Union exercise separately identifies A empty and B empty cases.
+OLP-0029	FA0029-RANGE-EXISTS-MEMBER	preserved	Existence of a not-yet-listed member retained in infinite recursive case.
+OLP-0029	FA0029-INDEFINITE-MEMBER	preserved	Indefinite member construction retained in duplicate-removal proof.
+OLP-0029	FA0029-INFINITE-DOMAIN-GRAMMAR	preserved	All members of the infinite positive-integer domain, not malformed infinity phrase, retained.
+OLP-0029	FA0029-POSITIVE-SQUARES	preserved	Positive squares explicitly retained, excluding zero from listed five squares.
+OLP-0031	OLSIZ-002	preserved	Cofinite means complement relative to Nat is finite; protected explicit meaning retained. Historical request for adjacent provenance note is superseded by current PROTECTED text and is not reinserted.
+OLP-0032	OLSIZ-003	preserved with separate upstream correction	Protected successive family (3,m) remains; second pair in the larger protected block is corrected from (0,2) to (0,1) as explicitly changed in English 2e19d095. All arrays unchanged.
+OLP-0034	OLSIZ-004	retained	Kept all three s/s(n) replacements, every membership polarity and the characteristic-sequence surjectivity proof. Candidate paraphrases clarify rather than change the protected reasoning.
+OLP-0034	OLSIZ-005	retained	Exact current infinite-one-tail display retained, including the finite n-zero underbrace; direction and surjectivity necessity remain explicit. Historical zero-tail alternative is not the present accepted formula.
+OLP-0035	OLSIZ-006	retained	Both f(x)=y corrections and full two-branch proof retained. Empty-case copulas remain explicit. Initial segment and inverse names normalized to central terms without changing domains or formulas.
+OLP-0036	OLSIZ-007	retained with further listed erratum	Retained unrestricted x∈A conclusion, all diagonal polarity and both conditional proofs. Applied additional EFL-317 correction to the preceding second case; its previous protected wording duplicated the first implication by contraposition and did not establish the converse.
+OLP-0039	OLSIZ-008+009	retained; proof scope clarified	All protected indexing and complementary bit-flip corrections preserved with same formulas/array. Newly observed finite-list gap repaired in prose: established infinitude of the binary-string set and restricted the displayed infinite list to infinite subsets.
+OLP-0040	OLSIZ-010	retained; wording improved	All bound output s and s(n) equations and zero-indexed even-number examples retained. Unpacked1-position-set wording without changing mathematics.
+OLP-0091	OLVIS-0091	kept	Full protected paragraph and emergencystretch/relax/par wrapper retained byte-for-byte; all formulas preserved.
+OLP-0127	SF-0127-PREMISE-SCOPE	preserved	Retained the corrected full-premise-set scope.
+OLP-0127	SF-0127-DETOUR	preserved	Retained the correction from shortcut to mediation by derivations.
+OLP-0164	OLVIS-0164	preserved	Exact centered t1...tk membership display and its center environment retained; formula meanings and surrounding inference unchanged.
+OLP-0165	OLVIS-0165	preserved	The centered constant-value chain and environment remain exact; adjacent introductory predicate now forms a complete Persian sentence.
+OLP-0133	OLVIS-0133-OVERFLOW	retained	Kept the complete center environment and the exact displayed predicate-congruence formula; added full predicates outside it.
+OLP-0133	OLVIS-0133-COMMA	retained	The protected f argument list still contains precisely one comma after t_{i+1}.
+OLP-0179	OLEMPH-001	kept	برای~$x$ است که \emph{به‌صراحت} داده شده باشد.
+OLP-0179	OLEMPH-002	kept	را به توانی \emph{گنگ} رساند و نتیجه‌ای گویا
+OLP-0179	OLEMPH-003	kept	که اصول موضوع \emph{غیرمنطقی} مناسب برای ریاضیات کلاسیک
+OLP-0180	OLEMPH-004	kept	اگر مقدم صادق \emph{می‌بود}، نتیجه نیز صادق
+OLP-0180	OLEMPH-005	kept	جهان خاص، \emph{ضرورتاً} صادق است.
+OLP-0180	OLEMPH-006	kept	$\Box !A$ می‌گوید $!A$ \emph{ضرورتاً} صادق
+OLP-0180	OLEMPH-007	kept	چنین خواند که $!A$ \emph{ممکن است} صادق باشد.
+OLP-0193	OLVIS-0193	wording improved; mathematical content and local layout group kept	Protected addition chain g(n+m)=Value(num(n+m),M)=Value(num(n)+num(m),M), semantic-value definition and final compatibility equality all retained; emergencystretch group and par unchanged.
+OLP-0220	OLVIS-0220	retained byte-for-byte	"{\emergencystretch=1em\relax
+به‌جای نام‌های رسمی توابعی که در بالا تعریف شدند، نمادگذاری
+فشرده‌تری معرفی می‌کنیم. به‌جای~$\fn{element}(s,i)$ از~$(s)_i$ استفاده
+می‌کنیم و $\tuple{s_0,\dots,s_k}$ را اختصاری برای\par}"
+OLP-0273	OLVIS-0273	wording improved	"  \begin{prob}
+    فرض کنید $M$ ماشین تورینگی با تنها حالت~$q_0$ و تنها دستور
+    $\delta(q_0,\TMblank)=\tuple{q_0,\TMblank,\TMstay}$ باشد. فرض کنید
+    $\Domain{M''}=\{0,1,2\}$،
+    $\Assign{\prime}{M''}(0)=\Assign{\prime}{M''}(1)=1$ و
+    $\Assign{\prime}{M''}(2)=2$، و\linebreak
+    $\Assign{<}{M''}=\{\tuple{0,1},\tuple{1,1},\tuple{2,2}\}$.
+    $\Assign{\Obj Q_{q_0}}{M''}$،
+    $\Assign{\Obj S_{\TMblank}}{M''}$ و
+    $\Assign{\Obj S_{\TMendtape}}{M''}$ را چنان تعریف کنید که
+    $!T(M,\emptyseq)$ و~$!E(M,\emptyseq)$ صادق شوند و توضیح دهید چرا
+    صادق‌اند. راهنمایی: توجه کنید
+    $\delta(q_0,\TMendtape)$ تعریف‌نشده است. تضمین کنید که
+    \begin{align*}
+    & \Obj Q_{q_0}(\num{1}, \num{n}) \land \Obj S_{\TMendtape}(\num{0}, \num{n})
+      \land
+      \lforall[x][(\num{0} < x \lif \Obj S_\TMblank(x, \num{n}))] \text{\quad برای هر $n \in \Nat$}\\
+    & \lexists[y][(\Obj Q_{q_0}(\num{0}, y) \land \Obj S_{\TMendtape}(\num{0}, y))]
+    \end{align*}
+    هر دو در~$\Struct{M''}$ صادق باشند.
+  \end{prob}"
+OLP-0286	OLVIS-0286	kept meaning and every formula; kept emergencystretch/par wrapper; added only Persian copula	Protected finite-sentence-sequence definition remains inside the original local line-breaking wrapper.
+OLP-0334	SF-0334-COUNT-LOWER-BOUND	preserved; introductory verb revised	فرض کنید~$!A^{\ge n}$ جمله‌ای باشد که می‌گوید دامنه دست‌کم~$n$ عضو دارد؛ برای نمونه: (singular عضو retained after the numeral).
+OLP-0334	SF-0334-COUNT-FINITE-MODEL	preserved unchanged	اگر~$\Domain{M}$ دارای~$k$ عضو باشد، (singular عضو retained after the numeral).
+OLP-0362	OLVIS-0362	retained the linebreak and all existing freshness/substitution conditions; added the independently required different-name premise	... $x \neq y$، $y \notin \FV{N}$، و\linebreak $\Subst{N}{y}{x}$ ...
+OLP-0379	OLVIS-0379	kept with ordinary spacing normalization	آنگاه همواره ترمی چون\linebreak $G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]])$ وجود دارد، به طوری که
+OLP-0391	OLVIS-0391	linebreak and formula kept; clarified comparison and terminology	ارزش یک تابع صدق برای آرگومان‌هایی از مجموعه‌ی\linebreak $\{\True, \False\}$ با ارزش تابع صدق کلاسیک متناظر یکسان است.
+OLP-0526	OLVIS-0526	preserved	The emergencystretch=12pt local group, its closing par, all mathematical formulas and the corrected argument are retained; only Persian register/clarity edits occur inside it.
+OLP-0527	OLVIS-0527	preserved	The emergencystretch=12pt local group, its closing par, all mathematical formulas and the corrected argument are retained; only Persian register/clarity edits occur inside it.
+OLP-0569	OLVIS-0569	preserved	The exact line break before limofsize and the complete surrounding meaning are kept.
+OLP-0570	OLVIS-0570	preserved	Exact line break preceding stagesinex retained, with its surrounding statement.
+OLP-0599	OLVIS-0599	preserved	Kept the explicit linebreak before the citation exactly; the surrounding source-fidelity meaning is unchanged.
+OLP-0623	OLI-HIST-CHURCH-DEATH-DATE	made unnecessary by the English, kept	چرچ در ۱۱ اوت ۱۹۹۵ در نود و دو سالگی درگذشت.
+OLP-0623	OLI-HIST-CHURCH-THESIS-LABEL	made unnecessary by the English, kept	نوشته‌های اصلی چرچ درباره‌ی مسئله‌ی تصمیم و نیز درباره‌ی حساب لامبدا و تز چرچ؛ current source no longer equates the decision problem with the thesis.

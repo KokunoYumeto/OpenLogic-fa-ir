@@ -5,14 +5,14 @@
 
 \olsection{ساده‌سازی جمع و ضرب}
 
-چنان‌که معلوم می‌شود، جمع و ضرب ترامتناهیِ کاردینالی
+چنان‌که معلوم می‌شود، جمع و ضرب ترامتناهیِ کاردینال‌ها
 \emph{بسیار} ساده است. این امر از آن‌جا ناشی می‌شود که کاردینال‌ها
-(برخی) اعداد ترتیبی‌اند، و ازاین‌رو خوش‌ترتیب‌اند و می‌توان آن‌ها را
+اردینال‌های خاصی‌اند، و ازاین‌رو خوش‌ترتیب‌اند و می‌توان آن‌ها را
 به شیوه‌ای معین دست‌کاری کرد. بااین‌حال، نشان‌دادن این مطلب
 \emph{چندان} آسان نیست. برای آغاز به تعریفی ظریف نیاز داریم:
 
 \begin{defn}
-یک \emph{ترتیب کانونی}، یعنی $\canonord$، را بر زوج‌های اعداد ترتیبی
+یک \emph{ترتیب کانونی}، یعنی $\canonord$، را بر زوج‌های اردینال‌ها
 چنین تعریف می‌کنیم: $\tuple{\alpha_1, \alpha_2} \canonord
 \tuple{\beta_1, \beta_2}$ اگر و تنها اگر یکی از شرط‌های زیر برقرار باشد:
 \begin{enumerate}
@@ -20,72 +20,71 @@
 	\item $\max(\alpha_1, \alpha_2) = \max(\beta_1, \beta_2)$ و
 	$\alpha_1 < \beta_1$؛ یا
 	\item $\max(\alpha_1, \alpha_2) = \max(\beta_1, \beta_2)$ و
-	$\alpha_1 = \beta_1$ و $\alpha_2 < \beta_2$.
+	$\alpha_1 = \beta_1$ و $\alpha_2 < \beta_2$ برقرار باشند.
 \end{enumerate}
 \end{defn}
 
 \begin{lem}
-برای هر عدد ترتیبی $\alpha$، $\tuple{\alpha \times \alpha, \canonord}$
-یک خوش‌ترتیب است.
+برای هر اردینال $\alpha$، $\tuple{\alpha \times \alpha, \canonord}$
+یک خوش‌ترتیبی است.
 \end{lem}
 
 \begin{proof}
-آشکارا $\canonord$ بر $\alpha \times \alpha$ تام است. فرض کنید نه
+این ترتیب همان مقایسه‌ی واژه‌نامه‌ایِ سه مؤلفه‌ی «بزرگ‌ترین مؤلفه،
+مؤلفه‌ی نخست، مؤلفه‌ی دوم» است؛ پس پادبازتابی و متعدی است.
+آشکارا $\canonord$ بر $\alpha \times \alpha$ همبند است. فرض کنید نه
 $\tuple{\alpha_1, \alpha_2}$ در ترتیب $\canonord$ از
 $\tuple{\beta_1, \beta_2}$ کوچک‌تر باشد و نه دومی از اولی. در این صورت
 $\max(\alpha_1, \alpha_2) = \max(\beta_1, \beta_2)$ و
 $\alpha_1 = \beta_1$ و $\alpha_2 = \beta_2$؛ پس
-$\tuple{\alpha_1, \alpha_2} = \tuple{\beta_1, \beta_2}$.
+$\tuple{\alpha_1, \alpha_2} = \tuple{\beta_1, \beta_2}$ برقرار است.
 
-برای نشان‌دادن خوش‌ترتیبی، بگذارید $X \subseteq \alpha\times\alpha$
-ناتهی باشد. چون $\alpha$ عددی ترتیبی است، عددی چون $\delta$ کوچک‌ترین
-عضوِ $\Setabs{\max(\gamma_1, \gamma_2)}{\tuple{\gamma_1,
+برای نشان‌دادن خوش‌ترتیبی، فرض کنید $X \subseteq \alpha\times\alpha$
+ناتهی باشد. چون $\alpha$ اردینالی است، اردینالی مانند~$\delta$ عضو ابتدای $\Setabs{\max(\gamma_1, \gamma_2)}{\tuple{\gamma_1,
 \gamma_2} \in X}$ است. اکنون از
 $\Setabs{\tuple{\gamma_1,\gamma_2} \in X}{\max(\gamma_1, \gamma_2) =
-\delta}$ همهٔ زوج‌ها جز آن‌هایی را که مؤلفهٔ نخستِ کمینه دارند کنار
-بگذارید؛ در میان زوج‌های باقی‌مانده، زوجی که مؤلفهٔ دومِ کمینه دارد،
-عضوِ $\canonord$-کمینهٔ $X$ است.
+\delta}$ همه‌ی زوج‌ها جز آن‌هایی را که کوچک‌ترین مؤلفه‌ی نخست دارند حذف کنید؛ در میان زوج‌های باقی‌مانده، زوجی که کوچک‌ترین مؤلفه‌ی دوم دارد،
+عضو ابتدای $X$ در ترتیب~$\canonord$ است.
 \end{proof}
 \noindent
-اکنون ملاحظه‌ای بسیار کوچک و ساده:
+اکنون ملاحظه‌ای بسیار کوچک و ساده را بیان می‌کنیم:
 
 \begin{prop}\ollabel{simplecardproduct}
 اگر $\cardeq{\alpha}{\beta}$، آنگاه
-$\cardeq{\alpha \times \alpha}{\beta \times \beta}$.
+$\cardeq{\alpha \times \alpha}{\beta \times \beta}$ برقرار است.
 \end{prop}
 
 \begin{proof}
-کافی است $f \colon \alpha \to \beta$ نگاشت
-$\tuple{\gamma_1, \gamma_2} \mapsto
-\tuple{f(\gamma_1), f(\gamma_2)}$ را القا کند.
+یک تناظر دوسویی مانند~$f \colon \alpha \to \beta$ برگزینید. این تابع
+نگاشت~$\tuple{\gamma_1, \gamma_2} \mapsto
+\tuple{f(\gamma_1), f(\gamma_2)}$ را القا می‌کند که خود یک تناظر دوسویی است.
 \end{proof}
 \noindent
-اکنون همهٔ این مطالب را در اثبات لمی اساسی به کار می‌گیریم:
+اکنون همه‌ی این مطالب را در برهان لمی اساسی به کار می‌گیریم:
 \begin{lem}\ollabel{alphatimesalpha}
-برای هر عدد ترتیبی نامتناهی $\alpha$،
-$\cardeq{\alpha}{\alpha \times \alpha}$.
+برای هر اردینال نامتناهی $\alpha$،
+$\cardeq{\alpha}{\alpha \times \alpha}$ برقرار است.
 \end{lem}
 
 \begin{proof}
-برای برهان خلف، بگذارید $\alpha$ کوچک‌ترین عدد ترتیبی نامتناهی باشد که
+برای برهان خلف، فرض کنید $\alpha$ کوچک‌ترین اردینال نامتناهی باشد که
 این حکم برای آن نادرست است. از
 \olref[sfr][siz][zigzag]{natsquaredenumerable} داریم
-$\cardeq{\omega}{\omega\times\omega}$، پس $\omega \in \alpha$.
+$\cardeq{\omega}{\omega\times\omega}$، پس $\omega \in \alpha$ برقرار است.
 افزون‌براین، $\alpha$ یک کاردینال است. وگرنه، برای برهان خلف،
 $\card{\alpha} \in \alpha$؛ در نتیجه، بنا بر فرض،
 $\cardeq{\card{\alpha}}{\card{\alpha} \times \card{\alpha}}$، و بنا بر
 تعریف $\cardeq{\card{\alpha}}{\alpha}$؛ پس با استفاده از
-\olref{simplecardproduct} خواهیم داشت
-$\cardeq{\alpha}{\alpha\times\alpha}$.
+\olref{simplecardproduct} $\cardeq{\alpha}{\alpha\times\alpha}$ برقرار است.
 
 اکنون برای هر $\tuple{\gamma_1, \gamma_2} \in \alpha \times \alpha$،
-قطعهٔ زیر را در نظر بگیرید:
+بخش ابتداییِ زیر را در نظر بگیرید:
 \begin{align*}
 	\text{Seg}(\gamma_1, \gamma_2) &= \Setabs{\tuple{\delta_1, \delta_2} \in \alpha \times \alpha}{\tuple{\delta_1, \delta_2} \canonord \tuple{\gamma_1, \gamma_2}}
 \end{align*}
 اگر $\gamma = \max(\gamma_1, \gamma_2)$، آنگاه
-$\tuple{\gamma_1, \gamma_2} \canonord \tuple{\gamma+1, \gamma + 1}$.
-اگر $\gamma$ متناهی باشد، این قطعه متناهی است و بنابراین کاردینالیتهٔ
+$\tuple{\gamma_1, \gamma_2} \canonord \tuple{\gamma+1, \gamma + 1}$ برقرار است.
+اگر $\gamma$ متناهی باشد، این بخش ابتدایی متناهی است و بنابراین اندازه‌ی
 آن از کاردینال نامتناهی $\alpha$ کوچک‌تر است. اگر $\gamma$ نامتناهی
 باشد، داریم:
 \begin{align*}
@@ -97,16 +96,19 @@ $\tuple{\gamma_1, \gamma_2} \canonord \tuple{\gamma+1, \gamma + 1}$.
 	&\approx \gamma \text{، بنا بر فرض استقرا}\\
 	& \prec \alpha\text{، زیرا $\alpha$ یک کاردینال است.}
 \end{align*}
-پس $\ordtype{\alpha\times \alpha, \canonord} \leq \alpha$ و در نتیجه
-$\cardle{\alpha \times \alpha}{\alpha}$. از سوی دیگر، البته
-$\cardle{\alpha}{\alpha \times \alpha}$؛ بنابراین نتیجه از قضیهٔ
+در نتیجه هر بخش ابتداییِ حقیقیِ این خوش‌ترتیبی اندازه‌ای کوچک‌تر از
+$\alpha$ دارد. اگر نوع ترتیبیِ کل آن از~$\alpha$ بزرگ‌تر بود، بخش
+ابتداییِ متناظر با جایگاه~$\alpha$ دقیقاً اندازه‌ی~$\alpha$ داشت، که
+تناقض است. پس $\ordtype{\alpha\times \alpha, \canonord} \leq \alpha$ و در نتیجه
+$\cardle{\alpha \times \alpha}{\alpha}$ برقرار است. از سوی دیگر، البته
+$\cardle{\alpha}{\alpha \times \alpha}$؛ بنابراین نتیجه از قضیه‌ی
 شرودر--برنشتاین به دست می‌آید.
 \end{proof}
 
-سرانجام به نتیجهٔ ساده‌کنندهٔ خود می‌رسیم:
+سرانجام به نتیجه‌ی ساده‌کننده‌ی خود می‌رسیم:
 
 \begin{thm}\ollabel{cardplustimesmax}
-اگر $\cardfont{a}, \cardfont{b}$ کاردینال‌هایی نامتناهی باشند، آنگاه:
+اگر $\cardfont{a}, \cardfont{b}$ کاردینال‌هایی نامتناهی باشند، تساوی‌های زیر برقرارند:
 \[
 	\cardfont{a}
 \cardtimes \cardfont{b} = \cardfont{a} \cardplus \cardfont{b} =
@@ -116,34 +118,40 @@ $\cardle{\alpha}{\alpha \times \alpha}$؛ بنابراین نتیجه از قض�
 
 \begin{proof}
 بدون کاستن از کلیت، فرض کنید
-$\cardfont{a} = \max(\cardfont{a}, \cardfont{b})$. آنگاه با به‌کارگیری
+$\cardfont{a} = \max(\cardfont{a}, \cardfont{b})$ برقرار باشد. آنگاه با به‌کارگیری
 \olref{alphatimesalpha}،
 $\cardfont{a}\cardtimes\cardfont{a} = \cardfont{a} \leq \cardfont{a}
 \cardplus \cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a} \leq
-\cardfont{a} \cardtimes \cardfont{a}$.
+\cardfont{a} \cardtimes \cardfont{a}$ برقرار است.
+برای ضرب نیز، با ثابت‌گرفتن یک عضو از کاردینال ناتهیِ دوم و سپس استفاده
+از شمول آن در کاردینال نخست، دو نامساوی زیر را داریم:
+\[
+\cardfont{a}\leq\cardfont{a}\cardtimes\cardfont{b}
+\leq\cardfont{a}\cardtimes\cardfont{a}=\cardfont{a}.
+\]
+پس حاصل‌ضرب نیز همان کاردینال بزرگ‌تر است.
 \end{proof}\noindent
 به همین ترتیب، اگر $\cardfont{a}$ نامتناهی باشد، اجتماعِ
 $\cardfont{a}$ مجموعه که هر یک اندازه‌ای $\leq\cardfont{a}$ دارند،
 اندازه‌ای $\leq\cardfont{a}$ دارد:
 
 \begin{prop}\ollabel{kappaunionkappasize}
-بگذارید $\cardfont{a}$ کاردینالی نامتناهی باشد. برای هر عدد ترتیبی
-$\beta \in \cardfont{a}$، بگذارید $X_\beta$ مجموعه‌ای باشد که
-$\card{X_\beta} \leq \cardfont{a}$. آنگاه
-$\card{\bigcup_{\beta \in \cardfont{a}} X_\beta} \leq \cardfont{a}$.
+فرض کنید $\cardfont{a}$ کاردینالی نامتناهی باشد. برای هر اردینال
+$\beta \in \cardfont{a}$، فرض کنید $X_\beta$ مجموعه‌ای باشد که
+$\card{X_\beta} \leq \cardfont{a}$ برقرار باشد. آنگاه
+$\card{\bigcup_{\beta \in \cardfont{a}} X_\beta} \leq \cardfont{a}$ برقرار است.
 \end{prop}
 
 \begin{proof}
-برای هر $\beta \in \cardfont{a}$، یک !!a{injection} $f_\beta \colon
+برای هر $\beta \in \cardfont{a}$، یک نگاشت یک‌به‌یک $f_\beta \colon
 X_\beta \to \cardfont{a}$ برگزینید.\footnote{این نگاشت‌ها چگونه
-«برگزیده» می‌شوند؟ بنگرید به \olref[sth][choice][countablechoice]{sec}.}
-یک !!a{injection} $g \colon
+«برگزیده» می‌شوند؟ رجوع کنید به \olref[sth][choice][countablechoice]{sec}.}
+یک نگاشت یک‌به‌یک $g \colon
 \bigcup_{\beta \in \cardfont{a}} X_\beta \to \cardfont{a} \times
 \cardfont{a}$ را با $g(v) = \tuple{\beta, f_\beta(v)}$ تعریف کنید، که
-در آن $v \in X_\beta$ و برای هیچ $\gamma \in \beta$ نداریم
-$v \in X_\gamma$. اکنون بنا بر \olref{cardplustimesmax}،
+در آن $v \in X_\beta$ برقرار است و برای هیچ $\gamma \in \beta$ رابطه‌ی $v \in X_\gamma$ برقرار نیست. اکنون بنا بر \olref{cardplustimesmax}،
 $\bigcup_{\beta \in \cardfont{a}} X_\beta \preceq
-\cardfont{a} \times \cardfont{a} \approx \cardfont{a}$.
+\cardfont{a} \times \cardfont{a} \approx \cardfont{a}$ برقرار است.
 \end{proof}
 
 \end{document}

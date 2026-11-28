@@ -3,34 +3,33 @@
 \begin{document}
 
 \olfileid{sth}{ord-arithmetic}{add}
-\olsection{جمعِ ترتیبی}
+\olsection{جمع اردینال‌ها}
 
 فرض کنید می‌خواهیم $\alpha$ و $\beta$ را جمع کنیم. می‌توانیم به‌سادگی
 یک {نسخه} از $\beta$ را بی‌درنگ پس از یک نسخه از $\alpha$ بگذاریم.
 (باید \emph{نسخه} برداریم، زیرا از
 \olref[ordinals][basic]{ordinalsaresubsets} می‌دانیم که یا
-$\alpha \subseteq \beta$ یا $\beta \subseteq \alpha$.) اثر شهودی این
-کار آن است که نخست دنباله‌ای $\alpha$تایی از گام‌ها را طی کنیم و
-\emph{سپس} دنباله‌ای $\beta$تایی را. دنبالهٔ حاصل خوش‌ترتیب خواهد
+$\alpha \subseteq \beta$ یا $\beta \subseteq \alpha$ برقرار است.) اثر شهودی این
+کار آن است که نخست دنباله‌ای از گام‌ها به طول~$\alpha$ را طی کنیم و
+\emph{سپس} دنباله‌ای به طول~$\beta$ را طی کنیم. دنباله‌ی حاصل خوش‌ترتیب خواهد
 بود؛ بنابراین، بنا بر
-\olref[ordinals][ordtype]{thmOrdinalRepresentation}، با یک عدد
-ترتیبی (یکتا) یکریخت است. می‌توان آن عدد ترتیبی را \emph{جمعِ}
+\olref[ordinals][ordtype]{thmOrdinalRepresentation}، با یک اردینال (یکتا) ایزومرف است. می‌توان آن اردینال را \emph{جمعِ}
 $\alpha$ و $\beta$ دانست.
 
-این همان اندیشهٔ شهودیِ پشت جمع ترتیبی است. برای تعریف دقیق آن، از
-ایدهٔ گرفتن \emph{نسخه‌هایی} از مجموعه‌ها آغاز می‌کنیم. در اینجا
-برچسب‌های اختیاریِ $0$ و $1$ را به کار می‌بریم تا معلوم بماند هر
+این همان ایده‌ی شهودیِ پشت جمع اردینال‌ها است. برای تعریف دقیق آن، از
+ایده‌ی گرفتن \emph{نسخه‌هایی} از مجموعه‌ها آغاز می‌کنیم. در اینجا
+برچسب‌های دلخواهِ $0$ و $1$ را به کار می‌بریم تا معلوم بماند هر
 شیء از کجا آمده است:
 
 \begin{defn}\ollabel{defdissum}
-\emph{جمعِ مجزای} $A$ و $B$ برابر است با
-$A \disjointsum B = (A\times \{0\}) \cup (B \times \{1\})$.
+\emph{جمعِ مجزای} $A$ و $B$ با رابطه‌ی
+$A \disjointsum B = (A\times \{0\}) \cup (B \times \{1\})$ تعریف می‌شود.
 \end{defn}
 
-اکنون ترتیبی را روی زوج‌های اعداد ترتیبی تعریف می‌کنیم:
+اکنون ترتیبی را روی زوج‌های اردینال‌ها تعریف می‌کنیم:
 
 \begin{defn}
-برای هر اعداد ترتیبیِ $\alpha_1, \alpha_2, \beta_1, \beta_2$، می‌گوییم:
+برای هر چهار اردینال $\alpha_1, \alpha_2, \beta_1, \beta_2$، می‌گوییم:
 \begin{align*}
 	\tuple{\alpha_1, \alpha_2} \rlexless \tuple{\beta_1, \beta_2}\text{ اگر و تنها اگر }&
 	\text{یا $\alpha_2 \in \beta_2$}\\
@@ -38,53 +37,55 @@ $A \disjointsum B = (A\times \{0\}) \cup (B \times \{1\})$.
 \end{align*}
 \end{defn}
 
-این یک ترتیب \emph{واژه‌نامه‌ایِ معکوس} است، زیرا نخست بر پایهٔ
-مؤلفهٔ دوم و سپس بر پایهٔ مؤلفهٔ نخست مرتب می‌کنید. به یاد آورید که
-می‌خواستیم $\alpha \ordplus \beta$ را نوع ترتیبِ نسخه‌ای از $\alpha$
-که نسخه‌ای از $\beta$ در پی آن می‌آید تعریف کنیم. برای این منظور
+این یک ترتیب \emph{واژه‌نامه‌ایِ معکوس} است، زیرا نخست بر پایه‌ی
+مؤلفه‌ی دوم و سپس بر پایه‌ی مؤلفه‌ی نخست مرتب می‌کنید. به یاد آورید که
+می‌خواستیم $\alpha \ordplus \beta$ را نوع ترتیبیِ نسخه‌ای از $\alpha$
+که نسخه‌ای از $\beta$ پس از آن می‌آید تعریف کنیم. برای این منظور
 می‌گوییم:
 
 \begin{defn}\ollabel{defordplus}
-برای هر دو عدد ترتیبیِ $\alpha$ و $\beta$، جمع آن‌ها برابر است با
+برای هر دو اردینال $\alpha$ و $\beta$، جمع آن‌ها با رابطه‌ی
 $\alpha \ordplus \beta =
-\ordtype{\alpha \disjointsum \beta, \rlexless}$.
+\ordtype{\alpha \disjointsum \beta, \rlexless}$ تعریف می‌شود.
 \end{defn}
 \noindent
 توجه کنید که در اینجا اندکی از نمادگذاری سوءاستفاده کرده‌ایم؛ به‌دقت
 باید به‌جای «$\rlexless$» می‌نوشتیم
 «$\Setabs{\tuple{x,y}\in(\alpha\disjointsum\beta)^2}{x \rlexless y}$».
-بااین‌حال، برای اختصار در ادامه نیز همین سوءاستفادهٔ نمادی را پی
+بااین‌حال، برای اختصار در ادامه نیز همین سوءاستفاده‌ی نمادی را پی
 می‌گیریم.
 
-نتیجهٔ زیر، همراه با
+نتیجه‌ی زیر، همراه با
 \olref[ordinals][ordtype]{thmOrdinalRepresentation}، تأیید می‌کند
 که تعریف ما خوش‌صورت است:
 
 \begin{lem}\ollabel{ordsumlessiswo}
-$\tuple{\alpha \disjointsum \beta, \rlexless}$ برای هر دو عدد ترتیبیِ
-$\alpha$ و $\beta$ یک خوش‌ترتیب است.
+$\tuple{\alpha \disjointsum \beta, \rlexless}$ برای هر دو اردینال
+$\alpha$ و $\beta$ یک خوش‌ترتیبی است.
 \end{lem}
 
 \begin{proof}
-آشکار است که $\rlexless$ روی $\alpha \disjointsum \beta$ متصل است.
-برای نشان‌دادن خوش‌بنیادیِ آن، زیرمجموعهٔ ناتهیِ
-$X \subseteq \alpha \disjointsum \beta$ را ثابت کنید. بگذارید $Y$
-زیرمجموعه‌ای از $X$ باشد که مؤلفهٔ دومِ اعضایش تا جای ممکن کوچک است؛
+آشکار است که $\rlexless$ روی $\alpha \disjointsum \beta$ همبند است.
+برای نشان‌دادن خوش‌بنیادیِ آن، زیرمجموعه‌ی ناتهیِ
+$X \subseteq \alpha \disjointsum \beta$ را ثابت کنید. فرض کنید $Y$
+زیرمجموعه‌ای از $X$ باشد که مؤلفه‌ی دومِ اعضایش تا جای ممکن کوچک است؛
 یعنی
-$Y = \Setabs{\tuple{\gamma, i} \in X}{(\forall \tuple{\delta, j} \in X)i \leq j}$.
-اکنون عضوی از $Y$ را برگزینید که کوچک‌ترین مؤلفهٔ نخست را دارد.
+$Y = \Setabs{\tuple{\gamma, i} \in X}{(\forall \tuple{\delta, j} \in X)i \leq j}$ برقرار باشد.
+اکنون عضوی از $Y$ را برگزینید که کوچک‌ترین مؤلفه‌ی نخست را دارد. این
+عضو، عضو ابتدای زیرمجموعه‌ی داده‌شده است؛ زیرا هر عضو دیگر یا مؤلفه‌ی
+دوم بزرگ‌تری دارد، یا در همان مؤلفه‌ی دوم، مؤلفه‌ی نخستش کوچک‌تر نیست.
 \end{proof}
 \noindent
-پس تعریفی خوب و صریح از جمع ترتیبی داریم. واقعیت زیر نیز غافلگیرکننده
+پس تعریفی خوب و صریح از جمع اردینال‌ها داریم. واقعیت زیر نیز غافلگیرکننده
 نیست (به یاد آورید که بنا بر
 \olref[z][infinity-again]{defnomega}، $1 = \{0\}$):
 \begin{prop}
-برای هر عدد ترتیبیِ $\alpha$،
-$\alpha \ordplus 1 = \ordsucc{\alpha}$.
+برای هر اردینال $\alpha$،
+$\alpha \ordplus 1 = \ordsucc{\alpha}$ برقرار است.
 \end{prop}
 
 \begin{proof}
-یکریختیِ $f$ را از
+ایزومرفیسمِ $f$ را از
 $\ordsucc{\alpha} = \alpha \cup \{\alpha\}$ به
 $\alpha\disjointsum1 = (\alpha \times \{0\})
 \cup (\{0\} \times \{1\})$ در نظر بگیرید که برای
@@ -96,11 +97,11 @@ $\alpha$ با $f(\alpha) = \tuple{0, 1}$ داده می‌شود.
 پیروی می‌کند:
 
 \begin{lem}\ollabel{ordadditionrecursion}
-برای هر دو عدد ترتیبیِ $\alpha, \beta$ داریم:
+برای هر دو اردینال $\alpha, \beta$ داریم:
 \begin{align*}
 	\alpha\ordplus 0 &= \alpha\\
 	\alpha \ordplus  (\beta\ordplus 1) &= (\alpha \ordplus  \beta) \ordplus  1\\
-	\alpha  \ordplus  \beta &= \supstrict_{\delta < \beta}(\alpha \ordplus  \delta) && \text{اگر $\beta$ عدد ترتیبیِ حدی باشد}
+	\alpha  \ordplus  \beta &= \supstrict_{\delta < \beta}(\alpha \ordplus  \delta) && \text{اگر $\beta$ اردینال حدی باشد}
 \end{align*}
 \end{lem}
 
@@ -108,6 +109,7 @@ $\alpha$ با $f(\alpha) = \tuple{0, 1}$ داده می‌شود.
 حالت‌ها را یک‌به‌یک بررسی می‌کنیم؛ نخست:
 \begin{align*}
 	\alpha \ordplus  0
+	&= \ordtype{(\alpha \times \{0\}) \cup (0 \times \{1\}), \rlexless} \\
 	&= \ordtype{\alpha \times \{0\}, \rlexless}\\
 	&= \alpha\\
 	\alpha \ordplus (\beta \ordplus  1)
@@ -118,70 +120,74 @@ $\alpha$ با $f(\alpha) = \tuple{0, 1}$ داده می‌شود.
 \end{align*}
 اکنون فرض کنید $\beta \neq \emptyset$ حدی باشد. اگر
 $\delta < \beta$، آن‌گاه $\delta\ordplus 1 < \beta$ نیز برقرار است؛
-پس $\alpha \ordplus \delta$ یک پارهٔ آغازینِ سره از
+پس $\alpha \ordplus \delta$ یک بخش ابتداییِ سره از
 $\alpha \ordplus \beta$ است. بنابراین $\alpha \ordplus \beta$ یک
 کران بالای اکید برای
 $X = \Setabs{\alpha \ordplus \delta}{\delta < \beta}$ است. افزون بر
 این، اگر $\alpha \leq \gamma < \alpha \ordplus \beta$، آشکار است که
-برای یک $\delta < \beta$ داریم
-$\gamma = \alpha \ordplus \delta$. پس
+برای یک $\delta < \beta$، $\gamma = \alpha \ordplus \delta$ برقرار است. پس
 $\alpha \ordplus \beta =
-\supstrict_{\delta< \beta}(\alpha\ordplus \delta)$.
+\supstrict_{\delta< \beta}(\alpha\ordplus \delta)$ برقرار است.
 \end{proof}
 
-اما واقعیت چشمگیری در کار است. برای تعریف جمع ترتیبی می‌توانستیم
-\emph{به‌جای آن} صرفاً قضیهٔ بازگشت ترامتناهی را به کار بریم و
+اما واقعیت چشمگیری در کار است. برای تعریف جمع اردینال‌ها می‌توانستیم
+\emph{به‌جای آن} صرفاً قضیه‌ی بازگشت ترامتناهی را به کار بریم و
 معادلات بازگشتی را دقیقاً به صورتِ
 \olref{ordadditionrecursion} مقرر کنیم (البته با
 «$\ordsucc{\beta}$» به‌جای «$\beta \ordplus 1$»).
 
-پس برای تعریف عمل‌ها روی اعداد ترتیبی دو راه متفاوت داریم. می‌توانیم
-آن‌ها را \emph{ترکیبی} تعریف کنیم: یک مجموعهٔ خوش‌ترتیب را به‌صراحت
-بسازیم و نوع ترتیبش را در نظر بگیریم. یا می‌توانیم آن‌ها را
+پس برای تعریف عمل‌ها روی اردینال‌ها دو راه متفاوت داریم. می‌توانیم
+آن‌ها را \emph{ترکیبی} تعریف کنیم: یک مجموعه‌ی خوش‌ترتیب را به‌صراحت
+بسازیم و نوع ترتیبی‌اش را در نظر بگیریم. یا می‌توانیم آن‌ها را
 \emph{بازگشتی} تعریف کنیم، فقط با مقررکردن معادلات بازگشت. با اجرای
-درست، نتیجه یکسان است. قضیهٔ بازگشت ترامتناهی تضمین می‌کند که این
-معادلات بازگشت اعداد ترتیبیِ \emph{یکتایی} را تعیین می‌کنند.
+درست، نتیجه یکسان است. قضیه‌ی بازگشت ترامتناهی موجه‌بودن تعریف را تضمین می‌کند، و
+استقرای ترامتناهی نشان می‌دهد این معادلات بازگشت اردینال‌های
+\emph{یکتایی} را تعیین می‌کنند.
 
-حساب ترتیبی از بسیاری جهات درست مانند جمع اعداد طبیعی رفتار می‌کند.
-برای نمونه، می‌توانیم نتیجهٔ زیر را اثبات کنیم:
+حساب اردینال‌ها از بسیاری جهات درست مانند جمع اعداد طبیعی رفتار می‌کند.
+برای نمونه، می‌توانیم نتیجه‌ی زیر را اثبات کنیم:
 
 \begin{lem}\ollabel{ordinaladditionisnice}
-اگر $\alpha, \beta, \gamma$ اعداد ترتیبی باشند، آن‌گاه:
+اگر $\alpha, \beta, \gamma$ اردینال باشند، گزاره‌های زیر برقرارند:
 \begin{enumerate}
 	\item\ollabel{ordaddition1} اگر $\beta < \gamma$، آن‌گاه
-	$\alpha \ordplus \beta < \alpha \ordplus \gamma$؛
+	$\alpha \ordplus \beta < \alpha \ordplus \gamma$ برقرار است؛
 	\item\ollabel{ordaddition2} اگر
 	$\alpha \ordplus \beta = \alpha\ordplus \gamma$، آن‌گاه
-	$\beta = \gamma$؛
+	$\beta = \gamma$ برقرار است؛
 	\item\ollabel{ordaddition3}
 	$\alpha \ordplus (\beta \ordplus \gamma) =
 	(\alpha \ordplus \beta) \ordplus \gamma$؛ یعنی جمع شرکت‌پذیر است؛
 	\item\ollabel{ordaddition4} اگر $\alpha \leq \beta$، آن‌گاه
-	$\alpha \ordplus \gamma \leq \beta \ordplus \gamma$.
+	$\alpha \ordplus \gamma \leq \beta \ordplus \gamma$ برقرار است.
 \end{enumerate}
 \end{lem}
 
 \begin{proof}
 \olref{ordaddition3} را اثبات می‌کنیم و بقیه را به‌عنوان تمرین
-واگذار می‌کنیم. اثبات با استقرای ترامتناهیِ ساده بر $\gamma$ و با
-استفاده از \olref{ordadditionrecursion} است. وقتی $\gamma = 0$:
+واگذار می‌کنیم. برهان با استقرای ترامتناهیِ ساده بر $\gamma$ و با
+استفاده از \olref{ordadditionrecursion} است. وقتی $\gamma = 0$ باشد، تساوی‌های زیر برقرارند:
 \[
 (\alpha \ordplus  \beta) \ordplus  0 = \alpha \ordplus  \beta  = \alpha \ordplus  (\beta \ordplus  0)
 \]
 وقتی $\gamma = \delta\ordplus 1$، به‌عنوان فرض استقرا بپذیرید که
 $(\alpha \ordplus \beta) \ordplus \delta =
 \alpha \ordplus (\beta \ordplus \delta)$؛ اکنون با سه بار استفاده
-از \olref{ordadditionrecursion}:
+از \olref{ordadditionrecursion} نتیجه می‌گیریم:
 \begin{align*}
 	(\alpha \ordplus  \beta) \ordplus  (\delta \ordplus  1) & = ((\alpha \ordplus  \beta) \ordplus  \delta)\ordplus 1\\
 	& = (\alpha \ordplus  (\beta \ordplus  \delta)) \ordplus  1\\
 	& = \alpha \ordplus  ((\beta \ordplus  \delta)\ordplus 1)\\
 	& = \alpha \ordplus  (\beta \ordplus  (\delta\ordplus 1))
 \end{align*}
-وقتی $\gamma$ عدد ترتیبیِ حدی است، به‌عنوان فرض استقرا بپذیرید که
+وقتی $\gamma$ اردینال حدی است، به‌عنوان فرض استقرا بپذیرید که
 اگر $\delta \in \gamma$، آن‌گاه
 $(\alpha \ordplus \beta) \ordplus \delta =
-\alpha \ordplus (\beta \ordplus \delta)$؛ اکنون:
+\alpha \ordplus (\beta \ordplus \delta)$؛ اکنون از هم‌پایانیِ مقادیر
+جمع با ورودی‌های کوچک‌تر در جمع با ورودی حدی استفاده می‌کنیم. تابع جمع
+با ثابت‌گرفتن مؤلفه‌ی نخست، در مؤلفه‌ی دوم اکیداً صعودی است و در
+حدها پیوسته است؛ بنابراین گرفتن سوپریمم روی این زیرخانواده‌ی هم‌پایان
+همان مقدار را می‌دهد:
 \begin{align*}
 	(\alpha \ordplus  \beta) \ordplus  \gamma & = \supstrict_{\delta < \gamma}((\alpha \ordplus  \beta) \ordplus  \delta) \\
 	&= \supstrict_{\delta < \gamma}(\alpha \ordplus  (\beta \ordplus  \delta))\\
@@ -195,29 +201,29 @@ $(\alpha \ordplus \beta) \ordplus \delta =
 اثبات کنید.
 \end{prob}
 
-از این جهات، جمع ترتیبی باید بسیار آشنا به نظر برسد. اما یک تفاوت
-بنیادی میان جمع ترتیبی و جمع اعداد طبیعی وجود دارد.
+از این جهات، جمع اردینال‌ها باید بسیار آشنا به نظر برسد. اما یک تفاوت
+بنیادی میان جمع اردینال‌ها و جمع اعداد طبیعی وجود دارد.
 
 \begin{prop}\ollabel{ordsumnotcommute}
-جمع ترتیبی {جابجایی‌پذیر نیست}؛
-$1 \ordplus \omega = \omega < \omega \ordplus 1$.
+جمع اردینال‌ها {جابجایی‌پذیر نیست}؛
+$1 \ordplus \omega = \omega < \omega \ordplus 1$ برقرار است.
 \end{prop}
 
 \begin{proof}
 توجه کنید که
 $1 \ordplus \omega = \supstrict_{n < \omega} (1 \ordplus n)
 = \omega \in \omega \cup \{\omega\} = \ordsucc{\omega} = \omega
-\ordplus 1$.
+\ordplus 1$ برقرار است.
 \end{proof}
 \noindent
 هرچند این امر ممکن است در آغاز غافلگیرکننده باشد، \emph{نباید چنین
 باشد}. از یک سو، وقتی $1 \ordplus \omega$ را در نظر می‌گیرید، به نوع
-ترتیبی می‌اندیشید که از گذاشتن یک عضو اضافی \emph{پیش از} همهٔ اعداد
-طبیعی به دست می‌آید. با استدلالی همانند هتل هیلبرت در
+ترتیبی می‌اندیشید که از گذاشتن یک عضو اضافی \emph{پیش از} همه‌ی اعداد
+طبیعی به دست می‌آید. با استدلالی همانند هتل هیلبرت (Hilbert) در
 \olref[sfr][infinite][hilbert]{sec}، از نظر شهودی این عضو نخستینِ
-اضافی نباید نوع ترتیب کلی را تغییر دهد. از سوی دیگر، وقتی
+اضافی نباید نوع ترتیبی کلی را تغییر دهد. از سوی دیگر، وقتی
 $\omega \ordplus 1$ را در نظر می‌گیرید، به نوع ترتیبی می‌اندیشید که
-از گذاشتن یک عضو اضافی \emph{پس از} همهٔ اعداد طبیعی حاصل می‌شود.
+از گذاشتن یک عضو اضافی \emph{پس از} همه‌ی اعداد طبیعی حاصل می‌شود.
 و آن موجودی یکسره متفاوت است!
 
 \end{document}

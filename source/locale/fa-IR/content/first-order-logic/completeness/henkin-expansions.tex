@@ -8,62 +8,63 @@
 
 \olfileid{fol}{com}{hen}
 
-\olsection{گسترش هنکینی}
+\olsection{بسط هنکین}
 
 \begin{explain}
-بخشی از دشواری اثبات قضیهٔ تمامیت از اینجا ناشی می‌شود که مدلی که از
-مجموعهٔ کامل و سازگار~$\Gamma$ می‌سازیم باید همهٔ !!{formula}s مسور
+بخشی از دشواری اثبات قضیه‌ی تمامیت از اینجا ناشی می‌شود که مدلی که از
+مجموعه‌ی کامل و سازگار~$\Gamma$ می‌سازیم باید همه‌ی فرمول‌های مسور
 در~$\Gamma$ را صادق سازد. برای تضمین این امر، ترفندی را به کار می‌بریم
-که از لئون هنکین است. در اصل، این ترفند عبارت است از گسترش زبان با
-بی‌نهایت !!{constant} و افزودن فرمولی به صورت زیر برای هر !!{formula}
-با یک !!{variable} آزاد، یعنی $!A(x)$:
+که لئون هنکین (\lr{Leon Henkin}) ابداع کرده است. اساسِ این ترفند، بسط زبان با
+بی‌نهایت ثابت و افزودن فرمولی به صورت زیر برای هر فرمول
+با یک متغیر آزاد، یعنی $!A(x)$، است:
 \iftag{prvEx}
       {$\lexists[x][!A(x)] \lif !A(c)$}
       {$\lnot\lforall[x][!A(x)] \lif \lnot !A(c)$}،
-که در آن $c$ یکی از !!{constant}s جدید است. هنگامی که
-!!{structure} ارضاکنندهٔ~$\Gamma$ را می‌سازیم، این کار تضمین می‌کند که
+که در آن $c$ یکی از ثابت‌های جدید است. هنگامی که
+ساختار ارضاکننده‌ی~$\Gamma$ را می‌سازیم، این کار تضمین می‌کند که
 هر
 \iftag{prvEx}
-{!!{sentence} وجودیِ صادق، شاهدی}
-{!!{sentence} کلیِ کاذب، مثال نقضی}
+{جمله‌ی وجودیِ صادق، شاهدی}
+{جمله‌ی عمومیِ کاذب، مثال نقضی}
 در میان ثابت‌های جدید داشته باشد.
 \end{explain}
 
 \begin{prop}
 \ollabel{prop:lang-exp}
 اگر $\Gamma$ در~$\Lang L$ سازگار باشد و $\Lang L'$ با افزودن
-!!a{denumerable} مجموعه از !!{constant}s جدید $\Obj d_0$،
+مجموعه‌ای شمارای نامتناهی از ثابت‌های جدید $\Obj d_0$،
 $\Obj d_1$، \dots{} به~$\Lang L$ به دست آید، آنگاه $\Gamma$
 در~$\Lang L'$ سازگار است.
 \end{prop}
 
-\begin{defn}[مجموعهٔ اشباع‌شده]
-مجموعهٔ~$\Gamma$ از !!{formula}s زبان~$\Lang {L}$ را
-\emph{اشباع‌شده} می‌نامیم هرگاه و تنها هرگاه برای هر
-!!{formula}~$!A(x) \in \Frm[L]$ با یک !!{variable} آزاد~$x$،
-!!a{constant}~$c \in \Lang{L}$ وجود داشته باشد چنان‌که
+\begin{defn}[مجموعه‌ی اشباع‌شده]
+مجموعه‌ی~$\Gamma$ از فرمول‌های زبان~$\Lang {L}$ را
+\emph{اشباع‌شده} می‌نامیم اگر و تنها اگر برای هر
+فرمول~$!A(x) \in \Frm[L]$ با یک متغیر آزاد~$x$،
+ثابتی مانند~$c \in \Lang{L}$ وجود داشته باشد چنان‌که
 \iftag{prvEx}
       {$\lexists[x][!A(x)] \lif !A(c) \in \Gamma$}
-      {$\lnot\lforall[x][!A(x)] \lif \lnot !A(c) \in \Gamma$}.
+      {$\lnot\lforall[x][!A(x)] \lif \lnot !A(c) \in \Gamma$}
+برقرار باشد.
 \end{defn}
 
-تعریف زیر در اثبات قضیهٔ بعدی به کار خواهد رفت.
+تعریف زیر در اثبات قضیه‌ی بعدی به کار خواهد رفت.
 
 \begin{defn}
 \ollabel{defn:henkin-exp}
 فرض کنید $\Lang L'$ مانند \olref{prop:lang-exp} باشد. شمارش
-$!A_0(x_0)$، $!A_1(x_1)$، \dots{} از همهٔ !!{formula}s~$!A_i(x_i)$
+$!A_0(x_0)$، $!A_1(x_1)$، \dots{} از همه‌ی فرمول‌های~$!A_i(x_i)$
 در~$\Lang L'$ را ثابت در نظر بگیرید که در هر یک تنها یک متغیر
-($x_i$) آزاد است. !!{sentence}s~$!D_n$ را با استقرا بر~$n$ تعریف
+($x_i$) آزاد است. جمله‌های~$!D_n$ را با استقرا بر~$n$ تعریف
 می‌کنیم.
 
-بگذارید $c_0$ نخستین !!{constant} در میان $\Obj d_i$هایی باشد که
+فرض کنید $c_0$ نخستین ثابت در میان $\Obj d_i$هایی باشد که
 به~$\Lang{L}$ افزوده‌ایم و در~$!A_0(x_0)$ رخ نمی‌دهد. با فرض اینکه
-$!D_0$، \dots،~$!D_{n-1}$ پیش‌تر تعریف شده‌اند، بگذارید $c_n$ نخستین
-ثابت در میان !!{constant}s جدید~$\Obj d_i$ باشد که نه در
+$!D_0$، \dots،~$!D_{n-1}$ پیش‌تر تعریف شده‌اند، فرض کنید $c_n$ نخستین
+ثابت در میان ثابت‌های جدید~$\Obj d_i$ باشد که نه در
 $!D_0$، \dots،~$!D_{n-1}$ و نه در~$!A_n(x_n)$ رخ می‌دهد.
 
-اکنون بگذارید $!D_{n}$ عبارت باشد از !!{formula} زیر: \iftag{prvEx}
+اکنون $!D_{n}$ را فرمول زیر می‌گیریم: \iftag{prvEx}
 {$\lexists[x_{n}][!A_{n}(x_{n})] \lif
   !A_{n}(c_{n})$}{$\lnot\lforall[x_{n}][!A_{n}(x_{n})] \lif \lnot
   !A_{n}(c_{n})$}.
@@ -71,43 +72,43 @@ $!D_0$، \dots،~$!D_{n-1}$ و نه در~$!A_n(x_n)$ رخ می‌دهد.
 
 \begin{lem}
 \ollabel{lem:henkin}
-هر مجموعهٔ سازگار~$\Gamma$ را می‌توان به مجموعهٔ سازگار و
-اشباع‌شدهٔ~$\Gamma'$ گسترش داد.
+هر مجموعه‌ی سازگار~$\Gamma$ را می‌توان به مجموعه‌ی سازگار و
+اشباع‌شده‌ی~$\Gamma'$ گسترش داد.
 \end{lem}
 
 \begin{proof}
-مجموعهٔ سازگارِ جمله‌ها~$\Gamma$ در زبان~$\Lang{L}$ را در نظر بگیرید و
-زبان را با افزودن !!a{denumerable} مجموعه از !!{constant}s جدید گسترش
+مجموعه‌ی سازگارِ جمله‌ها~$\Gamma$ در زبان~$\Lang{L}$ را در نظر بگیرید و
+زبان را با افزودن مجموعه‌ای شمارای نامتناهی از ثابت‌های جدید بسط
 دهید تا~$\Lang{L'}$ به دست آید. بنا بر \olref{prop:lang-exp}،
-$\Gamma$ در این زبان غنی‌تر همچنان سازگار است. افزون بر این، بگذارید
-$!D_i$ها مانند \olref{defn:henkin-exp} باشند. بگذارید
+$\Gamma$ در این زبان غنی‌تر همچنان سازگار است. افزون بر این، فرض کنید
+$!D_i$ها مانند \olref{defn:henkin-exp} باشند. تعریف می‌کنیم:
 \begin{align*}
 \Gamma_0 & = \Gamma \\
 \Gamma_{n+1} & = \Gamma_n \cup \{!D_n \}
 \end{align*}
-یعنی $\Gamma_{n+1} = \Gamma \cup \{ !D_0, \dots, !D_n \}$، و بگذارید
+یعنی $\Gamma_{n+1} = \Gamma \cup \{ !D_0, \dots, !D_n \}$ برقرار است؛ همچنین تعریف می‌کنیم
 $\Gamma' = \bigcup_{n} \Gamma_n$. آشکار است که $\Gamma'$ اشباع‌شده
 است.
 
-اگر $\Gamma'$ ناسازگار می‌بود، آنگاه برای عددی~$n$، مجموعهٔ
+اگر $\Gamma'$ ناسازگار می‌بود، آنگاه برای عددی~$n$، مجموعه‌ی
 $\Gamma_n$ ناسازگار می‌بود (تمرین: توضیح دهید چرا). پس برای نشان‌دادن
 سازگاری~$\Gamma'$ کافی است با استقرا بر~$n$ نشان دهیم هر
-مجموعهٔ~$\Gamma_n$ سازگار است.
+مجموعه‌ی~$\Gamma_n$ سازگار است.
 
-پایهٔ استقرا صرفاً این ادعاست که $\Gamma_0 = \Gamma$ سازگار است، و این
-همان فرض قضیه است. برای گام استقرا، فرض کنید $\Gamma_{n}$ سازگار است،
-اما $\Gamma_{n+1} = \Gamma_n \cup \{!D_n\}$ ناسازگار است. به یاد آورید
+پایه‌ی استقرا همان سازگاریِ مجموعه‌ی $\Gamma_0 = \Gamma$ است، و این
+همان فرض قضیه است. برای گام استقرا، فرض کنید $\Gamma_{n}$ سازگار باشد،
+اما مجموعه‌ی $\Gamma_{n+1} = \Gamma_n \cup \{!D_n\}$ ناسازگار باشد. به یاد آورید
 که $!D_n$ عبارت است از
 \iftag{prvEx}
 {$\lexists[x_{n}][!A_{n}(x_n)] \lif !A_{n}(c_{n})$}
 {$\lnot\lforall[x_{n}][!A_{n}(x_n)] \lif \lnot !A_{n}(c_{n})$}،
-که در آن $!A_n(x_n)$ !!a{formula} از~$\Lang{L'}$ است که فقط
+که در آن $!A_n(x_n)$ فرمولی از~$\Lang{L'}$ است که فقط
 متغیر~$x_n$ در آن آزاد است. بنا بر شیوه‌ای که $c_n$ را برگزیده‌ایم
 (بنگرید به \olref{defn:henkin-exp})، $c_n$ نه در~$!A_n(x_n)$ و نه
 در~$\Gamma_n$ رخ می‌دهد.
 
 اگر $\Gamma_n \cup \{!D_n\}$ ناسازگار باشد، آنگاه
-$\Gamma_n \Proves \lnot !D_n$، و در نتیجه هر دو گزارهٔ زیر برقرارند:
+$\Gamma_n \Proves \lnot !D_n$ برقرار است، و در نتیجه هر دو گزاره‌ی زیر برقرارند:
 \iftag{prvEx}{
 \[
 \Gamma_n \Proves \lexists[x_n][!A_n(x_n)]
@@ -137,7 +138,7 @@ $\Gamma_n \Proves \lforall[x_n][!A_n(x_n)]$}؛
 بنابراین خود~$\Gamma_n$ ناسازگار است.
 \iftag{prvEx}
 {(توجه کنید که
-\iftag{prvEx}
+\iftag{prvAll}
 {$\lforall[x_n][\lnot !A_n(x_n)] \Proves
   \lnot\lexists[x_n][!A_n(x_n)]$}
 {$\lforall[x_n][\lnot !A_n]$ به صورت
@@ -150,22 +151,22 @@ $\Gamma_n \cup \{ !D_n\}$ سازگار است.
 
 \begin{explain}
 اکنون نشان خواهیم داد مجموعه‌های \emph{کامل} و سازگاری که اشباع‌شده‌اند
-این خاصیت را دارند که \iftag{prvAll}{!!{sentence} کلیِ مسوری را دربر
-  دارند هرگاه و تنها هرگاه همهٔ نمونه‌های آن را دربر داشته باشند}{}
-\iftag{defAll,defEx}{}{ و }\iftag{prvEx}{!!{sentence} وجودیِ مسوری را
-  دربر دارند هرگاه و تنها هرگاه دست‌کم یک نمونهٔ آن را دربر داشته
-  باشند}{}. از این امر استفاده می‌کنیم تا نشان دهیم !!{structure}ای
-که از مجموعه‌ای کامل، سازگار و اشباع‌شده می‌سازیم، همهٔ جمله‌های مسور
+این خاصیت را دارند که \iftag{prvAll}{جمله‌ی عمومی‌ای را دربر
+  دارند اگر و تنها اگر همه‌ی نمونه‌های آن را دربر داشته باشند}{}
+\iftag{defAll,defEx}{}{ و }\iftag{prvEx}{جمله‌ی وجودی‌ای را
+  دربر دارند اگر و تنها اگر دست‌کم یک نمونه‌ی آن را دربر داشته
+  باشند}{}. از این امر استفاده می‌کنیم تا نشان دهیم ساختاری
+که از مجموعه‌ای کامل، سازگار و اشباع‌شده می‌سازیم، همه‌ی جمله‌های مسور
 آن را صادق می‌سازد.
 \end{explain}
 
 \begin{prop}\ollabel{prop:saturated-instances}
 فرض کنید $\Gamma$ کامل، سازگار و اشباع‌شده باشد.
 \begin{tagenumerate}{prvEx,prvAll}
-\tagitem{prvEx}{$\lexists[x][!A(x)] \in \Gamma$ هرگاه و تنها هرگاه
-  برای دست‌کم یک ترم بستهٔ~$t$، $!A(t) \in \Gamma$.}{}
-\tagitem{prvAll}{$\lforall[x][!A(x)] \in \Gamma$ هرگاه و تنها هرگاه
-  برای همهٔ ترم‌های بستهٔ~$t$، $!A(t) \in \Gamma$.}{}
+\tagitem{prvEx}{$\lexists[x][!A(x)] \in \Gamma$ برقرار است اگر و تنها اگر
+  برای دست‌کم یک ترم بسته‌ی~$t$، $!A(t) \in \Gamma$ برقرار باشد.}{}
+\tagitem{prvAll}{$\lforall[x][!A(x)] \in \Gamma$ برقرار است اگر و تنها اگر
+  برای همه‌ی ترم‌های بسته‌ی~$t$، $!A(t) \in \Gamma$ برقرار باشد.}{}
 \end{tagenumerate}
 \end{prop}
 
@@ -173,29 +174,30 @@ $\Gamma_n \cup \{ !D_n\}$ سازگار است.
   \begin{tagenumerate}{prvEx,prvAll}
   \tagitem{prvEx}{%
     \iftag{probEx}{تمرین.}{نخست فرض کنید $\lexists[x][!A(x)]
-      \in \Gamma$. چون $\Gamma$ اشباع‌شده است، برای
-      !!{constant}~$c$ای، $(\lexists[x][!A(x)] \lif !A(c)) \in
-      \Gamma$. بنا بر
+      \in \Gamma$ برقرار باشد. چون $\Gamma$ اشباع‌شده است، برای
+      ثابتی مانند~$c$، $(\lexists[x][!A(x)] \lif !A(c)) \in
+      \Gamma$ برقرار است. بنا بر
       \tagrefs{prfAX/{fol:axd:ppr:prop:provability-lif},prfSC/{fol:seq:ppr:prop:provability-lif},prfND/{fol:ntd:ppr:prop:provability-lif},prfTab/{fol:tab:ppr:prop:provability-lif}}، مورد~(1)،
       و \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in}،
-      $!A(c) \in \Gamma$.
+      $!A(c) \in \Gamma$ برقرار است.
 
-    در جهت دیگر، اشباع‌بودن لازم نیست: فرض کنید $!A(t) \in \Gamma$.
+    در جهت دیگر، اشباع‌بودن لازم نیست: فرض کنید $!A(t) \in \Gamma$ برقرار باشد.
     آنگاه بنا بر
       \tagrefs{prfAX/{fol:axd:qpr:prop:provability-quantifiers},prfSC/{fol:seq:qpr:prop:provability-quantifiers},prfND/{fol:ntd:qpr:prop:provability-quantifiers},prfTab/{fol:tab:qpr:prop:provability-quantifiers}}، مورد~(1)،
-    $\Gamma \Proves \lexists[x][!A(x)]$. بنا بر
+    $\Gamma \Proves \lexists[x][!A(x)]$ برقرار است. بنا بر
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in}،
-    $\lexists[x][!A(x)] \in \Gamma$.}}{}
+    $\lexists[x][!A(x)] \in \Gamma$ برقرار است.}}{}
   \tagitem{prvAll}{%
-    \iftag{probAll}{تمرین.}{فرض کنید برای همهٔ ترم‌های بستهٔ~$t$،
-      $!A(t) \in \Gamma$. برای رسیدن به تناقض، فرض کنید
-      $\lforall[x][!A(x)] \notin \Gamma$. چون $\Gamma$ کامل است،
-      $\lnot\lforall[x][!A(x)] \in \Gamma$. بنا بر اشباع‌بودن، برای
-      !!{constant}~$c$ای، \iftag{prvEx}{$(\lexists[x][\lnot !A(x)]
+    \iftag{probAll}{تمرین.}{فرض کنید برای همه‌ی ترم‌های بسته‌ی~$t$،
+      $!A(t) \in \Gamma$ برقرار باشد. برای رسیدن به تناقض، فرض کنید
+      $\lforall[x][!A(x)] \notin \Gamma$ برقرار باشد. چون $\Gamma$ کامل است،
+      $\lnot\lforall[x][!A(x)] \in \Gamma$ برقرار است. بنا بر اشباع‌بودن، برای
+      ثابتی مانند~$c$، \iftag{prvEx}{$(\lexists[x][\lnot !A(x)]
         \lif \lnot !A(c)) \in \Gamma$}{$(\lnot\lforall[x][!A(x)]
-        \lif \lnot !A(c)) \in \Gamma$}. بنا بر فرض، چون $c$ ترمی
-      بسته است، $!A(c) \in \Gamma$. اما این امر $\Gamma$ را ناسازگار
-      می‌کند. (تمرین: !!{derivation}ای را به دست دهید که نشان می‌دهد
+        \lif \lnot !A(c)) \in \Gamma$}
+      برقرار است. بنا بر فرض، چون $c$ ترمی
+      بسته است، $!A(c) \in \Gamma$ برقرار است. اما این امر $\Gamma$ را ناسازگار
+      می‌کند. (تمرین: اشتقاقی ارائه کنید که نشان دهد مجموعه‌ی
       \[
       \lnot \lforall[x][!A(x)],
       \iftag{prvEx}{\lexists[x][\lnot !A(x)] \lif \lnot
@@ -205,10 +207,10 @@ $\Gamma_n \cup \{ !D_n\}$ سازگار است.
       ناسازگار است.)
 
       برای جهت عکس، به اشباع‌بودن نیاز نداریم: فرض کنید
-      $\lforall[x][!A(x)] \in \Gamma$. آنگاه بنا بر
+      $\lforall[x][!A(x)] \in \Gamma$ برقرار باشد. آنگاه بنا بر
       \tagrefs{prfAX/{fol:axd:qpr:prop:provability-quantifiers},prfSC/{fol:seq:qpr:prop:provability-quantifiers},prfND/{fol:ntd:qpr:prop:provability-quantifiers},prfTab/{fol:tab:qpr:prop:provability-quantifiers}}،
-      مورد~(2)، $\Gamma \Proves !A(t)$. بنا بر
-      \olref[ccs]{prop:ccs}، $!A(t) \in \Gamma$.}}{}
+      مورد~(2)، $\Gamma \Proves !A(t)$ برقرار است. بنا بر
+      \olref[ccs]{prop:ccs}، $!A(t) \in \Gamma$ برقرار است.}}{}
   \end{tagenumerate}
 \end{proof}
 

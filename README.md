@@ -2,7 +2,7 @@
 
 ترجمه‌ی کامل فارسی (فارسی معیار ایران) *Open Logic Text*، کتاب درسی باز و مشارکتی پروژه‌ی Open Logic در منطق صوری. این کتاب نظریه‌ی ساده‌ی مجموعه‌ها، روابط و توابع، نحو و معناشناسی منطق گزاره‌ای و مرتبه‌ی اول، دستگاه‌های اثبات، محاسبه‌پذیری، ناتمامیت، منطق موجهات و نظریه‌ی اثبات را پوشش می‌دهد. هر ۷۲۲ واحد متن، در ۷۷۴ جایگاه خواندن، به‌صورت HTML، EPUB، PDF و منبع LaTeX در دسترس است.
 
-[**مطالعه‌ی آنلاین — HTML**](https://kokunoyumeto.github.io/OpenLogic-translations/readers/fa-ir-orthography-20261029/index.html) · [PDF کامل](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/00_OPENLOGIC_fa-IR_ORTHOGRAPHY_20261029_READER_722.pdf) · [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_ORTHOGRAPHY_20261029_READER_722.epub) · [همه‌ی فایل‌های انتشار R11](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/tag/fa-ir-olp-0722-complete-r11-20261001)
+[**PDF کامل — بازبینی ۲۸ نوامبر ۲۰۲۶**](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-revised-20261128/00_OPENLOGIC_fa-IR_REVISED_20261128_COMPLETE_READER.pdf) · [ضمیمه‌ی بسته‌شدن](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-revised-20261128/01_OPENLOGIC_fa-IR_REVISED_20261128_CLOSURE_SUPPLEMENT.pdf) · [همه‌ی فایل‌های این انتشار](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/tag/fa-ir-olp-0722-revised-20261128) · [مطالعه‌ی آنلاین — HTML (۲۹ اکتبر)](https://kokunoyumeto.github.io/OpenLogic-translations/readers/fa-ir-orthography-20261029/index.html) · [EPUB (۲۹ اکتبر)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_ORTHOGRAPHY_20261029_READER_722.epub)
 
 ## چگونه ساخته شده است
 
@@ -12,15 +12,26 @@
 
 در ۲۹ اکتبر ۲۰۲۶، بر پایه‌ی بازخورد یک خواننده‌ی فارسی‌زبان، کسره‌ی اضافه پس از «ه» همه‌جا با «‌ی» نوشته شد («مجموعه‌ی تهی») و برای enumeration واژه‌ی «شمارش» به‌جای «برشماری» آمد؛ اعمال این تغییر: Claude Opus 5.5 (Anthropic).
 
+در ۲۸ نوامبر ۲۰۲۶، GPT-6 Astra (حالت Pro در ChatGPT؛ سطح تلاش در این حالت نمایش داده نمی‌شود) هر ۷۲۲ واحد را جمله‌به‌جمله با متن انگلیسی کنونی پروژه (ویراست `2e19d095`، ۲۴ نوامبر ۲۰۲۶) سنجید و بازنویسی کرد: ۹٬۰۰۸ تغییر ثبت شد، از جمله اصلاح ۳۶۲ خطای معنایی و اعمال ۲۳۲ اصلاح متن انگلیسی؛ ۱۲۸ اصلاح محافظت‌شده‌ی پیشین نگه داشته شد؛ و فارسی بر پایه‌ی بازخورد خوانندگان به سیاق کتاب درسی دانشگاهی ایران نزدیک‌تر شد (دستور کسره‌ی اضافه، فعل در پایان جمله، یک اصطلاح برای هر مفهوم). هر واحد با بررسی‌گر واحدها وارسی شد. سوابق این بازبینی در [`evidence/revision-20261128/`](evidence/revision-20261128/) و در دارایی‌های انتشار آمده است. ساخت PDF با LuaLaTeX، وارسی صفحه‌ها و انتشار: Claude Opus 5.5 (Anthropic، سطح تلاش max).
+
 EPUBCheck 5.3.0 خوانشگر کنونی را بدون خطا و هشدار پذیرفت. ساخت مستقیم PDF مرجع R11 و بازپخش مستقل آن، همان PDF را بایت‌به‌بایت بازتولید کرده‌اند.
 
 ## وضعیت
 
-هر ۷۲۲ واحد ترجمه شده‌اند. ترجمه را انسان بازبینی نکرده است و ممکن است خطا در آن مانده باشد؛ بازبینی زبانی کل کتاب ادامه دارد. در خوانشگر کنونی، EPUB و HTML اصلاح‌های ۱۴ و ۱۵ اکتبر را دارند، اما PDF بر پایه‌ی متن R11 است و آن اصلاح‌ها را ندارد. بعضی نام‌های کوتاه قواعد، مانند Cut، Intro و Elim، به خط لاتین مانده‌اند. در PDFها نگاشت ToUnicode قلم‌های ریاضی Type-1 بر استخراج متن و کپی فرمول‌ها اثر می‌گذارد؛ LaTeX قابل‌ویرایش مرجع دقیق فرمول‌هاست. گزارش خطا و پیشنهاد اصلاح: [صفحه‌ی issues](https://github.com/KokunoYumeto/OpenLogic-fa-ir/issues).
+هر ۷۲۲ واحد ترجمه شده‌اند و در ۲۸ نوامبر ۲۰۲۶ با متن انگلیسی کنونی بازبینی و وارسی شده‌اند. ترجمه را انسان بازبینی نکرده است و ممکن است خطا در آن مانده باشد؛ بازبینی زبانی کل کتاب ادامه دارد. در خوانشگر کنونی، EPUB و HTML اصلاح‌های ۱۴ و ۱۵ اکتبر را دارند، اما PDF بر پایه‌ی متن R11 است و آن اصلاح‌ها را ندارد. بعضی نام‌های کوتاه قواعد، مانند Cut، Intro و Elim، به خط لاتین مانده‌اند. در PDFها نگاشت ToUnicode قلم‌های ریاضی Type-1 بر استخراج متن و کپی فرمول‌ها اثر می‌گذارد؛ LaTeX قابل‌ویرایش مرجع دقیق فرمول‌هاست. گزارش خطا و پیشنهاد اصلاح: [صفحه‌ی issues](https://github.com/KokunoYumeto/OpenLogic-fa-ir/issues).
 
 ## محتوا و دریافت
 
-### خوانشگر کنونی (۲۹ اکتبر ۲۰۲۶)
+### نسخه‌ی بازبینی‌شده (۲۸ نوامبر ۲۰۲۶)
+
+1. [PDF خوانشگر کامل — ۹۶۴ صفحه، ۶۴۲ واحدِ مسیر کتاب](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-revised-20261128/00_OPENLOGIC_fa-IR_REVISED_20261128_COMPLETE_READER.pdf)
+2. [PDF ضمیمه‌ی بسته‌شدن — ۱۳۳ صفحه، ۸۰ واحد دیگر](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-revised-20261128/01_OPENLOGIC_fa-IR_REVISED_20261128_CLOSURE_SUPPLEMENT.pdf)
+3. [ZIP منبع LaTeX، با قلم‌ها و برنامه‌ی ساخت](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-revised-20261128/02_OPENLOGIC_fa-IR_REVISED_20261128_LATEX_SOURCE.zip)
+4. [ZIP سوابق بازبینی](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-revised-20261128/03_OPENLOGIC_fa-IR_REVISED_20261128_REVISION_RECORDS.zip)
+
+خوانشگر HTML و EPUB هنوز متن ۲۹ اکتبر را دارند و از واحدهای بازبینی‌شده دوباره ساخته خواهند شد.
+
+### خوانشگر ۲۹ اکتبر ۲۰۲۶ (HTML و EPUB کنونی)
 
 1. [PDF کامل — ۷۲۲ واحد](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/00_OPENLOGIC_fa-IR_ORTHOGRAPHY_20261029_READER_722.pdf)
 2. [LaTeX مستقیم و کامل PDF](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/01_OPENLOGIC_fa-IR_ORTHOGRAPHY_20261029_PDF_SOURCE_722.tex)
@@ -63,7 +74,7 @@ R11 همه‌ی ۷۲۲ واحد یکتا را در ۷۷۴ جایگاه، همر�
 
 ## منابع و اعتبار
 
-- اثر انگلیسی: [The Open Logic Project](https://openlogicproject.org/)، ویراست [`9620cc73`](https://github.com/OpenLogicProject/OpenLogic/tree/9620cc73f9c8e0ad003c514a5d3748f29611c4c0).
+- اثر انگلیسی: [The Open Logic Project](https://openlogicproject.org/)، ویراست [`9620cc73`](https://github.com/OpenLogicProject/OpenLogic/tree/9620cc73f9c8e0ad003c514a5d3748f29611c4c0)؛ بازبینی ۲۸ نوامبر ۲۰۲۶ بر پایه‌ی ویراست [`2e19d095`](https://github.com/OpenLogicProject/OpenLogic/tree/2e19d0957dca5effe1e739efb13018573bbc41ce).
 - شاهدهای زبانی فارسی که برای انتخاب اصطلاح‌ها خوانده شده‌اند، در «منابع و اصلاح‌ها» و در `web/review` نام برده شده‌اند.
 - [مجموعه‌ی ترجمه‌های OpenLogic](https://kokunoyumeto.github.io/OpenLogic-translations/).
 

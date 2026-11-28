@@ -8,42 +8,42 @@
 
 \olfileid{int}{sc}{cpl}
 
-\olsection{قضیهٔ تمامیت}
+\olsection{قضیه‌ی تمامیت}
 
 \begin{thm}\ollabel{thm:completeness}
-  اگر~$\Gamma \Entails !A$، آنگاه~$\Gamma \Proves !A$.
+  اگر~$\Gamma \Entails !A$، آنگاه~$\Gamma \Proves !A$ برقرار است.
 \end{thm}
 
 \begin{proof}
-  عکس نقیض را ثابت می‌کنیم. فرض کنید~$\Gamma \Proves/ !A$. بنا بر
-  \olref[lin]{lem:lindenbaum}، مجموعهٔ اول
-  $\Gamma^* \supseteq \Gamma$ای وجود دارد چنان‌که
-  $\Gamma^* \Proves/ !A$. مدل کانونی~$\mModel{M(\Gamma^*)}$ برای
+  عکس نقیض را ثابت می‌کنیم. فرض کنید~$\Gamma \Proves/ !A$ برقرار باشد. بنا بر
+  \olref[lin]{lem:lindenbaum}، مجموعه‌ی اولی مانند
+  $\Gamma^* \supseteq \Gamma$ وجود دارد چنان‌که
+  $\Gamma^* \Proves/ !A$ برقرار است. مدل کانونی~$\mModel{M(\Gamma^*)}$ برای
   $\Gamma^*$ را، چنان‌که در~\olref[mod]{defn:canonical-model} تعریف
   شده است، در نظر بگیرید. برای هر~$!B \in \Gamma$،
-  $\Gamma^* \Proves !B$. توجه کنید
-  $\Gamma^*(\emptyseq) = \Gamma^*$. بنا بر لم صدق
+  $\Gamma^* \Proves !B$ برقرار است. توجه کنید
+  $\Gamma^*(\emptyseq) = \Gamma^*$ برقرار است. بنا بر لم صدق
   (\olref[tru]{lem:truth})، برای هر~$!B \in \Gamma$،
   $\mSat{M(\Gamma^*)}{!B}[\emptyseq]$، و نیز
-  $\mSat/{M(\Gamma^*)}{!A}[\emptyseq]$. پس~$\Gamma \Entails/ !A$.
+  $\mSat/{M(\Gamma^*)}{!A}[\emptyseq]$ برقرار است. پس~$\Gamma \Entails/ !A$ برقرار است.
 \end{proof}
 
 \begin{prob}
-  نشان دهید اگر~$!A$ تنها شامل !!{propositional variable}ها، $\lor$ و
-  $\land$ باشد، آنگاه~$\Entails/ !A$. از این امر نتیجه بگیرید که در
+  نشان دهید اگر~$!A$ تنها شامل متغیرهای گزاره‌ای، $\lor$ و
+  $\land$ باشد، آنگاه~$\Entails/ !A$ برقرار است. از این امر نتیجه بگیرید که در
   منطق شهودگرایانه~$\lif$ با~$\lor$ و~$\land$ تعریف‌پذیر نیست.
 \end{prob}
   
 \begin{prob}
-  با استفاده از قضیهٔ تمامیت ثابت کنید اگر~$\Proves !A \lor !B$،
-  آنگاه~$\Proves !A$ یا~$\Proves !B$. (راهنمایی: فرض کنید
+  با استفاده از قضیه‌ی تمامیت ثابت کنید اگر~$\Proves !A \lor !B$،
+  آنگاه~$\Proves !A$ یا~$\Proves !B$ برقرار است. (راهنمایی: فرض کنید
   $\mSat/{M_1}{!A}$ و~$\mSat/{M_2}{!B}$ و مدل تازه‌ای~$\mModel{M}$
-  بسازید چنان‌که~$\mSat/{M}{!A \lor !B}$.)
+  بسازید چنان‌که~$\mSat/{M}{!A \lor !B}$ برقرار باشد.)
 \end{prob}
   
 \begin{prob}
   نشان دهید اگر~$\mModel{M}$ یک مدل رابطه‌ای با ترتیب خطی باشد، آنگاه
-  $\mSat{M}{(!A \lif !B)\lor(!B \lif !A)}$.
+  $\mSat{M}{(!A \lif !B)\lor(!B \lif !A)}$ برقرار باشد.
 \end{prob}
 
 \end{document}

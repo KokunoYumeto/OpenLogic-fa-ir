@@ -10,24 +10,24 @@
       {\olfileid{fol}{seq}{prv}}
       {\olfileid{pl}{seq}{prv}}
 
-\olsection{\usetoken{S}{derivability} و سازگاری}
+\olsection{اشتقاق‌پذیری و سازگاری}
 
-اکنون چند ویژگیِ رابطهٔ !!{derivability} را اثبات می‌کنیم. این
-ویژگی‌ها مستقلاً جالب‌اند، اما هر یک در اثبات قضیهٔ تمامیت نقشی
+اکنون چند خاصیتِ رابطه‌ی اشتقاق‌پذیری را اثبات می‌کنیم. این
+خواص به‌خودی‌خود جالب‌اند، اما هر یک در اثبات قضیه‌ی تمامیت نقشی
 خواهند داشت.
 
 \begin{prop}\ollabel{prop:provability-contr}
-  اگر $\Gamma \Proves !A$ و $\Gamma \cup \{!A\}$ ناسازگار باشد،
+  اگر $\Gamma \Proves !A$ برقرار باشد و $\Gamma \cup \{!A\}$ ناسازگار باشد،
   آنگاه $\Gamma$ ناسازگار است.
 \end{prop}
 
 \begin{proof}
-$\Gamma_0$ و $\Gamma_1 \subseteq \Gamma$ متناهی‌ای وجود دارند
+مجموعه‌های متناهی $\Gamma_0$ و $\Gamma_1 \subseteq \Gamma$ وجود دارند
 به‌طوری‌که $\Log{LK}$، $\Gamma_0 \Sequent !A$ و
-$!A, \Gamma_1 \Sequent \quad$ را !!{derive}s می‌کند. فرض کنید
-$\Log{LK}$-!!{derivation} برای $\Gamma_0 \Sequent !A$ همان~$\pi_0$
-و $\Log{LK}$-!!{derivation} برای $\Gamma_1, !A \Sequent \quad$
-همان~$\pi_1$ باشد. آنگاه می‌توانیم عبارت زیر را !!{derive} کنیم:
+$!A, \Gamma_1 \Sequent \quad$ را اشتقاق می‌کند. فرض کنید
+اشتقاق در $\Log{LK}$ برای $\Gamma_0 \Sequent !A$ همان~$\pi_0$
+و اشتقاق در $\Log{LK}$ برای $\Gamma_1, !A \Sequent \quad$
+همان~$\pi_1$ باشد. آنگاه می‌توانیم عبارت زیر را اشتقاق کنیم:
 \begin{prooftree}
 \AxiomC{}
 \RightLabel{$\pi_0$}
@@ -40,52 +40,55 @@ $\Log{LK}$-!!{derivation} برای $\Gamma_0 \Sequent !A$ همان~$\pi_0$
 \end{prooftree}
 
 چون $\Gamma_0 \subseteq \Gamma$ و $\Gamma_1 \subseteq \Gamma$،
-$\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$؛ پس $\Gamma$~ناسازگار است.
+$\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$ است؛ پس $\Gamma$~ناسازگار است.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:prov-incons}
-$\Gamma \Proves !A$ اگر و تنها اگر
+$\Gamma \Proves !A$ برقرار است اگر و تنها اگر
 $\Gamma \cup \{\lnot !A\}$ ناسازگار باشد.
 \end{prop}
 
 \begin{proof}
-نخست فرض کنید $\Gamma \Proves !A$؛ یعنی !!a{derivation}~$\pi_0$
-برای $\Gamma \Sequent !A$ وجود دارد. با افزودن قاعدهٔ
-$\LeftR{\lnot}$، !!a{derivation} برای
-~$\lnot !A, \Gamma \Sequent \quad$ به دست می‌آوریم؛ یعنی
+نخست فرض کنید $\Gamma \Proves !A$ برقرار باشد؛ یعنی زیرمجموعه‌ی متناهی
+$\Gamma_0 \subseteq \Gamma$ و اشتقاق~$\pi_0$ برای
+$\Gamma_0 \Sequent !A$ وجود دارند. با افزودن قاعده‌ی
+$\LeftR{\lnot}$، اشتقاقی برای
+~$\lnot !A, \Gamma_0 \Sequent \quad$ به دست می‌آوریم؛ یعنی
 $\Gamma \cup \{\lnot !A\}$ ناسازگار است.
 
-اگر $\Gamma \cup \{\lnot !A\}$ ناسازگار باشد، !!a{derivation}~$\pi_1$
-برای $\lnot !A, \Gamma \Sequent \quad$ وجود دارد. عبارت زیر
-!!a{derivation} برای $\Gamma \Sequent !A$ است:
+اگر $\Gamma \cup \{\lnot !A\}$ ناسازگار باشد، می‌توان زیرمجموعه‌ی متناهی
+$\Gamma_0 \subseteq \Gamma$ و اشتقاق~$\pi_1$ را چنان یافت که
+این اشتقاق برای $\lnot !A, \Gamma_0 \Sequent \quad$ باشد. عبارت زیر
+اشتقاقی برای $\Gamma_0 \Sequent !A$ است:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma \fCenter$
+  \Deduce$\lnot !A, \Gamma_0 \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma \fCenter !A$
+  \BinaryInf$\Gamma_0 \fCenter !A$
 \end{prooftree}
+پس $\Gamma \Proves !A$ برقرار است.
 \end{proof}
 
 \begin{prob}
-ثابت کنید $\Gamma \Proves \lnot !A$ اگر و تنها اگر
+ثابت کنید $\Gamma \Proves \lnot !A$ برقرار است اگر و تنها اگر
 $\Gamma \cup \{!A\}$ ناسازگار باشد.
 \end{prob}
 
 \begin{prop}\ollabel{prop:explicit-inc}
-  اگر $\Gamma \Proves !A$ و $\lnot !A \in \Gamma$، آنگاه
+  اگر $\Gamma \Proves !A$ برقرار باشد و $\lnot !A \in \Gamma$ باشد، آنگاه
   $\Gamma$ ناسازگار است.
 \end{prop}
 
 \begin{proof}
-  فرض کنید $\Gamma \Proves !A$ و $\lnot !A \in \Gamma$. آنگاه
-  !!a{derivation}~$\pi$ برای دنبالهٔ $\Gamma_0 \Sequent !A$ وجود
-  دارد. دنبالهٔ $\lnot !A, \Gamma_0 \Sequent \quad$ نیز
-  !!{derivable} است:
+  فرض کنید $\Gamma \Proves !A$ و $\lnot !A \in \Gamma$ برقرار باشند. آنگاه
+  اشتقاق~$\pi$ برای سکوئنت $\Gamma_0 \Sequent !A$ وجود
+  دارد. سکوئنت $\lnot !A, \Gamma_0 \Sequent \quad$ نیز
+  اشتقاق‌پذیر است:
   \begin{prooftree}
     \AxiomC{}
     \RightLabel{$\pi$}
@@ -109,11 +112,11 @@ $\Gamma \cup \{!A\}$ ناسازگار باشد.
 
 \begin{proof}
 مجموعه‌های متناهی $\Gamma_0 \subseteq \Gamma$ و
-$\Gamma_1 \subseteq \Gamma$ و $\Log{LK}$-!!{derivation}s
-$\pi_0$ و $\pi_1$ به‌ترتیب برای
+$\Gamma_1 \subseteq \Gamma$ و اشتقاق‌های
+$\pi_0$ و $\pi_1$ در $\Log{LK}$ به‌ترتیب برای
 $!A, \Gamma_0 \Sequent \quad$ و
 $\lnot !A, \Gamma_1 \Sequent \quad$ وجود دارند. آنگاه می‌توانیم
-عبارت زیر را !!{derive} کنیم:
+عبارت زیر را اشتقاق کنیم:
 \begin{prooftree}
 \AxiomC{}
 \RightLabel{$\pi_0$}
@@ -127,7 +130,7 @@ $\lnot !A, \Gamma_1 \Sequent \quad$ وجود دارند. آنگاه می‌تو�
 \BinaryInf$ \Gamma_0, \Gamma_1 \fCenter $
 \end{prooftree}
 چون $\Gamma_0 \subseteq \Gamma$ و $\Gamma_1 \subseteq \Gamma$،
-$\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$. بنابراین $\Gamma$
+$\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$ است. بنابراین $\Gamma$
 ناسازگار است.
 \end{proof}
 

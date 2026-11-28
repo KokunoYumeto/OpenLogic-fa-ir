@@ -10,35 +10,35 @@
       {\olfileid{fol}{tab}{ptn}}
       {\olfileid{pl}{tab}{ptn}}
 
-\olsection{مفاهیم برهان‌نظری}
+\olsection{مفاهیم نظریه‌ی برهان}
 
 \begin{editorial}
-این بخش تعریف‌های رابطهٔ اثبات‌پذیری و سازگاری برای تابلوها را گرد
+این بخش تعریف‌های رابطه‌ی اثبات‌پذیری و سازگاری برای تابلوها را گرد
 می‌آورد.
 \end{editorial}
 
 \begin{explain}
-همان‌گونه که شماری از مفاهیم مهم معنایی (اعتبار، استلزام، ارضاپذیری) را
-تعریف کرده‌ایم، اکنون \emph{مفاهیم برهان‌نظریِ} متناظر را تعریف می‌کنیم.
-این مفاهیم با توسل به ارضای !!{sentence}s در
-\iftag{FOL}{!!{structure}s}{!!{valuation}s} تعریف نمی‌شوند، بلکه با توسل
-به وجود برخی !!{tableau}x بسته تعریف می‌شوند. اینکه این مفاهیم بر هم
+همان‌گونه که شماری از مفاهیم مهم معنایی (اعتبار، نتیجه‌ی منطقی، ارضاپذیری) را
+تعریف کرده‌ایم، اکنون \emph{مفاهیم نظریه‌ی برهان} را که با آن‌ها متناظرند تعریف می‌کنیم.
+این مفاهیم با توسل به ارضای جمله‌ها در
+\iftag{FOL}{ساختارها}{ارزش‌گذاری‌ها} تعریف نمی‌شوند، بلکه با توسل
+به وجود برخی تابلوهای بسته تعریف می‌شوند. اینکه این مفاهیم بر هم
 منطبق‌اند کشفی مهم بود. انطباق آن‌ها مضمون \emph{قضیه‌های صحت} و
 \emph{تمامیت} است.
 \end{explain}
 
 
 \begin{defn}[قضیه‌ها]
-!!{sentence}~$!A$ یک \emph{قضیه} است اگر !!{tableau} بسته‌ای برای
-~$\sFmla{\False}{!A}$ وجود داشته باشد. $\Proves !A$ می‌نویسیم اگر
-$!A$ قضیه باشد و اگر نباشد، $\Proves/ !A$.
+جمله‌ی~$!A$ یک \emph{قضیه} است اگر تابلوی بسته‌ای برای
+~$\sFmla{\False}{!A}$ وجود داشته باشد. اگر
+$!A$ قضیه باشد، می‌نویسیم $\Proves !A$؛ و اگر نباشد، می‌نویسیم $\Proves/ !A$.
 \end{defn}
 
-\begin{defn}[!!^{derivability}]
-!!^a{sentence}~$!A$ \emph{!!{derivable} از} مجموعه‌ای از
-!!{sentence}s~$\Gamma$ است، و $\Gamma \Proves !A$، هرگاه و تنها هرگاه
-مجموعه‌ای متناهی $\{!B_1, \dots, !B_n\} \subseteq \Gamma$ و
-!!{tableau} بسته‌ای برای مجموعهٔ زیر وجود داشته باشد:
+\begin{defn}[اشتقاق‌پذیری]
+جمله‌ی~$!A$ از مجموعه‌ی جمله‌های~$\Gamma$ \emph{اشتقاق‌پذیر} است،
+و می‌نویسیم $\Gamma \Proves !A$، اگر و تنها اگر
+زیرمجموعه‌ای متناهی مانند $\{!B_1, \dots, !B_n\} \subseteq \Gamma$ و
+تابلوی بسته‌ای برای مجموعه‌ی زیر وجود داشته باشد:
 \[
 \{
   \sFmla{\False}{!A},
@@ -46,14 +46,14 @@ $!A$ قضیه باشد و اگر نباشد، $\Proves/ !A$.
   \sFmla{\True}{!B_n}
   \}.
 \]
-اگر $!A$ از $\Gamma$~!!{derivable} نباشد، $\Gamma \Proves/
+اگر $!A$ از $\Gamma$~اشتقاق‌پذیر نباشد، $\Gamma \Proves/
 !A$ می‌نویسیم.
 \end{defn}
 
 \begin{defn}[سازگاری]
-مجموعه‌ای از !!{sentence}s، یعنی~$\Gamma$، \emph{ناسازگار} است هرگاه و تنها
-هرگاه مجموعه‌ای متناهی $\{!B_1, \dots, !B_n\} \subseteq \Gamma$ و
-!!{tableau} بسته‌ای برای مجموعهٔ زیر وجود داشته باشد:
+مجموعه‌ای از جمله‌ها، یعنی~$\Gamma$، \emph{ناسازگار} است اگر و تنها
+اگر زیرمجموعه‌ای متناهی مانند $\{!B_1, \dots, !B_n\} \subseteq \Gamma$ و
+تابلوی بسته‌ای برای مجموعه‌ی زیر وجود داشته باشد:
 \[
 \{
   \sFmla{\True}{!B_1}, \dots,
@@ -65,12 +65,12 @@ $!A$ قضیه باشد و اگر نباشد، $\Proves/ !A$.
 
 \begin{prop}[بازتابی‌بودن]
 \ollabel{prop:reflexivity}
-اگر $!A \in \Gamma$، آنگاه $\Gamma \Proves !A$.
+اگر $!A \in \Gamma$ باشد، آنگاه $\Gamma \Proves !A$ برقرار است.
 \end{prop}
 
 \begin{proof}
-اگر $!A \in \Gamma$، آنگاه $\{!A\}$ زیرمجموعه‌ای متناهی از~$\Gamma$ است
-و !!{tableau} زیر بسته است:
+اگر $!A \in \Gamma$ باشد، آنگاه $\{!A\}$ زیرمجموعه‌ای متناهی از~$\Gamma$ است
+و تابلوی زیر بسته است:
 \begin{oltableau}
   [\sFmla{\False}{\formula{A}}, just = \TAss
     [\sFmla{\True}{\formula{A}}, just = \TAss,close]
@@ -81,66 +81,70 @@ $!A$ قضیه باشد و اگر نباشد، $\Proves/ !A$.
 
 \begin{prop}[یکنوایی]
 \ollabel{prop:monotonicity}
-اگر $\Gamma \subseteq \Delta$ و $\Gamma \Proves !A$، آنگاه $\Delta
-\Proves !A$.
+اگر $\Gamma \subseteq \Delta$ و $\Gamma \Proves !A$ برقرار باشند، آنگاه $\Delta
+\Proves !A$ برقرار است.
 \end{prop}
 
 \begin{proof}
-هر زیرمجموعهٔ متناهیِ~$\Gamma$ زیرمجموعهٔ متناهیِ~$\Delta$ نیز هست.
+هر زیرمجموعه‌ی متناهیِ~$\Gamma$ زیرمجموعه‌ی متناهیِ~$\Delta$ نیز هست.
 \end{proof}
 
 \begin{prop}[تعدی]
 \ollabel{prop:transitivity}
 اگر $\Gamma \Proves !A$ و $\{!A\} \cup
-\Delta \Proves !B$، آنگاه $\Gamma \cup \Delta \Proves !B$.
+\Delta \Proves !B$ برقرار باشند، آنگاه $\Gamma \cup \Delta \Proves !B$ برقرار است.
 \end{prop}
 
 \begin{proof}
-اگر $\{!A\} \cup \Delta \Proves !B$، آنگاه زیرمجموعه‌ای متناهی
+اگر $\{!A\} \cup \Delta \Proves !B$ برقرار باشد، آنگاه زیرمجموعه‌ای متناهی مانند
 $\Delta_0 = \{!C_1, \dots, !C_n\} \subseteq \Delta$ وجود دارد به‌طوری‌که
 \begin{align*}
 \{\sFmla{\False}{!B}, & \sFmla{\True}{!A}, \sFmla{\True}{!C_1},
 \dots, \sFmla{\True}{!C_n}\}
-\intertext{!!{tableau} بسته‌ای دارد. اگر $\Gamma \Proves !A$، آنگاه
-  $!D_1$، \dots، $!D_m \in \Gamma$ وجود دارند به‌طوری‌که}
+\intertext{تابلوی بسته‌ای دارد. اگر $\Gamma \Proves !A$ برقرار باشد، آنگاه
+  جمله‌هایی مانند $!D_1$، \dots، $!D_m \in \Gamma$ وجود دارند به‌طوری‌که}
 \{\sFmla{\False}{!A}, & \sFmla{\True}{!D_1},
 \dots, \sFmla{\True}{!D_m}\}
 \end{align*}
-!!{tableau} بسته‌ای دارد.
+تابلوی بسته‌ای دارد.
 
-اکنون !!{tableau} با فرض‌های زیر را در نظر بگیرید:
+\iftag{FOL}{پیش از ترکیب این دو تابلو، نام ثابت‌هایی را که نقش متغیر ویژه دارند
+به‌طور یکنواخت تغییر می‌دهیم تا در فرض‌های تابلوی دیگر رخ ندهند. این تغییر نام،
+فرض‌ها، بسته‌بودن تابلوها و شرط متغیر ویژه را حفظ می‌کند.}{}
+
+اکنون تابلویی با فرض‌های زیر را در نظر بگیرید:
 \[
 \sFmla{\False}{!B},
 \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_n},
 \sFmla{\True}{!D_1}, \dots, \sFmla{\True}{!D_m}.
 \]
-قاعدهٔ \Cut{} را بر~$!A$ اعمال کنید. این کار دو شاخه تولید می‌کند که یکی
+قاعده‌ی \Cut{} را بر~$!A$ اعمال کنید. این کار دو شاخه تولید می‌کند که یکی
 $\sFmla{\True}{!A}$ و دیگری $\sFmla{\False}{!A}$ را دربر دارد. پس در
-یک شاخه، همهٔ موارد زیر در دسترس‌اند:
+یک شاخه، همه‌ی موارد زیر در دسترس‌اند:
 \[
 \{\sFmla{\False}{!B}, \sFmla{\True}{!A},
 \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_n}\}
 \]
-چون !!{tableau} بسته‌ای برای این فرض‌ها وجود دارد، می‌توانیم آن را به
+چون تابلوی بسته‌ای برای این فرض‌ها وجود دارد، می‌توانیم آن را به
 شاخه پیوند دهیم؛ هر شاخه‌ای که از $\sFmla{\True}{!A}$ می‌گذرد بسته
-می‌شود. در شاخهٔ دیگر، همهٔ موارد زیر در دسترس‌اند:
+می‌شود. در شاخه‌ی دیگر، همه‌ی موارد زیر در دسترس‌اند:
 \[
 \{\sFmla{\False}{!A}, \sFmla{\True}{!D_1}, \dots,
 \sFmla{\True}{!D_m}\}
 \]
-پس می‌توانیم سوی دیگر را نیز کامل کنیم تا !!{tableau} بسته‌ای به دست
+پس می‌توانیم سوی دیگر را نیز کامل کنیم تا تابلوی بسته‌ای به دست
 آوریم. این امر $\Gamma \cup \Delta \Proves !B$ را نشان می‌دهد.
 \end{proof}
 
-توجه کنید که این به‌ویژه بدان معناست که اگر $\Gamma \Proves !A$ و $!A
-\Proves !B$، آنگاه $\Gamma \Proves !B$. همچنین نتیجه می‌شود که اگر
-$!A_1, \dots, !A_n \Proves !B$ و $\Gamma \Proves !A_i$ برای هر~$i$،
-آنگاه $\Gamma \Proves !B$.
+این نتیجه به‌ویژه می‌گوید اگر $\Gamma \Proves !A$ و $!A
+\Proves !B$ برقرار باشند، آنگاه $\Gamma \Proves !B$ برقرار است. همچنین اگر
+$!A_1, \dots, !A_n \Proves !B$ برقرار باشد و برای هر~$i$، رابطه‌ی $\Gamma \Proves !A_i$ برقرار باشد،
+آنگاه $\Gamma \Proves !B$ برقرار است.
 
 \begin{prop}
 \ollabel{prop:incons}
-$\Gamma$ ناسازگار است هرگاه و تنها هرگاه $\Gamma \Proves !A$ برای هر
-  !!{sentence}~$!A$.
+$\Gamma$ ناسازگار است اگر و تنها اگر برای هر
+  جمله‌ی~$!A$، رابطه‌ی $\Gamma \Proves !A$ برقرار باشد.
 \end{prop}
 
 \begin{proof}
@@ -162,29 +166,29 @@ $\Gamma$ ناسازگار است هرگاه و تنها هرگاه $\Gamma \Prov
 \begin{prop}[فشردگی]
   \ollabel{prop:proves-compact}
   \begin{enumerate}
-  \item اگر $\Gamma \Proves !A$، آنگاه زیرمجموعه‌ای متناهی
+  \item اگر $\Gamma \Proves !A$ برقرار باشد، آنگاه زیرمجموعه‌ای متناهی مانند
     $\Gamma_0 \subseteq \Gamma$ وجود دارد به‌طوری‌که
-    $\Gamma_0 \Proves !A$.
-  \item اگر هر زیرمجموعهٔ متناهیِ~$\Gamma$ سازگار باشد، آنگاه
+    $\Gamma_0 \Proves !A$ برقرار باشد.
+  \item اگر هر زیرمجموعه‌ی متناهیِ~$\Gamma$ سازگار باشد، آنگاه
     $\Gamma$ سازگار است.
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
   \begin{enumerate}
-    \item اگر $\Gamma \Proves !A$، آنگاه زیرمجموعه‌ای متناهی
-      $\Gamma_0 = \{!B_1, \dots, !B_n\}$ و !!{tableau} بسته‌ای برای
+    \item اگر $\Gamma \Proves !A$ برقرار باشد، آنگاه زیرمجموعه‌ای متناهی مانند
+      $\Gamma_0 = \{!B_1, \dots, !B_n\}$ و تابلوی بسته‌ای برای
       \[
       \{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
       \]
-      وجود دارد. این !!{tableau} همچنین $\Gamma_0 \Proves !A$ را نشان
+      وجود دارد. این تابلو همچنین $\Gamma_0 \Proves !A$ را نشان
       می‌دهد.
-    \item اگر $\Gamma$ ناسازگار باشد، آنگاه برای زیرمجموعه‌ای متناهی
-      $\Gamma_0 = \{!B_1, \dots, !B_n\}$، !!{tableau} بسته‌ای برای
+    \item اگر $\Gamma$ ناسازگار باشد، آنگاه برای زیرمجموعه‌ای متناهی مانند
+      $\Gamma_0 = \{!B_1, \dots, !B_n\}$، تابلوی بسته‌ای برای
       \[
       \{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
       \]
-      وجود دارد. این !!{tableau} بسته نشان می‌دهد $\Gamma_0$ ناسازگار است.
+      وجود دارد. این تابلوی بسته نشان می‌دهد $\Gamma_0$ ناسازگار است.
   \end{enumerate}
 \end{proof}
 

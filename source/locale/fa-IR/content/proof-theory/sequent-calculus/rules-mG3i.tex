@@ -8,7 +8,7 @@
 
 \begin{table}
 \begin{tabular}{@{}c@{}c@{}}
-\multicolumn{2}{@{}c@{}}{اصول}\\[2ex]
+\multicolumn{2}{@{}c@{}}{اصول موضوع}\\[2ex]
 $!C, \Gamma \Sequent \Delta, !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \\[2ex]
 \multicolumn{2}{@{}c@{}}{قواعد منطقی}\\[2ex]
@@ -61,7 +61,7 @@ $!C, \Gamma \Sequent \Delta, !C$ & $\lfalse, \Gamma \Sequent \Delta$
 &
 \Axiom$ \Gamma \fCenter !A(a) $
 \RightLabel{\RightR{\lforall}}
-\UnaryInf$ \Gamma \fCenter \Delta, \lforall[x][!A(x)]$
+\UnaryInf$ \Gamma \fCenter \lforall[x][!A(x)]$
 \DisplayProof
 \\[4ex]
 \Axiom$ !A(a), \Gamma \fCenter \Delta $
@@ -74,12 +74,13 @@ $!C, \Gamma \Sequent \Delta, !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \UnaryInf$ \Gamma \fCenter \Delta, \lexists[x][!A(x)]$
 \DisplayProof
 \end{tabular}
-\caption{قواعد دستگاه چندنتیجه‌ای~\Log{mG3i} برای منطق شهودی. در
-قواعد $\RightR{\lforall}$ و$\LeftR{\lexists}$، !!{constant}~$a$ نباید
-در دنبالهٔ نتیجه رخ دهد. $\Gamma$ و~$\Delta$ چندمجموعه‌هایی از
-!!{formula}s هستند. در اصول، !!{formula}~$!C$ باید اتمی باشد.
-دستگاه~\Log{mG3m} همان~\Log{mG3i} بدون اصول
-$\lfalse,\Gamma\Sequent\Delta$ است.}
+\caption{قواعد دستگاه چندنتیجه‌ای~\Log{mG3i} برای منطق شهودگرایانه. در
+قواعد $\RightR{\lforall}$ و~$\LeftR{\lexists}$، ثابت~$a$ نباید
+در سکوئنت نتیجه رخ دهد. $\Gamma$ و~$\Delta$ چندمجموعه‌هایی از
+فرمول‌ها هستند. در اصول موضوع، فرمول~$!C$ باید اتمی باشد.
+دستگاه~\Log{mG3m} همان~\Log{mG3i} بدون اصول موضوع
+$\lfalse,\Gamma\Sequent\Delta$ است؛ همچنین در
+قاعده‌ی~\LeftR{\lnot}، $\Delta$ باید تهی باشد.}
 \ollabel{tab:mG3i}
 \end{table}
 

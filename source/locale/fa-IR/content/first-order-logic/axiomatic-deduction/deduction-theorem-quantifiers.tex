@@ -8,27 +8,28 @@
 
 \olfileid{fol}{axd}{ddq}
 
-\olsection{قضیهٔ استنتاج با سورها}
+\olsection{قضیه‌ی استنتاج با سورها}
 
-\begin{thm}[قضیهٔ استنتاج]
-\ollabel{thm:deduction-thm-q} اگر $\Gamma \cup \{!A\} \Proves !B$،
-آنگاه $\Gamma \Proves !A \lif !B$.
+\begin{thm}[قضیه‌ی استنتاج]
+\ollabel{thm:deduction-thm-q} اگر $\Gamma \cup \{!A\} \Proves !B$ برقرار باشد،
+آنگاه $\Gamma \Proves !A \lif !B$ برقرار است.
 \end{thm}
 
 \begin{proof}
-باز بر طول !!{derivation}~$!B$ از $\Gamma \cup \{!A\}$ استقرا
+باز بر طول اشتقاق~$!B$ از $\Gamma \cup \{!A\}$ استقرا
 می‌کنیم.
 
-برهان پایهٔ استقرا با پایهٔ برهان
+برهان پایه‌ی استقرا با پایه‌ی برهان
 ~\olref[ded]{thm:deduction-thm} یکسان است.
 
-برای گام استقرا، باز فرض کنید !!{derivation}~$!B$ از
-$\Gamma \cup \{!A\}$ با گام~$!B$ پایان یابد که با قاعدهٔ استنتاجی توجیه
-شده است. اگر قاعدهٔ استنتاج وضع مقدم باشد، مانند برهان
-\olref[ded]{thm:deduction-thm} پیش می‌رویم. اگر قاعدهٔ استنتاج \QR باشد،
-می‌دانیم $!B \ident !C \lif \lforall[x][!D(x)]$ و !!a{formula} به‌شکل
-$!C \lif !D(a)$ پیش‌تر در !!{derivation} آمده است، که در آن $a$ در
-~$!C$، $!A$ یا $\Gamma$ رخ نمی‌دهد. پس داریم
+در گام استقرا نیز اگر گام آخر یک اصل موضوع یا یکی از مقدمات باشد،
+همان استدلال پایه‌ی استقرا به کار می‌آید. پس فرض کنید اشتقاق~$!B$ از
+$\Gamma \cup \{!A\}$ با گام~$!B$ پایان یابد که با یک قاعده‌ی استنتاج توجیه
+شده است. اگر قاعده‌ی استنتاج وضع مقدم باشد، مانند برهان
+\olref[ded]{thm:deduction-thm} پیش می‌رویم. اگر قاعده‌ی استنتاج \QR باشد،
+نخست فرض کنید $!B \ident !C \lif \lforall[x][!D(x)]$ برقرار باشد و فرمولی به‌شکل
+$!C \lif !D(a)$ پیش‌تر در اشتقاق آمده است، که در آن $a$ در
+~$!C$، $!A$، $!D(x)$ یا فرمول‌های $\Gamma$ رخ نمی‌دهد. پس داریم
 \begin{align*}
   \Gamma \cup \{!A\} & \Proves !C \lif !D(a),\\
   \intertext{و فرض استقرا اعمال می‌شود؛ یعنی داریم}
@@ -37,16 +38,16 @@ $!C \lif !D(a)$ پیش‌تر در !!{derivation} آمده است، که در آ
   & \Proves (!A \lif (!C \lif !D(a))) \lif ((!A \land !C) \lif !D(a))\\
   \intertext{و با وضع مقدم به دست می‌آوریم}
   \Gamma & \Proves (!A \land !C) \lif !D(a).\\
-  \intertext{چون شرط متغیر ویژه همچنان برقرار است، می‌توانیم گامی را که با \QR توجیه شده است به این !!{derivation} بیفزاییم و به دست آوریم}
+  \intertext{چون شرط متغیر ویژه همچنان برقرار است، می‌توانیم گامی را که با \QR توجیه شده است به این اشتقاق بیفزاییم و به دست آوریم}
     \Gamma & \Proves (!A \land !C) \lif \lforall[x][!D(x)].\\
     \intertext{همچنین داریم}
     & \Proves ((!A \land !C) \lif \lforall[x][!D(x)]) \lif (!A \lif (!C \lif \lforall[x][!D(x)])),\\
     \intertext{پس با وضع مقدم،}
     \Gamma & \Proves !A \lif (!C \lif \lforall[x][!D(x)]),
 \end{align*}
-یعنی $\Gamma \Proves !A \lif !B$.
+یعنی $\Gamma \Proves !A \lif !B$ برقرار است.
 
-حالتی را که $!B$ با قاعدهٔ \QR توجیه شده اما به‌شکل
+حالتی را که $!B$ با قاعده‌ی \QR توجیه شده اما به‌شکل
 $\lexists[x][!D(x)] \lif !C$ است، به‌عنوان تمرین واگذار می‌کنیم.
 \end{proof}
 

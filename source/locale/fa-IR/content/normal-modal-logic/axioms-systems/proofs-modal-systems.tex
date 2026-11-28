@@ -8,9 +8,9 @@
 
 \olfileid{nml}{prf}{prs}
 
-\olsection{اثبات‌ها در دستگاه‌های موجهاتی}
+\olsection{برهان‌ها در دستگاه‌های موجهاتی}
 
-اکنون به اثبات‌ها در دستگاه‌های منطق موجهات غیر از~\Log{K} می‌پردازیم.
+اکنون به برهان‌ها در دستگاه‌های منطق موجهات غیر از~\Log{K} می‌پردازیم.
 
 \begin{prop}\ollabel{prop:S5facts}
 نتایج اثبات‌پذیری زیر برقرارند:
@@ -25,7 +25,7 @@
 \end{prop}
 
 \begin{proof}
-  برای هر مورد اثباتی ارائه می‌کنیم.
+  برای هر مورد برهانی ارائه می‌کنیم.
   \begin{enumerate}
     \item $\Log{KT5} \Proves \Ax{B}$:
       \begin{derivation}
@@ -36,9 +36,9 @@
     \item $\Log{KT5} \Proves \Ax{4}$:
       \begin{derivation}
         1. &$\Log{KT5} \Proves \Diamond\Box!A \lif \Box\Diamond\Box!A$ & \Ax{5}
-        با~$\Box!A$ به‌جای~$p$\\
+        با~$\Box!A$ به جای~$p$\\
         2. & $\Log{KT5} \Proves \Box!A \lif \Diamond\Box!A$ & $\Ax{T_\Diamond}$
-        با~$\Box!A$ به‌جای~$p$\\
+        با~$\Box!A$ به جای~$p$\\
         3. & $\Log{KT5} \Proves \Box!A \lif \Box\Diamond\Box!A$ & \PL, 2, 1\\
         4. & $\Log{KT5} \Proves \Diamond\Box!A \lif \Box!A$ & $\Ax{5_\Diamond}$\\
         5. & $\Log{KT5} \Proves \Box\Diamond\Box!A \lif \Box\Box!A$ & \RK{}, 4 \\
@@ -48,7 +48,7 @@
       \begin{derivation}
         1. & $\Log{KDB4} \Proves \Diamond\Box!A \lif !A $ & $\Ax{B_\Diamond}$ \\
         2. & $\Log{KDB4} \Proves \Box\Box!A \lif \Diamond\Box!A$ & $\Ax{D}$
-        با~$\Box!A$ به‌جای~$p$\\
+        با~$\Box!A$ به جای~$p$\\
         3. & $\Log{KDB4} \Proves \Box\Box!A \lif !A$ & \PL, 1, 2\\
         4. & $\Log{KDB4} \Proves \Box!A \lif \Box\Box!A$ & \Ax{4} \\
         5. & $\Log{KDB4} \Proves \Box!A \lif !A$ & \PL, 4, 3. \\
@@ -56,7 +56,7 @@
     \item $\Log{KB4} \Proves \Ax{5}$:
       \begin{derivation}
         1. & $\Log{KB4} \Proves \Diamond!A \lif \Box \Diamond\Diamond!A$ & \Ax{B}
-        با~$\Diamond!A$ به‌جای~$p$\\
+        با~$\Diamond!A$ به جای~$p$\\
         2. & $\Log{KB4} \Proves \Diamond\Diamond !A \lif \Diamond !A$ &
         $\Ax{4_\Diamond}$ \\
         3. & $\Log{KB4} \Proves \Box\Diamond\Diamond !A \lif \Box \Diamond!A$ &
@@ -66,7 +66,7 @@
     \item $\Log{KB5} \Proves \Ax{4}$:
       \begin{derivation}
         1. & $\Log{KB5} \Proves \Box!A \lif \Box\Diamond\Box !A$ & \Ax{B} با
-        $\Box!A$ به‌جای~$p$ \\
+        $\Box!A$ به جای~$p$ \\
         2. & $\Log{KB5} \Proves  \Diamond\Box!A \lif \Box !A$ &
         $\Ax{5_\Diamond}$\\
         3. & $\Log{KB5} \Proves  \Box\Diamond\Box!A \lif \Box\Box !A$ & \RK{}, 2 \\
@@ -82,12 +82,12 @@
 \end{proof}
 
 \begin{defn}
-  به پیروی از سنت، \Log{S4} را دستگاه~\Log{KT4} و~\Log{S5} را دستگاه
+  بنا به اصطلاح رایج، \Log{S4} را دستگاه~\Log{KT4} و~\Log{S5} را دستگاه
   \Log{KTB4} تعریف می‌کنیم.
 \end{defn}
 
-گزارهٔ زیر نشان می‌دهد دستگاه کلاسیک~\Log{S5} چندین اصل‌بندی هم‌ارز
-دارد. این امر جای شگفتی ندارد، زیرا ترکیب‌های گوناگون اصل‌ها همگی روابط
+گزاره‌ی زیر نشان می‌دهد دستگاه کلاسیک~\Log{S5} چندین اصل‌بندی هم‌ارز
+دارد. این امر جای شگفتی ندارد، زیرا ترکیب‌های گوناگون اصول موضوع همگی روابط
 هم‌ارزی را مشخص می‌کنند (نگاه کنید به
 \olref[frd][es5]{prop:equivalences}).
 
@@ -96,7 +96,7 @@
 \end{prop}
 
 \begin{proof}
-  تمرین.
+  اثبات را به عنوان تمرین واگذار می‌کنیم.
 \end{proof}
 
 \begin{prob}

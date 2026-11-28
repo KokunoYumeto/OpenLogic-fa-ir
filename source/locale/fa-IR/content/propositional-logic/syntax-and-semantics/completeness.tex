@@ -8,61 +8,61 @@
 
 \olfileid{pl}{prp}{com}
 
-\olsection{کامل‌بودن منطق گزاره‌ای}
+\olsection{تمامیت منطق گزاره‌ای}
 
 \begin{defn}
 \ollabel{def:MaxCon}
-مجموعهٔ~$\Gamma$ از~!!{formula}s را \emph{بیشینه‌سازگار} می‌نامیم اگر
+مجموعه‌ی~$\Gamma$ از~فرمول‌ها را \emph{بیشینه‌سازگار} می‌نامیم اگر
 سازگار باشد و هرگاه~$\Delta$ مجموعه‌ای سازگار و
-$\Gamma\subseteq\Delta$ باشد، آنگاه~$\Gamma=\Delta$.
+$\Gamma\subseteq\Delta$ برقرار باشد، آنگاه~$\Gamma=\Delta$ برقرار است.
 \end{defn}
 
 \begin{lem}[لم صدق]
   \ollabel{lem:truth}
 فرض کنید~$\Gamma$ بیشینه‌سازگار باشد؛ آنگاه:
 \begin{enumerate}
-\item \ollabel{lem:truth-1} $!A\in\Gamma$ اگر و تنها اگر
-  $\lnot !A\notin\Gamma$؛
-\item \ollabel{lem:truth-2} $\Gamma\Proves !A$ اگر و تنها اگر
-  $!A\in\Gamma$؛
-\item \ollabel{lem:truth-3} $!A\lif !B\in\Gamma$ اگر و تنها اگر
-  یا~$!A\notin\Gamma$ یا~$!B\in\Gamma$.
+\item \ollabel{lem:truth-1} $!A\in\Gamma$ برقرار است اگر و تنها اگر
+  $\lnot !A\notin\Gamma$ برقرار باشد؛
+\item \ollabel{lem:truth-2} $\Gamma\Proves !A$ برقرار است اگر و تنها اگر
+  $!A\in\Gamma$ برقرار باشد؛
+\item \ollabel{lem:truth-3} $!A\lif !B\in\Gamma$ برقرار است اگر و تنها اگر
+  یا~$!A\notin\Gamma$ یا~$!B\in\Gamma$ برقرار باشد.
 \end{enumerate}
 \end{lem}
 
 \begin{proof}
 \begin{enumerate}
-\item فرض کنید~$!A\in\Gamma$. سازگاری نتیجه می‌دهد که
-  $\lnot !A\notin\Gamma$. برعکس، فرض کنید~$\lnot !A\notin\Gamma$ و
-  $!A\notin\Gamma$. در این صورت هیچ‌یک در~$\Gamma$ نیست؛ بنا بر
+\item فرض کنید~$!A\in\Gamma$ برقرار باشد. سازگاری نتیجه می‌دهد که
+  $\lnot !A\notin\Gamma$ برقرار است. برعکس، فرض کنید~$\lnot !A\notin\Gamma$ و
+  $!A\notin\Gamma$ برقرار باشند. در این صورت هیچ‌یک در~$\Gamma$ نیست؛ بنا بر
   \olref[axd]{prop:phi} یکی از~$\Gamma\cup\{!A\}$ و
-  $\Gamma\cup\{\lnot !A\}$ امتدادی درست و سازگار از~$\Gamma$ است، که
-  با بیشینگی آن تناقض دارد. پس~$!A\in\Gamma$.
-\item اگر~$!A\in\Gamma$، آشکار است که~$\Gamma\Proves !A$. از سوی
-  دیگر، فرض کنید~$\Gamma\Proves !A$. اگر~$!A\notin\Gamma$ باشد، بنا بر
+  $\Gamma\cup\{\lnot !A\}$ مجموعه‌ای سازگار است که~$\Gamma$ را به‌عنوان زیرمجموعه‌ی سره دربر دارد؛ این امر
+  با بیشینگی آن تناقض دارد. پس~$!A\in\Gamma$ برقرار است.
+\item اگر~$!A\in\Gamma$ برقرار باشد، آشکار است که~$\Gamma\Proves !A$ برقرار است. از سوی
+  دیگر، فرض کنید~$\Gamma\Proves !A$ برقرار باشد. اگر~$!A\notin\Gamma$ برقرار باشد، بنا بر
   \olref{lem:truth-1} داریم~$\lnot !A\in\Gamma$. پس هم
-  $\Gamma\Proves !A$ و هم~$\Gamma\Proves\lnot !A$، که تناقض است.
+  $\Gamma\Proves !A$ و هم~$\Gamma\Proves\lnot !A$ برقرارند، که تناقض است.
 \item تمرین.
 \end{enumerate}
 \end{proof}
 
 جهت چپ‌به‌راستِ~\olref{lem:truth}\olref{lem:truth-2} نشان می‌دهد که
-$\Gamma$ \emph{استنتاجاً بسته} است؛ یعنی اگر~$\Gamma\Proves !A$، آنگاه
-$!A\in\Gamma$، برای هر~$!A$.
+$\Gamma$ \emph{بسته نسبت به استنتاج} است؛ یعنی برای هر~$!A$، اگر~$\Gamma\Proves !A$ برقرار باشد، آنگاه
+$!A\in\Gamma$ برقرار است.
 
 \begin{prob}
   برهان~\olref{lem:truth} را کامل کنید.
 \end{prob}
 
-\begin{thm}[کامل‌بودن]
+\begin{thm}[تمامیت]
 \ollabel{thm:completeness}
 اگر~$\Gamma$ سازگار باشد، ارضاپذیر است.
 \end{thm}
 
 \begin{proof}
-فرض کنید~$!A_0,!A_1,\dots$ فهرستی فراگیر از همهٔ~!!{formula}s زبان
-باشد. دنباله‌ای افزایشی از مجموعه‌های~!!{formula}s، یعنی
-$\Gamma_0,\Gamma_1,\dots$، را با قرار دادن موارد زیر به‌طور بازگشتی
+فرض کنید~$!A_0,!A_1,\dots$ فهرستی شامل همه‌ی~فرمول‌های زبان
+باشد. دنباله‌ای افزایشی از مجموعه‌هایی از~فرمول‌ها، یعنی
+$\Gamma_0,\Gamma_1,\dots$، را به‌صورت زیر به‌طور بازگشتی
 تعریف می‌کنیم:
 \begin{align*}
 \Gamma_0 & = \Gamma\\
@@ -79,32 +79,32 @@ $\Gamma_0,\Gamma_1,\dots$، را با قرار دادن موارد زیر به�
 \]
 اکنون برهان با اثبات پیاپیِ واقعیت‌های زیر ادامه می‌یابد:
 \begin{enumerate}
-\item برای هر~$n$، مجموعهٔ~$\Gamma_n$ سازگار است (با استقرا بر~$n$ و
+\item برای هر~$n$، مجموعه‌ی~$\Gamma_n$ سازگار است (با استقرا بر~$n$ و
   استفاده از~\olref[axd]{prop:phi})؛
 \item $\Gamma^*$ سازگار است؛
-\item $\Gamma^*$ بیشینه است.
+\item $\Gamma^*$ در میان مجموعه‌های سازگار بیشینه است.
 \end{enumerate}
-سپس ارزش‌گذاری~$v$ را با~$v(p_i)=\True$ اگر و تنها اگر
-$p_i\in\Gamma^*$ تعریف می‌کنیم. با استقرا بر~$!A$ نشان می‌دهیم که برای
-!!{sentence}s پیچیده‌تر نیز عضویت در~$\Gamma^*$ با صدق بر حسب~$v$
-منطبق است: $\overline{v}(!A)=\True$ اگر و تنها اگر
-$!A\in\Gamma^*$. به‌ویژه، $v$ مجموعهٔ~$\Gamma^*$ را ارضا می‌کند؛ و چون
-$\Gamma\subseteq\Gamma^*$، $\Gamma$ نیز ارضاپذیر است، چنان‌که می‌خواستیم.
+سپس ارزش‌گذاری~$v$ را با این شرط تعریف می‌کنیم: $v(p_i)=\True$ برقرار باشد اگر و تنها اگر
+$p_i\in\Gamma^*$ برقرار باشد. با استقرا بر~$!A$ نشان می‌دهیم که برای
+جمله‌های پیچیده‌تر نیز عضویت در~$\Gamma^*$ با صدق بر حسب~$v$
+منطبق است: $\overline{v}(!A)=\True$ برقرار است اگر و تنها اگر
+$!A\in\Gamma^*$ برقرار باشد. به‌ویژه، $v$ مجموعه‌ی~$\Gamma^*$ را ارضا می‌کند؛ و چون
+$\Gamma\subseteq\Gamma^*$ برقرار است، $\Gamma$ نیز ارضاپذیر است، چنان‌که می‌خواستیم.
 \end{proof}
 
 \begin{cor}
-اگر~$\Gamma\Entails !A$، آنگاه~$\Gamma\Proves !A$.
+اگر~$\Gamma\Entails !A$ برقرار باشد، آنگاه~$\Gamma\Proves !A$ برقرار است.
 \end{cor}
 
 \begin{proof}
-اگر~$\Gamma\Proves/ !A$، بنا بر~\olref[axd]{prop:prov-incons} مجموعهٔ
-$\Gamma\cup\{\lnot !A\}$ سازگار است. پس به موجب قضیهٔ کامل‌بودن،
-$\Gamma\cup\{\lnot !A\}$ ارضاپذیر است و~$\Gamma\Entails/ !A$.
+اگر~$\Gamma\Proves/ !A$ برقرار باشد، بنا بر~\olref[axd]{prop:prov-incons} مجموعه‌ی
+$\Gamma\cup\{\lnot !A\}$ سازگار است. پس به موجب قضیه‌ی تمامیت،
+$\Gamma\cup\{\lnot !A\}$ ارضاپذیر است و~$\Gamma\Entails/ !A$ برقرار است.
 \end{proof}
 
-\begin{prop}[قضیهٔ فشردگی]
+\begin{prop}[قضیه‌ی فشردگی]
 \ollabel{prop:compactness}
-$\Gamma$ ارضاپذیر است اگر و تنها اگر هر زیرمجموعهٔ \emph{متناهی}
+$\Gamma$ ارضاپذیر است اگر و تنها اگر هر زیرمجموعه‌ی \emph{متناهی}
 $\Gamma_0$ از~$\Gamma$ ارضاپذیر باشد.
 \end{prop}
 
@@ -115,8 +115,8 @@ $\Gamma$ ارضاناپذیر است اگر و تنها اگر ناسازگار 
 \end{proof}
 
 \begin{cor}
-$\Gamma\Entails !A$ اگر و تنها اگر زیرمجموعه‌ای متناهی چون~$\Gamma_0$
-از~$\Gamma$ وجود داشته باشد که~$\Gamma_0\Entails !A$.
+$\Gamma\Entails !A$ برقرار است اگر و تنها اگر زیرمجموعه‌ای متناهی چون~$\Gamma_0$
+از~$\Gamma$ وجود داشته باشد که~$\Gamma_0\Entails !A$ برقرار باشد.
 \end{cor}
 
 \end{document}

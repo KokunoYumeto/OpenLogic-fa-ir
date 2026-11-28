@@ -3,13 +3,13 @@
 \begin{document}
 
 \olfileid{sth}{ord-arithmetic}{using-addition}
-\olsection{کاربردِ جمع ترتیبی}
+\olsection{کاربردِ جمع اردینال‌ها}
 
-با استفاده از جمع اعداد ترتیبی، می‌توانیم رتبهٔ مجموعه‌های گوناگون
+با استفاده از جمع اردینال‌ها، می‌توانیم رتبه‌ی مجموعه‌های گوناگون
 را به معنای \olref[spine][rank]{defnsetrank} به‌صراحت محاسبه کنیم:
 
 \begin{lem}\ollabel{rankcomputation}
-اگر $\setrank{A} = \alpha$ و $\setrank{B} = \beta$، آن‌گاه:
+اگر $\setrank{A} = \alpha$ و $\setrank{B} = \beta$ برقرار باشند، روابط زیر برقرارند:
 \begin{enumerate}
 	\item\ollabel{exrankpow} $\setrank{\Pow{A}} = \alpha\ordplus 1$
 	\item\ollabel{exrankpair} $\setrank{\{A, B\}} = \max(\alpha,
@@ -28,57 +28,57 @@
 \end{lem}
 
 \begin{proof}
-در سراسر اثبات بارها
+در سراسر برهان بارها
 \olref[spine][rank]{ranksupstrict} را به کار می‌بریم.
 
 \emph{\olref{exrankpow}.} اگر $x \subseteq A$، آن‌گاه
-$\setrank{x} \leq \setrank{A}$. پس
-$\setrank{\Pow{A}} \leq \alpha \ordplus 1$. از آنجا که به‌ویژه
-$A \in \Pow{A}$، داریم
-$\setrank{\Pow{A}} = \alpha \ordplus 1$.
+$\setrank{x} \leq \setrank{A}$ برقرار است. پس
+$\setrank{\Pow{A}} \leq \alpha \ordplus 1$ برقرار است. از آنجا که به‌ویژه
+$A \in \Pow{A}$، $\setrank{\Pow{A}} = \alpha \ordplus 1$ برقرار است.
 
-\emph{\olref{exrankpair}.} بنا بر
-\olref[spine][rank]{ranksupstrict}.
+\emph{\olref{exrankpair}.} این نتیجه از
+\olref[spine][rank]{ranksupstrict} به دست می‌آید.
 
-\emph{\olref{exrankcup}.} بنا بر
-\olref[spine][rank]{ranksupstrict}.
+\emph{\olref{exrankcup}.} این نتیجه از
+\olref[spine][rank]{ranksupstrict} به دست می‌آید.
 
-\emph{\olref{exranktuple}.} با دو بار استفاده از
-\olref{exrankpair}.
+\emph{\olref{exranktuple}.} این نتیجه با دو بار استفاده از
+\olref{exrankpair} به دست می‌آید.
 
 \emph{\olref{exranktimes}.} توجه کنید که
 $A \times B \subseteq \Pow{\Pow{A \cup B}}$؛ سپس
 \olref{exrankpow} را دو بار و \olref{exrankcup} را یک بار به کار
 ببرید.
 
-\emph{\olref{exrankunion}.} اگر $\alpha = \gamma\ordplus 1$، عضوی
+\emph{\olref{exrankunion}.} اگر رتبه صفر باشد، خود مجموعه و اجتماع آن
+هر دو تهی‌اند. اگر $\alpha = \gamma\ordplus 1$، عضوی
 مانند $c \in A$ هست که $\setrank{c} = \gamma$، و هیچ
-!!{element} از $A$ رتبهٔ بالاتری ندارد؛ پس
-$\setrank{\bigcup A} = \gamma$. اگر $\alpha$ عدد ترتیبیِ حدی باشد،
-$A$ دارای !!{element}هایی با رتبه‌های دلخواه نزدیک به $\alpha$
+عضوی از $A$ رتبه‌ی بالاتری ندارد؛ پس
+$\setrank{\bigcup A} = \gamma$ برقرار است. اگر $\alpha$ اردینال حدی باشد،
+$A$ دارای عضوهایی با رتبه‌های دلخواه نزدیک به $\alpha$
 (اما اکیداً کوچک‌تر از آن) است؛ پس $\bigcup A$ نیز دارای
-!!{element}هایی با رتبه‌های دلخواه نزدیک به $\alpha$ (اما اکیداً
+عضوهایی با رتبه‌های دلخواه نزدیک به $\alpha$ (اما اکیداً
 کوچک‌تر از آن) است، و بنابراین
-$\setrank{\bigcup A} = \alpha$.
+$\setrank{\bigcup A} = \alpha$ برقرار است.
 \end{proof}
 \noindent
 این‌که چرا \olref{exranktimes} یک \emph{نامساوی} دارد، به‌عنوان
 تمرین واگذار می‌شود.
 
 \begin{prob}
-مجموعه‌های $A$ و $B$ای بیابید که
+مجموعه‌هایی مانند~$A$ و~$B$ بیابید که
 $\setrank{A \times B} =
-\max(\setrank{A}, \setrank{B})$. مجموعه‌های $A$ و $B$ای بیابید که
+\max(\setrank{A}, \setrank{B})$ برقرار باشد. مجموعه‌هایی مانند~$A$ و~$B$ بیابید که
 $\setrank{A \times B} =
-\max(\setrank{A}, \setrank{B}) \ordplus 2$. آیا رتبه‌های دیگری نیز
+\max(\setrank{A}, \setrank{B}) \ordplus 2$ برقرار باشد. آیا رتبه‌های دیگری نیز
 ممکن‌اند؟
 \end{prob}
 
 اکنون همچنین می‌توانیم نشان دهیم چند معنای معقول برای «متناهی» یا
-«نامتناهی» خواندن یک عدد ترتیبی با یکدیگر منطبق‌اند:
+«نامتناهی» خواندن یک اردینال با یکدیگر منطبق‌اند:
 
 \begin{lem}\ollabel{ordinfinitycharacter}
-برای هر عدد ترتیبیِ $\alpha$، گزاره‌های زیر هم‌ارزند:
+برای هر اردینال $\alpha$، گزاره‌های زیر هم‌ارزند:
 \begin{enumerate}
 	\item\ollabel{ord:notinomega} $\alpha\notin \omega$؛ یعنی
 	$\alpha$ عدد طبیعی نیست؛
@@ -86,23 +86,24 @@ $\setrank{A \times B} =
 	\item\ollabel{ord:oneplus} $1 \ordplus \alpha = \alpha$؛
 	%\alpha \approx \alpha \ordplus 1$
 	\item\ollabel{ord:plusone} $\alpha \approx \alpha\ordplus 1$؛
-	یعنی $\alpha$ و $\alpha\ordplus 1$ هم‌شمارند؛
+	یعنی $\alpha$ و $\alpha\ordplus 1$ هم‌توان‌اند؛
 	\item\ollabel{ord:infinite} $\alpha$ نامتناهیِ ددکیندی است.
 	\end{enumerate}
 \end{lem}
 \noindent
-پس پنج شیوهٔ اثباتاً هم‌ارز برای فهم متناهی یا نامتناهی‌بودن یک عدد
-ترتیبی داریم.
+پس پنج شیوه‌ی اثباتاً هم‌ارز برای فهم متناهی یا نامتناهی‌بودن یک اردینال داریم.
 
 \begin{proof}
 \emph{\olref{ord:notinomega} $\Rightarrow$ \olref{ord:omegaplus}.}
-بنا بر سه‌شقی.
+این نتیجه از سه‌شقی‌بودن به دست می‌آید.
 
 \emph{\olref{ord:omegaplus} $\Rightarrow$ \olref{ord:oneplus}.}
 $\alpha \geq \omega$ را ثابت کنید. بنا بر استقرای ترامتناهی، کوچک‌ترین
-عدد ترتیبیِ $\gamma$ (شاید $0$) وجود دارد به‌طوری‌که برای یک عدد
-ترتیبیِ حدیِ $\beta$ داشته باشیم
-$\alpha = \beta \ordplus \gamma$. اکنون:
+اردینال~$\gamma$ (شاید $0$) وجود دارد به‌طوری‌که برای یک اردینال حدیِ $\beta$،
+$\alpha = \beta \ordplus \gamma$ برقرار باشد. برای هر اردینال حدیِ ناتهی، افزودن
+یک عضو در آغاز نوع ترتیبی را تغییر نمی‌دهد: عضو تازه را به صفر می‌فرستیم،
+اعضای طبیعی را یک گام جابه‌جا می‌کنیم و اعضای پس از همه‌ی اعداد طبیعی
+را ثابت می‌گذاریم. این یک ایزومرفیسم ترتیبی است. اکنون:
 \[
 	1 \ordplus \alpha =
 	1 \ordplus (\beta \ordplus \gamma) =
@@ -112,19 +113,19 @@ $\alpha = \beta \ordplus \gamma$. اکنون:
 	\alpha.
 \]
 \emph{\olref{ord:oneplus} $\Rightarrow$ \olref{ord:plusone}.}
-آشکارا !!a{bijection} مانند
+آشکارا یک تناظر دوسویی مانند
 $f \colon (\alpha \disjointsum 1) \to (1 \disjointsum \alpha)$ وجود
-دارد. اگر $1 \ordplus \alpha = \alpha$، یکریختی مانند
+دارد. اگر $1 \ordplus \alpha = \alpha$، ایزومرفیسمی مانند
 $g \colon (1 \disjointsum \alpha) \to \alpha$ وجود دارد. اکنون
 $\comp{f}{g}$ را در نظر بگیرید.
 
 \emph{\olref{ord:plusone} $\Rightarrow$ \olref{ord:infinite}.}
-اگر $\alpha \approx \alpha \ordplus 1$، !!a{bijection} مانند
+اگر $\alpha \approx \alpha \ordplus 1$، یک تناظر دوسویی مانند
 $f \colon (\alpha \disjointsum 1) \to \alpha$ وجود دارد. برای هر
 $\gamma < \alpha$ تعریف کنید
-$g(\gamma) = f(\gamma, 0)$؛ این !!{injection} گواه نامتناهیِ
+$g(\gamma) = f(\gamma, 0)$؛ این نگاشت یک‌به‌یک گواه نامتناهیِ
 ددکیندی‌بودن $\alpha$ است، زیرا
-$f(0,1) \in \alpha \setminus \ran{g}$.
+$f(0,1) \in \alpha \setminus \ran{g}$ برقرار است.
 
 \emph{\olref{ord:infinite} $\Rightarrow$ \olref{ord:notinomega}.}
 این همان \olref[z][infinity-again]{naturalnumbersarentinfinite} است.

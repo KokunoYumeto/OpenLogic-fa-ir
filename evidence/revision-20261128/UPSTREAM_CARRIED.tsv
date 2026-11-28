@@ -1,0 +1,100 @@
+unit	English change	Persian change
+OLP-0002	Added \olimport[proof-theory]{proof-theory}	Added identical import in the same order.
+OLP-0018	Branch maximality z ∈ X\setminus B corrected to z ∈ A\setminus B.	Already present as protected FA0018-BRANCH-DOMAIN; retained A exactly, without double application.
+OLP-0024	Nonempty-domain hypothesis added to left-inverse proposition and proof in 2e19d095.	Protected nonempty-domain wording and counterexample retained; the exact added formula $A \neq \emptyset$ is carried in both the proposition and proof positions.
+OLP-0032	Second pair changed from tuple(0,2) to tuple(0,1); duplicate next family tuple(2,m) changed to tuple(3,m).	Candidate already carries first fix; protected input already carries second. Both retained exactly.
+OLP-0039	Removed duplicate iff if in subset-array description.	Retained one اگر و تنها اگر, already correct in original/candidate; no duplicate شرط introduced.
+OLP-0042	Inserted to before stand for in parenthetical ab notation explanation.	Persian already says از ab به‌جای (a×b) استفاده می‌کنم, correctly expressing the repaired English; retained meaning.
+OLP-0043	Second r−s in order explanation corrected to s−r.	Changed candidate قرینه‌ی $r - s$ to exact current-source $s - r$; both occurrences and displayed class subtraction now agree.
+OLP-0045	First proof step: Since S is non-empty replaces Since S has an upper bound.	چون S ناتهی است supplies the member; the separate upper-bound premise for properness is retained.
+OLP-0047	Added missing noun task to the (tedious) task of checking.	Persian already grammatically complete as بررسیِ ملال‌آورِ این مطلب; meaning retained.
+OLP-0048	equivalence relations→equivalence classes in construction prose.	رابطه‌های هم‌ارزی→رده‌های هم‌ارزی.
+OLP-0048	0_Rat→0_Real in positivity test.	Carried exact0_Real in the same formula.
+OLP-0048	Theorem and exercise: equivalence classes of Cauchy sequences under Realequiv form an ordered field.	Both statements now explicitly refer to رده‌های هم‌ارزیِ دنباله‌های کوشی نسبت به $\Realequiv$, with the added formula in each occurrence.
+OLP-0048	Removed duplicated we.	Persian already grammatical and contains no duplicated subject.
+OLP-0054	In sbhelper, $A\approx C$→$\cardeq{A}{C}$ and nested cardeq conclusion→$\cardeq{A}{B}$ and~$\cardeq{}{C}$.	Carried all three current-English formulas exactly; blank left argument of final cardeq is the source’s continuation of the chained equinumerosity claim.
+OLP-0054	Added explicit (i.e., cardeq B C) after g-bijection claim and (cardeq A B) after the composed-bijection conclusion.	Translated added prose and restored both exact added formula occurrences in their respective positions.
+OLP-0061	Local Determination clarification: occurrences in the fixed A, not in some formula A.	Original Persian already says در همان فرمول A, correctly fixing the reference. Retained this restriction and replaced the residual English variable token.
+OLP-0077	Exercise reference changed from olref[fol][seq][ptn]{prop:incons} to local olref{prop:incons}.	Carried exact local reference. Earlier cross-reference review retained the then-valid FOL target; current English now deliberately uses local target.
+OLP-0081	Left-conjunction conclusion now explicitly identifies the resulting sequent with Theta Sequent Xi, then concludes that Theta Sequent Xi is valid.	Kept already-correct full conjunction sequent and carried the added exact Theta Sequent Xi occurrence plus the final alias.
+OLP-0081	Right-conditional and left-universal cases add Theta Sequent Xi aliases and adjust final conclusions.	Carried every added/changed formula occurrence in its corresponding case.
+OLP-0081	Cut case Pi setminus Lambda corrected to Pi Sequent Lambda.	Original Persian already had the correct Pi Sequent Lambda; retained.
+OLP-0081	Right-conjunction prose Gamma fCenter Delta,A corrected to Gamma Sequent Delta,A; nonbreaking-space adjustments in cases.	Carried exact Sequent formula in prose and appropriate nonbreaking Persian case/formula joins.
+OLP-0089	One second-example tree changes RightLabel{Intro{lfalse}} to RightLabel{Elim{lnot}}.	Original Persian already has Elim{lnot} at that exact step. Retained correct label; all derivation machinery matches current English.
+OLP-0106	On the left left side corrected to On the left side.	Original Persian already correctly says در سوی چپ; retained.
+OLP-0163	One Sat{M}{B(m)} occurrence moved outside the existential/universal iftag alternatives.	Replaced the original Persian duplicated repaired occurrence by the current one shared occurrence with a complete predicate.
+OLP-0163	Six malformed local tokens repaired: relation assignment suffix, two negation-parenthesis strings, stray comma, missing m, and wrong final range variable.	All six current forms present. Existing input repairs retained except extra balanced parentheses, which were replaced by the exact current expressions.
+OLP-0163	Defined-universal worked example uses negative R(x,a), not R(a,x), for m=2,3,4.	Existing corrected argument order retained and checked against R.
+OLP-0163	The final counterwitness depends on m: n=4 if m=1 and n=1 if m=2.	Existing correct Persian argument retained; current formula occurrences n=4,m=1,n=1,m=2 carried exactly.
+OLP-0173	Replaces an English article before the nonenumerable token with the configurable !!a article token. No mathematical or propositional change.	Existing «خاصیت ناشمارابودن یک ساختار» already expresses the current singular-indefinite meaning; retained with no artificial Persian article change.
+OLP-0120	The final conclusion Γ⊢B was replaced by Γ⊢A→B in2e19d095.	The original Persian already contains the exact new formula Γ⊢A→B; retained it and supplied the Persian predicate برقرار است.
+OLP-0643	The Ax1 instance changes \lforall[x][A[x/c]→A[x/c][y/x]] to \lforall[x][A[x/c]]→A[x/c][y/x].	The input already gives precisely the latter quantifier/conditional structure with explicit bigl/bigr parentheses in a display. Retained that inherited unambiguous grouping and every mathematical token.
+OLP-0133	\Sat/{M}{\Atom{R}{t}} → \Sat/{M}{\Atom{R}{t′}} (actual TeX prime t\').	Applied the exact current-English \Sat/{M}{\Atom{R}{t\'}} instance in the representative-independence paragraph.
+OLP-0685	Removed the statement that proof theory is not yet included in the main PDF build.	  مطالب نظریه‌ی برهان هنوز کامل نشده‌اند و جنبه‌ی آزمایشی دارند.
+OLP-0705	Table label tab:G1c changed to tab:G1i.	Input already had tab:G1i; retained.
+OLP-0708	Replaced the old two-formula right-disjunction premise with two alternatives and changed label to tab:G3i.	Retained the two already-correct single-conclusion alternatives and tab:G3i; rejected newly copied Delta as NEW-0708-01.
+OLP-0699	Left XOR rule moved first and its label corrected to LeftR{oplus}.	Carried new ordering; retained already-correct LeftR{oplus} label.
+OLP-0701	Right universal label corrected from exists; both existential induction sequents changed from B to B(t).	All three changes were already present in Persian and are retained.
+OLP-0655	Removed duplicated “for” in inversion-for-right-disjunction phrase.	No duplicated phrase was present; retained the correct Persian wording.
+OLP-0663	Implication introduction consequent changed from Gamma entails B to Gamma entails A implies B.	Already correct in input and retained.
+OLP-0665	Exact n-1 dirty-inference claim weakened to fewer than n; two prose typos corrected.	Applied fewer than n; no corresponding Persian typo needed correction.
+OLP-0677	Removed one “are” from “The ones that are are called cuts”, producing an incomplete English sentence.	Input complete sentence correctly says the relevant segments are called cuts; retained it.
+OLP-0675	Removed duplicated implication permutation in the longtable.	Already removed in the input; retained its single occurrence and repeated table headings.
+OLP-0683	Atomic closure and success leaves; fresh indices; right-existential label; fallback first constant in C; small prose typos.	Applied atomic restriction and exact fallback wording; retained all already-correct indices and Right-exists label. Added narrative i omitted by both sources.
+OLP-0679	Removed duplicated “If if” in nontermination paragraph.	No duplicate was present; retained correct sentence.
+OLP-0684	False D, bottom closure, ordinary-rule exclusion of reusable quantifiers, finite-saturation qualification, maxwidth/tableau layout and prose cleanup.	Retained already-correct sign/bottom closure, added the missing selection and saturation qualifications, and carried both current-English layout wrappers.
+OLP-0686	Removed duplicated and in the function-domain paragraph.	Input already had no repetition; retained.
+OLP-0697	Injection N; case binders x_1/x_2; unique type only if typeable; table reference tN3ip.	All four current-English corrections already present in input and retained.
+OLP-0693	Corrected table label from tN2ip to tN3ip.	Already correct in input and retained.
+OLP-0187	Term-induction display uses Assign f M′, not Assign f M, for the M′ evaluation.	Already correct in input; retained exact M′ interpretation.
+OLP-0187	Added missing closing parenthesis in h(Assign f M(...)).	Already correct in input; retained balanced expression.
+OLP-0190	Current English adds already-mapped a case q=p and empty p case choosing arbitrary b.	Both cases already correctly handled in Persian before the ordered nonempty-domain cases; retained this equivalent organization.
+OLP-0207	Current English specifies taking a subsequence of M_n, not unindexed M.	Corrected to an infinite subsequence of indexed pairs M_n,N_n; justified reindexing and preservation of I_n before amalgamation.
+OLP-0213	Heading Primitive Recursion Functions→Primitive Recursive Functions.	Input توابع بازگشتی اولیه already expresses the corrected adjective; retained.
+OLP-0214	Heading Primitive Recursion Notations→Primitive Recursive Notations.	نمادگذاری توابع بازگشتی اولیه precisely identifies notations for primitive recursive functions.
+OLP-0236	First Russell biconditional corrected X notin S to S notin S.	Input already has S notin S; correct diagonal identity retained.
+OLP-0300	empty disjunction → empty conjunction in bounded universal case	Input already had correct conjunction هم‌بندی تهی; retained mathematics and standardized terminology as عطف تهی.
+OLP-0308	axiomatized → axiomatizable in theorem proof; This theorems → This theorem	Input already says اصل‌موضوعی‌پذیر in proof and singular قضیه; correct mathematics and grammar retained.
+OLP-0311	true in the language of arithmetic → true in the standard model	Input already correctly has در مدل استاندارد صادق‌اند; retained.
+OLP-0332	Moved closing parenthesis outside the inline math delimiter in X=Domain(M).	Applied the same delimiter correction to the Persian parenthetical explanation.
+OLP-0333	Corrected brace/dollar placement in Sat(M,P→A).	Input already had the well-formed macro; retained.
+OLP-0338	Restrict injectivity to X in no-larger-than formula and explanatory prose; replace display environment by multline.	Applied guarded antecedent X(x)∧X(y), changed display to multline and stated injectivity on arguments in X.
+OLP-0338	Add the same X(x)∧X(y) guard in equinumerosity formula.	Input already had the guarded equinumerosity formula; retained.
+OLP-0357	desginate/demnostrates spelling fixes	Meaning was already correctly translated; revised natural phrasing independently.
+OLP-0357	Add the application pair of parentheses in the exercise term.	Added exactly that pair, matching the new English expression.
+OLP-0375	Replace the standalone multiplication exercise by labeled prop:mult-exp-ld giving both Multprime and Expprime, add proof Exercise, and update the exercise reference.	Recreated the labeled proposition, align block, proof placeholder and exercise exactly in that structure. Multprime already had the corrected Add b in the input.
+OLP-0375	Move direct Exp to an editorial, correct e f/f^e to e b/b^e, and state the exponent-zero limitation.	Moved the direct term into editorial markup, corrected b, and explained that at0 it is beta-eta equivalent to Church1 but does not beta-reduce to Church1. This avoids reading eta reduction as a forward expansion.
+OLP-0375	Revise the final predecessor/subtraction sentence for English grammar.	Existing Persian already expressed the corrected meaning; retained it.
+OLP-0377	Changed the ambient arity Nat^n to Nat^k in the definition, matching n_1,...,n_k.	The input Persian already has Nat^k; retained that correction.
+OLP-0378	Corrected the final witness subscript G_k to G_{k−1} and conclusion H to function h in the composition lemma.	The input already has the corrected witness range and function h; retained it.
+OLP-0378	Corrected h to g on the right side of primitive recursion and in the associated prose.	The input already has g and explains iteration of the updated state. Retained both corrections.
+OLP-0379	Changed the iterated addend in Mult from a to b.	Input already has b and explicitly writes Church zero; retained both.
+OLP-0379	Changed the final fixed-point comparison from Turing Y to Y_C.	Input already consistently uses Y_C; retained it and clarified that failure of the stronger reduction law is a general failure, not an assertion about every special substituted g.
+OLP-0380	Renamed the minimized function g to h in statement and display.	Input already uses h; retained it.
+OLP-0380	Restored the f argument in the recursive Search call.	Input already passes f and has balanced closing parentheses/brackets; retained the valid input formula despite residual malformed delimiters in the new English.
+OLP-0443	The upstream negation case changes the erroneous conclusionAinGamma fromAnotinGamma to notAinGamma.	The supplied Persian already has notAinGamma; retained and checked against completeness.
+OLP-0451	The tentative quotient construction changeswe should partition towe could try to partition, and adds a nonbreaking space before[w].	Translated the tentative force asبکوشیم and preserved[w]’s inputnonbreaking space. Retained the mathematically necessary finite-or-infinite block correction despite the source still saying every block is infinite.
+OLP-0453	ForprvNot, moveindcase outside theprobNot switch so the case heading remains when the proof is assigned as an exercise.	Applied the actual upstream nesting for this branch, retaining its entire translated proof and exercise alternative.
+OLP-0453	ForprvAnd, moveindcase outside theprobAnd switch so the case heading remains when the proof is assigned as an exercise.	Applied the actual upstream nesting for this branch, retaining its entire translated proof and exercise alternative.
+OLP-0453	ForprvOr, moveindcase outside theprobOr switch so the case heading remains when the proof is assigned as an exercise.	Applied the actual upstream nesting for this branch, retaining its entire translated proof and exercise alternative.
+OLP-0453	ForprvIf, moveindcase outside theprobIf switch so the case heading remains when the proof is assigned as an exercise.	Applied the actual upstream nesting for this branch, retaining its entire translated proof and exercise alternative.
+OLP-0453	ForprvIff, moveindcase outside theprobIff switch so the case heading remains when the proof is assigned as an exercise.	Applied the actual upstream nesting for this branch, retaining its entire translated proof and exercise alternative.
+OLP-0453	ForprvBox, moveindcase outside theprobBox switch so the case heading remains when the proof is assigned as an exercise.	Applied the actual upstream nesting for this branch, retaining its entire translated proof and exercise alternative.
+OLP-0453	ForprvDiamond, moveindcase outside theprobDiamond switch so the case heading remains when the proof is assigned as an exercise.	Applied the actual upstream nesting for this branch, retaining its entire translated proof and exercise alternative.
+OLP-0454	The upstream patch inserts a nonbreaking space beforeBoxp and removes a superfluous comma in the parity example.	Preserved the Persian wording/direction and used Persian punctuation; this formatting-only change does not alter the parity truth profiles.
+OLP-0459	Add the w2 self-loop in the original five-world diagram.	The input already includes this required loop; retained and checked it.
+OLP-0459	Move the symmetry exercise to the first proof item to match the theorem.	Applied the actual proof-item move and restored the theorem items to the current source order: symmetric, transitive, euclidean.
+OLP-0464	In the initial contrapositive soundness explanation, replace truth of A by falsity of A.	The input already uses mSat/ for A; retained it and made its finite predicate explicit.
+OLP-0483	Jaako → Jaakoo in upstream; the new spelling itself is erroneous, corrected by EFL-003.	Retained correct Jaakko and its existing Persian transliteration; revised surrounding prose.
+OLP-0495	h_1 maps M_1 to tuple(1,M_1), replacing erroneous M_2.	Input already used M_1; retained.
+OLP-0515	Initial countermodel condition changed positive satisfaction of A to non-satisfaction.	Input already had mSat/ for the conclusion; retained.
+OLP-0572	Added the missing closing parenthesis in the Replacement image formula.	Already present in the Persian input; retained and checked in the full theorem and proof.
+OLP-0576	The relation carrier is squared; the successor isomorphism uses ordinary union; the zero-product term contributes the empty set.	All three corrected meanings/formulas already occur in the input. Retained them and restored the valid expanded zero-product equality omitted from the Persian calculation.
+OLP-0577	Restored the equals sign in the maximum-rank-plus2 exercise formula.	The equals sign was already present in the input and remains; both equality cases and the possible additional case were solved in the audit.
+OLP-0584	Corrected the successor-finiteness citation to the definition of omega.	Replaced finitecardisoequal by defnomega at the exact successor step.
+OLP-0606	Hunk231 removes the duplicated relative that in some object that has and one redundant space after the next sentence.	The corresponding revised Persian reads یعنی اثبات کنید شیئی وجود دارد که خاصیتِ توصیف‌شده ... را دارد. It states the existential proposition with a complete predicate and no duplicated relative; already semantically correct in input, checked and retained with full-sentence styling.
+OLP-0606	Hunk288 corrects asusmption to assumption in the existential-elimination discussion.	The corresponding Persian فرض was already spelled correctly. It is retained, with the separately documented clarification that fresh-witness discharge preserves earlier hypotheses rather than making the conclusion independent of them.
+OLP-0610	The expanded absorption proof now gives the correct reverse inclusion in part(b), and removes an extra closing parenthesis after z∈A∪B.	Both changes are already in the Persian input and have been preserved verbatim in the mathematical strings.
+OLP-0623	After a couple years abroad → After a two-year research fellowship	دو سال اقامت در خارج → یک دوره‌ی پژوهشیِ دوساله با حمایت مالی
+OLP-0623	August1→August11,1995	Protected correct date11 August1995 retained; typography localized.
+OLP-0623	Separate Entscheidungsproblem from lambda calculus and Church’s Thesis in reading note	Restored separate thesis topic without reviving false equivalence; both citation keys retained.

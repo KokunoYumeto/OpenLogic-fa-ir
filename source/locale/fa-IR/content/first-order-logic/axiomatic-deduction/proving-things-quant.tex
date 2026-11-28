@@ -8,27 +8,29 @@
 
 \olfileid{fol}{axd}{prq}
 
-\olsection{\usetoken{P}{derivation} با سورها}
+\olsection{اشتقاق‌ها با سورها}
 
 \begin{ex}
-بیایید !!a{derivation} برای $(\lforall[x][!A(x)] \land
-\lforall[y][!B(y)]) \lif \lforall[x][(!A(x) \land !B(x))]$ ارائه کنیم.
+در این مثال، متغیرهای آزادِ هر یک از دو فرمولِ شِمایی به آرگومانِ
+نمایش‌داده‌شده‌ی آن محدودند و ثابت ویژه‌ی اشتقاق را تازه انتخاب می‌کنیم.
+اشتقاقی برای $(\lforall[x][!A(x)] \land
+\lforall[y][!B(y)]) \lif \lforall[x][(!A(x) \land !B(x))]$ ارائه می‌کنیم.
 
 نخست توجه کنید که
 \begin{align*}
   (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[x][!A(x)]\\
   \intertext{نمونه‌ای از \olref[prp]{ax:land1} است، و}
   \lforall[x][!A(x)] & \lif !A(a) \\
-  \intertext{نمونه‌ای از \olref[qua]{ax:q1}. پس بنا بر \olref[pro]{prop:chain} می‌دانیم}
+  \intertext{نمونه‌ای از \olref[qua]{ax:q1} است. پس بنا بر \olref[pro]{prop:chain} می‌دانیم که}
   (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif !A(a) \\
-  \intertext{!!{derivable} است. همچنین، چون}
+  \intertext{اشتقاق‌پذیر است. همچنین، چون}
   (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[y][!B(y)] \qquad\text{و}\\
     \lforall[y][!B(y)] & \lif !B(a)\\
     \intertext{به‌ترتیب نمونه‌هایی از \olref[prp]{ax:land2} و \olref[qua]{ax:q1} هستند،}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif !B(a)\\
-    \intertext{بنا بر \olref[pro]{prop:chain} اشتقاق‌پذیر است. با استفاده از نمونهٔ مناسبی از \olref[prp]{ax:land3} و دو بار کاربرد~\MP، می‌بینیم}
+    \intertext{بنا بر \olref[pro]{prop:chain} اشتقاق‌پذیر است. با استفاده از نمونه‌ی مناسبی از \olref[prp]{ax:land3} و دو بار کاربرد~\MP، می‌بینیم که}
     (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif (!A(a) \land !B(a))\\
-    \intertext{اشتقاق‌پذیر است. اکنون می‌توانیم \QR{} را اعمال کنیم تا به دست آوریم}
+    \intertext{اشتقاق‌پذیر است. اکنون با کاربرد \QR{} نتیجه‌ی زیر را اشتقاق می‌کنیم:}
 (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) & \lif \lforall[x][(!A(x) \land !B(x))].
 \end{align*}
 \end{ex}

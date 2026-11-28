@@ -6,23 +6,23 @@
 \olsection{قضیه‌های بازگشت ترامتناهی}
 
 نخست باید تأیید کنیم که~\olref[valpha]{defValphas} تعریفی موفق است.
-به‌طور کلی‌تر، باید اثبات کنیم هر کوششی برای ارائهٔ تعریفی با بازگشت
+به‌طور کلی‌تر، باید اثبات کنیم هر کوششی برای ارائه‌ی تعریفی با بازگشت
 (ترامتناهی) به نتیجه می‌رسد. هدف این بخش همین است.
 
 \emph{هشدار: این مطالب دشوارند}. بااین‌همه، پیام کلی بسیار ساده است:
-استقرای ترامتناهی همراه با جایگزینی، مشروعیت چندین صورت از بازگشت
-ترامتناهی را تضمین می‌کند.\footnote{یادآوری: همهٔ فرمول‌ها و ترم‌ها
+استقرای ترامتناهی همراه با جای‌گذاری، موجه‌بودن چندین صورت از بازگشت
+ترامتناهی را تضمین می‌کند.\footnote{یادآوری: همه‌ی فرمول‌ها و ترم‌ها
 می‌توانند پارامتر داشته باشند، مگر آنکه خلافش تصریح شود.}
 
 \begin{defn}
-	فرض کنید~$\tau(x)$ یک ترم، $f$ یک تابع و~$\alpha$ یک عدد ترتیبی باشد.
+	فرض کنید~$\tau(x)$ یک ترم، $f$ یک تابع و~$\alpha$ یک اردینال باشد.
 	می‌گوییم~$f$ یک \emph{تقریبِ $\alpha$ برای~$\tau$} است اگر و تنها اگر
 	هم~$\dom{f}=\alpha$ و هم
-	$(\forall \beta \in \alpha)f(\beta)=\tau(\funrestrictionto{f}{\beta})$.
+	$(\forall \beta \in \alpha)f(\beta)=\tau(\funrestrictionto{f}{\beta})$ برقرار باشند.
 \end{defn}
 
 \begin{lem}[بازگشت کراندار]\ollabel{transrecursionfun}
-برای هر ترم~$\tau(x)$ و هر عدد ترتیبی~$\alpha$، تقریبِ $\alpha$ یکتایی
+برای هر ترم~$\tau(x)$ و هر اردینال~$\alpha$، تقریبِ $\alpha$ یکتایی
 برای~$\tau$ وجود دارد.
 \end{lem}
 \begin{proof}
@@ -30,13 +30,13 @@
 دارد.
 
 ابتدا یکتایی را اثبات می‌کنیم. فرض کنید~$g$ و~$h$ به‌ترتیب تقریب‌های
-$\gamma$ و~$\delta$ باشند. استقرای ترامتناهی روی آرگومان‌های آن‌ها نشان
+$\gamma$ و~$\delta$ باشند. استقرای ترامتناهی روی ورودی‌های آن‌ها نشان
 می‌دهد برای هر~$\beta\in\dom{g}\cap\dom{h}=\gamma\cap\delta=
-\min(\gamma,\delta)$، داریم~$g(\beta)=h(\beta)$. پس تقریب‌های ما، اگر
-وجود داشته باشند، یکتا هستند و در همهٔ مقادیر مشترک توافق دارند.
+\min(\gamma,\delta)$، $g(\beta)=h(\beta)$ برقرار است. پس تقریب‌های ما، اگر
+وجود داشته باشند، یکتا هستند و در همه‌ی مقادیر مشترک توافق دارند.
 
 برای اثبات وجود، اکنون استقرای ترامتناهی ساده‌ای
-(\olref[ordinals][opps]{simpletransrecursion}) روی اعداد ترتیبی
+(\olref[ordinals][opps]{simpletransrecursion}) روی اردینال‌ها
 $\delta\leq\alpha$ به کار می‌بریم.
 
 تابع تهی بدیهی است که یک تقریبِ $\emptyset$ است.
@@ -45,34 +45,38 @@ $\delta\leq\alpha$ به کار می‌بریم.
 $g\cup\{\tuple{\gamma,\tau(g)}\}$ یک تقریبِ
 $\ordsucc{\gamma}$ است.
 
-اگر~$\gamma$ عدد ترتیبی حدی باشد و برای هر~$\delta<\gamma$،
-$g_\delta$ تقریبِ $\delta$ باشد، بگذارید
-$g=\bigcup_{\delta\in\gamma}g_\delta$. این یک تابع است، زیرا
-$g_\delta$های گوناگون ما در همهٔ مقادیر مشترک توافق دارند. همچنین اگر
+اگر~$\gamma$ اردینال حدی باشد و برای هر~$\delta<\gamma$،
+$g_\delta$ تقریبِ $\delta$ باشد، به‌سبب یکتایی این تقریب‌ها،
+با جای‌گذاری مجموعه‌ی همه‌ی این تقریب‌ها را تشکیل می‌دهیم و سپس اجتماع
+آن‌ها را می‌گیریم. فرض کنید
+$g=\bigcup_{\delta\in\gamma}g_\delta$ برقرار باشد. این یک تابع است، زیرا
+تقریب‌های گوناگون~$g_\delta$ در همه‌ی مقادیر مشترک توافق دارند. همچنین اگر
 $\delta\in\gamma$، آنگاه
 $g(\delta)=g_{\ordsucc{\delta}}(\delta)=
 \tau(\funrestrictionto{g_{\ordsucc{\delta}}}{\delta})=
-\tau(\funrestrictionto{g}{\delta})$.
+\tau(\funrestrictionto{g}{\delta})$ برقرار است.
 
-این، اثبات با استقرای ترامتناهی را کامل می‌کند.
+این، برهان با استقرای ترامتناهی را کامل می‌کند.
 \end{proof}
 
 اگر به خود اجازه دهیم به‌جای یک تابع، یک \emph{ترم} تعریف کنیم، می‌توانیم
-کران~$\alpha$ را از نتیجهٔ پیشین حذف کنیم. در بیان و اثبات نتیجهٔ زیر،
+کران~$\alpha$ را از نتیجه‌ی پیشین حذف کنیم. در بیان و اثبات نتیجه‌ی زیر،
 هرگاه~$\sigma$ یک ترم باشد، می‌گذاریم
 $\funrestrictionto{\sigma}{\alpha}=
 \Setabs{\tuple{\beta,\sigma(\beta)}}{\beta\in\alpha}$.
 
 \begin{thm}[بازگشت عمومی]\ollabel{transrecursionschema}
 برای هر ترم~$\tau(x)$ می‌توانیم ترمی مانند~$\sigma(x)$ را به‌صراحت تعریف
-کنیم، به‌طوری‌که برای هر عدد ترتیبی~$\alpha$،
-$\sigma(\alpha)=\tau(\funrestrictionto{\sigma}{\alpha})$.
+کنیم، به‌طوری‌که برای هر اردینال~$\alpha$،
+$\sigma(\alpha)=\tau(\funrestrictionto{\sigma}{\alpha})$ برقرار است.
 \end{thm}
 
 \begin{proof}
 برای هر~$\alpha$، بنا بر~\olref{transrecursionfun} تقریبِ $\alpha$ یکتایی
 مانند~$f_\alpha$ برای~$\tau$ وجود دارد. $\sigma(\alpha)$ را
-$f_{\ordsucc{\alpha}}(\alpha)$ تعریف کنید. اکنون:
+$f_{\ordsucc{\alpha}}(\alpha)$ تعریف کنید. برای ورودی‌هایی که اردینال
+نیستند، مقدار ترم را مجموعه‌ی تهی قرار دهید؛ پس تعریف ترم روی همه‌ی
+ورودی‌ها کامل است. اکنون برای ورودی‌های اردینالی:
 	\begin{align*}
 		\sigma(\alpha) &=
 		f_{\ordsucc{\alpha}}(\alpha) \\&=
@@ -81,30 +85,30 @@ $f_{\ordsucc{\alpha}}(\alpha)$ تعریف کنید. اکنون:
 		\tau(\Setabs{\tuple{\beta, f_{\ordsucc{\beta}}(\beta)}}{\beta \in \alpha})\\&=
 		\tau(\funrestrictionto{\sigma}{\alpha})
 	\end{align*}
-زیرا، همان‌گونه که در~\olref{transrecursionfun} دیدیم، برای همهٔ
-$\beta<\alpha$ داریم
-$f_{\ordsucc{\beta}}(\beta)=f_{\ordsucc{\alpha}}(\beta)$.
+زیرا، همان‌گونه که در~\olref{transrecursionfun} دیدیم، برای همه‌ی
+$\beta<\alpha$، $f_{\ordsucc{\beta}}(\beta)=f_{\ordsucc{\alpha}}(\beta)$ برقرار است.
 \end{proof}
 \noindent
-توجه کنید که~\olref{transrecursionschema} یک \emph{طرحواره} است. نکتهٔ
+توجه کنید که~\olref{transrecursionschema} یک \emph{شِما} است. نکته‌ی
 اساسی این است که نمی‌توانیم انتظار داشته باشیم~$\sigma$ یک تابع، یعنی
 نوع معینی از \emph{مجموعه}، را تعریف کند؛ زیرا در آن صورت~$\dom{\sigma}$
-مجموعهٔ همهٔ اعداد ترتیبی می‌بود و این با پارادوکس بورالی--فورتی
+همه‌ی اردینال‌ها را در بر می‌گرفت. با تصریح روی این دامنه، مجموعه‌ی
+همه‌ی اردینال‌ها به دست می‌آمد و این با پارادوکس بورالی--فورتی
 (\olref[ordinals][basic]{buraliforti}) تناقض داشت.
 
 بااین‌حال، هنوز باید نشان دهیم~\olref{transrecursionschema} تعریف ما از
-$V_\alpha$ها را موجه می‌سازد. شاید این امر بی‌درنگ آشکار نباشد، اما با
-آخرین صورت سادهٔ بازگشت ترامتناهی روشن خواهد شد.
+مجموعه‌های~$V_\alpha$ را موجه می‌سازد. شاید این امر بی‌درنگ آشکار نباشد، اما با
+آخرین صورت ساده‌ی بازگشت ترامتناهی روشن خواهد شد.
 
 \begin{thm}[بازگشت ساده]\ollabel{simplerecursionschema}
-برای هر دو ترم~$\tau(x)$ و~$\theta(x)$ و هر مجموعهٔ~$A$، می‌توانیم ترمی
+برای هر دو ترم~$\tau(x)$ و~$\theta(x)$ و هر مجموعه‌ی~$A$، می‌توانیم ترمی
 مانند~$\sigma(x)$ را به‌صراحت تعریف کنیم به‌طوری‌که:
 \begin{align*}
 	\sigma(\emptyset) &= A\\
 	\sigma(\ordsucc{\alpha}) &= \tau(\sigma(\alpha)) &&
-		\text{برای هر عدد ترتیبی }\alpha\\
+		\text{برای هر اردینال }\alpha\\
 	\sigma(\alpha) &= \theta(\ran{\funrestrictionto{\sigma}{\alpha}})&&
-	\text{اگر }\alpha\text{ عدد ترتیبی حدی باشد}
+	\text{اگر }\alpha\text{ اردینال حدی باشد}
 \end{align*}
 \end{thm}
 
@@ -116,34 +120,34 @@ $V_\alpha$ها را موجه می‌سازد. شاید این امر بی‌در
 	\xi(x) =
 	\begin{cases}
 			A &\text{اگر $x=\emptyset$ باشد یا $x$ تابعی نباشد که}\\
-			&\hspace{1em}\text{دامنه‌اش یک عدد ترتیبی است؛ در غیر این صورت:}\\
+			&\hspace{1em}\text{دامنه‌اش یک اردینال است؛ در غیر این صورت:}\\
 			\tau(x(\alpha)) & \text{اگر $\dom{x}=\ordsucc{\alpha}$}\\
-			\theta(\ran{x}) & \text{اگر $\dom{x}$ یک عدد ترتیبی حدی باشد}
+			\theta(\ran{x}) & \text{اگر $\dom{x}$ یک اردینال حدی باشد}
 	\end{cases}
 \]
 بنا بر~\olref{transrecursionschema}، ترمی مانند~$\sigma(x)$ وجود دارد
-به‌طوری‌که برای هر عدد ترتیبی~$\alpha$،
+به‌طوری‌که برای هر اردینال~$\alpha$،
 $\sigma(\alpha)=\xi(\funrestrictionto{\sigma}{\alpha})$؛ افزون بر این،
-$\funrestrictionto{\sigma}{\alpha}$ تابعی با دامنهٔ~$\alpha$ است. با
+$\funrestrictionto{\sigma}{\alpha}$ تابعی با دامنه‌ی~$\alpha$ است. با
 استقرای ترامتناهی ساده
 (\olref[ordinals][opps]{simpletransrecursion}) نشان می‌دهیم~$\sigma$
-ویژگی‌های لازم را دارد.
+خاصیت‌های لازم را دارد.
 
-نخست، $\sigma(\emptyset)=\xi(\emptyset)=A$.
+نخست، $\sigma(\emptyset)=\xi(\emptyset)=A$ برقرار است.
 
 سپس، $\sigma(\ordsucc{\alpha})=
 \xi(\funrestrictionto{\sigma}{\ordsucc{\alpha}})=
 \tau(\funrestrictionto{\sigma}{\ordsucc{\alpha}}(\alpha))=
-\tau(\sigma(\alpha))$.
+\tau(\sigma(\alpha))$ برقرار است.
 
 سرانجام، اگر~$\alpha$ حدی باشد،
 $\sigma(\alpha)=\xi(\funrestrictionto{\sigma}{\alpha})=
-\theta(\ran{\funrestrictionto{\sigma}{\alpha}})$.
+\theta(\ran{\funrestrictionto{\sigma}{\alpha}})$ برقرار است.
 \end{proof}
 \noindent
 اکنون برای موجه‌ساختن~\olref[valpha]{defValphas} کافی است
 $A=\emptyset$، $\tau(x)=\Pow{x}$ و~$\theta(x)=\bigcup x$ را اختیار
-کنیم. سرانجام تعریف~$V_\alpha$ها موجه شد!{}
+کنیم. سرانجام تعریف~مجموعه‌های~$V_\alpha$ موجه شد!{}
 
 
 \end{document}

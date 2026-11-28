@@ -1,0 +1,338 @@
+unit	row id	before	after	disposition	reason
+OLP-0085	STAGED-001	قرار است دستگاه‌های استنتاج طبیعی با استدلال غیرصوریِ به‌کاررفته در ⏎ برهان‌های ریاضی تناظر نزدیکی داشته باشند (و ازاین‌رو تا حدی «طبیعی»	"دستگاه‌های استنتاج طبیعی طوری طراحی شده‌اند که به شیوه‌ی استدلال
+غیرصوری در برهان‌های ریاضی نزدیک باشند (به همین دلیل تا حدی «طبیعی»
+هستند)."	applied	Compared against current English; applied the grammar/meaning repair in shared source for this PL/FOL witness, using current ه‌ی orthography and active discharge phrasing.
+OLP-0085	STAGED-002	\Intro{\lnot}، \Intro{\lif}،  و \Elim{\lor} «رفع‌شده» می‌شوند و برای	"استنتاج اعمال می‌شوند. قواعد استنتاج
+\Intro{\lnot}، \Intro{\lif}، \iftag{FOL}{\Elim{\lor} و
+  \Elim{\lexists}}{ و \Elim{\lor}} فرض‌ها را «رفع» می‌کنند و برای
+روشنی، برچسب فرضِ رفع‌شده در کنار استنتاج قرار می‌گیرد."	applied	Compared against current English; applied the grammar/meaning repair in shared source for this PL/FOL witness, using current ه‌ی orthography and active discharge phrasing.
+OLP-0085	STAGED-003	\emph{فرض} هر جملهای است که در بالاترین جایگاه یکی از شاخه‌ها	"\emph{فرض} هر جمله‌ای است که در بالاترین جایگاه یکی از شاخه‌ها
+قرار گیرد."	applied	Compared against current English; applied the grammar/meaning repair in shared source for this PL/FOL witness, using current ه‌ی orthography and active discharge phrasing.
+OLP-0085	STAGED-004	هستند که در آن‌ها بالاترین جمله‌ها فرض‌اند؛ و اگر ⏎ جمله زیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید به‌درستی از ⏎ یک قاعدهٔ استنتاج نتیجه شود. جمله‌ها بالای استنتاج را	"اشتقاق‌ها در استنتاج طبیعی درخت‌های معینی از جمله‌ها
+هستند که در آن‌ها بالاترین جمله‌ها فرض‌اند. اگر جمله‌ای
+زیر یک، دو یا سه جمله‌ی دیگر قرار گیرد، باید با کاربرد درست یک قاعده‌ی
+استنتاج از آن‌ها به دست آید. جمله‌های بالای هر استنتاج را
+\emph{مقدمات} و جمله‌ی زیر آن‌ها را \emph{نتیجه‌ی} استنتاج
+می‌نامند."	applied	Compared against current English; applied the grammar/meaning repair in shared source for this PL/FOL witness, using current ه‌ی orthography and active discharge phrasing.
+OLP-0085	STAGED-005	معرفی و یک قاعدهٔ حذف وجود دارد. این قواعد در نتیجه عملگر را ⏎ معرفی می‌کنند یا عملگر را از مقدمه‌ای از قاعده حذف می‌کنند. ⏎ برخی قواعد اجازه می‌دهند فرضی از نوعی معین \emph{رفع‌شده} شود. ⏎ برای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج رفع‌شده ⏎ می‌شود، به فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به	"معرفی و یک قاعده‌ی حذف وجود دارد. قاعده‌ی معرفی، عملگر را در
+نتیجه معرفی می‌کند و قاعده‌ی حذف، عملگر را از یکی از مقدمات
+حذف می‌کند. برخی قواعد اجازه می‌دهند فرضی از نوعی معین \emph{رفع} شود.
+برای نشان دادن اینکه هر استنتاج کدام فرض را رفع می‌کند،
+به فرض و استنتاج هر دو برچسب می‌دهیم."	applied	Compared against current English; applied the grammar/meaning repair in shared source for this PL/FOL witness, using current ه‌ی orthography and active discharge phrasing.
+OLP-0085	STAGED-057	قرار است دستگاه‌های استنتاج طبیعی با استدلال غیرصوریِ به‌کاررفته در ⏎ برهان‌های ریاضی تناظر نزدیکی داشته باشند (و ازاین‌رو تا حدی «طبیعی»	"دستگاه‌های استنتاج طبیعی طوری طراحی شده‌اند که به شیوه‌ی استدلال
+غیرصوری در برهان‌های ریاضی نزدیک باشند (به همین دلیل تا حدی «طبیعی»
+هستند)."	applied	Compared against current English; applied the grammar/meaning repair in shared source for this PL/FOL witness, using current ه‌ی orthography and active discharge phrasing.
+OLP-0085	STAGED-058	  \Elim{\lexists} «رفع‌شده» می‌شوند و برای	"استنتاج اعمال می‌شوند. قواعد استنتاج
+\Intro{\lnot}، \Intro{\lif}، \iftag{FOL}{\Elim{\lor} و
+  \Elim{\lexists}}{ و \Elim{\lor}} فرض‌ها را «رفع» می‌کنند و برای
+روشنی، برچسب فرضِ رفع‌شده در کنار استنتاج قرار می‌گیرد."	applied	Compared against current English; applied the grammar/meaning repair in shared source for this PL/FOL witness, using current ه‌ی orthography and active discharge phrasing.
+OLP-0085	STAGED-059	\emph{فرض} هر جملهای است که در بالاترین جایگاه یکی از شاخه‌ها	"\emph{فرض} هر جمله‌ای است که در بالاترین جایگاه یکی از شاخه‌ها
+قرار گیرد."	applied	Compared against current English; applied the grammar/meaning repair in shared source for this PL/FOL witness, using current ه‌ی orthography and active discharge phrasing.
+OLP-0085	STAGED-060	هستند که در آن‌ها بالاترین جمله‌ها فرض‌اند؛ و اگر ⏎ جمله زیر یک، دو یا سه جملهٔ دیگر قرار گیرد، باید به‌درستی از ⏎ یک قاعدهٔ استنتاج نتیجه شود. جمله‌ها بالای استنتاج را	"اشتقاق‌ها در استنتاج طبیعی درخت‌های معینی از جمله‌ها
+هستند که در آن‌ها بالاترین جمله‌ها فرض‌اند. اگر جمله‌ای
+زیر یک، دو یا سه جمله‌ی دیگر قرار گیرد، باید با کاربرد درست یک قاعده‌ی
+استنتاج از آن‌ها به دست آید. جمله‌های بالای هر استنتاج را
+\emph{مقدمات} و جمله‌ی زیر آن‌ها را \emph{نتیجه‌ی} استنتاج
+می‌نامند."	applied	Compared against current English; applied the grammar/meaning repair in shared source for this PL/FOL witness, using current ه‌ی orthography and active discharge phrasing.
+OLP-0085	STAGED-061	معرفی و یک قاعدهٔ حذف وجود دارد. این قواعد در نتیجه عملگر را ⏎ معرفی می‌کنند یا عملگر را از مقدمه‌ای از قاعده حذف می‌کنند. ⏎ برخی قواعد اجازه می‌دهند فرضی از نوعی معین \emph{رفع‌شده} شود. ⏎ برای نشان‌دادن اینکه کدام فرض به‌وسیلهٔ کدام استنتاج رفع‌شده ⏎ می‌شود، به فرض و استنتاج هر دو برچسب می‌دهیم. این امر با نوشتن فرض به	"معرفی و یک قاعده‌ی حذف وجود دارد. قاعده‌ی معرفی، عملگر را در
+نتیجه معرفی می‌کند و قاعده‌ی حذف، عملگر را از یکی از مقدمات
+حذف می‌کند. برخی قواعد اجازه می‌دهند فرضی از نوعی معین \emph{رفع} شود.
+برای نشان دادن اینکه هر استنتاج کدام فرض را رفع می‌کند،
+به فرض و استنتاج هر دو برچسب می‌دهیم."	applied	Compared against current English; applied the grammar/meaning repair in shared source for this PL/FOL witness, using current ه‌ی orthography and active discharge phrasing.
+OLP-0086	STAGED-006	این است که $\Intro{\lnot}$ یک جمله منفی، یعنی~$\lnot !A$، را ⏎ اشتقاق می‌کند، اما $\FalseCl$ یک جمله مثبت، یعنی~$!A$، را.	"توجه کنید که $\Intro{\lnot}$ و $\FalseCl$ بسیار شبیه‌اند: تفاوت در
+این است که $\Intro{\lnot}$ یک جمله‌ی نفی‌شده، یعنی~$\lnot !A$، را
+اشتقاق می‌کند، اما $\FalseCl$ خودِ جمله، یعنی~$!A$، را اشتقاق می‌کند."	applied	Compared current English and both rule schemata. Applied exact sense: negated formula versus A itself, and permitted rather than compulsory discharge; full predicates and current orthography.
+OLP-0086	STAGED-007	هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، آن را اجازه می‌گیریم ⏎ نه الزام. برای مثال، در قاعدهٔ $\Intro{\lif}$ می‌توانیم هر تعداد فرض	"هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، منظور این است که
+رفع آن فرض مجاز است، نه الزامی. برای مثال، در قاعده‌ی $\Intro{\lif}$ می‌توانیم هر تعداد فرض
+به صورت~$!A$، حتی صفر فرض، را در اشتقاق مقدمه‌ی~$!B$ رفع کنیم."	applied	Compared current English and both rule schemata. Applied exact sense: negated formula versus A itself, and permitted rather than compulsory discharge; full predicates and current orthography.
+OLP-0086	STAGED-062	این است که $\Intro{\lnot}$ یک جمله منفی، یعنی~$\lnot !A$، را ⏎ اشتقاق می‌کند، اما $\FalseCl$ یک جمله مثبت، یعنی~$!A$، را.	"توجه کنید که $\Intro{\lnot}$ و $\FalseCl$ بسیار شبیه‌اند: تفاوت در
+این است که $\Intro{\lnot}$ یک جمله‌ی نفی‌شده، یعنی~$\lnot !A$، را
+اشتقاق می‌کند، اما $\FalseCl$ خودِ جمله، یعنی~$!A$، را اشتقاق می‌کند."	applied	Compared current English and both rule schemata. Applied exact sense: negated formula versus A itself, and permitted rather than compulsory discharge; full predicates and current orthography.
+OLP-0086	STAGED-063	هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، آن را اجازه می‌گیریم ⏎ نه الزام. برای مثال، در قاعدهٔ $\Intro{\lif}$ می‌توانیم هر تعداد فرض	"هرگاه قاعده‌ای نشان دهد که می‌توان فرضی را رفع کرد، منظور این است که
+رفع آن فرض مجاز است، نه الزامی. برای مثال، در قاعده‌ی $\Intro{\lif}$ می‌توانیم هر تعداد فرض
+به صورت~$!A$، حتی صفر فرض، را در اشتقاق مقدمه‌ی~$!B$ رفع کنیم."	applied	Compared current English and both rule schemata. Applied exact sense: negated formula versus A itself, and permitted rather than compulsory discharge; full predicates and current orthography.
+OLP-0088	STAGED-008	اشتقاق‌ها تشکیل می‌شود که استنتاجی درست پس از آن‌ها آمده است.	"می‌شوند: هر اشتقاق یا به‌تنهایی یک فرض است، یا از یک، دو یا سه
+اشتقاق تشکیل می‌شود که استنتاجی درست پس از آن‌ها آمده است."	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-009	 \emph{اشتقاق} از جمله~$!A$ از	"\Article{derivation} \emph{اشتقاق} برای جمله‌ی~$!A$ از
+فرض‌های~$\Gamma$، درختی متناهی از جمله‌هاست که شرایط زیر را
+برآورده می‌کند:"	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-010	\item بالاترین جمله‌ها درخت یا عضو $\Gamma$ هستند یا به‌وسیلهٔ ⏎   استنتاجی در درخت رفع‌شده می‌شوند. ⏎ \item پایین‌ترین جمله درخت~$!A$ است. ⏎ \item هر جمله درخت جز جملهٔ~$!A$ در پایین، مقدمهٔ کاربرد درستی	"\item بالاترین جمله‌های درخت یا عضو $\Gamma$ هستند یا
+  استنتاجی در درخت آن‌ها را رفع می‌کند.
+\item پایین‌ترین جمله‌ی درخت~$!A$ است.
+\item هر جمله‌ی درخت جز جمله‌ی~$!A$ در پایین، مقدمه‌ی کاربرد درستی
+  از یک قاعده‌ی استنتاج است که نتیجه‌اش بی‌واسطه زیر آن جمله در
+  درخت قرار دارد."	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-011	رفع‌نشده آن است.	"آنگاه می‌گوییم $!A$~\emph{نتیجه‌ی} اشتقاق است و فرض‌های
+رفع‌نشده‌ی آن عضو $\Gamma$ هستند."	already so; wording refined	The supplied input already had رفع‌نشده‌ی with correct current ezafe. Retained that grammar while clarifying that undischarged assumptions belong to the allowed Γ, not necessarily equal it.
+OLP-0088	STAGED-012	اگر اشتقاق از $!A$ از~$\Gamma$ وجود داشته باشد، می‌گوییم	"اگر اشتقاقی برای $!A$ از~$\Gamma$ وجود داشته باشد، می‌گوییم
+$!A$~\emph{اشتقاق‌پذیر} از~$\Gamma$ است، یا به زبان نمادین:
+$\Gamma \Proves !A$. اگر اشتقاقی برای~$!A$ وجود داشته باشد که در
+آن هر فرض رفع شده است، می‌نویسیم~$\Proves !A$."	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-013	$\Gamma \Proves !A$. اگر اشتقاق از~$!A$ وجود داشته باشد که در ⏎ آن هر فرض رفع‌شده شده است، می‌نویسیم~$\Proves !A$.	"اگر اشتقاقی برای $!A$ از~$\Gamma$ وجود داشته باشد، می‌گوییم
+$!A$~\emph{اشتقاق‌پذیر} از~$\Gamma$ است، یا به زبان نمادین:
+$\Gamma \Proves !A$. اگر اشتقاقی برای~$!A$ وجود داشته باشد که در
+آن هر فرض رفع شده است، می‌نویسیم~$\Proves !A$."	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-014	هر فرض به‌تنهایی اشتقاق است. پس برای مثال، $!A$ به‌تنهایی ⏎ اشتقاق است و $!B$ به‌تنهایی نیز چنین است. می‌توانیم با	"هر فرض به‌تنهایی اشتقاقی است. پس برای مثال، $!A$ به‌تنهایی
+اشتقاقی است و $!B$ به‌تنهایی نیز چنین است. می‌توانیم با"	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-015	قرار است این قواعد کلی باشند: می‌توانیم $!A$ و~$!B$ در آن را با هر ⏎ جمله‌های، برای مثال با $!C$ و~$!D$، جایگزین کنیم. در این صورت	"این قواعد کلی‌اند: می‌توانیم $!A$ و~$!B$ را در این قاعده با
+جمله‌های دلخواه، برای مثال با $!C$ و~$!D$، جایگزین کنیم. در این صورت"	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-016	شرطی یکسان است رفع کنیم. پس هر دو عبارت زیر اشتقاق‌ها ⏎ درستی خواهند بود:	"شرطی یکسان است رفع کنیم. پس هر دو درخت زیر اشتقاق‌های
+درستی هستند:"	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-017	به یاد داشته باشید که رفع فرض‌ها اجازه است نه الزام: ناچار نیستیم فرض‌ها ⏎ را رفع کنیم. به‌ویژه، حتی اگر فرض‌ها در اشتقاق حاضر نباشند نیز ⏎ می‌توانیم قاعده‌ای را اعمال کنیم. برای نمونه، عبارت زیر مجاز است، هرچند ⏎ هیچ فرض~$!A$ای برای رفع‌شده شدن وجود ندارد:	"به یاد داشته باشید که رفع فرض‌ها مجاز است، نه الزامی: ناچار نیستیم
+فرض‌ها را رفع کنیم. به‌ویژه، حتی اگر فرض‌های مورد نظر در اشتقاق
+نباشند نیز می‌توانیم قاعده را اعمال کنیم. برای نمونه، اشتقاق زیر مجاز
+است، هرچند هیچ فرضی به صورت~$!A$ برای رفع شدن وجود ندارد:"	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-068	اشتقاق‌ها تشکیل می‌شود که استنتاجی درست پس از آن‌ها آمده است.	"می‌شوند: هر اشتقاق یا به‌تنهایی یک فرض است، یا از یک، دو یا سه
+اشتقاق تشکیل می‌شود که استنتاجی درست پس از آن‌ها آمده است."	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-069	 \emph{اشتقاق} از جمله~$!A$ از	"\Article{derivation} \emph{اشتقاق} برای جمله‌ی~$!A$ از
+فرض‌های~$\Gamma$، درختی متناهی از جمله‌هاست که شرایط زیر را
+برآورده می‌کند:"	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-070	\item بالاترین جمله‌ها درخت یا عضو $\Gamma$ هستند یا به‌وسیلهٔ ⏎   استنتاجی در درخت رفع‌شده می‌شوند. ⏎ \item پایین‌ترین جمله درخت~$!A$ است. ⏎ \item هر جمله درخت جز جملهٔ~$!A$ در پایین، مقدمهٔ کاربرد درستی	"\item بالاترین جمله‌های درخت یا عضو $\Gamma$ هستند یا
+  استنتاجی در درخت آن‌ها را رفع می‌کند.
+\item پایین‌ترین جمله‌ی درخت~$!A$ است.
+\item هر جمله‌ی درخت جز جمله‌ی~$!A$ در پایین، مقدمه‌ی کاربرد درستی
+  از یک قاعده‌ی استنتاج است که نتیجه‌اش بی‌واسطه زیر آن جمله در
+  درخت قرار دارد."	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-071	رفع‌نشده آن است.	"آنگاه می‌گوییم $!A$~\emph{نتیجه‌ی} اشتقاق است و فرض‌های
+رفع‌نشده‌ی آن عضو $\Gamma$ هستند."	already so; wording refined	The supplied input already had رفع‌نشده‌ی with correct current ezafe. Retained that grammar while clarifying that undischarged assumptions belong to the allowed Γ, not necessarily equal it.
+OLP-0088	STAGED-072	اگر اشتقاق از $!A$ از~$\Gamma$ وجود داشته باشد، می‌گوییم	"اگر اشتقاقی برای $!A$ از~$\Gamma$ وجود داشته باشد، می‌گوییم
+$!A$~\emph{اشتقاق‌پذیر} از~$\Gamma$ است، یا به زبان نمادین:
+$\Gamma \Proves !A$. اگر اشتقاقی برای~$!A$ وجود داشته باشد که در
+آن هر فرض رفع شده است، می‌نویسیم~$\Proves !A$."	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-073	$\Gamma \Proves !A$. اگر اشتقاق از~$!A$ وجود داشته باشد که در ⏎ آن هر فرض رفع‌شده شده است، می‌نویسیم~$\Proves !A$.	"اگر اشتقاقی برای $!A$ از~$\Gamma$ وجود داشته باشد، می‌گوییم
+$!A$~\emph{اشتقاق‌پذیر} از~$\Gamma$ است، یا به زبان نمادین:
+$\Gamma \Proves !A$. اگر اشتقاقی برای~$!A$ وجود داشته باشد که در
+آن هر فرض رفع شده است، می‌نویسیم~$\Proves !A$."	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-074	هر فرض به‌تنهایی اشتقاق است. پس برای مثال، $!A$ به‌تنهایی ⏎ اشتقاق است و $!B$ به‌تنهایی نیز چنین است. می‌توانیم با	"هر فرض به‌تنهایی اشتقاقی است. پس برای مثال، $!A$ به‌تنهایی
+اشتقاقی است و $!B$ به‌تنهایی نیز چنین است. می‌توانیم با"	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-075	قرار است این قواعد کلی باشند: می‌توانیم $!A$ و~$!B$ در آن را با هر ⏎ جمله‌های، برای مثال با $!C$ و~$!D$، جایگزین کنیم. در این صورت	"این قواعد کلی‌اند: می‌توانیم $!A$ و~$!B$ را در این قاعده با
+جمله‌های دلخواه، برای مثال با $!C$ و~$!D$، جایگزین کنیم. در این صورت"	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-076	شرطی یکسان است رفع کنیم. پس هر دو عبارت زیر اشتقاق‌ها ⏎ درستی خواهند بود:	"شرطی یکسان است رفع کنیم. پس هر دو درخت زیر اشتقاق‌های
+درستی هستند:"	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0088	STAGED-077	به یاد داشته باشید که رفع فرض‌ها اجازه است نه الزام: ناچار نیستیم فرض‌ها ⏎ را رفع کنیم. به‌ویژه، حتی اگر فرض‌ها در اشتقاق حاضر نباشند نیز ⏎ می‌توانیم قاعده‌ای را اعمال کنیم. برای نمونه، عبارت زیر مجاز است، هرچند ⏎ هیچ فرض~$!A$ای برای رفع‌شده شدن وجود ندارد:	"به یاد داشته باشید که رفع فرض‌ها مجاز است، نه الزامی: ناچار نیستیم
+فرض‌ها را رفع کنیم. به‌ویژه، حتی اگر فرض‌های مورد نظر در اشتقاق
+نباشند نیز می‌توانیم قاعده را اعمال کنیم. برای نمونه، اشتقاق زیر مجاز
+است، هرچند هیچ فرضی به صورت~$!A$ برای رفع شدن وجود ندارد:"	applied	Compared English and staged correction. Applied this PL/FOL witness with current ه‌ی orthography, full predicates and active discharge phrasing. Already-correct parts of the proposed row retained.
+OLP-0089	STAGED-018	بیایید اشتقاق از جمله~$(!A \land !B) \lif !A$ به دست	"بیایید اشتقاقی برای جمله‌ی~$(!A \land !B) \lif !A$ به دست
+دهیم."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-019	سپس باید دریابیم چه نوع استنتاجی می‌تواند به جمله با این صورت ⏎ بینجامد. عملگر اصلی نتیجه $\lif$ است، پس می‌کوشیم با استفاده از	"سپس باید دریابیم چه نوع استنتاجی می‌تواند به جمله‌ای با این صورت
+بینجامد. عملگر اصلیِ نتیجه $\lif$ است، پس می‌کوشیم با استفاده از"	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-020	شود آیا همهٔ فرض‌ها در پایان برهان رفع‌شده شده‌اند یا نه.	"فرض‌های دخیل را بنویسید و قواعد استنتاج را برچسب بزنید تا به‌آسانی دیده
+شود آیا همه‌ی فرض‌ها در پایان برهان رفع شده‌اند یا نه."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-021	اکنون اشتقاق درستی از $(!A \land !B) \lif !A$ داریم.	اکنون اشتقاق درستی برای $(!A \land !B) \lif !A$ داریم.	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-022	حال بیایید اشتقاق از $(\lnot !A \lor !B)	"حال بیایید اشتقاقی برای $(\lnot !A \lor !B)
+\lif (!A \lif !B)$ به دست دهیم."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-023	رخداد $\lif$ برایمان مهم است، زیرا این رخداد عملگر اصلی ⏎ جمله در پایین اشتقاق است، در حالی که $\lnot$، $\lor$ و	"رخداد $\lif$ برایمان مهم است، زیرا این رخداد عملگر اصلیِ
+جمله‌ی پایین اشتقاق است، در حالی که $\lnot$، $\lor$ و
+رخداد دوم $\lif$ در دامنه‌ی اثر رابط دیگری قرار دارند؛ پس بعداً به آن‌ها
+می‌پردازیم."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-024	به‌ترتیب از فرضی دیگر، یعنی یکی از دو منفصلِ $\lnot !A \lor !B$، اشتقاق	"جداگانه از فرضی دیگر، یعنی یکی از دو جزء فصلیِ $\lnot !A \lor !B$، اشتقاق
+کرد."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-025	برای دو بخش مفقود اشتقاق، به اشتقاق‌های از $!B$ از ⏎ $\lnot !A$ و $!A$ در وسط، و از $!A$ و $!B$ در سمت چپ نیاز داریم. نخست	"برای کامل کردن دو بخش باقی‌مانده‌ی اشتقاق، به اشتقاق‌هایی برای $!B$ از
+$\lnot !A$ و $!A$ در وسط، و از $!A$ و $!B$ در سمت راست نیاز داریم. نخست"	applied	Corrected middle/right branch location against the actual three-branch tree; English still says left and is recorded in NEW.
+OLP-0089	STAGED-026	ویژه است که اجازه می‌دهد فرضی را رفع کنیم که فرمولی فرعی از نتیجهٔ	"ویژه است که اجازه می‌دهد فرضی را رفع کنیم که زیرفرمولِ نتیجه‌ی
+قاعده نیست."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-027	نام «منطق شهودی» وجود دارد که در آن فقط \FalseInt{} مجاز است. قاعدهٔ	نام «منطق شهودگرایانه» وجود دارد که در آن، از این دو قاعده فقط \FalseInt{} مجاز است. هنگامی که هیچ روش دیگری کار نمی‌کند، قاعده‌ی	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-028	اکنون به‌دنبال اشتقاق از $\lfalse$ از $\lnot(!A \lor	"اکنون به دنبال اشتقاقی برای $\lfalse$ از $\lnot(!A \lor
+\lnot !A)$ هستیم."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-029	راهبردمان برای یافتن اشتقاق از~$\lnot !A$ کاربرد	"راهبردمان برای یافتن اشتقاقی برای~$\lnot !A$ کاربرد
+~$\Intro{\lnot}$ را لازم دارد:"	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-030	اشتقاق‌های به دست دهید که موارد زیر را نشان دهند:	اشتقاق‌هایی ارائه کنید که موارد زیر را نشان دهند:	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-031	اشتقاق‌های به دست دهید که موارد زیر را نشان دهند:	اشتقاق‌هایی ارائه کنید که موارد زیر را نشان دهند:	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-032	اشتقاق‌های به دست دهید که موارد زیر را نشان دهند:	اشتقاق‌هایی ارائه کنید که موارد زیر را نشان دهند:	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-078	بیایید اشتقاق از جمله~$(!A \land !B) \lif !A$ به دست	"بیایید اشتقاقی برای جمله‌ی~$(!A \land !B) \lif !A$ به دست
+دهیم."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-079	سپس باید دریابیم چه نوع استنتاجی می‌تواند به جمله با این صورت ⏎ بینجامد. عملگر اصلی نتیجه $\lif$ است، پس می‌کوشیم با استفاده از	"سپس باید دریابیم چه نوع استنتاجی می‌تواند به جمله‌ای با این صورت
+بینجامد. عملگر اصلیِ نتیجه $\lif$ است، پس می‌کوشیم با استفاده از"	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-080	شود آیا همهٔ فرض‌ها در پایان برهان رفع‌شده شده‌اند یا نه.	"فرض‌های دخیل را بنویسید و قواعد استنتاج را برچسب بزنید تا به‌آسانی دیده
+شود آیا همه‌ی فرض‌ها در پایان برهان رفع شده‌اند یا نه."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-081	اکنون اشتقاق درستی از $(!A \land !B) \lif !A$ داریم.	اکنون اشتقاق درستی برای $(!A \land !B) \lif !A$ داریم.	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-082	حال بیایید اشتقاق از $(\lnot !A \lor !B)	"حال بیایید اشتقاقی برای $(\lnot !A \lor !B)
+\lif (!A \lif !B)$ به دست دهیم."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-083	رخداد $\lif$ برایمان مهم است، زیرا این رخداد عملگر اصلی ⏎ جمله در پایین اشتقاق است، در حالی که $\lnot$، $\lor$ و	"رخداد $\lif$ برایمان مهم است، زیرا این رخداد عملگر اصلیِ
+جمله‌ی پایین اشتقاق است، در حالی که $\lnot$، $\lor$ و
+رخداد دوم $\lif$ در دامنه‌ی اثر رابط دیگری قرار دارند؛ پس بعداً به آن‌ها
+می‌پردازیم."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-084	به‌ترتیب از فرضی دیگر، یعنی یکی از دو منفصلِ $\lnot !A \lor !B$، اشتقاق	"جداگانه از فرضی دیگر، یعنی یکی از دو جزء فصلیِ $\lnot !A \lor !B$، اشتقاق
+کرد."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-085	برای دو بخش مفقود اشتقاق، به اشتقاق‌های از $!B$ از ⏎ $\lnot !A$ و $!A$ در وسط، و از $!A$ و $!B$ در سمت چپ نیاز داریم. نخست	"برای کامل کردن دو بخش باقی‌مانده‌ی اشتقاق، به اشتقاق‌هایی برای $!B$ از
+$\lnot !A$ و $!A$ در وسط، و از $!A$ و $!B$ در سمت راست نیاز داریم. نخست"	applied	Corrected middle/right branch location against the actual three-branch tree; English still says left and is recorded in NEW.
+OLP-0089	STAGED-086	ویژه است که اجازه می‌دهد فرضی را رفع کنیم که فرمولی فرعی از نتیجهٔ	"ویژه است که اجازه می‌دهد فرضی را رفع کنیم که زیرفرمولِ نتیجه‌ی
+قاعده نیست."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-087	نام «منطق شهودی» وجود دارد که در آن فقط \FalseInt{} مجاز است. قاعدهٔ	نام «منطق شهودگرایانه» وجود دارد که در آن، از این دو قاعده فقط \FalseInt{} مجاز است. هنگامی که هیچ روش دیگری کار نمی‌کند، قاعده‌ی	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-088	اکنون به‌دنبال اشتقاق از $\lfalse$ از $\lnot(!A \lor	"اکنون به دنبال اشتقاقی برای $\lfalse$ از $\lnot(!A \lor
+\lnot !A)$ هستیم."	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-089	راهبردمان برای یافتن اشتقاق از~$\lnot !A$ کاربرد	"راهبردمان برای یافتن اشتقاقی برای~$\lnot !A$ کاربرد
+~$\Intro{\lnot}$ را لازم دارد:"	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-090	اشتقاق‌های به دست دهید که موارد زیر را نشان دهند:	اشتقاق‌هایی ارائه کنید که موارد زیر را نشان دهند:	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-091	اشتقاق‌های به دست دهید که موارد زیر را نشان دهند:	اشتقاق‌هایی ارائه کنید که موارد زیر را نشان دهند:	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0089	STAGED-092	اشتقاق‌های به دست دهید که موارد زیر را نشان دهند:	اشتقاق‌هایی ارائه کنید که موارد زیر را نشان دهند:	applied	Compared with current English and applied grammar/meaning correction; canonical terms جزء فصلی، زیرفرمول and منطق شهودگرایانه and current ه‌ی orthography govern equivalent wording.
+OLP-0091	STAGED-033	\section{\OLPEpubHeadingNumber{@section}مفاهیم برهان‌نظری}\ollabel{sec}	\olsection{مفاهیم نظریه‌ی برهان}	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-034	تعریف کرده‌ایم، اکنون \emph{مفاهیم برهان‌نظریِ} متناظر را تعریف می‌کنیم. ⏎ این مفاهیم با توسل به ارضای جمله‌ها در ⏎ ارزش‌گذاری‌ها تعریف نمی‌شوند، بلکه با ⏎ توسل به اشتقاق‌پذیری یا اشتقاق‌ناپذیری چند جمله‌ها از ⏎ جمله‌های دیگر تعریف می‌شوند. اینکه این مفاهیم بر هم منطبق‌اند کشفی مهم	"تعریف کرده‌ایم، اکنون \emph{مفاهیم متناظرِ نظریه‌ی برهان} را تعریف می‌کنیم.
+مبنای تعریف این مفاهیم، ارضای جمله‌ها در
+\iftag{FOL}{ساختارها}{ارزش‌گذاری‌ها} نیست، بلکه
+اشتقاق‌پذیری یا اشتقاق‌ناپذیری جمله‌های معین از
+جمله‌های دیگر است."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-035	جمله~$!A$ یک \emph{قضیه} است اگر در استنتاج طبیعی ⏎ اشتقاق از~$!A$ وجود داشته باشد که در آن همهٔ فرض‌ها ⏎ رفع‌شده شده‌اند. $\Proves !A$ می‌نویسیم اگر $!A$ قضیه باشد، و اگر نباشد،	"جمله‌ی~$!A$ یک \emph{قضیه} است اگر در استنتاج طبیعی
+اشتقاقی برای~$!A$ وجود داشته باشد که در آن همه‌ی فرض‌ها
+رفع شده‌اند. $\Proves !A$ می‌نویسیم اگر $!A$ قضیه باشد، و اگر نباشد،
+$\Proves/ !A$ می‌نویسیم."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-036	جمله~$!A$~\emph{اشتقاق‌پذیر} است از مجموعه‌ای از ⏎ جمله‌ها، یعنی~$\Gamma$، و $\Gamma \Proves !A$، اگر اشتقاقی ⏎ وجود داشته باشد که نتیجه‌اش~$!A$ است و در آن هر فرض یا رفع‌شده	"می‌گوییم جمله‌ی~$!A$ از مجموعه‌ی جمله‌های~$\Gamma$
+\emph{اشتقاق‌پذیر} است و می‌نویسیم $\Gamma \Proves !A$، اگر اشتقاقی
+وجود داشته باشد که نتیجه‌اش~$!A$ است و در آن هر فرض یا رفع
+شده یا عضو~$\Gamma$ است. اگر $!A$ از $\Gamma$ اشتقاق‌پذیر نباشد،
+$\Gamma \Proves/ !A$ می‌نویسیم."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-037	مجموعهٔ جمله‌ها، یعنی~$\Gamma$، \emph{ناسازگار} است هرگاه و تنها	"مجموعه‌ی جمله‌های~$\Gamma$
+\emph{اشتقاق‌پذیر} است و می‌نویسیم $\Gamma \Proves !A$، اگر اشتقاقی
+وجود داشته باشد که نتیجه‌اش~$!A$ است و در آن هر فرض یا رفع
+شده یا عضو~$\Gamma$ است. اگر $!A$ از $\Gamma$ اشتقاق‌پذیر نباشد،
+$\Gamma \Proves/ !A$ می‌نویسیم."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-038	فرض $!A$ به‌تنهایی اشتقاق از~$!A$ است که در آن هر فرض	"فرض $!A$ به‌تنهایی اشتقاقی برای~$!A$ است که در آن هر فرض
+رفع‌نشده (یعنی $!A$) عضو~$\Gamma$ است."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-039	هر اشتقاق از $!A$ از $\Gamma$، اشتقاق از $!A$	"هر اشتقاق برای $!A$ از $\Gamma$، اشتقاقی برای $!A$
+از~$\Delta$ نیز هست."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-040	اگر $\Gamma \Proves !A$، اشتقاق~$\delta_0$ از~$!A$ وجود دارد ⏎ که همهٔ فرض‌های رفع‌نشده آن در~$\Gamma$ هستند. اگر ⏎ $\{!A\} \cup \Delta \Proves !B$، آنگاه اشتقاق~$\delta_1$ از ⏎ ~$!B$ وجود دارد که همهٔ فرض‌های رفع‌نشده آن در ⏎ ~$\{!A\} \cup \Delta$ هستند. اکنون عبارت زیر را در نظر بگیرید:	"اگر $\Gamma \Proves !A$ برقرار باشد، اشتقاقی مانند~$\delta_0$ برای~$!A$ وجود دارد
+که همه‌ی فرض‌های رفع‌نشده‌ی آن در~$\Gamma$ هستند. اگر
+ $\{!A\} \cup \Delta \Proves !B$ برقرار باشد، آنگاه اشتقاقی مانند~$\delta_1$ برای
+~$!B$ وجود دارد که همه‌ی فرض‌های رفع‌نشده‌ی آن در
+~$\{!A\} \cup \Delta$ هستند. اکنون درخت زیر را در نظر بگیرید:"	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-041	\Delta$ هستند، پس این عبارت $\Gamma \cup \Delta \Proves !B$ را نشان	"فرض‌های رفع‌نشده اکنون همگی در میان $\Gamma \cup
+\Delta$ هستند، پس این اشتقاق $\Gamma \cup \Delta \Proves !B$ را نشان
+می‌دهد."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-042	      \item \( \Gamma \Proves {!A} \) برای هر جمله~\( {!A} \). ⏎       \item \( \Gamma \Proves {!A} \) و \( \Gamma \Proves \lnot {!A} \) برای یک جمله~\( {!A} \).	"موارد زیر هم‌ارزند.
+    \begin{enumerate}
+      \item \( \Gamma \) ناسازگار است.
+      \item برای هر جمله‌ی~\( {!A} \)، رابطه‌ی \( \Gamma \Proves {!A} \) برقرار است.
+      \item برای دست‌کم یک جمله‌ی~\( {!A} \)، هر دو رابطه‌ی \( \Gamma \Proves {!A} \) و \( \Gamma \Proves \lnot {!A} \) برقرارند."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-043	    \item اگر $\Gamma \Proves !A$، آنگاه اشتقاق~$\delta$ از	"\item اگر $\Gamma \Proves !A$ برقرار باشد، آنگاه اشتقاقی مانند~$\delta$ برای
+      ~$!A$ از~$\Gamma$ وجود دارد. فرض کنید $\Gamma_0$ مجموعه‌ی فرض‌های
+      رفع‌نشده‌ی~$\delta$ باشد. چون هر اشتقاق متناهی
+      است، $\Gamma_0$ فقط می‌تواند شمار متناهی‌ای از جمله‌ها را
+      دربر داشته باشد. پس $\delta$~اشتقاقی برای~$!A$ از مجموعه‌ی متناهی
+      $\Gamma_0 \subseteq \Gamma$ است."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-044	      دربر داشته باشد. پس $\delta$~اشتقاق از~$!A$ از یک ⏎       $\Gamma_0 \subseteq \Gamma$ متناهی است.	"پس $\delta$~اشتقاقی برای~$!A$ از مجموعه‌ی متناهی
+      $\Gamma_0 \subseteq \Gamma$ است."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-110	\section{\OLPEpubHeadingNumber{@section}مفاهیم برهان‌نظری}\ollabel{sec}	\olsection{مفاهیم نظریه‌ی برهان}	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-111	تعریف کرده‌ایم، اکنون \emph{مفاهیم برهان‌نظریِ} متناظر را تعریف می‌کنیم. ⏎ این مفاهیم با توسل به ارضای جمله‌ها در ⏎ ساختارها تعریف نمی‌شوند، بلکه با ⏎ توسل به اشتقاق‌پذیری یا اشتقاق‌ناپذیری چند جمله‌ها از ⏎ جمله‌های دیگر تعریف می‌شوند. اینکه این مفاهیم بر هم منطبق‌اند کشفی مهم	"تعریف کرده‌ایم، اکنون \emph{مفاهیم متناظرِ نظریه‌ی برهان} را تعریف می‌کنیم.
+مبنای تعریف این مفاهیم، ارضای جمله‌ها در
+\iftag{FOL}{ساختارها}{ارزش‌گذاری‌ها} نیست، بلکه
+اشتقاق‌پذیری یا اشتقاق‌ناپذیری جمله‌های معین از
+جمله‌های دیگر است."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-112	جمله~$!A$ یک \emph{قضیه} است اگر در استنتاج طبیعی ⏎ اشتقاق از~$!A$ وجود داشته باشد که در آن همهٔ فرض‌ها ⏎ رفع‌شده شده‌اند. $\Proves !A$ می‌نویسیم اگر $!A$ قضیه باشد، و اگر نباشد،	"جمله‌ی~$!A$ یک \emph{قضیه} است اگر در استنتاج طبیعی
+اشتقاقی برای~$!A$ وجود داشته باشد که در آن همه‌ی فرض‌ها
+رفع شده‌اند. $\Proves !A$ می‌نویسیم اگر $!A$ قضیه باشد، و اگر نباشد،
+$\Proves/ !A$ می‌نویسیم."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-113	جمله~$!A$~\emph{اشتقاق‌پذیر} است از مجموعه‌ای از ⏎ جمله‌ها، یعنی~$\Gamma$، و $\Gamma \Proves !A$، اگر اشتقاقی ⏎ وجود داشته باشد که نتیجه‌اش~$!A$ است و در آن هر فرض یا رفع‌شده	"می‌گوییم جمله‌ی~$!A$ از مجموعه‌ی جمله‌های~$\Gamma$
+\emph{اشتقاق‌پذیر} است و می‌نویسیم $\Gamma \Proves !A$، اگر اشتقاقی
+وجود داشته باشد که نتیجه‌اش~$!A$ است و در آن هر فرض یا رفع
+شده یا عضو~$\Gamma$ است. اگر $!A$ از $\Gamma$ اشتقاق‌پذیر نباشد،
+$\Gamma \Proves/ !A$ می‌نویسیم."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-114	مجموعهٔ جمله‌ها، یعنی~$\Gamma$، \emph{ناسازگار} است هرگاه و تنها	"مجموعه‌ی جمله‌های~$\Gamma$
+\emph{اشتقاق‌پذیر} است و می‌نویسیم $\Gamma \Proves !A$، اگر اشتقاقی
+وجود داشته باشد که نتیجه‌اش~$!A$ است و در آن هر فرض یا رفع
+شده یا عضو~$\Gamma$ است. اگر $!A$ از $\Gamma$ اشتقاق‌پذیر نباشد،
+$\Gamma \Proves/ !A$ می‌نویسیم."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-115	فرض $!A$ به‌تنهایی اشتقاق از~$!A$ است که در آن هر فرض	"فرض $!A$ به‌تنهایی اشتقاقی برای~$!A$ است که در آن هر فرض
+رفع‌نشده (یعنی $!A$) عضو~$\Gamma$ است."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-116	هر اشتقاق از $!A$ از $\Gamma$، اشتقاق از $!A$	"هر اشتقاق برای $!A$ از $\Gamma$، اشتقاقی برای $!A$
+از~$\Delta$ نیز هست."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-117	اگر $\Gamma \Proves !A$، اشتقاق~$\delta_0$ از~$!A$ وجود دارد ⏎ که همهٔ فرض‌های رفع‌نشده آن در~$\Gamma$ هستند. اگر ⏎ $\{!A\} \cup \Delta \Proves !B$، آنگاه اشتقاق~$\delta_1$ از ⏎ ~$!B$ وجود دارد که همهٔ فرض‌های رفع‌نشده آن در ⏎ ~$\{!A\} \cup \Delta$ هستند. اکنون عبارت زیر را در نظر بگیرید:	"اگر $\Gamma \Proves !A$ برقرار باشد، اشتقاقی مانند~$\delta_0$ برای~$!A$ وجود دارد
+که همه‌ی فرض‌های رفع‌نشده‌ی آن در~$\Gamma$ هستند. اگر
+ $\{!A\} \cup \Delta \Proves !B$ برقرار باشد، آنگاه اشتقاقی مانند~$\delta_1$ برای
+~$!B$ وجود دارد که همه‌ی فرض‌های رفع‌نشده‌ی آن در
+~$\{!A\} \cup \Delta$ هستند. اکنون درخت زیر را در نظر بگیرید:"	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-118	\Delta$ هستند، پس این عبارت $\Gamma \cup \Delta \Proves !B$ را نشان	"فرض‌های رفع‌نشده اکنون همگی در میان $\Gamma \cup
+\Delta$ هستند، پس این اشتقاق $\Gamma \cup \Delta \Proves !B$ را نشان
+می‌دهد."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-119	      \item \( \Gamma \Proves {!A} \) برای هر جمله~\( {!A} \). ⏎       \item \( \Gamma \Proves {!A} \) و \( \Gamma \Proves \lnot {!A} \) برای یک جمله~\( {!A} \).	"موارد زیر هم‌ارزند.
+    \begin{enumerate}
+      \item \( \Gamma \) ناسازگار است.
+      \item برای هر جمله‌ی~\( {!A} \)، رابطه‌ی \( \Gamma \Proves {!A} \) برقرار است.
+      \item برای دست‌کم یک جمله‌ی~\( {!A} \)، هر دو رابطه‌ی \( \Gamma \Proves {!A} \) و \( \Gamma \Proves \lnot {!A} \) برقرارند."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-120	    \item اگر $\Gamma \Proves !A$، آنگاه اشتقاق~$\delta$ از	"\item اگر $\Gamma \Proves !A$ برقرار باشد، آنگاه اشتقاقی مانند~$\delta$ برای
+      ~$!A$ از~$\Gamma$ وجود دارد. فرض کنید $\Gamma_0$ مجموعه‌ی فرض‌های
+      رفع‌نشده‌ی~$\delta$ باشد. چون هر اشتقاق متناهی
+      است، $\Gamma_0$ فقط می‌تواند شمار متناهی‌ای از جمله‌ها را
+      دربر داشته باشد. پس $\delta$~اشتقاقی برای~$!A$ از مجموعه‌ی متناهی
+      $\Gamma_0 \subseteq \Gamma$ است."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0091	STAGED-121	      دربر داشته باشد. پس $\delta$~اشتقاق از~$!A$ از یک ⏎       $\Gamma_0 \subseteq \Gamma$ متناهی است.	"پس $\delta$~اشتقاقی برای~$!A$ از مجموعه‌ی متناهی
+      $\Gamma_0 \subseteq \Gamma$ است."	applied	Compared against current English; applied this PL/FOL witness with canonical اگر و تنها اگر, current ه‌ی orthography, full predicates and verb-final order. Printed reader section wrapper is mapped to source olsection; source command/key retained.
+OLP-0092	STAGED-045	فرض کنید اشتقاق از~$!A$ از~$\Gamma$ برابر~$\delta_1$ و ⏎ اشتقاق از~$\lfalse$ از $\Gamma \cup \{!A\}$ برابر~$\delta_2$ ⏎ باشد. آنگاه می‌توانیم عبارت زیر را اشتقاق کنیم:	"اشتقاقی برای~$!A$ از~$\Gamma$ را با~$\delta_1$ و
+اشتقاقی برای~$\lfalse$ از $\Gamma \cup \{!A\}$ را با~$\delta_2$
+نشان دهید. آنگاه اشتقاق زیر را می‌سازیم:"	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-046	در اشتقاق جدید، فرض~$!A$~رفع‌شده شده است، پس این ⏎ اشتقاق از~$\Gamma$ است.	"در اشتقاق جدید، فرض~$!A$~رفع شده است، پس این
+اشتقاقی از~$\Gamma$ است."	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-047	نخست فرض کنید $\Gamma \Proves !A$؛ یعنی اشتقاق~$\delta_0$ از ⏎ ~$!A$ از فرض‌های رفع‌نشده~$\Gamma$ وجود دارد. اشتقاق ⏎ از $\lfalse$ از $\Gamma \cup \{\lnot !A\}$ را به صورت زیر به دست	"نخست فرض کنید $\Gamma \Proves !A$ برقرار باشد؛ یعنی اشتقاقی مانند~$\delta_0$ برای
+~$!A$ از فرض‌های رفع‌نشده در~$\Gamma$ وجود دارد. اشتقاقی
+برای $\lfalse$ از $\Gamma \cup \{\lnot !A\}$ را به صورت زیر به دست
+می‌آوریم:"	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-048	$\delta_1$~اشتقاق متناظر از~$\lfalse$ از فرض‌های ⏎ رفع‌نشده در~$\Gamma \cup \{\lnot !A\}$ باشد. با استفاده ⏎ اشتقاق از~$!A$ را تنها از~$\Gamma$ و با استفاده از~$\FalseCl$	"$\delta_1$~اشتقاق متناظر برای~$\lfalse$ از فرض‌های
+رفع‌نشده در~$\Gamma \cup \{\lnot !A\}$ باشد.
+اشتقاقی برای~$!A$ را تنها از~$\Gamma$ و با استفاده از~$\FalseCl$
+به دست می‌آوریم:"	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-049	  اشتقاق~$\delta$ از~$!A$ از~$\Gamma$ وجود دارد. این کاربرد	اشتقاقی مانند~$\delta$ برای~$!A$ از~$\Gamma$ وجود دارد. این کاربرد	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-050	  ~$\Gamma$ هستند؛ بنابراین این عبارت $\Gamma \Proves \lfalse$ را	~$\Gamma$ هستند؛ بنابراین این اشتقاق $\Gamma \Proves \lfalse$ را نشان می‌دهد.	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-051	اشتقاق‌های چون $\delta_1$ و $\delta_2$ وجود دارند که به‌ترتیب، ⏎   اولی از~$\lfalse$ از $\Gamma \cup \{ !A \}$ و دومی از $\lfalse$ از ⏎   $\Gamma \cup \{ \lnot !A \}$ است. آنگاه می‌توانیم عبارت زیر را ⏎   اشتقاق کنیم:	"دو اشتقاق به نام‌های $\delta_1$ و $\delta_2$ داریم که به‌ترتیب،
+  اولی برای~$\lfalse$ از $\Gamma \cup \{ !A \}$ و دومی برای $\lfalse$ از
+  $\Gamma \cup \{ \lnot !A \}$ است. آنگاه اشتقاق زیر را
+  می‌سازیم:"	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-052	چون فرض‌های $!A$ و $\lnot !A$~رفع‌شده شده‌اند، این ⏎ اشتقاق از~$\lfalse$ تنها از~$\Gamma$ است. پس $\Gamma$	"چون فرض‌های $!A$ و $\lnot !A$~رفع شده‌اند، این
+اشتقاقی برای~$\lfalse$ تنها از~$\Gamma$ است. پس $\Gamma$
+ناسازگار است."	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-122	فرض کنید اشتقاق از~$!A$ از~$\Gamma$ برابر~$\delta_1$ و ⏎ اشتقاق از~$\lfalse$ از $\Gamma \cup \{!A\}$ برابر~$\delta_2$ ⏎ باشد. آنگاه می‌توانیم عبارت زیر را اشتقاق کنیم:	"اشتقاقی برای~$!A$ از~$\Gamma$ را با~$\delta_1$ و
+اشتقاقی برای~$\lfalse$ از $\Gamma \cup \{!A\}$ را با~$\delta_2$
+نشان دهید. آنگاه اشتقاق زیر را می‌سازیم:"	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-123	در اشتقاق جدید، فرض~$!A$~رفع‌شده شده است، پس این ⏎ اشتقاق از~$\Gamma$ است.	"در اشتقاق جدید، فرض~$!A$~رفع شده است، پس این
+اشتقاقی از~$\Gamma$ است."	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-124	نخست فرض کنید $\Gamma \Proves !A$؛ یعنی اشتقاق~$\delta_0$ از ⏎ ~$!A$ از فرض‌های رفع‌نشده~$\Gamma$ وجود دارد. اشتقاق ⏎ از $\lfalse$ از $\Gamma \cup \{\lnot !A\}$ را به صورت زیر به دست	"نخست فرض کنید $\Gamma \Proves !A$ برقرار باشد؛ یعنی اشتقاقی مانند~$\delta_0$ برای
+~$!A$ از فرض‌های رفع‌نشده در~$\Gamma$ وجود دارد. اشتقاقی
+برای $\lfalse$ از $\Gamma \cup \{\lnot !A\}$ را به صورت زیر به دست
+می‌آوریم:"	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-125	$\delta_1$~اشتقاق متناظر از~$\lfalse$ از فرض‌های ⏎ رفع‌نشده در~$\Gamma \cup \{\lnot !A\}$ باشد. با استفاده ⏎ اشتقاق از~$!A$ را تنها از~$\Gamma$ و با استفاده از~$\FalseCl$	"$\delta_1$~اشتقاق متناظر برای~$\lfalse$ از فرض‌های
+رفع‌نشده در~$\Gamma \cup \{\lnot !A\}$ باشد.
+اشتقاقی برای~$!A$ را تنها از~$\Gamma$ و با استفاده از~$\FalseCl$
+به دست می‌آوریم:"	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-126	  اشتقاق~$\delta$ از~$!A$ از~$\Gamma$ وجود دارد. این کاربرد	اشتقاقی مانند~$\delta$ برای~$!A$ از~$\Gamma$ وجود دارد. این کاربرد	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-127	  ~$\Gamma$ هستند؛ بنابراین این عبارت $\Gamma \Proves \lfalse$ را	~$\Gamma$ هستند؛ بنابراین این اشتقاق $\Gamma \Proves \lfalse$ را نشان می‌دهد.	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-128	اشتقاق‌های چون $\delta_1$ و $\delta_2$ وجود دارند که به‌ترتیب، ⏎   اولی از~$\lfalse$ از $\Gamma \cup \{ !A \}$ و دومی از $\lfalse$ از ⏎   $\Gamma \cup \{ \lnot !A \}$ است. آنگاه می‌توانیم عبارت زیر را ⏎   اشتقاق کنیم:	"دو اشتقاق به نام‌های $\delta_1$ و $\delta_2$ داریم که به‌ترتیب،
+  اولی برای~$\lfalse$ از $\Gamma \cup \{ !A \}$ و دومی برای $\lfalse$ از
+  $\Gamma \cup \{ \lnot !A \}$ است. آنگاه اشتقاق زیر را
+  می‌سازیم:"	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0092	STAGED-129	چون فرض‌های $!A$ و $\lnot !A$~رفع‌شده شده‌اند، این ⏎ اشتقاق از~$\lfalse$ تنها از~$\Gamma$ است. پس $\Gamma$	"چون فرض‌های $!A$ و $\lnot !A$~رفع شده‌اند، این
+اشتقاقی برای~$\lfalse$ تنها از~$\Gamma$ است. پس $\Gamma$
+ناسازگار است."	applied	Compared against current English and proof diagrams. Applied this PL/FOL witness: derivation for conclusion versus from premises, discharge verb, membership of allowed premises, and removed duplicated phrase.
+OLP-0093	STAGED-053	  \item عبارت زیر را می‌توانیم اشتقاق کنیم:	\item اشتقاق زیر را داریم:	applied	Applied after reading current English and diagram: first conjunction introduction occurrence (053/130), disjunction inconsistency explanation (054/131), conditional elimination occurrence (055/132), or the two conditional-introduction trees (056/133), as identified by this row.
+OLP-0093	STAGED-054	    این اشتقاق از~$\lfalse$ از فرض‌های رفع‌نشده	این اشتقاقی برای~$\lfalse$ از فرض‌های رفع‌نشده‌ی $!A \lor !B$، $\lnot !A$ و $\lnot !B$ است.	applied	Applied after reading current English and diagram: first conjunction introduction occurrence (053/130), disjunction inconsistency explanation (054/131), conditional elimination occurrence (055/132), or the two conditional-introduction trees (056/133), as identified by this row.
+OLP-0093	STAGED-055	  \item عبارت زیر را می‌توانیم اشتقاق کنیم:	\item اشتقاق زیر را داریم:	applied	Applied after reading current English and diagram: first conjunction introduction occurrence (053/130), disjunction inconsistency explanation (054/131), conditional elimination occurrence (055/132), or the two conditional-introduction trees (056/133), as identified by this row.
+OLP-0093	STAGED-056	  \item این مطلب را دو اشتقاق‌ها زیر نشان می‌دهند:	\item این مطلب را دو اشتقاق زیر نشان می‌دهند:	applied	Applied after reading current English and diagram: first conjunction introduction occurrence (053/130), disjunction inconsistency explanation (054/131), conditional elimination occurrence (055/132), or the two conditional-introduction trees (056/133), as identified by this row.
+OLP-0093	STAGED-130	  \item عبارت زیر را می‌توانیم اشتقاق کنیم:	\item اشتقاق زیر را داریم:	applied	Applied after reading current English and diagram: first conjunction introduction occurrence (053/130), disjunction inconsistency explanation (054/131), conditional elimination occurrence (055/132), or the two conditional-introduction trees (056/133), as identified by this row.
+OLP-0093	STAGED-131	    این اشتقاق از~$\lfalse$ از فرض‌های رفع‌نشده	این اشتقاقی برای~$\lfalse$ از فرض‌های رفع‌نشده‌ی $!A \lor !B$، $\lnot !A$ و $\lnot !B$ است.	applied	Applied after reading current English and diagram: first conjunction introduction occurrence (053/130), disjunction inconsistency explanation (054/131), conditional elimination occurrence (055/132), or the two conditional-introduction trees (056/133), as identified by this row.
+OLP-0093	STAGED-132	  \item عبارت زیر را می‌توانیم اشتقاق کنیم:	\item اشتقاق زیر را داریم:	applied	Applied after reading current English and diagram: first conjunction introduction occurrence (053/130), disjunction inconsistency explanation (054/131), conditional elimination occurrence (055/132), or the two conditional-introduction trees (056/133), as identified by this row.
+OLP-0093	STAGED-133	  \item این مطلب را دو اشتقاق‌ها زیر نشان می‌دهند:	\item این مطلب را دو اشتقاق زیر نشان می‌دهند:	applied	Applied after reading current English and diagram: first conjunction introduction occurrence (053/130), disjunction inconsistency explanation (054/131), conditional elimination occurrence (055/132), or the two conditional-introduction trees (056/133), as identified by this row.
+OLP-0087	STAGED-064	رفع‌نشده در اشتقاق‌ها منتهی به دو مقدمه رخ نمی‌دهد	رفع‌نشده در اشتقاق‌های منتهی به دو مقدمه رخ نمی‌دهد	already so	Already correct in the supplied Persian; retain the ezafe.
+OLP-0087	STAGED-065	شرط اینکه متغیر ویژه نه در نتیجه‌ها و نه در هیچ فرضِ رفع‌نشده ⏎ در اشتقاق‌ها منتهی به مقدمات استنتاج \Intro{\lforall} یا ⏎ \Elim{\lexists} رخ دهد، \emph{شرط متغیر ویژه} ⏎ نامیده می‌شود.	"شرط‌های مربوط به رخ‌ندادنِ متغیر ویژه که برای دو قاعده‌ی
+\Intro{\lforall} و \Elim{\lexists} بیان کردیم،
+\emph{شرط متغیر ویژه} نامیده می‌شوند."	applied	Applied: refer to the two exact earlier conditions rather than a false combined summary that forbids occurrence in every premise.
+OLP-0087	STAGED-066	در \Intro{\lexists} و \Elim{\lforall} هیچ محدودیتی وجود ندارد و ⏎ ترم~$t$ می‌تواند هر چیزی باشد؛ پس لازم نیست نگران هیچ شرطی باشیم. از	"در \Intro{\lexists} و \Elim{\lforall}، ترم~$t$ می‌تواند هر ترم
+بسته‌ای باشد؛ در این دو قاعده شرط متغیر ویژه نداریم."	applied	Applied: retain the closed-term requirement and distinguish it from the absence of an eigenvariable condition.
+OLP-0087	STAGED-067	ایجاب می‌کند که ثابت~$a$ هیچ‌جا در نتیجه یا در یک فرض ⏎ رفع‌نشده رخ ندهد. این شرط برای تضمین صحت دستگاه ضروری است؛ یعنی ⏎ در آن فقط اشتقاق کردنِ جمله‌ها از فرض‌های رفع‌نشدهی ⏎ مجاز باشد که آن جمله‌ها از آن‌ها نتیجه می‌شوند. بدون این شرط، عبارت زیر ⏎ مجاز می‌بود:	"برای ثابت~$a$ باید مطابق توضیح‌های بالا رعایت شود. این شرط
+برای تضمین صحت دستگاه ضروری است؛ یعنی دستگاه تنها جمله‌هایی را از
+فرض‌های رفع‌نشده اشتقاق کند که از آن فرض‌ها نتیجه می‌شوند. بدون این
+شرط، اشتقاق زیر مجاز می‌بود:"	applied	Applied: preserve the exact rule-specific discharge exceptions by referring back; repair the malformed soundness sentence.
+OLP-0090	STAGED-093	ببینیم چگونه می‌توانیم اشتقاق از فرمول	ببینیم چگونه می‌توانیم اشتقاقی برای فرمول (مثال نخست)	applied	Applied at its own identified occurrence; Persian inflection, dependency or derivation terminology repaired without changing the claim.
+OLP-0090	STAGED-094	چون قاعدهٔ آشکاری برای اعمال بر $\lnot \lforall[x][!A(x)]$ وجود ⏎ ندارد، اشتقاق را چنان ترتیب می‌دهیم که بتوانیم از قاعدهٔ	چون در این مرحله راه روشنی برای پیش‌رفتن از ... نمی‌بینیم	applied	Applied at its own identified occurrence; Persian inflection, dependency or derivation terminology repaired without changing the claim.
+OLP-0090	STAGED-095	فرضی که این عبارت به آن وابسته است رخ دهد. (اما چون هیچ ثابت‌های	فرمولِ شِمایی ممکن است ثابت داشته باشد؛ بنابراین همواره نام ثابتی تازه انتخاب می‌کنیم.	applied	Corrected the indefinite-constant grammar, but replaced the false source assertion that no constants occur: schematic A may contain them, so select a fresh name.
+OLP-0090	STAGED-096	البته این تناقض ممکن است فرض $\lnot !A(a)$ را دربر گیرد که استنتاج ⏎ \Elim{\lexists} آن را رفع خواهد کرد. می‌توانیم آن را چنین ترتیب دهیم:	در اشتقاق این تناقض می‌توانیم از فرض ... استفاده کنیم؛ استنتاج حذف وجودی این فرض را رفع خواهد کرد.	applied	Applied at its own identified occurrence; Persian inflection, dependency or derivation terminology repaired without changing the claim.
+OLP-0090	STAGED-097	ترمی را که می‌خواهیم به‌جای $x$ با سور همگانی به کار ببریم، معقول‌تر	ترم بسته‌ای را به‌جای x که زیر سور عمومی است به کار ببریم	applied	Applied the closed-term scope; central canon requires سور عمومی, which supersedes the staged wording سور کلی.
+OLP-0090	STAGED-098	فرض‌هایی که به آن‌ها وابسته است رخ نمی‌دهد، این یک اشتقاق درست	فرض‌های رفع‌نشده‌ای که نتیجه‌ی این استنتاج به آن‌ها وابسته است	applied	Applied at its own identified occurrence; Persian inflection, dependency or derivation terminology repaired without changing the claim.
+OLP-0090	STAGED-099	گاهی ممکن است فرمول را از فرمول‌ها دیگر اشتقاق کنیم. در این	گاهی ممکن است فرمولی را از فرمول‌های دیگر اشتقاق کنیم.	applied	Applied at its own identified occurrence; Persian inflection, dependency or derivation terminology repaired without changing the claim.
+OLP-0090	STAGED-100	ببینیم چگونه می‌توانیم اشتقاق از فرمول	ببینیم چگونه می‌توانیم اشتقاقی برای فرمول (مثال دوم)	applied	Applied at its own identified occurrence; Persian inflection, dependency or derivation terminology repaired without changing the claim.
+OLP-0090	STAGED-101	اشتقاق از $\lexists[x][!C(x, b)]$ از $\lexists[x][(!A(x)	اشتقاقی برای $\lexists[x][!C(x, b)]$ از ...	applied	Applied at its own identified occurrence; Persian inflection, dependency or derivation terminology repaired without changing the claim.
+OLP-0090	STAGED-102	قاعده شرط متغیر ویژه دارد، نخست آن را اعمال می‌کنیم. عبارت زیر را به	درخت زیر را به دست می‌آوریم	applied	Applied at its own identified occurrence; Persian inflection, dependency or derivation terminology repaired without changing the claim.
+OLP-0090	STAGED-103	\AxiomC{$\lexists[x][(!A(x) \land !B(x)])$}	\AxiomC{$\lexists[x][(!A(x) \land !B(x))]$}	applied	Applied the explicitly staged placement of the matrix closing parenthesis inside the existential macro argument; current English repeats the malformed placement.
+OLP-0090	STAGED-104	استفاده از \Elim{\lforall}، $x$ را با ثابت~$a$ نمونه‌سازی کنیم	استفاده از \Elim{\lforall}، به‌جای $x$، ثابت~$a$ را بگذاریم	applied	Applied at its own identified occurrence; Persian inflection, dependency or derivation terminology repaired without changing the claim.
+OLP-0090	STAGED-105	$!B(a) \lif !C(a,b)$ و هم $!B(a)$ را داریم. حرکت بعدی ما باید کاربرد	گام بعدی ما باید کاربرد ...	applied	Applied at its own identified occurrence; Persian inflection, dependency or derivation terminology repaired without changing the claim.
+OLP-0090	STAGED-106	اشتقاق از فرمول	اشتقاقی برای فرمول (مثال سوم)	applied	Applied at its own identified occurrence; Persian inflection, dependency or derivation terminology repaired without changing the claim.
+OLP-0090	STAGED-107	اکنون یک فرض نهایی برای کار داریم و به نظر می‌رسد این فرض با استفاده	اکنون یک فرض دیگر باقی مانده است	applied	Applied at its own identified occurrence; Persian inflection, dependency or derivation terminology repaired without changing the claim.
+OLP-0090	STAGED-108	اشتقاق‌های به دست دهید که موارد زیر را نشان دهند:	اشتقاق‌هایی ارائه کنید که موارد زیر را نشان دهند: (تمرین نخست)	applied	Applied the plural indefinite and used ارائه کنید under register§6.
+OLP-0090	STAGED-109	اشتقاق‌های به دست دهید که موارد زیر را نشان دهند:	اشتقاق‌هایی ارائه کنید که موارد زیر را نشان دهند: (تمرین دوم)	applied	Applied the separate second occurrence, likewise with ارائه کنید.

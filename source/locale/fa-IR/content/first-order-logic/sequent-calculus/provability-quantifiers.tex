@@ -7,47 +7,48 @@
 \begin{document}
 
 \olfileid{fol}{seq}{qpr}
-\olsection{\usetoken{S}{derivability} و سورها}
+\olsection{اشتقاق‌پذیری و سورها}
 
 \begin{explain}
-  قضیهٔ تمامیت همچنین ایجاب می‌کند که قواعد حساب دنباله‌ای، واقعیت‌های
-  مربوط به~$\Proves$ را که در این بخش اثبات می‌شوند به دست دهند.
+  برای قضیه‌ی تمامیت، لازم است نتایج این بخش درباره‌ی~$\Proves$
+  را نیز با قواعد حساب سکوئنتی اثبات کنیم.
 \end{explain}
 
 \begin{thm}
 \ollabel{thm:strong-generalization} اگر $c$ ثابتی باشد که در
-$\Gamma$ یا $!A(x)$ رخ نمی‌دهد و $\Gamma \Proves !A(c)$، آنگاه
-$\Gamma \Proves \lforall[x][!A(x)]$.
+$\Gamma$ یا $!A(x)$ رخ نمی‌دهد و $\Gamma \Proves !A(c)$ برقرار باشد، آنگاه
+$\Gamma \Proves \lforall[x][!A(x)]$ برقرار است.
 \end{thm}
 
 \begin{proof}
-فرض کنید $\pi_0$ یک $\Log{LK}$-!!{derivation} برای
-$\Gamma_0 \Sequent !A(c)$ و یک $\Gamma_0 \subseteq \Gamma$ متناهی
-باشد. با افزودن یک استنتاج $\RightR{\lforall}$،
-!!a{derivation}ی برای $\Gamma_0 \Sequent \lforall[x][!A(x)]$ به دست
+فرض کنید $\pi_0$ اشتقاقی در $\Log{LK}$ برای سکوئنتِ
+$\Gamma_0 \Sequent !A(c)$ باشد، که در آن $\Gamma_0 \subseteq \Gamma$
+یک زیرمجموعه‌ی متناهی است. با افزودن یک استنتاج $\RightR{\lforall}$،
+اشتقاقی برای $\Gamma_0 \Sequent \lforall[x][!A(x)]$ به دست
 می‌آوریم، زیرا $c$ در $\Gamma$ یا $!A(x)$ رخ نمی‌دهد و ازاین‌رو شرط
 متغیر ویژه برقرار است.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
+در این گزاره، ترمِ جانشین‌شده، مطابق قواعد سورها، بسته است.
 \begin{tagenumerate}{prvEx,prvAll}
-\tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
-\tagitem{prvAll}{$\lforall[x][!A(x)] \Proves !A(t)$.}{}
+\tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$ برقرار است.}{}
+\tagitem{prvAll}{$\lforall[x][!A(x)] \Proves !A(t)$ برقرار است.}{}
 \end{tagenumerate}
 \end{prop}
 
 \begin{proof}
 \begin{tagenumerate}{prvEx,prvAll}
-\tagitem{prvEx}{دنبالهٔ $!A(t) \Sequent \lexists[x][!A(x)]$
-  !!{derivable} است:
+\tagitem{prvEx}{سکوئنتِ $!A(t) \Sequent \lexists[x][!A(x)]$
+  اشتقاق‌پذیر است:
   \begin{prooftree}
     \Axiom$!A(t) \fCenter !A(t)$
     \RightLabel{\RightR{\lexists}}
     \UnaryInf$!A(t) \fCenter \lexists[x][!A(x)]$
     \end{prooftree}}{}
-\tagitem{prvAll}{دنبالهٔ $\lforall[x][!A(x)] \Sequent !A(t)$
-  !!{derivable} است:
+\tagitem{prvAll}{سکوئنتِ $\lforall[x][!A(x)] \Sequent !A(t)$
+  اشتقاق‌پذیر است:
   \begin{prooftree}
     \Axiom$!A(t) \fCenter !A(t)$
     \RightLabel{\LeftR{\lforall}}

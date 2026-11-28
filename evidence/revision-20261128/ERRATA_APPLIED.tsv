@@ -1,0 +1,251 @@
+errata id	unit	what the Persian said	what it says now
+EFL-314	OLP-0008	اگر A مجموعه‌ای از مجموعه‌ها باشد ... همه‌ی اعضای A در آنها مشترک‌اند	اگر A مجموعه‌ای ناتهی از مجموعه‌ها باشد ... اشیایی ... که عضو همه‌ی اعضای A هستند؛ explanatory footnote gives empty-family ambient-set convention.
+EFL-306	OLP-0012	$I$, $K=L\cup I$, $H=G \cup I$	$\Id{\Nat}$, $K=L\cup \Id{\Nat}$, $H=G \cup \Id{\Nat}$
+EFL-307	OLP-0014	Already correctly qualified: اگر دامنه دست‌کم دو عضو داشته باشد ... نه بازتابی‌اند و نه پادبازتابی	Same mathematical restriction retained; final verb completed: ... نه پادبازتابی‌اند.
+EFL-303	OLP-0015	Already correct: برای هر دو عدد طبیعی a، b و هر n∈PosInt	Corrected scope retained and sentence made grammatical; a,b range over natural numbers, n over positive integers.
+EFL-304	OLP-0016	Already corrected: اگر الفبا دست‌کم دو عضو داشته باشد، ترتیبی خطی نیست.	Restriction retained; prefix example, distinct witnesses and all formulas unchanged.
+EFL-308	OLP-0018	Already correct: هر زیرمجموعه‌ی ناتهی A⊆Nat* ...	Nonempty qualification retained, so subtree has empty-sequence root.
+EFL-293	OLP-0021	Given a natural number n ... predecessor ... of x	Already corrected in Persian; input remains x throughout the example.
+EFL-295	OLP-0021	positive square root on Nat	Already corrected in Persian; ریشه‌ی دوم نامنفی preserved.
+EFL-296	OLP-0023	relation on A times B	Already corrected in Persian: relation that is a subset of A times B; retained.
+EFL-297	OLP-0023	These notions are exactly as one would expect (unqualified relation/function restriction analogy).	Already corrected in Persian: image agrees, function restriction limits inputs only, relation restriction limits both coordinates; retained.
+EFL-298	OLP-0024	بنا بر \olref{prop:bijection-inverse} وارون یکتایی دارد.	بنا بر \olref{prop:bijection-inverse} معکوسی دارد که به حکم \olref{prop:inverse-unique} یکتاست.
+EFL-329	OLP-0031	نشان دهید وارون f یک شمارش از A times B است.	Using inverse on image, construct enumeration of nonempty product; treat empty product separately. Current candidate already corrected; retained with معکوس.
+EFL-330	OLP-0031	$< k$	$\le k$; inclusive triangular sum, as in supplied branch.
+EFL-326	OLP-0033	\olref[enm-alt]{sec}	\olref[nen-alt]{sec}; closing full stop included, as already synthesized in candidate.
+EFL-327	OLP-0033	For any enumerable set A there is a surjection from PosInt to A.	Nonempty condition retained in both existence and non-enumerability-criterion exposition.
+EFL-333	OLP-0034	s_k, s_k(n)=1, s_k(n)=0 with unbound k	s, s(n)=1, s(n)=0; already corrected in original Persian and retained.
+EFL-334	OLP-0034	h(n) consists of only a finite string of n zeros although codomain is Bin^omega.	h(n) = \underbrace{000\dots0}_{\text{$n$ تا $0$}}111\dots; exact inherited infinite-one-tail repair retained.
+EFL-319	OLP-0035	g(x)=y in both empty-case branches	f(x)=y in both branches; inherited protected repair retained.
+EFL-316	OLP-0036	A is nonenumerable iff Nat < A without a choice qualification.	Added explicit use of the Axiom of Choice for that equivalence, matching supplied errata patch.
+EFL-317	OLP-0036	Second case x∈Abar⇒x∉g(x), followed by conclusion for x∈Abar.	Second case x∉g(x)⇒x∈Abar, with exact formula occurrences; conclusion ranges over x∈A as already protected.
+EFL-322	OLP-0039	N0 row missing 3,4,5 and N3 row missing 5.	Filled those exact cells to match the named sets and column-membership rule.
+EFL-323	OLP-0039	Stale sfr/card-arithmetic/card-opps target and malformed conditional argument boundary.	Correct sth/card-arithmetic/opps target, footnote including final explanatory sentence closes before true argument and empty false argument, following supplied patch.
+EFL-324	OLP-0039	s_n(m) described as nth digit of mth string.	mth digit of nth string; inherited protected repair retained.
+EFL-325	OLP-0039	1→0 repeated twice.	Both complementary flips 1→0 and 0→1 retained, equivalent to patch order 0→1 and 1→0.
+EFL-332	OLP-0040	Unbound s_k appears three times in English characteristic-map definition.	Bound s/s(n) retained from protected Persian. The same patch’s malformed a~1s is already rendered as a single1.
+EFL-292	OLP-0044	Inactive English note says sqrt2 denotes both roots.	Inactive Persian note attributes that statement to English and explicitly corrects the usual principal-square-root convention; no activation. This is an additional class-c record, not one of the mandated class-b entries.
+EFL-290	OLP-0047	$a \leq b \lor a = b \lor a \geq b$ labeled trichotomy.	$a < b \lor a = b \lor a > b$; exactly the supplied errata patch.
+EFL-111	OLP-0098	Original Persian already correctly says مطالب مربوط به تابلوها, while current English incorrectly says natural deduction.	Kept تابلوها and standardized دستگاه اثبات; the prfTab tag and all imports remain exact.
+EFL-106	OLP-0103	Current English exercise 2 item9 has sFmla{True}{A∨B,¬B}, putting two sentences in one signed-formula pair; original Persian already split them.	Retained the exact corrected three signed formulas T(A∨B), T¬B, F A.
+EFL-099	OLP-0105	Current English uses D_m subseteq Gamma for the sentence witnesses; original Persian already had D_m in Gamma.	Retained D_m in Gamma and made the witnesses explicitly sentences.
+EFL-102	OLP-0106	English finite Gamma_1 ends C_n although its tableau ends C_m. Original Persian already uses C_m.	Retained Gamma_1={C_1,...,C_m}, matching the second witness tableau.
+EFL-103	OLP-0106	English applies T-neg to F A instead of T¬A, cites n+1 instead of n+2, and says we can applying. Original Persian already corrected all three.	Retained T-neg applied to T¬A, the line n+2 citation, and grammatical می‌توانیم ... اعمال کنیم.
+EFL-104	OLP-0107	Current English has eight malformed single-argument signed-formula commands in the conjunction/disjunction trees. Original Persian has already restored the separate sign and formula arguments.	Verified and retained all eight corrected two-argument commands: four True-signed conjunction conclusions and four False-signed disjunction conclusions.
+EFL-109	OLP-0109	Current English switches from B(x) to A(x) in both universal-rule cases; all five relevant occurrences were already A(x) in Persian.	Verified and retained A(x) consistently in the T-forall premise, F-forall premise, nonsatisfaction premise and witness equivalence.
+EFL-110	OLP-0109	Current English uses structure unconditionally in three general soundness passages; input Persian already has FOL structure/PL valuation alternatives.	Retained all three alternatives and corrected their Persian indefinite morphology.
+EFL-055	OLP-0118	Current English compactness proof permits only modus ponens; FOL also has QR. It also prints unconfigured B_i in the transitivity proof. Persian already corrected both.	Retained قاعده‌ی استنتاج in compactness and !B_i in the transitivity sentence.
+EFL-053	OLP-0119	Current English derivfacts:a lacks its closing outer parenthesis; original Persian already restored it.	Retained exactly Proves (A→B)→((B→C)→(A→C)).
+EFL-056	OLP-0122	English repeats ax:land1, omitting ax:land2 for the second conjunct, and later misspells ponens. Both already corrected in input.	Retained references ax:land1/ax:land2 and Persian وضع مقدم.
+EFL-057	OLP-0122	English attributes ¬A→(A→false) to ax:lnot1; input correctly cites ax:lnot2.	Verified the axiom schema in0114 and retained ax:lnot2.
+EFL-066	OLP-0124	Current English omits ! on B in the universal conclusion, freshness condition and modified-structure satisfaction formula; all three already fixed in Persian.	Verified and retained !B in all three occurrences.
+EFL-077	OLP-0140	$\lforall[x][(!A(x) \lif !B(x))], \lexists[x][!A(x)] \Entails \lexists[x][!B(x)]$; individual premise/conclusion formulas likewise already bracketed correctly in both later paragraphs.	$\lforall[x][(!A(x) \lif !B(x))], \lexists[x][!A(x)] \Entails \lexists[x][!B(x)]$; individual premise/conclusion formulas likewise already bracketed correctly in both later paragraphs.
+EFL-078	OLP-0143	محمول‌ها می‌توانند بیش از یک موضع داشته باشند	محمول‌ها می‌توانند بیش از یک موضع داشته باشند
+EFL-079	OLP-0143	به یکی از $0$، $1$ یا~$2$	به یکی از $0$، $1$ یا~$2$
+EFL-080	OLP-0146	\lforall[\Obj v_0][\Atom{\Obj P}{\Obj v_0}]	\lforall[\Obj v_0][\Atom{\Obj P}{\Obj v_0}]
+EFL-092	OLP-0156	فرض استقرای ما ... شاخص پایانی m<n؛ Frm[L]؛ ident؛ شاخص پایانی هر دو کوچک‌تر از n	همان شاخص پایانی m<n و دو Frm[L] و ident و شاخص پایانی کمتر از n حفظ شد.
+EFL-093	OLP-0156	m_1,\dotsc,m_k < i; f(t_{m_1},\dotsc,t_{m_k})	m_1,\dotsc,m_k < i; f(t_{m_1},\dotsc,t_{m_k})
+EFL-089	OLP-0164	فرض برای فرمول‌های کم‌پیچیده‌تر فقط با s1,s2 ثابت؛ شروع چندتایی t1 در فارسی از پیش درست بود.	فرض برای هر فرمول کم‌پیچیده‌تر و هر دو انتسابِ موافق روی متغیرهای آزاد آن؛ شروع t1 و نمایش محافظت‌شده حفظ شد.
+EFL-087	OLP-0170	"این نظریه ساختارهای مورد نظر را به‌طور کامل مشخصه‌سازی می‌کند: هر
+ترتیب خطی اکید مدلی از این دستگاه اصول موضوع است، و برعکس، اگر $R$
+ترتیبی خطی روی مجموعه‌ی $X$ باشد، آنگاه ساختار~$\Struct M$ با
+$\Domain M = X$ و $\Assign{<}{M} = R$ مدلی از این نظریه است."	"این نظریه ساختارهای مورد نظر را به‌طور کامل مشخصه‌سازی می‌کند: اگر $R$
+ترتیبی خطی اکید روی مجموعه‌ی ناتهی $X$ باشد، آنگاه ساختار~$\Struct M$ با
+$\Domain M = X$ و $\Assign{<}{M} = R$ مدلی از این نظریه است. برعکس،
+اگر $\Struct M$ مدلی از این نظریه باشد، آنگاه $\Assign{<}{M}$
+ترتیبی خطی اکید روی~$\Domain M$ است."
+EFL-083	OLP-0171	"\item $n$ عددی اول است (یعنی هیچ عددی جز~$1$ و~$n$، عدد~$n$ را
+  بی‌باقی‌مانده تقسیم نمی‌کند)."	"\item $n$ عددی اول است (یعنی $n > 1$ است و هیچ عددی جز~$1$
+  و~$n$، عدد~$n$ را بی‌باقی‌مانده تقسیم نمی‌کند)."
+EFL-084	OLP-0172	Function formula ends \mathrm{maps}(f, x, y')) \lif y = y')]])); separation already has the repaired !A(x)))]]] closing sequence in the original Persian.	Function formula ends \mathrm{maps}(f, x, y')) \lif y = y')]]))); already correct separation closing sequence retained.
+EFL-097	OLP-0110	سطر3 به‌شکل $\sFmla{\True}{!A(s_1)}$ است (already correct in input).	مقدمه‌ی دوم به‌شکل $\sFmla{\True}{!A(s_1)}$ است; correct s1 retained.
+EFL-098	OLP-0110	!A(s_2) به $\eq[s_1][s_2]$ بدل می‌شود (already correct in input).	!A(s_2) به $\eq[s_1][s_2]$ بدل می‌شود; correct source-term instance retained.
+EFL-108	OLP-0111	$\sFmla{\True}{!A(t_2)}$ already has True in the input, rather than English S; Persian چون already supplies the sentence transition.	$\sFmla{\True}{!A(t_2)}$ retained; surrounding satisfaction predicates repaired.
+EFL-050	OLP-0115	The original Persian already wraps both \item clauses in \begin{enumerate}...\end{enumerate}.	The correct enumerate wrapper is retained unchanged.
+EFL-051	OLP-0120	\Proves ((!A \land !C) \lif \lforall[x][!D(x)]) \lif (!A \lif (!C \lif \lforall[x][!D(x)])),	Retained this already corrected Persian formula, including the outer closing parenthesis missing in the English2e19d095 line.
+EFL-058	OLP-0123	The Persian already uses Γ⊢ltrue and prop:mp rather than the source’s second application of the deduction theorem.	Retained the corrected MP step and added its exact ax:ltrue reference; full predicates now state each derivability assertion.
+EFL-059	OLP-0123	برای هر ترم بسته‌ی t: already present.	Retained the closed-term restriction for both universal instantiation and existential introduction.
+EFL-061	OLP-0643	Persian line3 already has $\Gamma_0 \Proves !A$.	Retained A, the exact MP conclusion of lines1–2, instead of the source’s A∨B.
+EFL-062	OLP-0643	Persian proof already begins with \Subst{!A}{y}{c}.	Retained substitution for c, not the source’s erroneous x, in the assumed failure of free-for.
+EFL-065	OLP-0643	Persian proof item2 already starts Γ0∪{A}⊢⊥ and concludes Γ0⊢¬A.	Retained all four corrected lines and the finite-subset monotonicity conclusion.
+EFL-054	OLP-0125	Persian prop:iden1 already says ترم بسته; prop:iden2 already ends به شرط بسته‌بودن هر دو ترم.	Retained the closed-term scope in both propositions and moved the second condition into its leading hypothesis. No formula was changed.
+EFO-001	OLP-0133	Persian already has t_{i+1},\dots in the function-congruence formula.	Retained the existing single comma; the current English still has the doubled separator.
+EFL-071	OLP-0176	\lforall[a][\lforall[x][(\Atom{\Obj{MarriedTo}}{a,x} \lif (\Atom{\Obj{DrinksWine}}{a} \lor \lnot \Atom{\Obj{EatsWurst}}{x}))]]	Already corrected in input; kept the bracketed nested quantifier and closing parenthesis exactly. No mathematical edit.
+EFL-074	OLP-0177	\lforall[x][\lforall[y][(x\prime = y\prime \lif x = y)]] (prime already used in input)	Kept input axiom with x' and y'; no undeclared successor s introduced.
+EFL-076	OLP-0177	\Atom{R}{t_1,\dots,t_k}	Already correct in input; kept \Atom command and parentheses.
+EFL-067	OLP-0178	آلونزو چرچ در دهه‌ی ۱۹۳۰ عرضه کرد.	آلونزو چرچ (Alonzo Church) در سال ۱۹۴۰ ارائه کرد.
+EFL-069	OLP-0178	برای هر~$x$ از تیپ~$\tau$	برای هر~$x$ از نوع~$\tau$؛ دامنه‌ی درستِ متغیر از متن ورودی حفظ شد.
+EBR-0179-AS	OLP-0179	این ترجمه به‌صورت استقرایی چنین تعریف می‌شود	Already grammatical in Persian; retained. Branch-only English correction inductively follows→inductively as follows (diff hunk, not separately numbered in list).
+EFL-225	OLP-0655	Delta prime was already corrected, but bottom-left principal and nonprincipal atomic cases were missing.	Added bottom-left base cases and the distinguished bottom-succedent deletion argument; retained Delta prime.
+EFL-226	OLP-0655	Existential principal-cut case absent; only a commented-out exercise existed.	Added the required dual existential case, with fresh eigenconstants, synchronized contexts and lower-rank cuts.
+EFL-227	OLP-0655	Contraction admissibility for cut-free G3c invoked on a proof with lower-rank cuts.	Explained the extension to G3c+CutCS without higher-rank cuts and explicitly invoked it at the final contraction.
+EFL-170	OLP-0185	هر مجموعه‌ی ناتهی N؛ the input already applies the correction	Retained the nonempty restriction; corrected surrounding grammar. Empty subsets cannot be domains of structures.
+EFL-164	OLP-0189	Purely relational was glossed as allowing constants; finite-free-variable strengthening was already present but proof only said induction.	Removed purely relational at prop:qr-finite; retained constants/no functions and strengthened statement, supplied full finite-Boolean-basis induction.
+EFL-165	OLP-0189	Input already uses x1,…,xk with k tuple length.	Retained the correct k scope; rank index n is separate.
+EFL-166	OLP-0189	Input already selects one representative per logical-equivalence class and takes conjunction.	Retained finite representative set, conjunction and negation argument for two-way type agreement.
+EFL-167	OLP-0189	p(f^M(a)) used without requiring f^M(a) in dom(p).	Added output value f^M(a) to the domain hypothesis.
+EFL-168	OLP-0189	Input already says n=2r+1 for even n+1, then reaches b_r.	Retained this valid alternative indexing; first even step n+1=2 reaches b0. No mechanical replacement by b(r−1) would be correct with this indexing.
+EFL-169	OLP-0189	Induction referred to arbitrary partial isomorphism p.	Require p∈I for a fixed back-and-forth family, and explicitly use its extension properties in quantifier clauses.
+EFL-190	OLP-0192	Input already applies + and × to a^n,a^m.	Retained correct string-domain inputs, not numeric n,m.
+EFL-191	OLP-0192	Claim made for all nonstandard structures.	Restricted the claim to nonstandard models of Q; arbitrary nonstandard structures can have every element named by a numeral.
+EFL-193	OLP-0192	Input already includes x in the existential proof predicate.	Retained OPrf_PA(x,#⊥#).
+EFL-209	OLP-0193	Input already says برد s, not دامنه s.	Retained range; the missed nonzero value witnesses failure of surjectivity.
+EFL-205	OLP-0194	Input already has the valid implication, rejects arbitrary converse and adds Q converse.	Retained the corrected logic and cross-reference.
+EFL-206	OLP-0194	Input already ends with Löwenheim–Skolem for countable expanded language.	Retained the countable model and its reduct.
+EFL-207	OLP-0194	Interpretation of c and numeral values indexed by M before reduct exists.	Both use M^c in the expanded-model witness paragraph.
+EFL-201	OLP-0195	Input already says y=a in K case split.	Retained a, the sole new point of K; b is not in its domain.
+EFL-202	OLP-0195	Input already ends b+a′ chain with (b+a)′.	Retained a, not the unbound y in that displayed case.
+EFL-194	OLP-0196	Input restricts y to [x] and says it is nonstandard but leaves existence circular.	Use arbitrary nonstandard y, and prove both neighbor points stay nonstandard before iterating.
+EFL-195	OLP-0196	Input repeats [x]<[y] iff x<y.	Added [x]≠[y].
+EFL-196	OLP-0196	Input has unconditional no largest block.	Added nonstandard-model hypothesis.
+EFL-197	OLP-0196	Input already consistently uses nsplus in midpoint equations.	Retained nsplus.
+EFL-198	OLP-0196	Input already restricts the quotient description to countable nonstandard models.	Retained scope and repaired malformed Persian countability adjectives.
+EFL-199	OLP-0196	Input already removes extra closing parenthesis.	Retained balanced third display.
+EFL-200	OLP-0196	Input already restricts predecessor to x≠nszero.	Retained restriction.
+EFL-188	OLP-0197	Input says every countable structure can be transported to any countably infinite domain.	Restricted structure to countably infinite; finite structures cannot be transported bijectively.
+EFL-189	OLP-0197	Input already uses g(n)=n−1 and x in the final set-builder.	Retained both correct formulas.
+EFL-176	OLP-0200	Input already uses H rather than undefined delta and square brackets in lexists.	Both correct expressions retained.
+EFL-172	OLP-0201	Input already transports P from M′1.	Retained M′1, whose signature contains the private predicate.
+EFL-174	OLP-0201	Input already enumerates expanded-language sentences L′1,L′2.	Retained both primes; maximality includes witness formulas.
+EFL-171	OLP-0202	Input already says sentences, but with malformed sentence-language compound.	Retained sentence scope, phrased جمله‌های زبان L∪{P}.
+EFL-179	OLP-0205	Input only asserts semantic dependence on a finite reduct.	Added E∈L(L′), required to regard E as a sentence over the finite vocabulary.
+EFL-180	OLP-0205	Input already places quantified F in L(L′) and defines fibre via membership in X.	Retained both fixes and all fibre displays.
+EFL-185	OLP-0206	Input already correctly calls D1 a sentence of abstract L.	Retained; only D2 is claimed first-order.
+EFL-186	OLP-0206	Input gives unrestricted LS and malformed شمارای مدل.	Restrict Γ to a countable vocabulary and say مدلی شمارا.
+EFL-181	OLP-0207	Input still conjoins all true formulas and calls the conjunction finite.	Choose one representative per rank-bounded equivalence class; use finite conjunction and finite disjunction, with empty cases explicit.
+EFL-182	OLP-0207	Input already states normality.	Retained normal-logic hypothesis.
+EFL-183	OLP-0207	Input still has ternary J(n,a,b) and J(n*−k,a,b).	Use J(m,n,a,b) for fixed pair m and rank n; final J(n*,n*−k,a,b).
+EFL-042	OLP-0211	Input already defines h(x+1) from h(x).	Retained forward recursion; no reversal introduced.
+EFL-032	OLP-0212	Input already has x_(n−1) in h inputs and Proj^n_i in projection name.	Both correct arities retained.
+EFL-039	OLP-0217	Input already calls x≤y کوچک‌تر یا مساوی.	Retained correct non-strict relation name.
+EFL-031	OLP-0218	Input already uses vec x in third case, and Persian already avoids Note than typo.	Retained correct vector and wording.
+EFL-040	OLP-0219	Division y by x already correct; input still says every witness z≤y.	Retained division direction and replaced universal-witness claim with existence of a bounded witness, explicitly treating x=y=0.
+EFL-044	OLP-0220	Input still nests the t-condition inside i-quantifier and omits divisibility of required prime factors.	Separated the two bounded quantifiers and added ∀i<len(v), p_i|v; supplied proof that the minimum is the intended canonical sequence code.
+EFL-045	OLP-0221	Input already describes distance at most n and cumulative levels≤n.	Retained; made path-distance unit edges explicit.
+EFL-035	OLP-0223	Input repeats false claim that repetitions cannot be computably avoided.	Replace with undecidability of deciding which arbitrary PR notations represent the same function; keep zero-function example. Verified primary Liu1960 printed400–401; source metadata/hash in EXTERNAL_SOURCES.tsv.
+EFL-029	OLP-0232	Both program arguments are already e rather than x; If you already translated correctly.	Retained all three corrections.
+EFL-030	OLP-0233	Input already calls the decoded three-argument function unary partial recursive.	Retained جزئی; no totality claim introduced.
+EFL-019	OLP-0234	Input already says universal for the partial computable functions, not total for them.	Retained correct claim while standardizing universal as همگانی.
+EFL-015	OLP-0239	Input already uses phi_e((z)_0) in the backward range argument and correct Persian for inputs for which.	Both corrections retained.
+EFL-021	OLP-0240	f tests len(z)=2, which admits noncanonical codes with extraneous prime factors.	f tests z=tuple((z)0,(z)1), so its domain is exactly K0.
+EFL-011	OLP-0242	Input already correctly uses T(d,x,h(x)), phi_d, and the d/e pair in the explanatory paragraph.	All corrected indices retained.
+EFL-025	OLP-0243	Input already has tuple(e,x), not tuple(x,e), and does not reproduce the two prose typos.	Correct order and prose retained.
+EFL-024	OLP-0244	Proof only says partial function g; exercise already correctly says a reduction of A toB without f:A→B.	Proof now explicitly says partial computable g; corrected exercise retained; source prose typo absent.
+EFL-012	OLP-0245	Input already correctly reduces K0toK in proof and exercise.	Direction retained, analogy to K0toK1 and resulting completeness explicit.
+EFL-013	OLP-0245	Input assigns existence of c.e. neither computable nor many-one complete sets to Friedberg/Muchnik in1950s.	Post1944 result distinguished from later Friedberg/Muchnik result for Turing completeness, following supplied corrected English patch.
+EFL-018	OLP-0246	g(w)=s(e,(w)0,(w)1) accepts noncanonical pair codes whenever their decoded computation halts.	Piecewise g tests exact canonical pairing and sends all other inputs to fixed indexa of the nowhere-defined function.
+EFL-026	OLP-0248	Input already has phi_s(e,x)(y)≈h_x(y).	Correct pointwise Kleene equality retained.
+EFL-007	OLP-0250	Input already has partialf and final f(e)-undefined case, but its opening goal still assumes an existing φ_f(e); final prose calls divergence a wrong answer.	Partial scope and all cases retained; opening goal is f(e)undefined or φ_f(e) notcharacteristic, and conclusion says no answer or wrong answer.
+EFL-014	OLP-0251	Input already has φ_e(y)≈g(e,y).	Correct Kleene equality retained.
+EFL-343	OLP-0254	Input already correctly says parents in plural.	Plural itself was correct; the larger living-room location is replaced under independently verified NEW-0254-Z3-LOCATION.
+EFL-344	OLP-0254	Colossus credited to Turing and colleagues; all earlier machines said to require rewiring.	Tommy Flowers credited for building Colossus for Bletchley Park; earlier programs could also be read from punched tape.
+EFL-345	OLP-0254	Head starts at leftmost tape square, conflicting with square1 convention.	Head starts immediately after end marker, at first input square or its blank position for empty input; initial state belongs to mechanism.
+EFL-346	OLP-0255	Input already says statezero, but table prose wrongly says newstate/newsymbol/direction while actual cells say newsymbol/newstate/direction.	Correct statezero retained; prose order now matches the unchanged table.
+EFL-339	OLP-0257	Input already appends finalblank in initial triple; explanation lacks the explicit empty-input reason.	Correct triple retained; right-of-marker direction and existence ofcell1 on emptyinput explicit.
+EFL-347	OLP-0258	Mover-combination exercise wrongly references the already-corrected direct doubler diagram.	References original tur/mac/rep ex:doubler, the machine actually combined with mover.
+EFL-337	OLP-0261	Input already restricts firstδ branch to definedδ(q,σ).	Correct nonoverlapping first/third branches retained.
+EFL-353	OLP-0270	A(x,y) was called a conjunction of جمله‌ها although x,y are free.	فرمول‌ها; the formula itself and its free variables preserved.
+EFL-354	OLP-0270	Input already has A(x′,y) in the positive left-move branch.	Correct written-cell exclusion retained; the zero-boundary A(0,y) branch unchanged.
+EFL-354	OLP-0271	Both positive-left frame clauses already use the written cell x′ or numeral l′.	Both correct formulas retained; state symbols additionally aligned by NEW-0271-LEFT-STATE-NAMES.
+EFL-360	OLP-0271	Input already says not halted before completing n steps and allows n≥0.	Correct inclusive-halting-time scope retained in the lemma, surrounding explanation and its later use.
+EFL-359	OLP-0272	E halts scanning the leftmost tape square, physical0.	E halts scanning square1, the first square of its output and the correct initial head position for D.
+EFL-354	OLP-0273	Input already has A(x′,y) and B(y′) in the positive-left branch.	Both retained exactly; origin branch already includes its B(y′).
+EFL-356	OLP-0273	Input used max(k+1,len w), which leaves the top input cell at the reflexive maximum when len w is larger.	Both prose and formula now use max(k,len w)+1, strictly beyond the whole input and all executed nonhalting steps.
+EFL-357	OLP-0273	Input already corrected q0,M″,T′ and E macro references, but still claimed B(0).	All existing corrections retained; B conclusions and the exercise explicitly require n>0.
+EFL-129	OLP-0276	Russell discovered the paradox in1902.	Russell discovered it in1901 and communicated it to Frege in1902; the earlier1902 inconsistency-notification reference is retained.
+EFL-134	OLP-0279	Source has A(n) twice instead of A_n(n).	Input already has A_n(n) at both sites; retained.
+EFL-135	OLP-0279	All extensions of Q are claimed undecidable and true in N.	Undecidability is restricted to consistent extensions; standard-model truth is asserted only for Q, PA and TA.
+EFL-122	OLP-0282	Primitive true/biconditional symbols have no code.	Under prvTrue/prvIff assign tuple(0,11)/tuple(0,12), preserving all earlier symbol codes.
+EFL-123	OLP-0283	The function-symbol index j in formation case3 is unquantified.	Quantify n,j,z explicitly; preserve the intended function-application equation.
+EFL-120	OLP-0284	Argument-list code z is incorrectly bounded by x; input already has len(z)=n.	Use z≤p_(k−1)^[k(x+1)] with k=len(x)>0; retain len(z)=n and standard positive arity.
+EFL-121	OLP-0284	Sent(x) tests only absence of free variables and therefore accepts nonformulas.	Conjoin Frm(x) to the bounded no-free-occurrence test.
+EFL-136	OLP-0647	Second equality justified only by induction; conclusion placed after zero case; converse stated without consistency.	Added axiom 5; moved universal conclusion after both cases; restricted representable→computable converse to consistent theories.
+EFL-140	OLP-0304	The Persian input already places thm:oconsis-q on the theorem.	Correct theorem label position preserved; definition and theorem wording improved.
+EFL-138	OLP-0311	Persian already says no consistent decidable extension of ZFC.	Consistency requirement retained explicitly in corollary.
+EFL-242	OLP-0324	The input already spells both occurrences of the object variable as \Obj{v_0}.	Both corrected occurrences retained; the two second-order quantified excluded-middle sentences and the explanatory open formula checked.
+EFL-244	OLP-0326	All three input assignment-update displays already use the fixed modified variable followed by evaluation at y.	Retained s[m/x](y), s[R/X](y), and s[f/u](y); checked the selected-variable and other-variable cases.
+EFL-241	OLP-0329	The input already defines f(m_k)=m_k at the terminal member of a finite enumeration.	Terminal-value clause retained; forward Count proof checked for finite and infinite enumerations.
+EFL-233	OLP-0331	The input downward Löwenheim–Skolem summary omitted the countability hypothesis on the language.	Added explicitly that Gamma consists of sentences in a countable language before the infinite-model premise.
+EFL-234	OLP-0332	Input already has the corrected recurrence u(w′)=u(w)′ beneath forall w.	Retained and checked recurrence for every argument w, not merely the fixed input x.
+EFL-231	OLP-0334	Input already bounds the exponents occurring in finite Gamma_0 and takes k≥1; A^{≥k} remains an element of the full Gamma.	Retained this mathematically valid refinement. The patch suggestion replacing both memberships by Gamma_0 cannot be copied literally when Gamma_0 is empty or contains only ¬Inf; the retained version handles both cases.
+EFL-235	OLP-0340	Input already names subsets of s(X), not s(Z), and has grammatical explanation of the last conjunct.	Retained correct s(X), standardized conjunct terminology, made Aleph0 countably infinite explicit.
+EFL-236	OLP-0340	Input already expands the corrected idea: unique codes plus a total injective map from the domain into Y, additionally onto Y.	Retained the existing equivalent expanded correction. Unique coding gives |Y|=continuum; the bijection gives |domain|=|Y|. This is equivalent to the shorter proposed Cont(Y)+injection formulation.
+EFL-237	OLP-0340	Input already contains the missing closing parenthesis in Pow(Y,R,X).	Balanced Pow formula retained unchanged.
+EFL-152	OLP-0391	Input quantified only variables occurring in A and did not limit A or the corollary to the four controlled connectives.	Every propositional variable is now Boolean-valued; formulas, and the dependent corollary, are restricted to the shared four-connective fragment. This also keeps v a legitimate global classical valuation.
+EFL-153	OLP-0391	Input used pAssign v Entails Gamma and pAssign v Entails/ B for satisfaction by one valuation.	Replaced them by pSat{v}{Gamma}[Log L] and pSat/{v}{B}[Log L], as the supplied errata patch requires.
+EFL-154	OLP-0397	Input already has C in the second conjunct position in both the false and true induction cases.	Retained both corrected C occurrences; checked the semantic alternatives for false conjunction and both prerequisites for true conjunction.
+EFL-155	OLP-0397	Input called the two-designated-value Lukasiewicz matrix RM3 and omitted the separate RM3 conditional/falsity interpretation.	Inserted the exact supplied RM3 conditional table and falsity=F, and clarified the preceding transition so changing designation alone is not identified with RM3.
+EFL-157	OLP-0397	Input already gives separate T/F atomic cases rather than equating v(p) and vprime(p) for all values.	Retained the correct case split and checked the U counterexample to the English equality.
+EFL-151	OLP-0652	Input already uses the explicit local target [mvl][seq][prf]{prop:incons}.	Retained that target, which resolves to the immediately preceding local proposition; it is equivalent in destination to the supplied short-reference repair.
+EFL-224	OLP-0416	All three supplied repairs already occur in input: prvNot tag, final negation citation mSat(M,_,w), and iff in the first line of the biconditional case.	Retained each repair and checked the complete eight-case modal-free induction. The negation case uses the modal truth clause at its last step; the iff case tests matching truth values.
+EFL-223	OLP-0418	The input already writes the singleton countermodel as the ordered tuple tuple{Wprime,Rprime,Vprime}.	Retained the ordered tuple and checked Wprime nonempty, Rprime empty and Vprime(p) empty, giving the claimed local counterexample.
+EFL-211	OLP-0421	Input already specifies R=empty in the singleton example and R={(u,v),(v,u)}, with u unequal v, in the two-world example.	Retained all these conditions; checked both models and the induction establishing equal truth values and every T instance in the irreflexive two-cycle.
+EFL-210	OLP-0423	Input already includes [w] on BoxA in the seriality case and puts the closing prose parenthesis outside the V(q)=empty math span.	Retained both supplied corrections and checked every step of the five correspondence arguments.
+EFL-212	OLP-0426	Input already includes the assignment[s] on the satisfaction claim in the reflexivity example.	Retained[s] and checked the complete assignment-dependent argument; also made its chosen successor set explicitly depend on s(x).
+EFL-213	OLP-0426	Input already has ltrue in the prvTrue induction case.	Retained the true case and checked all ten standard-translation clauses.
+EFL-214	OLP-0426	The proof still writes the first-order expansion Mprime using mModel.	Changed the occurrence to Struct{Mprime}, matching its first-order domain, predicate interpretations and satisfaction relation.
+EFL-216	OLP-0471	"هر منطق موجهاتی چنین حساب سکوئنتی ندارد. حتی~$\Log{S5}$، که از نظر
+معناشناختی ساده است (می‌توان آن را بی‌هیچ استفاده‌ای از روابط
+دسترسی‌پذیری تعریف کرد)، حساب سکوئنتیِ حاصل از~$\Log{LK}$ که بدون
+قاعده‌ی~\Cut{} کامل باشد شناخته‌شده نیست. بااین‌حال، این منطق حساب
+\emph{فراسکوئنت} کامل و بدون برش دارد."	"هر منطق موجهاتی چنین حساب سکوئنتی ندارد. حتی~$\Log{S5}$، که از نظر
+معناشناختی ساده است (می‌توان آن را بدون استفاده از روابط دسترسی تعریف
+کرد)، در حساب سکوئنتی که در ادامه از~$\Log{LK}$ به دست می‌آید، بدون
+قاعده‌ی~\Cut{} کامل نیست. حساب‌های سکوئنت بدون برش برای این منطق به
+قواعد یا ابزارهای بیشتری نیاز دارند. بااین‌حال، این منطق یک حساب
+\emph{فراسکوئنت} کامل و بدون برش دارد."
+EFL-221	OLP-0473	Both relevant steps already labelled \LeftR{\lnot} in supplied Persian.	Both \LeftR{\lnot} corrections retained; derivation checked.
+EFL-217	OLP-0474	All six logic-table rows list only Box as the basic modal rule.	Each row now uses the supplied branch tag conditionals to list Box and/or Diamond according to the active primitive operators.
+EFL-219	OLP-0474	\RightLabel{\RightR{\Exchange}} above a permutation on the left.	\RightLabel{\LeftR{\Exchange}}.
+EFL-003	OLP-0483	یاکو هینتیکا (Jaakko Hintikka), already correct.	Correct name retained.
+EFL-004	OLP-0484	The denumerable-set phrase was already singular in Persian; its following propositional-variable plural was malformed.	Correct singular شمارای نامتناهی retained; متغیرهای گزاره‌ای now grammatical. EFL-004 explicitly notes this secondary file.
+EFL-002	OLP-0488	Both agent quantifiers already use a ∈ G.	Correct G retained; all forth/back witnesses compared with English branch.
+EFL-004	OLP-0489	Persian already includes the prvIff connective and correct denumerable-set phrase; English knowledge spelling typo not reproduced.	Existing biconditional item retained and checked against formation clause; plural grammar repaired to متغیرهای گزاره‌ای.
+EFL-005	OLP-0490	Input Persian already distinguishes the p restriction (worlds w1,w3) from p ∧ ¬K_b p restriction (w1 only), and shows K_b p true afterward.	Correct distinct-model argument retained. Both updated relations checked: b has only the reflexive successor at retained w1, making the announcement content false after its announcement.
+EFL-141	OLP-0496	Input already says construction of A_1∧A_2 and the pair N_1,N_2; it does not repeat the English A_1∧A_1 or missing of.	Retained both mathematically correct input clauses and their formulas.
+EFL-143	OLP-0649	\mModel{M}{!A}[w]	\mSat{M}{!A}[w]
+EFL-144	OLP-0510	Input already replaces the unsound atom-only quotient by full subformula filtration and a restricted preservation lemma.	Retained and independently verified the complete corrected proof and exercise.
+EFL-048	OLP-0519	Input already uses شرطی مادی for the English material condition typo.	Retained the correct conditional term.
+EFL-287	OLP-0533	Input already has عضو خود نیستند.	Preserved correct non-self-membership and verified against the displayed Russell condition.
+EFL-288	OLP-0533	Input already has پذیرش اصل دور باطل.	Preserved acceptance, consistent with the quotation and subsequent construction.
+EFL-276	OLP-0551	Input already says برد f برابر B_b2.	Preserved the corrected range statement; its use is checked against f:A_a2→B_b2.
+EFL-284	OLP-0559	\olref[sfr][infinite][dedekind]{sec}	\olref[sfr][infinite][induction]{sec}; verified recursion equations in dedekind-induction.tex.
+EFL-286	OLP-0560	The input already includes x=emptyset in the first ξ case.	Retained the empty-function case, all mathematical cases, and the already corrected input comments.
+EFL-283	OLP-0562	The input already uses B in the bound defining β.	Retained B, the particular member of D selected by Foundation; lowercase b would be unbound here.
+EFL-285	OLP-0564	The input already concludes rank(x)∈α, using x∉V_rank(x), rather than contradicting x∈Vα.	Kept the valid corrected reverse implication and checked the accompanying exercise in full.
+EFL-280	OLP-0572	Input already introduces a weaker formulation of Reflection.	Preserved بازتاب; this is not an introduction of a purported weaker Replacement schema.
+EFL-282	OLP-0572	Input already removes the extra μ-condition parenthesis and writes union_m S_m.	Retained both corrections; the bound and summand use the same m, equivalently the errata patch’s n/n.
+EFL-277	OLP-0573	The Persian input already relativizes the inner stage assertion to M.	Kept exponent M; the newly explicit nonempty qualification follows the same outer relativization.
+EFL-278	OLP-0573	The input already replaces arbitrary transitive sets with stages in ψ, the proof and the exercise.	Preserved this valid stronger repair: stages are transitive and potent. Added the precise upward-absoluteness justification and nonempty-domain condition; did not revert to the false arbitrary-transitive assertion.
+EFL-271	OLP-0576	The input already attributes recursive uniqueness to transfinite recursion instead of ordinal representation.	Retained the valid recursion explanation and made the direct transfinite-induction uniqueness argument explicit.
+EFL-275	OLP-0578	The input still uses a least strict upper bound for the general limit clause.	Replaced that limit clause by ordinary union, including factor0; kept the valid strict-supremum computation for positive factor2.
+EFL-273	OLP-0579	The input already has finfun(β,α) in the ordinal-power definition and exercise, and finfun(γ,α) in the illustrative sentence.	Retained all three consistent argument orders; finfun(domain,codomain) remains defined by functions from its first argument to its second.
+EFL-274	OLP-0579	The input’s unrestricted limit union still gives0^ω=1.	Restricted that union clause to nonzero base and added the zero-base limit equation, preserving0^0=1 and the successor rule.
+EFL-254	OLP-0584	Input already correctly glosses the cardinal of A, rather than A, as not being a natural number.	Preserved the valid input correction; it is equivalent to A not being equinumerous with any natural number.
+EFL-248	OLP-0589	Input already maps f to the ordered pair of its two restrictions.	Preserved the ordered pair; a product of functions is not the required member of the codomain.
+EFL-249	OLP-0589	Input already gives f* the Cartesian-product domain b×c.	Preserved the actual set domain, rather than the equinumerous cardinal product.
+EFL-250	OLP-0589	Input already cites cantorcor at the late strict inequality, and also uses it in the earlier weak bound.	Preserved both valid input citations; treated the late one as citation precision, not a newly false theorem.
+EFL-251	OLP-0589	Input already restricts the finite exponent to0<n<ω.	Retained the positive-exponent restriction and made induction on positive n explicit in prose.
+EFL-246	OLP-0590	The input induction still covers finite cardinals, which cannot be alephs, and lacks the omega base case.	Restricted the induction and all three union index sets to infinite cardinals, added a=omega, and explained that an infinite successor cardinal has infinite predecessor. Kept the input’s correct strict-monotonicity uniqueness paragraph.
+EFL-247	OLP-0590	The input already assumes a infinite and1≤b<a.	Preserved those valid conditions, equivalent to the proposed positive-exponent restriction.
+EFL-252	OLP-0591	Input already starts tau0 at the successor cardinal of|A|, rather than|A|.	Preserved the valid stronger input repair. It guarantees tau(A)≥tau0(A)>|A|; ordinal successor is sufficient but is not required.
+EFL-253	OLP-0591	Input still calls every W value a beth fixed point although W0=0.	Excepted W0 from the fixed-point claim, and separately preserved the valid width=height claim at0 because V0 is empty.
+EFL-263	OLP-0594	The input already explicitly chooses A={emptyset} before discussing all equinumerous singletons.	Preserved that restriction; no blanket nonexistence claim is made for empty A.
+EFL-260	OLP-0595	Input already uses B⊆A in the transitivity proof.	Preserved the correct carrier condition.
+EFL-261	OLP-0595	Input still reuses alpha as a bound comparison variable and as dom f.	Renamed the bound variables gamma,delta and explicitly restricted gamma∈delta∈alpha, so all function arguments lie in dom f.
+EFL-257	OLP-0597	The input still describes the Feferman–Levy union as having the ordinal cardinal beth1.	Changed this to equinumerosity with P(omega); without Choice that powerset need not be well-orderable.
+EFL-258	OLP-0597	The input already correctly uses A_i under union_(i<n).	Preserved the corrected index and checked the finite-sum bound, including n=0.
+EFL-256	OLP-0599	The input tangent formula already has the correct number of closing parentheses.	Preserved that formula and independently checked it is a bijection(0,1)→R.
+EFL-264	OLP-0600	The input already uses rotationsgroup_1 instead of undefined R1.	Preserved the correct group index.
+EFL-265	OLP-0600	The free-group claim still lacks the restriction on the number of generators.	Added two or more generators; the cyclic rank-one group cannot have a finite paradoxical decomposition.
+EFL-266	OLP-0600	The input already removes the countable fixed-point set and describes its subsequent absorption.	Preserved the entire corrected discussion and independently checked a two-piece absorption construction in evidence_choice_reproof.md.
+EFL-267	OLP-0600	The input invokes nonnegativity in the proof but does not include it in the definition.	Made mu(E)>=0 explicit, and scoped the real-valued definition to the finite measures used here.
+EFL-269	OLP-0600	Both proof quantifiers already range over the rotation group rather than C.	Preserved both corrected ranges.
+EFL-270	OLP-0600	The input already uses rational multiples of a full turn, and its first half consists of group rotations with angle in[0,pi).	Preserved this correct formulation; checked closure, inverses modulo a turn and the bijective doubling map on each half.
+EFL-300	OLP-0718	The input already says the natural numbers from0 through n, rather than the first n numbers.	Preserved the corrected inclusive endpoint and the0-through0 base case.
+EFL-301	OLP-0718	The input already expands k(k+1) to k²+k.	Preserved the correct polynomial calculation and checked every equality.
+EFL-158	OLP-0616	The input already uses P(l) in the universally bounded l<0 formula.	Preserved the correct bound-variable occurrence. Both P(0) and P(l) would be vacuously true under l<0; this is a schema-variable correction, not a counterexample to vacuous truth.
+EFL-159	OLP-0618	The input still allows the empty string in the strict opening-bracket surplus lemma and says a letter has no proper initial segment.	Restricted the relevant definition, proposition and proof to nonempty proper initial segments. The ordinary empty initial segment is not asserted to have a positive bracket surplus.
+EFL-118	OLP-0635	The Persian display already had 0 < |x-c| < delta, but its prose restatement still allowed x=c.	Retained the corrected display and changed the prose/inline condition to x≠c and 0<|x-c|<delta.
+EFL-119	OLP-0636	The Persian already says به‌طور پیوسته, not smoothly.	Retained به‌طور پیوسته, distinguishing continuity from smoothness.
+EFL-116	OLP-0639	The corrected Persian already quantifies x over the unit line, not the unit square.	Retained x\in\unitline in the definition of h; both h and every h_n have that domain.

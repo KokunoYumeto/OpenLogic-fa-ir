@@ -7,127 +7,132 @@
 \begin{document}
 
 \olfileid{fol}{syn}{sem}
-\olsection{مفاهیم معناشناختی}
+\olsection{مفاهیم معنایی}
 
 \begin{explain}
-با داشتن تعریف !!{structure}s برای زبان‌های مرتبهٔ اول، می‌توانیم برخی
-ویژگی‌ها و روابط معناشناختی بنیادی میان جمله‌ها را تعریف کنیم. ساده‌ترین
+با داشتن تعریف ساختارها برای زبان‌های مرتبه‌ی اول، می‌توانیم برخی
+خواص و روابط معنایی بنیادی میان جمله‌ها را تعریف کنیم. ساده‌ترین
 آن‌ها مفهوم \emph{اعتبار} یک جمله است. جمله هنگامی معتبر است که در هر
-!!{structure} ارضا شود. جمله‌های معتبر مستقل از چگونگی تعبیر نمادهای
+ساختار ارضا شود. جمله‌های معتبر مستقل از چگونگی تفسیر نمادهای
 غیرمنطقیِ درونشان ارضا می‌شوند. ازاین‌رو جمله‌های معتبر را \emph{صدق‌های
-منطقی} نیز می‌نامند---آن‌ها در هر !!{structure} صادق، یعنی ارضاشده، هستند؛
-پس صدقشان فقط به نمادهای منطقیِ درونشان و !!{structure} نحوی‌شان بستگی
-دارد، نه به نمادهای غیرمنطقی یا تعبیر آن‌ها.
+منطقی} نیز می‌نامند؛ آن‌ها در هر ساختار صادق، یعنی ارضاشده، هستند؛
+پس صدقشان فقط به نمادهای منطقیِ درونشان و ساختار نحوی‌شان بستگی
+دارد، نه به نمادهای غیرمنطقی یا تفسیر آن‌ها.
 \end{explain}
 
 \begin{defn}[اعتبار]
-جملهٔ $!A$ \emph{معتبر} است، $\Entails !A$، اگر و تنها اگر برای هر
-!!{structure}~$\Struct M$، $\Sat{M}{!A}$.
+جمله‌ی $!A$ \emph{معتبر} است، $\Entails !A$، اگر و تنها اگر برای هر
+ساختار~$\Struct M$، $\Sat{M}{!A}$ برقرار باشد.
 \end{defn}
 
-\begin{defn}[استلزام]
-مجموعهٔ جمله‌های~$\Gamma$ جملهٔ~$!A$ را \emph{نتیجه می‌دهد}،
-$\Gamma \Entails !A$، اگر و تنها اگر برای هر !!{structure}~$\Struct M$
-که $\Sat{M}{\Gamma}$، داشته باشیم $\Sat{M}{!A}$.
+\begin{defn}[نتیجه‌ی منطقی]
+مجموعه‌ی جمله‌های~$\Gamma$ جمله‌ی~$!A$ را \emph{نتیجه می‌دهد}،
+$\Gamma \Entails !A$، اگر و تنها اگر برای هر ساختار~$\Struct M$
+که $\Sat{M}{\Gamma}$ در آن برقرار است، داشته باشیم $\Sat{M}{!A}$.
 \end{defn}
 
 
 \begin{defn}[ارضاپذیری]
-مجموعهٔ جمله‌های~$\Gamma$ \emph{ارضاپذیر} است هرگاه برای یک
-!!{structure}~$\Struct M$، $\Sat{M}{\Gamma}$. اگر $\Gamma$ ارضاپذیر
+مجموعه‌ی جمله‌های~$\Gamma$ \emph{ارضاپذیر} است اگر دست‌کم یک
+ساختار~$\Struct M$ وجود داشته باشد که $\Sat{M}{\Gamma}$ در آن برقرار باشد. اگر $\Gamma$ ارضاپذیر
 نباشد، \emph{ارضاناپذیر} نامیده می‌شود.
 \end{defn}
 
+در این بخش، اگر نمادهای صدق و کذب را به‌صورت اختصاری به کار ببریم،
+برای آن‌ها تعریف‌های بسته انتخاب می‌کنیم. با بستن همه‌ی متغیرهای آزادِ فصل
+یک فرمول و نقیضش با سورهای عمومی، جمله‌ای همیشه‌درست به دست می‌آید؛
+نقیض آن جمله را به‌عنوان جمله‌ی همواره کاذب انتخاب می‌کنیم.
+
 \begin{prop}
-جملهٔ $!A$ معتبر است اگر و تنها اگر برای هر مجموعهٔ جمله‌ها چون~$\Gamma$،
-$\Gamma \Entails !A$.
+جمله‌ی $!A$ معتبر است اگر و تنها اگر برای هر مجموعه‌ی جمله‌ها مانند~$\Gamma$،
+$\Gamma \Entails !A$ برقرار باشد.
 \end{prop}
 
 \begin{proof}
-برای جهت پیش‌روی، بگذارید $!A$ معتبر و $\Gamma$ مجموعه‌ای از جمله‌ها باشد.
-بگذارید $\Struct M$ یک !!a{structure} باشد که $\Sat{M}{\Gamma}$. چون $!A$
-معتبر است، $\Sat{M}{!A}$؛ پس $\Gamma \Entails !A$.
+برای جهت مستقیم، فرض کنید $!A$ معتبر باشد و $\Gamma$ مجموعه‌ای از جمله‌ها باشد.
+فرض کنید $\Struct M$ ساختاری باشد که $\Sat{M}{\Gamma}$ در آن برقرار است. چون $!A$
+معتبر است، $\Sat{M}{!A}$ برقرار است؛ پس $\Gamma \Entails !A$ برقرار است.
 
-برای عکس نقیض جهت بازگشت، بگذارید $!A$ نامعتبر باشد؛ پس
-!!a{structure}~$\Struct M$ای وجود دارد که $\Sat/{M}{!A}$. اگر
-$\Gamma = \{ \ltrue \}$، چون $\ltrue$ معتبر است، $\Sat{M}{\Gamma}$.
-بنابراین !!a{structure}~$\Struct M$ای وجود دارد که $\Sat{M}{\Gamma}$، اما
-$\Sat/{M}{!A}$؛ پس $\Gamma$ فرمول $!A$ را نتیجه نمی‌دهد.
+برای عکس نقیض جهت عکس، فرض کنید $!A$ نامعتبر باشد؛ پس
+ساختاری مانند~$\Struct M$ وجود دارد که $\Sat/{M}{!A}$ در آن برقرار است. اگر
+$\Gamma = \emptyset$ باشد، هر ساختاری این مجموعه را ارضا می‌کند؛ پس $\Sat{M}{\Gamma}$ برقرار است.
+بنابراین ساختاری مانند~$\Struct M$ وجود دارد که $\Sat{M}{\Gamma}$ در آن برقرار است، اما
+$\Sat/{M}{!A}$ نیز برقرار است؛ پس $\Gamma$ جمله‌ی $!A$ را نتیجه نمی‌دهد.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:entails-unsat}
-$\Gamma \Entails !A$ اگر و تنها اگر $\Gamma \cup \{\lnot !A\}$
+$\Gamma \Entails !A$ برقرار است اگر و تنها اگر $\Gamma \cup \{\lnot !A\}$
 ارضاناپذیر باشد.
 \end{prop}
 
 \begin{proof}
-برای جهت پیش‌روی، فرض کنید $\Gamma \Entails !A$ و برخلاف مطلوب فرض کنید
-!!a{structure}~$\Struct M$ای وجود دارد که $\Sat{M}{\Gamma
-  \cup \{ \lnot !A \}}$. چون $\Sat{M}{\Gamma}$ و
-$\Gamma \Entails !A$، داریم $\Sat{M}{!A}$. نیز چون
-$\Sat{M}{\Gamma\cup \{ \lnot !A \}}$، داریم $\Sat{M}{\lnot !A}$؛ پس هم
-$\Sat{M}{!A}$ و هم $\Sat/{M}{!A}$، که تناقض است. بنابراین چنین
-!!{structure}~$\Struct M$ای نمی‌تواند وجود داشته باشد؛ پس
+برای جهت مستقیم، فرض کنید $\Gamma \Entails !A$ برقرار باشد و برای رسیدن به تناقض فرض کنید
+ساختاری مانند~$\Struct M$ وجود دارد که $\Sat{M}{\Gamma
+  \cup \{ \lnot !A \}}$ در آن برقرار است. چون $\Sat{M}{\Gamma}$ و
+$\Gamma \Entails !A$ هر دو برقرارند، داریم $\Sat{M}{!A}$. نیز چون
+$\Sat{M}{\Gamma\cup \{ \lnot !A \}}$ برقرار است، داریم $\Sat{M}{\lnot !A}$؛ پس هم
+$\Sat{M}{!A}$ و هم $\Sat/{M}{!A}$ برقرارند، که تناقض است. بنابراین چنین
+ساختاری مانند~$\Struct M$ نمی‌تواند وجود داشته باشد؛ پس
 $\Gamma \cup \{ \lnot !A \}$ ارضاناپذیر است.
 
-برای جهت بازگشت، فرض کنید $\Gamma \cup \{ \lnot !A \}$ ارضاناپذیر باشد.
-پس برای هر !!{structure}~$\Struct M$، یا $\Sat/{M}{\Gamma}$ یا
-$\Sat{M}{!A}$. بنابراین برای هر !!{structure}~$\Struct M$ که
-$\Sat{M}{\Gamma}$، داریم $\Sat{M}{!A}$؛ پس $\Gamma \Entails !A$.
+برای جهت عکس، فرض کنید $\Gamma \cup \{ \lnot !A \}$ ارضاناپذیر باشد.
+پس برای هر ساختار~$\Struct M$، یا $\Sat/{M}{\Gamma}$ یا
+$\Sat{M}{!A}$ برقرار است. بنابراین برای هر ساختار~$\Struct M$ که
+$\Sat{M}{\Gamma}$ در آن برقرار است، داریم $\Sat{M}{!A}$؛ پس $\Gamma \Entails !A$.
 \end{proof}
 
 \begin{prob}
 \begin{enumerate}
-\item نشان دهید $\Gamma \Entails \lfalse$ اگر و تنها اگر $\Gamma$
+\item نشان دهید $\Gamma \Entails \lfalse$ برقرار است اگر و تنها اگر $\Gamma$
 ارضاناپذیر باشد.
-\item نشان دهید $\Gamma \cup \{!A\} \Entails \lfalse$ اگر و تنها اگر
-$\Gamma \Entails \lnot !A$.
-\item فرض کنید $c$ در $!A$ یا $\Gamma$ رخ ندهد. نشان دهید
-  $\Gamma \Entails \lforall[x][!A]$ اگر و تنها اگر $\Gamma \Entails
-  \Subst{!A}{c}{x}$.
+\item نشان دهید $\Gamma \cup \{!A\} \Entails \lfalse$ برقرار است اگر و تنها اگر
+$\Gamma \Entails \lnot !A$ برقرار باشد.
+\item فرض کنید متغیرهای آزاد $!A$ به $x$ محدود باشند و $c$ در $!A$ یا $\Gamma$ رخ ندهد. نشان دهید
+  $\Gamma \Entails \lforall[x][!A]$ برقرار است اگر و تنها اگر $\Gamma \Entails
+  \Subst{!A}{c}{x}$ برقرار باشد.
 \end{enumerate}
 \end{prob}
 
 \begin{prop}
-اگر $\Gamma \subseteq \Gamma'$ و $\Gamma \Entails !A$، آنگاه
-$\Gamma' \Entails !A$.
+اگر $\Gamma \subseteq \Gamma'$ باشد و $\Gamma \Entails !A$ برقرار باشد، آنگاه
+$\Gamma' \Entails !A$ برقرار است.
 \end{prop}
 
 \begin{proof}
-فرض کنید $\Gamma \subseteq \Gamma'$ و $\Gamma \Entails !A$. بگذارید
-$\Struct M$ ساختاری باشد که $\Sat{M}{\Gamma'}$؛ آنگاه
-$\Sat{M}{\Gamma}$، و چون $\Gamma \Entails !A$، نتیجه می‌گیریم
-$\Sat{M}{!A}$. پس هرگاه $\Sat{M}{\Gamma'}$، داریم $\Sat{M}{!A}$؛
-بنابراین $\Gamma' \Entails !A$.
+فرض کنید $\Gamma \subseteq \Gamma'$ باشد و $\Gamma \Entails !A$ برقرار باشد. فرض کنید
+$\Struct M$ ساختاری باشد که $\Sat{M}{\Gamma'}$ در آن برقرار است؛ آنگاه
+$\Sat{M}{\Gamma}$ برقرار است و چون $\Gamma \Entails !A$ برقرار است، نتیجه می‌گیریم
+$\Sat{M}{!A}$ برقرار است. پس هرگاه $\Sat{M}{\Gamma'}$ برقرار باشد، داریم $\Sat{M}{!A}$؛
+بنابراین $\Gamma' \Entails !A$ برقرار است.
 \end{proof}
 
 
-\begin{thm}[قضیهٔ استنتاج معناشناختی]
+\begin{thm}[قضیه‌ی استنتاج معنایی]
 \ollabel{thm:sem-deduction}
-$\Gamma \cup \{!A\} \Entails !B$ اگر و تنها اگر
-$\Gamma \Entails !A \lif !B$.
+$\Gamma \cup \{!A\} \Entails !B$ برقرار است اگر و تنها اگر
+$\Gamma \Entails !A \lif !B$ برقرار باشد.
 \end{thm}
 
 \begin{proof}
-برای جهت پیش‌روی، بگذارید $\Gamma \cup \{ !A \} \Entails !B$ و
-$\Struct M$ یک !!a{structure} باشد که $\Sat{M}{\Gamma}$. اگر
-$\Sat{M}{!A}$، آنگاه $\Sat{M}{\Gamma \cup \{ !A \} }$؛ پس چون
+برای جهت مستقیم، فرض کنید $\Gamma \cup \{ !A \} \Entails !B$ برقرار باشد و
+$\Struct M$ ساختاری باشد که $\Sat{M}{\Gamma}$ در آن برقرار است. اگر
+$\Sat{M}{!A}$ برقرار باشد، آنگاه $\Sat{M}{\Gamma \cup \{ !A \} }$ برقرار است؛ پس چون
 $\Gamma \cup \{ !A \}$ فرمول $!B$ را نتیجه می‌دهد، به
-$\Sat{M}{!B}$ می‌رسیم. بنابراین $\Sat{M}{!A \lif !B}$؛ پس
-$\Gamma \Entails !A \lif !B$.
+$\Sat{M}{!B}$ می‌رسیم. بنابراین $\Sat{M}{!A \lif !B}$ برقرار است؛ پس
+$\Gamma \Entails !A \lif !B$ برقرار است.
 
-برای جهت بازگشت، بگذارید $\Gamma \Entails !A \lif !B$ و $\Struct M$
-یک !!a{structure} باشد که $\Sat{M}{\Gamma \cup \{ !A
-  \}}$. آنگاه $\Sat{M}{\Gamma}$؛ پس $\Sat{M}{!A \lif !B}$، و چون
-$\Sat{M}{!A}$، داریم $\Sat{M}{!B}$. بنابراین هرگاه
-$\Sat{M}{\Gamma \cup \{ !A \} }$، داریم $\Sat{M}{!B}$؛ پس
-$\Gamma \cup \{ !A \} \Entails !B$.
+برای جهت عکس، فرض کنید $\Gamma \Entails !A \lif !B$ برقرار باشد و $\Struct M$
+ساختاری باشد که $\Sat{M}{\Gamma \cup \{ !A
+  \}}$ در آن برقرار است. آنگاه $\Sat{M}{\Gamma}$ برقرار است؛ پس $\Sat{M}{!A \lif !B}$ برقرار است و چون
+$\Sat{M}{!A}$ برقرار است، داریم $\Sat{M}{!B}$. بنابراین هرگاه
+$\Sat{M}{\Gamma \cup \{ !A \} }$ برقرار باشد، داریم $\Sat{M}{!B}$؛ پس
+$\Gamma \cup \{ !A \} \Entails !B$ برقرار است.
 \end{proof}
 
 \begin{prop}\ollabel{prop:quant-terms}
-  بگذارید $\Struct{M}$ یک !!a{structure}، $!A(x)$ یک !!a{formula} با یک
-  متغیر آزاد~$x$ و $t$ یک ترم بسته باشد. آنگاه:
+  فرض کنید $\Struct{M}$ یک ساختار باشد، $!A(x)$ فرمولی با یک
+  متغیر آزاد~$x$ باشد و $t$ یک ترم بسته باشد. آنگاه:
   \begin{tagenumerate}{prvEx,prvAll}
     \tagitem{prvEx}{$!A(t) \Entails \lexists[x][!A(x)]$}{}
     \tagitem{prvAll}{$\lforall[x][!A(x)] \Entails !A(t)$}{}
@@ -137,20 +142,20 @@ $\Gamma \cup \{ !A \} \Entails !B$.
 \begin{proof}
   \begin{tagenumerate}{prvEx,prvAll}
     \tagitem{prvEx}{%
-      \iftag{probEx}{تمرین.}{فرض کنید $\Sat{M}{!A(t)}$. بگذارید $s$
-        گمارش متغیری باشد که $s(x) = \Value{t}{M}$. چون $!A(t)$ یک
-        !!a{sentence} است، $\Sat{M}{!A(t)}[s]$. بنا بر
-        \olref[ext]{prop:ext-formulas}، $\Sat{M}{!A(x)}[s]$. بنا بر
+      \iftag{probEx}{اثبات این مطلب تمرین است.}{فرض کنید $\Sat{M}{!A(t)}$ برقرار باشد. فرض کنید $s$
+        انتساب متغیری باشد که $s(x) = \Value{t}{M}$ باشد. چون $!A(t)$ یک
+        جمله است، $\Sat{M}{!A(t)}[s]$ برقرار است. بنا بر
+        \olref[ext]{prop:ext-formulas}، $\Sat{M}{!A(x)}[s]$ برقرار است. بنا بر
         \olref[ass]{prop:sat-quant}،
-        $\Sat{M}{\lexists[x][!A(x)]}$.}}{}
+        $\Sat{M}{\lexists[x][!A(x)]}$ برقرار است.}}{}
     \tagitem{prvAll}{%
-      \iftag{probAll}{تمرین.}{فرض کنید
-        $\Sat{M}{\lforall[x][!A(x)]}$. بگذارید $s$ گمارش متغیری باشد که
-        $s(x) = \Value{t}{M}$. بنا بر \olref[ass]{prop:sat-quant}،
-        $\Sat{M}{!A(x)}[s]$. بنا بر \olref[ext]{prop:ext-formulas}،
-        $\Sat{M}{!A(t)}[s]$. بنا بر
+      \iftag{probAll}{اثبات این مطلب تمرین است.}{فرض کنید
+        $\Sat{M}{\lforall[x][!A(x)]}$ برقرار باشد. فرض کنید $s$ انتساب متغیری باشد که
+        $s(x) = \Value{t}{M}$ باشد. بنا بر \olref[ass]{prop:sat-quant}،
+        $\Sat{M}{!A(x)}[s]$ برقرار است. بنا بر \olref[ext]{prop:ext-formulas}،
+        $\Sat{M}{!A(t)}[s]$ برقرار است. بنا بر
         \olref[ass]{prop:sentence-sat-true}، چون $!A(t)$ یک
-        !!a{sentence} است، $\Sat{M}{!A(t)}$.}}{}
+        جمله است، $\Sat{M}{!A(t)}$ برقرار است.}}{}
   \end{tagenumerate}
 \end{proof}
 

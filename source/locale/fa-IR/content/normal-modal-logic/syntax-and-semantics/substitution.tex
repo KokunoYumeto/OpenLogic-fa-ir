@@ -10,17 +10,17 @@
 
 \olsection{جانشینی هم‌زمان}
 
-یک \emph{نمونه} از !!a{formula}~$!A$ حاصل جایگزین‌کردن همهٔ رخدادهای
-!!a{propositional variable} در~$!A$ با !!{formula} دیگری است. بارها به
-نمونه‌های !!{formula} اشاره خواهیم کرد، چه در بحث اعتبار و چه در بحث
-!!{derivability}. ازاین‌رو، سودمند است این مفهوم را دقیقاً تعریف کنیم.
+یک \emph{نمونه} از فرمول~$!A$ حاصل جانشین کردن فرمولی به جای هر یک
+از یک یا چند متغیر گزاره‌ای در~$!A$ است؛ همه‌ی رخدادهای هر متغیر را
+با همان فرمول جایگزین می‌کنیم و این جانشینی‌ها را هم‌زمان انجام می‌دهیم. بارها به
+نمونه‌های فرمول اشاره خواهیم کرد، چه در بحث اعتبار و چه در بحث
+اشتقاق‌پذیری. از این رو، سودمند است این مفهوم را دقیقاً تعریف کنیم.
 
 \begin{defn}\ollabel{def:subst-inst}
-  فرض کنید~$!A$ یک !!{formula} موجهاتی باشد که همهٔ !!{propositional
-    variable}های آن در میان~$p_1$، \dots، $p_n$ باشند، و~$!D_1$،
-  \dots، $!D_n$ نیز !!{formula} موجهاتی باشند. در این صورت
+  فرض کنید~$!A$ یک فرمول موجهاتی باشد که همه‌ی متغیرهای گزاره‌ایِ آن در میان~$p_1$، \dots، $p_n$ باشند، و~$!D_1$،
+  \dots، $!D_n$ نیز فرمول موجهاتی باشند. در این صورت
   $\SSubst{!A}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}}$ را حاصل
-  جانشینی هم‌زمان هر~$!D_i$ به‌جای~$p_i$ در~$!A$ تعریف می‌کنیم. تعریف
+  جانشینی هم‌زمان هر~$!D_i$ به جای~$p_i$ در~$!A$ تعریف می‌کنیم. تعریف
   صوری آن با استقرا بر~$!A$ چنین است:
   \begin{enumerate}
     \tagitem{prvFalse}{\indcase{!A}{\lfalse}{%
@@ -31,7 +31,7 @@
           \subst{!D_n}{p_n}}$ برابر با~$\ltrue$ است.}}{}
     \item \indcase{!A}{q}{$\SSubst{\indfrm}{\subst{!D_1}{p_1}, \dots,
         \subst{!D_n}{p_n}}$ برابر با~$q$ است، مشروط بر اینکه
-      $q \not\ident p_i$ برای~$i = 1$، \dots،~$n$.}
+      برای همه‌ی~$i = 1$، \dots،~$n$ داشته باشیم~$q \not\ident p_i$.}
     \item \indcase{!A}{p_i}{$\SSubst{\indfrm}{\subst{!D_1}{p_1},
         \dots, \subst{!D_n}{p_n}}$ برابر با~$!D_i$ است.}
     \tagitem{prvNot}{\indcase{!A}{\lnot !B}{%
@@ -69,8 +69,8 @@
         $\Diamond
         \SSubst{!B}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}}$.}}{}
   \end{enumerate}
-  !!{formula}~$\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
-    \subst{!D_n}{p_n}}$ یک \emph{نمونهٔ جانشینی} از~$!A$ نامیده می‌شود.
+  فرمول~$\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
+    \subst{!D_n}{p_n}}$ یک \emph{نمونه‌ی جانشینی} از~$!A$ نامیده می‌شود.
 \end{defn}
 
 \begin{ex}
@@ -81,7 +81,7 @@
   \begin{align*}
     \Diamond(p_2 \lif p_3) &
     \lif \Box(\Diamond(p_2 \lif p_3) \land \lnot\Box p_1)
-    \intertext{درحالی‌که $\SSubst{!A}{\subst{!D_2}{p_1}, \subst{!D_1}{p_2}}$ برابر است با}
+    \intertext{در حالی که $\SSubst{!A}{\subst{!D_2}{p_1}, \subst{!D_1}{p_2}}$ برابر است با}
     \lnot\Box p_1 &
     \lif \Box(\lnot\Box p_1 \land \Diamond(p_2 \lif p_3))
     \intertext{توجه کنید که جانشینی هم‌زمان عموماً با جانشینی تکرارشده

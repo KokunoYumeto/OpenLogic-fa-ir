@@ -8,21 +8,21 @@
 
 \olfileid{mvl}{inf}{luk}
 
-\olsection{منطق \L ukasiewicz}
+\olsection{منطق لوکاشیویچ (Łukasiewicz)}
 
 \begin{editorial}
-  این بخش پیش‌نویسی بسیار کوتاه دربارهٔ منطق بی‌نهایت‌ارزشی
-  \L ukasiewicz است.
+  این بخش پیش‌نویسی بسیار کوتاه درباره‌ی منطق بی‌نهایت‌ارزشی
+  لوکاشیویچ است.
 \end{editorial}
 
 \begin{defn}\ollabel{def:lukasiewicz} منطق بی‌نهایت‌ارزشی
-\L ukasiewicz، یعنی~$\LogLuk[\infty]$، با ماتریس زیر تعریف می‌شود:
+لوکاشیویچ، یعنی~$\LogLuk[\infty]$، با ماتریس زیر تعریف می‌شود:
 \begin{enumerate}
-  \item زبان گزاره‌ای استاندارد~$\Lang L_0$ با~$\lnot$، $\land$،
+  \item قطعه‌ی بدون ثابتِ زبان گزاره‌ای استاندارد~$\Lang L_0$ با~$\lnot$، $\land$،
   $\lor$ و~$\lif$.
-  \item مجموعهٔ ارزش‌های صدق~$V_\infty$.
+  \item مجموعه‌ی ارزش‌های صدق~$V_\infty$.
   \item $1$ تنها ارزش ممتاز است؛ یعنی~$V^+ = \{1\}$.
-  \item توابع صدق با توابع زیر داده می‌شوند:
+  \item تابع‌های صدق را به صورت زیر تعریف می‌کنیم:
   \begin{align*}
     \tf{\lnot}[\LogLuk](x) & = 1 - x\\
     \tf{\land}[\LogLuk](x,y) & = \min(x,y)\\
@@ -33,7 +33,7 @@
     \end{cases}
     \end{align*}
 \end{enumerate}
-منطق~$m$ارزشی \L ukasiewicz نیز به همین شیوه تعریف می‌شود، جز اینکه
+برای~$m\ge2$، منطقِ~$m$ارزشیِ لوکاشیویچ نیز به همین شیوه تعریف می‌شود، جز اینکه
 $V = V_m$.
 \end{defn}
 
@@ -43,7 +43,7 @@ $V = V_m$.
 \end{prop}
 
 \begin{proof}
-  این امر با مقایسهٔ جدول‌های صدق رابط‌ها در
+  این امر با مقایسه‌ی جدول‌های صدق رابط‌ها در
   \olref[thr][luk]{def:lukasiewicz} با جدول‌های صدقی که معادلات
   \olref{def:lukasiewicz} تعیین می‌کنند روشن می‌شود:
   \begin{center}
@@ -82,26 +82,26 @@ $V = V_m$.
 \end{proof}
 
 \begin{prop}\ollabel{prop:luk-infty-m}
-  اگر~$\Gamma \Entails[\LogLuk[\infty]] !B$، آنگاه برای همهٔ
+  اگر~$\Gamma \Entails[\LogLuk[\infty]] !B$، آنگاه برای همه‌ی
   $m \ge 2$، $\Gamma \Entails[\LogLuk[m]] !B$.
 \end{prop}
 
 \begin{proof}
-  تمرین.
+  اثبات را به عنوان تمرین واگذار می‌کنیم.
 \end{proof}
 
 \begin{prob}
   \olref[mvl][inf][luk]{prop:luk-infty-m} را ثابت کنید.
 \end{prob}
 
-در واقع، عکس این گزاره نیز برقرار است.
+اگر مجموعه‌ی مقدماتِ~$\Gamma$ متناهی باشد، عکس این گزاره نیز برقرار است.
 
-منطق بی‌نهایت‌ارزشی \L ukasiewicz رایج‌ترین منطق فازی است. در ادبیات
-منطق فازی، رابط شرطی را اغلب به‌صورت~$\lnot !A \lor !B$ تعریف می‌کنند.
-حاصل یک منطق قوی کلینیِ بی‌نهایت‌ارزشی خواهد بود.
+منطق بی‌نهایت‌ارزشی لوکاشیویچ از منطق‌های رایجِ فازی است. در ادبیات
+منطق فازی، رابط شرطی را اغلب به صورت~$\lnot !A \lor !B$ تعریف می‌کنند.
+حاصل یک منطق قویِ کلینی (Kleene) با بی‌نهایت ارزش خواهد بود.
 
 \begin{prob}
-  نشان دهید~$(p \lif q) \lor (q \lif p)$ همان‌گویی
+  نشان دهید~$(p \lif q) \lor (q \lif p)$ فرمول همیشه‌درستِ
   $\LogLuk[\infty]$ است.
 \end{prob}
 

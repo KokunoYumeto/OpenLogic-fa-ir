@@ -10,10 +10,10 @@
 
 \olsection{قواعد برای~\Log{K}}
 
-قواعد رابط‌های گزاره‌ای معمول همان قواعد !!{tableau}های نشاندار
+قواعد رابط‌های گزاره‌ای معمول همان قواعد تابلوهای علامت‌دار
 گزاره‌ای معمول‌اند، تنها با افزودن پیشوندها. در هر مورد، قاعده‌ای که بر
-!!{formula} نشاندار~$\sFmla{S}{!A}[\sigma]$ اعمال می‌شود،
-!!{formula}های تازه‌ای تولید می‌کند که آن‌ها نیز با~$\sigma$ پیشوند
+فرمول علامت‌دار~$\sFmla{S}{!A}[\sigma]$ اعمال می‌شود،
+فرمول‌های تازه‌ای تولید می‌کند که آن‌ها نیز پیشوندِ~$\sigma$ را
 دارند. قاعده فقط مجاز است این فرمول‌ها را در همان پیشوند تولید کند؛
 این ادعا به پیشوند یا جهان دیگری تسری ندارد. این امر باید از نظر شهودی
 روشن باشد: برای نمونه، اگر~$!A \land !B$ در (جهان موسوم به)
@@ -77,57 +77,55 @@ $\sigma$ صادق باشد، آنگاه~$!A$ و~$!B$ در~$\sigma$ صادق‌ا
     \\[2ex]
     \hline
   \end{array}\]
-  \caption{قواعد !!{tableau} پیشونددار برای رابط‌های گزاره‌ای}
+  \caption{قواعد تابلوی پیشونددار برای رابط‌های گزاره‌ای}
   \ollabel{tab:prop-rules}
 \end{table}
 
-شرط بسته‌شدن همانند !!{tableau}های معمول است، هرچند لازم است نه‌فقط
-!!{formula}ها بلکه پیشوندها نیز یکسان باشند. پس شاخه‌ای بسته است اگر
-هر دو عبارت زیر را شامل شود:
+شرط بسته‌شدن همانند تابلوهای معمول است، هرچند لازم است نه‌فقط
+فرمول‌ها بلکه پیشوندها نیز یکسان باشند. پس شاخه‌ای بسته است اگر
+برای یک پیشوند~$\sigma$ و فرمول~$!A$، هر دو عبارت زیر را شامل شود:
 \[
 \sFmla{\True}{!A}[\sigma] \quad\text{و}\quad \sFmla{\False}{!A}[\sigma]
 \]
-برای یک پیشوند~$\sigma$ و !!{formula}~$!A$.
 
-قواعد برپایی فرض‌ها نیز مانند !!{tableau}های معمول است، جز آنکه برای
+قواعد برپایی فرض‌ها نیز مانند تابلوهای معمول است، جز آنکه برای
 فرض‌ها همواره از پیشوند~$1$ استفاده می‌کنیم. (مهم نیست کدام پیشوند را
-به کار بریم، مشروط بر اینکه برای همهٔ فرض‌ها یکسان باشد.) پس، برای
-نمونه، می‌گوییم:
+به کار بریم، مشروط بر اینکه برای همه‌ی فرض‌ها یکسان باشد.) پس، برای
+نمونه، رابطه‌ی
 \[
 !B_1, \dots, !B_n \Proves !A
 \]
-اگر و تنها اگر تابلویی بسته برای فرض‌های زیر وجود داشته باشد:
+برقرار است اگر و تنها اگر تابلویی بسته برای فرض‌های زیر وجود داشته باشد:
 \[
 \sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1],
 \sFmla{\False}{!A}[1].
 \]
 
-برای عملگر\iftag{prvBox}{\iftag{prvDiamond}{های موجهاتی~$\Box$
-    و~$\Diamond$}{ موجهاتی~$\Box$}}{}\iftag{prvDiamond}{ موجهاتی
-    $\Diamond$}{}، پیشوند نتیجهٔ قاعده‌ای که بر !!a{formula} دارای
-پیشوند~$\sigma$ اعمال می‌شود، $\sigma.n$ است. بااین‌حال، اینکه کدام
-$n$ مجاز است به~$\True$ یا~$\False$ بودن نشانه بستگی دارد.
+برای عملگر\iftag{prvBox}{\iftag{prvDiamond}{های~$\Box$
+    و}{~$\Box$}}{}\iftag{prvDiamond}{~$\Diamond$}{} در منطق موجهاتی، پیشوند نتیجه‌ی قاعده‌ای که بر فرمول دارای
+پیشوند~$\sigma$ اعمال می‌شود، $\sigma.n$ است. با این حال، اینکه کدام
+$n$ مجاز است به~$\True$ یا~$\False$ بودن علامت بستگی دارد.
 
-\iftag{prvBox}{قاعدهٔ~$\TRule{\True}{\Box}$ شاخه‌ای شامل
+\iftag{prvBox}{قاعده‌ی~$\TRule{\True}{\Box}$ شاخه‌ای شامل
   $\sFmla{\True}{\Box !A}[\sigma]$ را با
   $\sFmla{\True}{!A}[\sigma.n]$ گسترش می‌دهد.\iftag{prvDiamond}{
-    به‌همین‌سان، ق}{}}{ق}\iftag{prvDiamond}{اعدهٔ
+    به همین ترتیب، ق}{}}{ق}\iftag{prvDiamond}{اعده‌ی
   $\TRule{\False}{\Diamond}$ شاخه‌ای شامل
   $\sFmla{\False}{\Diamond !A}[\sigma]$ را با
   $\sFmla{\False}{!A}[\sigma.n]$ گسترش می‌دهد.}{}
 \iftag{notprvBox,notprvDiamond}{این قاعده}{این قواعد} را تنها برای
-پیشوند~$\sigma.n$ای می‌توان اعمال کرد که \emph{ازپیش} روی شاخهٔ محل
+پیشوندی مانند~$\sigma.n$ می‌توان اعمال کرد که \emph{از پیش} روی شاخه‌ی محل
 اعمال ظاهر شده باشد. چنین پیشوندی را (روی شاخه) «استفاده‌شده» می‌نامیم.
 
-\iftag{prvBox}{قاعدهٔ~$\TRule{\False}{\Box}$ شاخه‌ای شامل
+\iftag{prvBox}{قاعده‌ی~$\TRule{\False}{\Box}$ شاخه‌ای شامل
   $\sFmla{\False}{\Box !A}[\sigma]$ را با
   $\sFmla{\False}{!A}[\sigma.n]$ گسترش می‌دهد.\iftag{prvDiamond}{
-    به‌همین‌سان، ق}{}}{ق}\iftag{prvDiamond}{اعدهٔ
+    به همین ترتیب، ق}{}}{ق}\iftag{prvDiamond}{اعده‌ی
   $\TRule{\True}{\Diamond}$ شاخه‌ای شامل
   $\sFmla{\True}{\Diamond !A}[\sigma]$ را با
   $\sFmla{\True}{!A}[\sigma.n]$ گسترش می‌دهد.}{}
 \iftag{notprvBox,notprvDiamond}{اما این قاعده}{اما این قواعد} را تنها
-برای پیشوند~$\sigma.n$ای می‌توان اعمال کرد که \emph{ازپیش} روی شاخهٔ
+برای پیشوندی مانند~$\sigma.n$ می‌توان اعمال کرد که \emph{از پیش} روی شاخه‌ی
 محل اعمال ظاهر نشده باشد. چنین پیشوندهایی را برای شاخه «تازه» می‌نامیم.
 
 قواعد در~\olref{tab:rules-K} آمده‌اند.
@@ -171,7 +169,7 @@ $n$ مجاز است به~$\True$ یا~$\False$ بودن نشانه بستگی د
 
 الزامِ استفاده‌شده‌بودن پیشوند برای
 \iftag{prvBox}{$\TRule{\True}{\Box}$}{$\TRule{\False}{\Diamond}$}
-ضروری است؛ وگرنه مورد زیر را یک !!{tableau} بسته به شمار می‌آوردیم:
+ضروری است؛ وگرنه مورد زیر را یک تابلوی بسته به شمار می‌آوردیم:
 \iftag{notprvBox,notprvDiamond}{%
   \iftag{prvBox}{%
   \begin{oltableau}
@@ -200,7 +198,7 @@ $n$ مجاز است به~$\True$ یا~$\False$ بودن نشانه بستگی د
             [\pFmla{\False}{\lnot\formula{A}}{1.1},
               just = {\TRule{\False}{\Diamond}[4]}
               [\pFmla{\True}{\formula{A}}{1.1},
-                  just ={\TRule{\True}{\lnot}[5]}, close]
+                  just ={\TRule{\False}{\lnot}[5]}, close]
             ]
           ]
         ]
@@ -219,8 +217,9 @@ $n$ مجاز است به~$\True$ یا~$\False$ بودن نشانه بستگی د
     ]
 \end{oltableau}}
 
-اما~$\Box \formula{A} \Entails/ \Diamond \formula{A}$؛ پس دستگاه
-اثبات ما نادرست می‌بود. همچنین~$\Diamond \formula{A} \Entails/
+اما داریم~$\Box \formula{A} \Entails/ \Diamond \formula{A}$؛ پس دستگاه
+اثبات ما صحیح نمی‌بود. همچنین، با انتخاب یک متغیر گزاره‌ای به جای فرمول،
+داریم~$\Diamond \formula{A} \Entails/
 \Box \formula{A}$؛ اما بدون الزامِ تازه‌بودن پیشوند برای
 \iftag{prvBox}{$\TRule{\False}{\Box}$}{$\TRule{\True}{\Diamond}$}،
 مورد زیر تابلویی بسته می‌بود: \iftag{notprvBox,notprvDiamond}{%
@@ -228,7 +227,7 @@ $n$ مجاز است به~$\True$ یا~$\False$ بودن نشانه بستگی د
   \begin{oltableau}
     [\pFmla{\True}{\lnot\Box\lnot \formula{A}}{1}, just = \TAss
       [\pFmla{\False}{\Box \formula{A}}{1}, just = \TAss
-        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\True}{\Box}[2]}
+        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\False}{\Box}[2]}
           [\pFmla{\False}{\Box\lnot\formula{A}}{1},
             just ={\TRule{\True}{\lnot}[1]}
             [\pFmla{\False}{\lnot\formula{A}}{1.1},

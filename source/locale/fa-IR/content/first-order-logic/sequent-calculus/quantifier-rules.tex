@@ -25,10 +25,10 @@
 \end{defish}
 
 در \LeftR{\lforall}، $t$ ترمی بسته است (یعنی متغیر ندارد). در
-\RightR{\lforall}، $a$~!!a{constant}ی است که نباید در هیچ جای دنبالهٔ
-پایینیِ قاعدهٔ \RightR{\lforall} رخ دهد. $a$ را \emph{متغیر ویژهٔ}
-استنتاج \RightR{\forall} می‌نامیم.\footnote{گرچه $a$ در قاعدهٔ بالا
-!!a{constant} است، اصطلاح «متغیر ویژه» را به کار می‌بریم. این کاربرد
+\RightR{\lforall}، $a$~ثابتی است که نباید در هیچ جای سکوئنتِ
+پایینیِ قاعده‌ی \RightR{\lforall} رخ دهد. $a$ را \emph{متغیر ویژه‌ی}
+استنتاج \RightR{\forall} می‌نامیم.\footnote{گرچه $a$ در قاعده‌ی بالا
+ثابت است، اصطلاح «متغیر ویژه» را به کار می‌بریم. این کاربرد
 دلایل تاریخی دارد.}
 
 \subsection{قواعد $\lexists$}
@@ -45,19 +45,19 @@
 \DisplayProof
 \end{defish}
 
-باز هم $t$~ترمی بسته است و $a$~!!a{constant}ی است که در دنبالهٔ
-پایینیِ قاعدهٔ \LeftR{\lexists} رخ نمی‌دهد. $a$ را \emph{متغیر ویژهٔ}
+باز هم $t$~ترمی بسته است و $a$~ثابتی است که در سکوئنتِ
+پایینیِ قاعده‌ی \LeftR{\lexists} رخ نمی‌دهد. $a$ را \emph{متغیر ویژه‌ی}
 استنتاج \LeftR{\lexists} می‌نامیم.
 
-این شرط که متغیر ویژه در دنبالهٔ پایینیِ استنتاج
+این شرط که متغیر ویژه در سکوئنتِ پایینیِ استنتاج
 \RightR{\lforall} یا \LeftR{\lexists} رخ ندهد، \emph{شرط متغیر ویژه}
 نامیده می‌شود.
 
 \begin{explain}
-قرارداد زیر را به یاد آورید: هرگاه $!A$ !!a{formula}ی باشد که
-!!{variable}~$x$ در آن آزاد است، این امر را با نوشتن~$!A(x)$ نشان
-می‌دهیم. در همان بافت، $!A(t)$ کوتاه‌شدهٔ~$\Subst{!A}{t}{x}$ است.
-بنابراین می‌توانستیم قاعدهٔ \RightR{\lexists} را چنین نیز بنویسیم:
+قرارداد زیر را به یاد آورید: هرگاه $!A$ فرمولی باشد که
+متغیر~$x$ در آن آزاد است، این امر را با نوشتن~$!A(x)$ نشان
+می‌دهیم. در همان بافت، $!A(t)$ کوتاه‌شده‌ی~$\Subst{!A}{t}{x}$ است.
+بنابراین می‌توانستیم قاعده‌ی \RightR{\lexists} را چنین نیز بنویسیم:
 \begin{prooftree}
   \Axiom$\Gamma \fCenter \Delta, \Subst{!A}{t}{x}$
   \RightLabel{\RightR{\lexists}}
@@ -67,22 +67,22 @@
 $!A$ همان~$\Atom{\Obj P}{t,x}$ باشد. پس استنتاج
 $\Gamma \Sequent \Delta, \lexists[x][\Atom{\Obj P}{t,x}]$ از
 ~$\Gamma \Sequent \Delta, \Atom{\Obj P}{t,t}$ کاربرد درستی از
-~\RightR{\lexists} است---می‌توان یک یا چند رخداد~$t$ در مقدمه را، و
-نه لزوماً همهٔ آن‌ها را، با !!{variable} مقید~$x$ «جایگزین» کرد.
+~\RightR{\lexists} است؛ می‌توان یک یا چند رخداد~$t$ در مقدمه را، و
+نه لزوماً همه‌ی آن‌ها را، با متغیر مقید~$x$ «جایگزین» کرد.
 بااین‌حال، شرط‌های متغیر ویژه در \RightR{\lforall} و
-~\LeftR{\lexists} ایجاب می‌کنند که !!{constant}~$a$ در~$!A$ رخ ندهد.
+~\LeftR{\lexists} ایجاب می‌کنند که ثابت~$a$ در~$!A$ رخ ندهد.
 پس نمی‌توان $\Gamma \Sequent \Delta, \lforall[x][\Atom{\Obj P}{a,x}]$
 را به‌درستی از $\Gamma \Sequent \Delta, \Atom{\Obj P}{a,a}$ با استفاده
 از~$\RightR{\lforall}$ استنتاج کرد.
 \end{explain}
 
 \begin{explain}
-در \RightR{\lexists} و \LeftR{\lforall} هیچ محدودیتی بر ترم~$t$ وجود
-ندارد. از سوی دیگر، در قواعد \LeftR{\lexists} و
-\RightR{\lforall}، شرط متغیر ویژه ایجاب می‌کند که !!{constant}~$a$
-در دنبالهٔ بالایی در هیچ جایی بیرون از~$!A(a)$ رخ ندهد. این شرط برای
-تضمین صحت دستگاه ضروری است؛ یعنی دستگاه فقط دنباله‌هایی را که معتبرند
-!!{derive}s می‌کند. بدون این شرط، استنتاج زیر مجاز می‌بود:
+در \RightR{\lexists} و \LeftR{\lforall}، جز بسته‌بودن، محدودیت دیگری
+بر ترم~$t$ وجود ندارد. از سوی دیگر، در قواعد \LeftR{\lexists} و
+\RightR{\lforall}، شرط متغیر ویژه ایجاب می‌کند که ثابت~$a$
+در سکوئنتِ بالایی در هیچ جایی بیرون از~$!A(a)$ رخ ندهد. این شرط برای
+تضمین صحت دستگاه ضروری است؛ یعنی دستگاه فقط سکوئنت‌هایی را که معتبرند
+اشتقاق می‌کند. بدون این شرط، استنتاج‌های زیر مجاز می‌بودند:
 \begin{prooftree}
   \Axiom$!A(a) \fCenter !A(a)$
   \RightLabel{*\LeftR{\lexists}}
@@ -97,7 +97,7 @@ $\Gamma \Sequent \Delta, \lexists[x][\Atom{\Obj P}{t,x}]$ از
   \RightLabel{\LeftR{\lexists}}
   \UnaryInf$\lexists[x][!A(x)] \fCenter \lforall[x][!A(x)]$
 \end{prooftree}
-اما $\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$ معتبر نیست.
+اما $\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$ در حالت کلی معتبر نیست.
 \end{explain}
 
 \end{document}

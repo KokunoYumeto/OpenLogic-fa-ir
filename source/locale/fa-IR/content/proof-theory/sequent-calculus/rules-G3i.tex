@@ -8,7 +8,7 @@
 
 \begin{table}
 \begin{tabular}{@{}c@{}c@{}}
-\multicolumn{2}{@{}c@{}}{اصول}\\[2ex]
+\multicolumn{2}{@{}c@{}}{اصول موضوع}\\[2ex]
 $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \\[2ex]
 \multicolumn{2}{@{}c@{}}{قواعد منطقی}\\[2ex]
@@ -38,15 +38,17 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \BinaryInf$!A \lor !B, \Gamma \fCenter \Delta$
 \DisplayProof
 &
+\begin{tabular}[t]{@{}r@{}}
 \Axiom$\Gamma \fCenter !A$
 \RightLabel{\RightR{\lor}}
 \UnaryInf$ \Gamma \fCenter !A \lor !B$
 \DisplayProof
-\quad
+\\[3ex]
 \Axiom$\Gamma \fCenter !B$
 \RightLabel{\RightR{\lor}}
 \UnaryInf$ \Gamma \fCenter !A \lor !B$
-\DisplayProof
+\DisplayProof\\[3ex]
+\end{tabular}
 \\[4ex]
 \Axiom$!A \lif !B, \Gamma \fCenter !A$
 \Axiom$!B, \Gamma \fCenter \Delta$
@@ -79,12 +81,13 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \UnaryInf$ \Gamma \fCenter \lexists[x][!A(x)]$
 \DisplayProof
 \end{tabular}
-\caption{قواعد \Log{G3i} برای منطق شهودی. در قواعد
-$\RightR{\lforall}$ و$\LeftR{\lexists}$، !!{constant}~$a$ نباید در
-دنبالهٔ نتیجه رخ دهد. $\Gamma$ چندمجموعه‌ای از !!{formula}s است و
-$\Delta$ می‌تواند تهی باشد یا یک !!{formula} داشته باشد. در اصول،
-!!{formula}~$!C$ باید اتمی باشد. دستگاه~\Log{G3m} همان~\Log{G3i}
-بدون اصول $\lfalse,\Gamma\Sequent\Delta$ است.}
+\caption{قواعد \Log{G3i} برای منطق شهودگرایانه. در قواعد
+$\RightR{\lforall}$ و~$\LeftR{\lexists}$، ثابت~$a$ نباید در
+سکوئنت نتیجه رخ دهد. $\Gamma$ چندمجموعه‌ای از فرمول‌هاست و
+$\Delta$ می‌تواند تهی باشد یا یک فرمول داشته باشد. در اصول موضوع،
+فرمول~$!C$ باید اتمی باشد. دستگاه~\Log{G3m} همان~\Log{G3i}
+بدون اصول موضوع $\lfalse,\Gamma\Sequent\Delta$ است؛ همچنین در
+قاعده‌ی~\LeftR{\lnot}، تالیِ نتیجه باید تهی باشد.}
 \ollabel{tab:G3i}
 \end{table}
 

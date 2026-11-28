@@ -8,19 +8,19 @@
 
 \olfileid{pl}{syn}{val}
 
-\olsection{\usetoken{P}{valuation} و ارضا}
+\olsection{ارزش‌گذاری‌ها و ارضا}
 
-\begin{defn}[!!^{valuation}s]
-بگذارید $\{\True, \False\}$ مجموعهٔ دو ارزش صدق، یعنی «صادق» و
+\begin{defn}[ارزش‌گذاری‌ها]
+فرض کنید $\{\True, \False\}$ مجموعه‌ی دو ارزش صدق، یعنی «صادق» و
 «کاذب»، باشد.
-\emph{!!{valuation}} برای $\Lang{L_0}$ تابعی چون~$\pAssign{v}$ است که
-به !!{propositional variable}s زبان یکی از دو مقدار $\True$ یا $\False$
+\emph{ارزش‌گذاری} برای $\Lang{L_0}$ تابعی مانند~$\pAssign{v}$ است که
+به متغیرهای گزاره‌ای زبان یکی از دو ارزش $\True$ یا $\False$
 را نسبت می‌دهد؛ یعنی $\pAssign{v} \colon
 \PVar \to \{\True, \False \}$.
 \end{defn}
 
 \begin{defn}
-  به‌ازای !!a{valuation}~$\pAssign{v}$، تابع ارزش‌یابی
+  به‌ازای ارزش‌گذاری~$\pAssign{v}$، تابع ارزش‌یابی
   $\pValue{v} \colon \Frm[L_0] \to \{\True, \False \}$ را به‌طور
   استقرایی چنین تعریف می‌کنیم:
   \begin{align*}
@@ -59,7 +59,7 @@
 \end{defn}
 
 \begin{explain}
-بندها با جدول‌های ارزش زیر متناظرند:
+بندها با جدول‌های صدق زیر متناظرند:
 \begin{center}
 \iftag{prvNot}{
   \begin{tabular}{|c||c|} \hline
@@ -119,7 +119,7 @@
 \end{explain}
 
 \begin{prob}
-فرض کنید به $\Lang{L_0}$ رابط سه‌جایگاهیِ $\diamondsuit$ را با
+فرض کنید به $\Lang{L_0}$ رابط سه‌موضعیِ $\diamondsuit$ را با
 ارزش‌یابیِ زیر بیفزاییم:
 \begin{gather*}
   \pValue{v}(\diamondsuit( !A , !B , !C ) ) = \begin{cases}
@@ -129,70 +129,70 @@
     \text{اگر $\pValue{v}(!A) = \False $}.
   \end{cases}
 \end{gather*}
-جدول ارزش این رابط را بنویسید.
+جدول صدق این رابط را بنویسید.
 \end{prob}
 
 \begin{thm}[تعیین موضعی]
 \ollabel{thm:LocalDetermination} فرض کنید $\pAssign{v_1}$ و
-$\pAssign{v_2}$، !!{valuation}sیی باشند که روی !!{propositional
-variable}s رخ‌داده در $!A$ توافق دارند؛ یعنی $\pAssign{v_1}(\Obj p_n) =
-\pAssign{v_2}(\Obj p_n)$ هرگاه $\Obj p_n$ در همان
-!!{formula}~$!A$ رخ دهد. آنگاه $\pValue{v_1}$ و $\pValue{v_2}$ نیز
-روی~$!A$ توافق دارند؛ یعنی $\pValue{v_1}(!A) = \pValue{v_2}(!A)$.
+ $\pAssign{v_2}$ ارزش‌گذاری‌هایی باشند که به متغیرهای گزاره‌ایِ
+رخ‌داده در $!A$ ارزش یکسانی نسبت می‌دهند؛ یعنی هرگاه $\Obj p_n$ در همان
+فرمول~$!A$ رخ دهد، رابطه‌ی $\pAssign{v_1}(\Obj p_n) =
+\pAssign{v_2}(\Obj p_n)$ برقرار باشد. آنگاه $\pValue{v_1}$ و $\pValue{v_2}$ نیز
+روی~$!A$ توافق دارند؛ یعنی $\pValue{v_1}(!A) = \pValue{v_2}(!A)$ برقرار است.
 \end{thm}
 
 \begin{proof}
-با استقرا بر $!A$.
+برهان با استقرا بر $!A$ است.
 \end{proof}
 
 \begin{defn}[ارضا]
 \ollabel{defn:satisfaction} مفهوم
-  \emph{ارضا شدنِ !!a{formula}~$!A$ در
-  !!a{valuation}~$\pAssign{v}$}، یعنی $\pSat{v}{!A}$، را می‌توانیم
+  \emph{ارضا شدنِ فرمول~$!A$ در
+  ارزش‌گذاری~$\pAssign{v}$}، یعنی $\pSat{v}{!A}$، را می‌توانیم
   به‌طور استقرایی به شرح زیر تعریف کنیم.
   (نماد $\pSat/{v}{!A}$ را برای بیان «چنین نیست که
   $\pSat{v}{!A}$» به کار می‌بریم.)
 \begin{enumerate}
 \tagitem{prvFalse}{%
-  \indcase{!A}{\lfalse}{$\pSat/{v}{\indfrm}$.}}{}
+  \indcase{!A}{\lfalse}{$\pSat/{v}{\indfrm}$ برقرار است.}}{}
 
 \tagitem{prvTrue}{%
-  \indcase{!A}{\ltrue}{$\pSat{v}{\indfrm}$.}}{}
+  \indcase{!A}{\ltrue}{$\pSat{v}{\indfrm}$ برقرار است.}}{}
 
-\item \indcase{!A}{\Obj p_i}{$\pSat{v}{\indfrm}$ اگر و تنها اگر
-  $\pAssign{v}(\Obj p_i) = \True$.}
+\item \indcase{!A}{\Obj p_i}{$\pSat{v}{\indfrm}$ برقرار است اگر و تنها اگر
+  $\pAssign{v}(\Obj p_i) = \True$ برقرار باشد.}
 
 \tagitem{prvNot}{%
-  \indcase{!A}{\lnot !B}{$\pSat{v}{\indfrm}$ اگر و تنها اگر
-    $\pSat/{v}{!B}$.}}{}
+  \indcase{!A}{\lnot !B}{$\pSat{v}{\indfrm}$ برقرار است اگر و تنها اگر
+    $\pSat/{v}{!B}$ برقرار باشد.}}{}
 
 \tagitem{prvAnd}{%
-  \indcase{!A}{(!B \land !C)}{$\pSat{v}{\indfrm}$ اگر و تنها اگر
-    $\pSat{v}{!B}$ و $\pSat{v}{!C}$.}}{}
+  \indcase{!A}{(!B \land !C)}{$\pSat{v}{\indfrm}$ برقرار است اگر و تنها اگر
+    $\pSat{v}{!B}$ و $\pSat{v}{!C}$ برقرار باشند.}}{}
 
 \tagitem{prvOr}{%
-  \indcase{!A}{(!B \lor !C)}{$\pSat{v}{\indfrm}$ اگر و تنها اگر
-    $\pSat{v}{!B}$ یا $\pSat{v}{!C}$ (یا هر دو).}}{}
+  \indcase{!A}{(!B \lor !C)}{$\pSat{v}{\indfrm}$ برقرار است اگر و تنها اگر
+    $\pSat{v}{!B}$ یا $\pSat{v}{!C}$ (یا هر دو) برقرار باشند.}}{}
 
 \tagitem{prvIf}{%
-  \indcase{!A}{(!B \lif !C)}{$\pSat{v}{\indfrm}$ اگر و تنها اگر
-    $\pSat/{v}{!B}$ یا $\pSat{v}{!C}$ (یا هر دو).}}{}
+  \indcase{!A}{(!B \lif !C)}{$\pSat{v}{\indfrm}$ برقرار است اگر و تنها اگر
+    $\pSat/{v}{!B}$ یا $\pSat{v}{!C}$ (یا هر دو) برقرار باشند.}}{}
 
 \tagitem{prvIff}{%
-  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ اگر و تنها اگر
-    یا هر دو رابطهٔ $\pSat{v}{!B}$ و $\pSat{v}{!C}$ برقرار باشند، یا نه
+  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ برقرار است اگر و تنها اگر
+    یا هر دو رابطه‌ی $\pSat{v}{!B}$ و $\pSat{v}{!C}$ برقرار باشند، یا نه
     $\pSat{v}{!B}$ و نه $\pSat{v}{!C}$ برقرار باشد.}}{}
 \end{enumerate}
-اگر $\Gamma$ مجموعه‌ای از !!{formula}s باشد، $\pSat{v}{\Gamma}$ اگر و
-تنها اگر $\pSat{v}{!A}$ برای هر~$!A \in \Gamma$ برقرار باشد.
+اگر $\Gamma$ مجموعه‌ای از فرمول‌ها باشد، رابطه‌ی $\pSat{v}{\Gamma}$ برقرار
+است اگر و تنها اگر برای هر~$!A \in \Gamma$، رابطه‌ی $\pSat{v}{!A}$ برقرار باشد.
 \end{defn}
 
 \begin{prop}\ollabel{prop:sat-value}
-  $\pSat{v}{!A}$ اگر و تنها اگر $\pValue{v}(!A) = \True$.
+  رابطه‌ی $\pSat{v}{!A}$ برقرار است اگر و تنها اگر $\pValue{v}(!A) = \True$ باشد.
 \end{prop}
 
 \begin{proof}
-  با استقرا بر~$!A$.
+  برهان با استقرا بر~$!A$ است.
 \end{proof}
 
 \begin{prob}

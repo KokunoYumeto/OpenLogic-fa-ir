@@ -13,21 +13,21 @@
       {\olfileid{fol}{tab}{ppr}}
       {\olfileid{pl}{tab}{ppr}}
 
-\olsection{\usetoken{S}{derivability} و رابط‌های گزاره‌ای}
+\olsection{اشتقاق‌پذیری و رابط‌های گزاره‌ای}
 
 \begin{explain}
-  اثبات می‌کنیم که رابطهٔ !!{derivability}~$\Proves$ در تابلوها به‌اندازهٔ
-  کافی قوی است تا برخی واقعیت‌های پایه دربارهٔ رابط‌های گزاره‌ای، مانند
+  اثبات می‌کنیم که رابطه‌ی اشتقاق‌پذیری~$\Proves$ در تابلوها به‌اندازه‌ی
+  کافی قوی است تا برخی واقعیت‌های بنیادی درباره‌ی رابط‌های گزاره‌ای، مانند
   $!A \land !B \Proves !A$ و $!A, !A \lif !B \Proves !B$ (وضع مقدم)،
-  را اثبات کند. این واقعیت‌ها برای اثبات قضیهٔ تمامیت لازم‌اند.
+  را اثبات کند. این واقعیت‌ها برای برهان قضیه‌ی تمامیت لازم‌اند.
 \end{explain}
 
 \begin{prop}\ollabel{prop:provability-land}
   \begin{enumerate}
   \item \ollabel{prop:provability-land-left} هم $!A \land !B \Proves
-    !A$ و هم $!A \land !B \Proves !B$.
+    !A$ و هم $!A \land !B \Proves !B$ برقرارند.
   \item \ollabel{prop:provability-land-right} $!A, !B \Proves !A \land
-    !B$.
+    !B$ برقرار است.
   \end{enumerate}
 \end{prop}
 
@@ -35,7 +35,7 @@
   \begin{enumerate}
   \item هم $\{\sFmla{\False}{!A}, \sFmla{\True}{!A \land !B}\}$ و هم
     $\{\sFmla{\False}{!B}, \sFmla{\True}{!A \land !B}\}$
-    !!{tableau}s بسته دارند:
+    تابلوهای بسته دارند:
     \begin{oltableau}{}
       [\sFmla{\False}{\formula{A}}, just=\TAss
         [\sFmla{\True}{\formula{A} \land \formula{B}}, just=\TAss
@@ -56,7 +56,7 @@
         ]
       ]
     \end{oltableau}
-    \item در زیر !!{tableau} بسته‌ای برای $\{\sFmla{\True}{!A},
+    \item در زیر تابلوی بسته‌ای برای $\{\sFmla{\True}{!A},
       \sFmla{\True}{!B}, \sFmla{\False}{!A \land !B}\}$ آمده است:
       \begin{oltableau}
         [\sFmla{\False}{\formula{A} \land \formula{B}}, just = \TAss
@@ -74,14 +74,14 @@
 \begin{prop}\ollabel{prop:provability-lor}
   \begin{enumerate}
   \item $\{!A \lor !B, \lnot !A, \lnot !B\}$ ناسازگار است.
-  \item هم $!A \Proves !A \lor !B$ و هم $!B \Proves !A \lor !B$.
+  \item هم $!A \Proves !A \lor !B$ و هم $!B \Proves !A \lor !B$ برقرارند.
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
   \begin{enumerate}
-  \item !!{tableau} بسته‌ای برای $\{\sFmla{\True}{!A \lor !B},
-    \sFmla{\True}{\lnot !A}, \sFmla{\True}{\lnot !B}\}$ به دست می‌دهیم:
+  \item تابلوی بسته‌ای برای $\{\sFmla{\True}{!A \lor !B},
+    \sFmla{\True}{\lnot !A}, \sFmla{\True}{\lnot !B}\}$ ارائه می‌کنیم:
     \begin{oltableau}
       [\sFmla{\True}{\formula{A} \lor \formula{B}}, just = \TAss
         [\sFmla{\True}{\lnot \formula{A}}, just = \TAss
@@ -98,7 +98,7 @@
     \end{oltableau}
   \item هم $\{\sFmla{\False}{!A \lor !B}, \sFmla{\True}{!A}\}$ و هم
     $\{\sFmla{\False}{!A \lor !B}, \sFmla{\True}{!B}\}$
-    !!{tableau}s بسته دارند:
+    تابلوهای بسته دارند:
     \begin{oltableau}{}
       [\sFmla{\False}{\formula{A} \lor \formula{B}}, just=\TAss
         [\sFmla{\True}{\formula{A}}, just=\TAss
@@ -124,16 +124,16 @@
 
 \begin{prop}\ollabel{prop:provability-lif}
   \begin{enumerate}
-  \item \ollabel{prop:provability-lif-left} $!A, !A \lif !B \Proves !B$.
+  \item \ollabel{prop:provability-lif-left} $!A, !A \lif !B \Proves !B$ برقرار است.
   \item \ollabel{prop:provability-lif-right}
-    هم $\lnot !A \Proves !A \lif !B$ و هم $!B \Proves !A \lif !B$.
+    هم $\lnot !A \Proves !A \lif !B$ و هم $!B \Proves !A \lif !B$ برقرارند.
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
   \begin{enumerate}
     \item $\{\sFmla{\False}{!B}, \sFmla{\True}{!A \lif !B},
-      \sFmla{\True}{!A}\}$~!!{tableau} بسته‌ای دارد:
+      \sFmla{\True}{!A}\}$~تابلوی بسته‌ای دارد:
       \begin{oltableau}
         [\sFmla{\False}{\formula{B}}, just=\TAss
           [\sFmla{\True}{\formula{A} \lif \formula{B}}, just=\TAss
@@ -146,7 +146,7 @@
       \end{oltableau}
     \item هم $\{\sFmla{\False}{!A \lif !B},
       \sFmla{\True}{\lnot !A}\}$ و هم $\{\sFmla{\False}{!A \lif !B},
-      \sFmla{\True}{!B}\}$~!!{tableau}s بسته دارند:
+      \sFmla{\True}{!B}\}$~تابلوهای بسته دارند:
       \begin{oltableau}
         [\sFmla{\False}{\formula{A} \lif \formula{B}}, just = \TAss
           [\sFmla{\True}{\lnot \formula{A}}, just = \TAss

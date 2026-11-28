@@ -3,13 +3,13 @@
 \begin{document}
 \olfileid{sth}{card-arithmetic}{expotough}
 
-\olsection[برخی ساده‌سازی‌ها]{برخی ساده‌سازی‌ها در توان‌رسانی کاردینالی}
+\olsection[برخی ساده‌سازی‌ها]{برخی ساده‌سازی‌ها در توان‌رسانی کاردینال‌ها}
 
-گرچه تعریف $\canonord$ اندکی پیچیده بود، حاصل آن نتیجه‌ای سودمند دربارهٔ
-جمع و ضرب کاردینالی، یعنی \olref[simp]{cardplustimesmax}، است. بااین‌حال،
+گرچه تعریف $\canonord$ اندکی پیچیده بود، حاصل آن نتیجه‌ای سودمند درباره‌ی
+جمع و ضرب کاردینال‌ها، یعنی \olref[simp]{cardplustimesmax}، است. بااین‌حال،
 توان‌رسانی ترامتناهی را نمی‌توان به همان سادگی ساده کرد. برای توضیح علت،
 با نتیجه‌ای آغاز می‌کنیم که الگویی آشنا از حالت متناهی را گسترش می‌دهد
-(هرچند اثبات آن در سطح بالایی از انتزاع قرار دارد):
+(هرچند برهان آن در سطح بالایی از انتزاع قرار دارد):
 
 \begin{prop}\ollabel{simplecardexpo}
 $\cardexpo{\cardfont{a}}{\cardfont{b} \cardplus \cardfont{c}} =
@@ -17,17 +17,17 @@ $\cardexpo{\cardfont{a}}{\cardfont{b} \cardplus \cardfont{c}} =
 \cardexpo{\cardfont{a}}{\cardfont{c}}$ و
 $\cardexpo{(\cardexpo{\cardfont{a}}{\cardfont{b}})}{\cardfont{c}} =
 \cardexpo{\cardfont{a}}{\cardfont{b} \cardtimes \cardfont{c}}$، برای
-هر سه کاردینال $\cardfont{a}, \cardfont{b}, \cardfont{c}$.
+هر سه کاردینال $\cardfont{a}, \cardfont{b}, \cardfont{c}$، برقرارند.
 \end{prop}
 
 \begin{proof}
 برای ادعای نخست، تابعی چون $f \colon
 (\cardfont{b}\disjointsum\cardfont{c}) \to \cardfont{a}$ را در نظر
 بگیرید. اکنون آن را «دو پاره» کنید: برای هر
-$\beta \in \cardfont{b}$ بگذارید $f_\cardfont{b}(\beta) = f(\beta, 0)$،
-و برای هر $\gamma \in \cardfont{c}$ بگذارید
-$f_\cardfont{c}(\gamma) = f(\gamma, 1)$. نگاشت
-$f \mapsto \tuple{f_{\cardfont{b}}, f_{\cardfont{c}}}$ یک !!a{bijection}
+$\beta \in \cardfont{b}$ فرض کنید $f_\cardfont{b}(\beta) = f(\beta, 0)$،
+و برای هر $\gamma \in \cardfont{c}$ فرض کنید
+$f_\cardfont{c}(\gamma) = f(\gamma, 1)$ برقرار باشد. نگاشت
+$f \mapsto \tuple{f_{\cardfont{b}}, f_{\cardfont{c}}}$ یک تناظر دوسویی
 از $\funfromto{\cardfont{b} \disjointsum \cardfont{c}}{\cardfont{a}}$ به
 $(\funfromto{\cardfont{b}}{\cardfont{a}} \times
 \funfromto{\cardfont{c}}{\cardfont{a}})$ است.
@@ -36,21 +36,21 @@ $(\funfromto{\cardfont{b}}{\cardfont{a}} \times
 (\funfromto{\cardfont{b}}{\cardfont{a}})$ را در نظر بگیرید؛ پس برای هر
 $\gamma \in \cardfont{c}$ تابعی چون
 $f(\gamma) \colon \cardfont{b} \to \cardfont{a}$ داریم. اکنون برای هر
-$\tuple{\beta, \gamma} \in \cardfont{b} \times \cardfont{c}$ تعریف کنید
-$f^*(\beta, \gamma) = (f(\gamma))(\beta)$. نگاشت $f \mapsto f^*$ یک
-!!a{bijection} از
+$\tuple{\beta, \gamma} \in \cardfont{b} \times \cardfont{c}$ تابع را چنان تعریف کنید که
+$f^*(\beta, \gamma) = (f(\gamma))(\beta)$ باشد. نگاشت $f \mapsto f^*$ یک
+تناظر دوسویی از
 $\funfromto{\cardfont{c}}{(\funfromto{\cardfont{b}}{\cardfont{a}})}$
 به $\funfromto{\cardfont{b} \times \cardfont{c}}{\cardfont{a}}$ است.
 \end{proof}
 
-آنچه \emph{می‌خواهیم}، راهی آسان برای محاسبهٔ
+آنچه \emph{می‌خواهیم}، راهی آسان برای محاسبه‌ی
 $\cardexpo{\cardfont{a}}{\cardfont{b}}$ در هنگام سروکارداشتن با
-کاردینال‌های نامتناهی است. نتیجهٔ زیر گامی مناسب در این جهت است:
+کاردینال‌های نامتناهی است. نتیجه‌ی زیر گامی مناسب در این جهت است:
 
 \begin{prop}\ollabel{cardexpo2reduct}
 اگر $2 \leq \cardfont{a} \leq \cardfont{b}$ و $\cardfont{b}$ نامتناهی
 باشد، آنگاه $\cardexpo{\cardfont{a}}{\cardfont{b}} =
-\cardexpo{2}{\cardfont{b}}$.
+\cardexpo{2}{\cardfont{b}}$ برقرار است.
 \end{prop}
 
 \begin{proof}
@@ -62,35 +62,44 @@ $\cardexpo{\cardfont{a}}{\cardfont{b}}$ در هنگام سروکارداشتن �
 	&= \cardexpo{2}{\cardfont{a} \cardtimes \cardfont{b}}
 	\text{، بنا بر \olref{simplecardexpo}} \\
 	&= \cardexpo{2}{\cardfont{b}}
-	\text{، بنا بر \olref[simp]{cardplustimesmax}}.
+	\text{، با توضیح زیر}.
 \end{align*}
+برای تساوی آخر، حتی اگر کاردینال پایه متناهی باشد، داریم:
+\[
+\cardfont{b}\leq\cardfont{a}\cardtimes\cardfont{b}
+\leq\cardfont{b}\cardtimes\cardfont{b}=\cardfont{b}.
+\]
+نامساوی نخست با ثابت‌گرفتن یک عضو از پایه‌ی ناتهی به دست می‌آید و
+نامساوی دوم از شمول پایه در توان نتیجه می‌شود. تنها در تساوی آخر از
+\olref[simp]{cardplustimesmax} استفاده می‌کنیم، که در آن هر دو عامل
+نامتناهی‌اند.
 \end{proof}
 
 واقعاً نباید انتظار داشته باشیم که بتوان این را بیش از این ساده کرد،
 زیرا بنا بر \olref[card-arithmetic][opps]{cantorcor}،
-$\cardfont{b} < \cardexpo{2}{\cardfont{b}}$. بااین‌حال، این نتیجه به ما
-نمی‌گوید وقتی $\cardfont{b} < \cardfont{a}$ است دربارهٔ
+$\cardfont{b} < \cardexpo{2}{\cardfont{b}}$ برقرار است. بااین‌حال، این نتیجه به ما
+نمی‌گوید وقتی $\cardfont{b} < \cardfont{a}$ است درباره‌ی
 $\cardexpo{\cardfont{a}}{\cardfont{b}}$ چه بگوییم. البته اگر
 $\cardfont{b}$ \emph{متناهی} باشد، می‌دانیم چه باید کرد.
 
 \begin{prop}
 اگر $\cardfont{a}$ نامتناهی و $0<n<\omega$ باشد، آنگاه
-$\cardexpo{\cardfont{a}}{n} = \cardfont{a}$.
+$\cardexpo{\cardfont{a}}{n} = \cardfont{a}$ برقرار است.
 \end{prop}
 
 \begin{proof}
 $\cardexpo{\cardfont{a}}{n} = \cardfont{a} \cardtimes \cardfont{a}
-\cardtimes \ldots \cardtimes \cardfont{a} = \cardfont{a}$، بنا بر
-\olref[simp]{cardplustimesmax}.
+\cardtimes \ldots \cardtimes \cardfont{a} = \cardfont{a}$، این تساوی با استقرا روی توانِ مثبت و به کمک
+\olref[simp]{cardplustimesmax} برقرار است.
 \end{proof}
 \noindent
-افزون‌براین، در برخی حالت‌های دیگر نیز می‌توانیم اندازهٔ
+افزون‌براین، در برخی حالت‌های دیگر نیز می‌توانیم اندازه‌ی
 $\cardexpo{\cardfont{a}}{\cardfont{b}}$ را مهار کنیم:
 
 \begin{prop}
 اگر $2 \leq \cardfont{b} < \cardfont{a} \leq
 \cardexpo{2}{\cardfont{b}}$ و $\cardfont{b}$ نامتناهی باشد، آنگاه
-$\cardexpo{\cardfont{a}}{\cardfont{b}} = \cardexpo{2}{\cardfont{b}}$.
+$\cardexpo{\cardfont{a}}{\cardfont{b}} = \cardexpo{2}{\cardfont{b}}$ برقرار است.
 \end{prop}
 
 \begin{proof}
@@ -101,6 +110,6 @@ $\cardexpo{2}{\cardfont{b}}\leq \cardexpo{\cardfont{a}}{\cardfont{b}}
 \olref{cardexpo2reduct} است.
 \end{proof}
 \noindent
-اما از این نقطه به بعد، امور بسیار ظریف‌تر می‌شوند.
+اما از این نقطه به بعد، بحث بسیار ظریف‌تر می‌شود.
 
 \end{document}
