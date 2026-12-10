@@ -4,12 +4,9 @@
 
 - اثر مبدأ: *Open Logic Text*، از پروژهٔ منطق باز (Open Logic Project).
 - تنها پدیدآور و نویسنده در فرادادهٔ این انتشار: `Open Logic Project`.
-- اطلاعات مشارکت کمکی فقط در بخش مشارکت‌کنندگان Zenodo ثبت می‌شود و در فرادادهٔ پدیدآور یا نویسنده نمی‌آید.
 - وبگاه پروژه: <http://openlogicproject.org/>.
 - مخزن مبدأ: <https://github.com/OpenLogicProject/OpenLogic>.
 - مجوز اعلام‌شدهٔ متن مبدأ و این بسته: Creative Commons Attribution 4.0 International (CC BY 4.0)، <https://creativecommons.org/licenses/by/4.0/>.
-- DOI مفهومی پایدار این ویرایش فارسی ایران: `10.5281/zenodo.21921852`.
-- DOI دقیق انتشار `OLP-0722-20260818`: `10.5281/zenodo.21987687`.
 - تعهد تثبیت‌شدهٔ منبع: `9620cc73f9c8e0ad003c514a5d3748f29611c4c0`.
 - درخت تثبیت‌شدهٔ منبع: `f67757bb9305b173634082ab4cefd5601a707a34`.
 
@@ -53,7 +50,6 @@
 This independently maintained Iranian Persian edition covers all 722 units of
 the pinned Open Logic source: a 642-unit, 839-page primary linked reader plus a
 separate 80-unit, 127-page technical closure supplement. Open Logic Project is
-the sole creator/author in citation metadata; auxiliary credit is recorded only
-in Zenodo's contributor field. The PDFs are untagged, and no
+the sole creator/author in citation metadata. The PDFs are untagged, and no
 Persian-speaking human review, community approval, accessibility certification,
 or Open Logic Project endorsement is claimed.

@@ -7,8 +7,6 @@
 ## هویت و حدود
 
 - نسخه: OLP-0722-A4-STANDARD-20260819
-- DOI مفهومی تنها: 10.5281/zenodo.21921852
-- DOI دقیق تازه: ندارد؛ اقدام نسخهٔ تازهٔ Zenodo با HTTP 403 رد شد.
 - تعهد منبع: 9620cc73f9c8e0ad003c514a5d3748f29611c4c0
 - درخت منبع: f67757bb9305b173634082ab4cefd5601a707a34
 - تنها پدیدآور: Open Logic Project
@@ -102,5 +100,4 @@ FLS نهایی ۷۴۸ ورودی محلی استفاده‌شده را ثبت م
 Build the complete Iranian Persian edition on standard 210 × 297 mm portrait
 A4 pages. Require the frozen wrapper, raw-PDF, final-PDF, and log hashes;
 798/113 pages; 2,986/137 links; zero overflow; /Fit, /SinglePage, and
-/UseOutlines. The current correction uses the stable concept DOI only and
-claims no new Zenodo version DOI.
+/UseOutlines.
