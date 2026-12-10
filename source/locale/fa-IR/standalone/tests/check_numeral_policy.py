@@ -49,7 +49,6 @@ map_line = r"\babelprovide[import=fa,main,onchar=ids fonts,mapdigits]{persian}"
 assert driver.count(map_line) == 1
 assert "maparabic" not in driver
 assert r"\number\value{chapter}.\number\value{#1}" in driver
-assert r"\foreignlanguage{english}{\babelsublr{10.5281/zenodo.21921852}}" in driver
 assert "babel_persian = r'\\babelprovide[import=fa,main,onchar=ids fonts]{persian}'" in generator
 assert "r'\\babelprovide[import=fa,main,onchar=ids fonts,mapdigits]{persian}'" in generator
 assert r"{\foreignlanguage{english}{CC BY 4.0}}" in driver

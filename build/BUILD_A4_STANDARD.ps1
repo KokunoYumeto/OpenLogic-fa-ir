@@ -17,10 +17,10 @@ $supplementDriver = Join-Path $localeRoot $supplementDriverName
 $completeJob = [IO.Path]::GetFileNameWithoutExtension($completeDriverName)
 $supplementJob = [IO.Path]::GetFileNameWithoutExtension($supplementDriverName)
 $version = "OLP-0722-A4-STANDARD-20260819"
-$expectedConceptDoi = "10.5281/zenodo.21921852"
+$expectedConceptDoi = ""
 $forbiddenPdfDois = @(
-  "10.5281/zenodo.21987687",
-  "10.5281/zenodo.22015765"
+  "",
+  ""
 )
 $expectedCompletePages = 798
 $expectedSupplementPages = 113

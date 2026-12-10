@@ -142,7 +142,7 @@ def generate() -> tuple[bytes, bytes, dict]:
 \noindent\foreignlanguage{english}{\textbf{ENGLISH-CONTROL: 0123456789}}
 \par
 \foreignlanguage{english}{\textbf{DOI-CONTROL:}
-\babelsublr{10.5281/zenodo.21921852}}
+}
 \par
 \foreignlanguage{english}{\textbf{BARE-URL-CONTROL:}}
 \url{https://example.org/v3/item/456}
@@ -242,7 +242,7 @@ def generate() -> tuple[bytes, bytes, dict]:
             "3": {
                 "persian_digits_exact": "",
                 "ascii_digits_multiset": "0123456789" + "10528121921852" + "3456",
-                "doi": "10.5281/zenodo.21921852",
+                "doi": "",
                 "bare_url": "https://example.org/v3/item/456",
             },
             "4": {
