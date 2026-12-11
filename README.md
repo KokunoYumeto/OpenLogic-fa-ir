@@ -1,83 +1,70 @@
-# متن منطق باز — ترجمه‌ی کامل فارسی (ایران)
+# Open Logic — فارسی
 
-ترجمه‌ی کامل فارسی (فارسی معیار ایران) *Open Logic Text*، کتاب درسی باز و مشارکتی پروژه‌ی Open Logic در منطق صوری. این کتاب نظریه‌ی ساده‌ی مجموعه‌ها، روابط و توابع، نحو و معناشناسی منطق گزاره‌ای و مرتبه‌ی اول، دستگاه‌های اثبات، محاسبه‌پذیری، ناتمامیت، منطق موجهات و نظریه‌ی اثبات را پوشش می‌دهد. هر ۷۲۲ واحد متن، در ۷۷۴ جایگاه خواندن، به‌صورت HTML، EPUB، PDF و منبع LaTeX در دسترس است.
+## ساخت و اصلاح
 
-[**PDF کامل — بازبینی ۲۸ نوامبر ۲۰۲۶**](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-revised-20261128/00_OPENLOGIC_fa-IR_REVISED_20261128_COMPLETE_READER.pdf) · [ضمیمه‌ی بسته‌شدن](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-revised-20261128/01_OPENLOGIC_fa-IR_REVISED_20261128_CLOSURE_SUPPLEMENT.pdf) · [همه‌ی فایل‌های این انتشار](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/tag/fa-ir-olp-0722-revised-20261128) · [مطالعه‌ی آنلاین — HTML (۲۹ اکتبر)](https://kokunoyumeto.github.io/OpenLogic-translations/readers/fa-ir-orthography-20261029/index.html) · [EPUB (۲۹ اکتبر)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_ORTHOGRAPHY_20261029_READER_722.epub)
+این ویرایش فارسی با هوش مصنوعی از متن انگلیسی اصلی پروژه‌ی منطق باز (Open Logic Project) در کمیت `a699128f` ترجمه شده است (ادعای بازبینی مستقل انسانی یا بازبینی گویشور بومی نمی‌شود). این ویرایش شامل 434 اصلاح پیشنهادی برای متن انگلیسی است که هنوز در انتظار بازبینی بالادستی هستند و در `PROPOSED_CORRECTIONS_CARRIED.tsv` فهرست شده‌اند.
 
-## چگونه ساخته شده است
+این مخزن را در locale/fa داخل OpenLogic کلون کنید. فرمان‌های زیر متن کامل، نسخهٔ اشکال‌زدایی و یک فصل را می‌سازند. برای اصلاح پرونده‌های content/ درخواست ادغام بفرستید. واژه‌نامه در TERMS.tsv است؛ می‌توانید مسئله‌ای با عنوان «اصطلاح X باید Y ترجمه شود» باز کنید.
 
-ترجمه را هوش مصنوعی انجام داده است. برگردان، تصحیح، ویرایش و آماده‌سازی این ویرایش با OpenAI Codex و مدل‌های GPT-5.6 Sol، GPT-6 Astra و GPT-6 Sol، همگی با سطح تلاش Ultra، انجام شده‌اند؛ بازبینی اصلاحی R11 (۱ اکتبر ۲۰۲۶)، وارسی، بسته‌بندی و فراداده‌ی PDF با OpenAI Codex — GPT-5.6 Sol، Ultra انجام شده‌اند.
+```sh
+latexmk open-logic-complete
+latexmk open-logic-debug
+cd content/sets-functions-relations/sets
+latexmk -lualatex sets
+latexmk -lualatex basics
+```
 
-در ۱۴ و ۱۵ اکتبر ۲۰۲۶، OpenAI Codex — GPT-6 Astra (تلاش Ultra) فصل‌های اندازه‌ی مجموعه‌ها، حسابی‌سازی، مجموعه‌های نامتناهی، نحو و معناشناسی گزاره‌ای، دستگاه‌های اشتقاق و حساب رشته را با متن انگلیسی و شاهدهای زبانی فارسی بازخوانی و اصلاح کرد. هر اصلاح با متن پیش و پس، دلیل و شاهدها در بخش «منابع و اصلاح‌ها» در خوانشگر و در پوشه‌ی `web/review` بسته‌ی منبع ثبت شده است ([دفترهای بازبینی](https://kokunoyumeto.github.io/OpenLogic-translations/evidence/PERSIAN_CANON_REVIEW_FA_20261014.html)).
 
-در ۲۹ اکتبر ۲۰۲۶، بر پایه‌ی بازخورد یک خواننده‌ی فارسی‌زبان، کسره‌ی اضافه پس از «ه» همه‌جا با «‌ی» نوشته شد («مجموعه‌ی تهی») و برای enumeration واژه‌ی «شمارش» به‌جای «برشماری» آمد؛ اعمال این تغییر: Claude Opus 5.5 (Anthropic).
+# Open Logic — Persian
 
-در ۲۸ نوامبر ۲۰۲۶، GPT-6 Astra (حالت Pro در ChatGPT؛ سطح تلاش در این حالت نمایش داده نمی‌شود) هر ۷۲۲ واحد را جمله‌به‌جمله با متن انگلیسی کنونی پروژه (ویراست `2e19d095`، ۲۴ نوامبر ۲۰۲۶) سنجید و بازنویسی کرد: ۹٬۰۰۸ تغییر ثبت شد، از جمله اصلاح ۳۶۲ خطای معنایی و اعمال ۲۳۲ اصلاح متن انگلیسی؛ ۱۲۸ اصلاح محافظت‌شده‌ی پیشین نگه داشته شد؛ و فارسی بر پایه‌ی بازخورد خوانندگان به سیاق کتاب درسی دانشگاهی ایران نزدیک‌تر شد (دستور کسره‌ی اضافه، فعل در پایان جمله، یک اصطلاح برای هر مفهوم). هر واحد با بررسی‌گر واحدها وارسی شد. سوابق این بازبینی در [`evidence/revision-20261128/`](evidence/revision-20261128/) و در دارایی‌های انتشار آمده است. ساخت PDF با LuaLaTeX، وارسی صفحه‌ها و انتشار: Claude Opus 5.5 (Anthropic، سطح تلاش max).
+Clone upstream OpenLogic, then clone this repository as `OpenLogic/locale/fa`. Start the following commands in `locale/fa`. The root `latexmkrc` selects lualatex; a command started in a content subdirectory names its engine explicitly. Install TeX Live with the packages and fonts in BUILD.md.
 
-EPUBCheck 5.3.0 خوانشگر کنونی را بدون خطا و هشدار پذیرفت. ساخت مستقیم PDF مرجع R11 و بازپخش مستقل آن، همان PDF را بایت‌به‌بایت بازتولید کرده‌اند.
+```sh
+latexmk open-logic-complete
+latexmk open-logic-debug
+cd content/sets-functions-relations/sets
+latexmk -lualatex sets
+latexmk -lualatex basics
+```
 
-## وضعیت
+Use the corresponding filename for any part, chapter, or standalone section. The files in `include/` are templates loaded by content files.
 
-هر ۷۲۲ واحد ترجمه شده‌اند و در ۲۸ نوامبر ۲۰۲۶ با متن انگلیسی کنونی بازبینی و وارسی شده‌اند. ترجمه را انسان بازبینی نکرده است و ممکن است خطا در آن مانده باشد؛ بازبینی زبانی کل کتاب ادامه دارد. در خوانشگر کنونی، EPUB و HTML اصلاح‌های ۱۴ و ۱۵ اکتبر را دارند، اما PDF بر پایه‌ی متن R11 است و آن اصلاح‌ها را ندارد. بعضی نام‌های کوتاه قواعد، مانند Cut، Intro و Elim، به خط لاتین مانده‌اند. در PDFها نگاشت ToUnicode قلم‌های ریاضی Type-1 بر استخراج متن و کپی فرمول‌ها اثر می‌گذارد؛ LaTeX قابل‌ویرایش مرجع دقیق فرمول‌هاست. گزارش خطا و پیشنهاد اصلاح: [صفحه‌ی issues](https://github.com/KokunoYumeto/OpenLogic-fa-ir/issues).
+Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the source revision and hashes. This release is synchronized to the accepted upstream English baseline `a699128f` (`722/722` units). This edition carries 434 proposed corrections to the English text that are still pending upstream review, listed in `PROPOSED_CORRECTIONS_CARRIED.tsv`.
 
-## محتوا و دریافت
+The original credits and licenses remain in this repository. This Persian edition is AI-translated by GPT-5.6 Sol, GPT-6 Sol, and GPT-6 Astra (OpenAI Codex), at reasoning effort ultra; November 2026 sentence-level revision, layout migration, and documentation by GPT-6 Astra (ChatGPT Pro mode) and Claude Opus 5.5 (Anthropic) at effort max; a699128f synchronization, LuaLaTeX RTL typography fixes, and release packaging by Gemini 4 Neon (Google) at extra high effort; coordination and review by Claude Opus 5.5 (Anthropic) at effort max. No independent human or native-speaker review is claimed.
 
-### نسخه‌ی بازبینی‌شده (۲۸ نوامبر ۲۰۲۶)
+## Provenance and earlier instructions
 
-1. [PDF خوانشگر کامل — ۹۶۴ صفحه، ۶۴۲ واحدِ مسیر کتاب](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-revised-20261128/00_OPENLOGIC_fa-IR_REVISED_20261128_COMPLETE_READER.pdf)
-2. [PDF ضمیمه‌ی بسته‌شدن — ۱۳۳ صفحه، ۸۰ واحد دیگر](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-revised-20261128/01_OPENLOGIC_fa-IR_REVISED_20261128_CLOSURE_SUPPLEMENT.pdf)
-3. [ZIP منبع LaTeX، با قلم‌ها و برنامه‌ی ساخت](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-revised-20261128/02_OPENLOGIC_fa-IR_REVISED_20261128_LATEX_SOURCE.zip)
-4. [ZIP سوابق بازبینی](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-revised-20261128/03_OPENLOGIC_fa-IR_REVISED_20261128_REVISION_RECORDS.zip)
+The supplied release instructions and credits are preserved byte for byte:
 
-خوانشگر HTML و EPUB هنوز متن ۲۹ اکتبر را دارند و از واحدهای بازبینی‌شده دوباره ساخته خواهند شد.
+- [README.md](edition/README.original.md)
 
-### خوانشگر ۲۹ اکتبر ۲۰۲۶ (HTML و EPUB کنونی)
+The commands above use the current common layout. Historical release and packaging commands remain in those linked originals.
 
-1. [PDF کامل — ۷۲۲ واحد](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/00_OPENLOGIC_fa-IR_ORTHOGRAPHY_20261029_READER_722.pdf)
-2. [LaTeX مستقیم و کامل PDF](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/01_OPENLOGIC_fa-IR_ORTHOGRAPHY_20261029_PDF_SOURCE_722.tex)
-3. [مطالعه‌ی آنلاین کامل — HTML](https://kokunoyumeto.github.io/OpenLogic-translations/readers/fa-ir-orthography-20261029/index.html)
-4. [EPUB کامل — ۷۲۲ واحد](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_ORTHOGRAPHY_20261029_READER_722.epub)
-5. [خوانشگر HTML آفلاین](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/04_OPENLOGIC_fa-IR_ORTHOGRAPHY_20261029_HTML_READER_722.zip)
-6. [LaTeX مستقیم و کامل EPUB و HTML](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/01_OPENLOGIC_fa-IR_ORTHOGRAPHY_20261029_CUMULATIVE_SOURCE_722.tex)
+[Contribution guide](CONTRIBUTING.md) · [Terminology](TERMS.tsv) · [Source status](STATUS.tsv) · [Exact migration record](README_MIGRATION.json)
 
-ابزار تغییر املا در [`build/orthography-20261029/`](build/orthography-20261029/) است.
+[Published editions](EDITIONS.tsv)
 
-### PDF مرجع R11 (۱ اکتبر ۲۰۲۶)
+[CITATION.cff](CITATION.cff) · [LICENSE.md](LICENSE.md)
 
-1. [PDF کامل ۱٬۱۹۷ صفحه‌ای](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/00_OPENLOGIC_fa-IR_STANDALONE_READER_R11_OLP-0722.pdf)
-2. [LaTeX مستقیم و کامل همان PDF](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/01_OPENLOGIC_fa-IR_CUMULATIVE_EDITABLE_LATEX_R11_OLP-0722.tex)
-3. [ZIP کامل منبع، قلم‌ها، ابزار ساخت و دستور بازتولید](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/02_OPENLOGIC_fa-IR_COMPLETE_SOURCE_R11_OLP-0722.zip)
+[Earlier migrated README, preserved exactly](edition/README.before-instruction-migration.md)
 
-R11 همه‌ی ۷۲۲ واحد یکتا را در ۷۷۴ جایگاه، همراه فهرست و ارجاع‌های پیونددار، کتاب‌نامه و متن‌های تکمیلی در یک PDF گرد می‌آورد. LaTeX مستقیم همه‌ی ۷۹۰ ورودی محلی و راه‌انداز دقیق PDF را در خود دارد؛ ZIP درخت کامل ۸۲۳ ورودی ساخت، قلم‌ها، مجوزها و ابزارها را نگه می‌دارد. مربع توخالی پایان بعضی برهان‌ها علامت پایان برهان است، نه نویسه‌ی افتاده.
+New documentation: CC BY 4.0.
 
-### خوانشگرهای پیشین
 
-هر خوانشگر اصلاح‌های خوانشگرهای پیش از خود را نیز دارد. همه‌ی این فایل‌ها در انتشارهای R11 و R10 محفوظ‌اند:
+## پرونده‌های خروجی / Output filenames (26.12)
 
-| خوانشگر | HTML | EPUB | HTML آفلاین | LaTeX | منبع |
-|---|---|---|---|---|---|
-| بازبینی فصل حساب رشته (۱۵ اکتبر ۲۰۲۶) | [آنلاین](https://kokunoyumeto.github.io/OpenLogic-translations/readers/fa-ir-sequent-reviewed-20261015/index.html) | [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_SEQUENT_REVIEWED_20261015_READER_722.epub) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/04_OPENLOGIC_fa-IR_SEQUENT_REVIEWED_20261015_HTML_READER_722.zip) | [LaTeX](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/01_OPENLOGIC_fa-IR_SEQUENT_REVIEWED_20261015_CUMULATIVE_SOURCE_722.tex) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/02_OPENLOGIC_fa-IR_SEQUENT_REVIEWED_20261015_COMPLETE_WEB_EPUB_SOURCE_722.zip) |
-| بازبینی دستگاه‌های اشتقاق (۱۵ اکتبر ۲۰۲۶) | [آنلاین](https://kokunoyumeto.github.io/OpenLogic-translations/readers/fa-ir-proofsystems-reviewed-20261015/index.html) | [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_PROOFSYSTEMS_REVIEWED_20261015_READER_722.epub) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/04_OPENLOGIC_fa-IR_PROOFSYSTEMS_REVIEWED_20261015_HTML_READER_722.zip) | [LaTeX](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/01_OPENLOGIC_fa-IR_PROOFSYSTEMS_REVIEWED_20261015_CUMULATIVE_SOURCE_722.tex) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/02_OPENLOGIC_fa-IR_PROOFSYSTEMS_REVIEWED_20261015_COMPLETE_WEB_EPUB_SOURCE_722.zip) |
-| بازبینی نحو و معناشناسی گزاره‌ای (۱۵ اکتبر ۲۰۲۶) | [آنلاین](https://kokunoyumeto.github.io/OpenLogic-translations/readers/fa-ir-propositional-reviewed-20261015/index.html) | [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_PROPOSITIONAL_REVIEWED_20261015_READER_722.epub) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/04_OPENLOGIC_fa-IR_PROPOSITIONAL_REVIEWED_20261015_HTML_READER_722.zip) | [LaTeX](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/01_OPENLOGIC_fa-IR_PROPOSITIONAL_REVIEWED_20261015_CUMULATIVE_SOURCE_722.tex) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/02_OPENLOGIC_fa-IR_PROPOSITIONAL_REVIEWED_20261015_COMPLETE_WEB_EPUB_SOURCE_722.zip) |
-| بازبینی فصل مجموعه‌های نامتناهی (۱۵ اکتبر ۲۰۲۶) | [آنلاین](https://kokunoyumeto.github.io/OpenLogic-translations/readers/fa-ir-infinite-reviewed-20261015/index.html) | [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_INFINITE_REVIEWED_20261015_READER_722.epub) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/04_OPENLOGIC_fa-IR_INFINITE_REVIEWED_20261015_HTML_READER_722.zip) | [LaTeX](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/01_OPENLOGIC_fa-IR_INFINITE_REVIEWED_20261015_CUMULATIVE_SOURCE_722.tex) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/02_OPENLOGIC_fa-IR_INFINITE_REVIEWED_20261015_COMPLETE_WEB_EPUB_SOURCE_722.zip) |
-| بازبینی فصل حسابی‌سازی (۱۵ اکتبر ۲۰۲۶) | [آنلاین](https://kokunoyumeto.github.io/OpenLogic-translations/readers/fa-ir-arithmetic-reviewed-20261015/index.html) | [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_ARITHMETIC_REVIEWED_20261015_READER_722.epub) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/04_OPENLOGIC_fa-IR_ARITHMETIC_REVIEWED_20261015_HTML_READER_722.zip) | [LaTeX](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/01_OPENLOGIC_fa-IR_ARITHMETIC_REVIEWED_20261015_CUMULATIVE_SOURCE_722.tex) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/02_OPENLOGIC_fa-IR_ARITHMETIC_REVIEWED_20261015_COMPLETE_WEB_EPUB_SOURCE_722.zip) |
-| اصلاح‌های پایان فصل اندازه‌ی مجموعه‌ها (۱۵ اکتبر ۲۰۲۶) | [آنلاین](https://kokunoyumeto.github.io/OpenLogic-translations/readers/fa-ir-chapter-reviewed-20261015/index.html) | [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_CHAPTER_REVIEWED_20261015_READER_722.epub) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/04_OPENLOGIC_fa-IR_CHAPTER_REVIEWED_20261015_HTML_READER_722.zip) | [LaTeX](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/01_OPENLOGIC_fa-IR_CHAPTER_REVIEWED_20261015_CUMULATIVE_SOURCE_722.tex) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/02_OPENLOGIC_fa-IR_CHAPTER_REVIEWED_20261015_COMPLETE_WEB_EPUB_SOURCE_722.zip) |
-| اصلاح‌های اندازه‌ی مجموعه‌ها و راهبری فارسی (۱۵ اکتبر ۲۰۲۶) | [آنلاین](https://kokunoyumeto.github.io/OpenLogic-translations/readers/fa-ir-size-reviewed-20261015/index.html) | [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_SIZE_REVIEWED_20261015_READER_722.epub) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/04_OPENLOGIC_fa-IR_SIZE_REVIEWED_20261015_HTML_READER_722.zip) | [LaTeX](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/01_OPENLOGIC_fa-IR_SIZE_REVIEWED_20261015_CUMULATIVE_SOURCE_722.tex) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/02_OPENLOGIC_fa-IR_SIZE_REVIEWED_20261015_COMPLETE_WEB_EPUB_SOURCE_722.zip) |
-| اصلاح‌های ۱۵ اکتبر ۲۰۲۶، از جمله بخش درخت‌ها | [آنلاین](https://kokunoyumeto.github.io/OpenLogic-translations/readers/fa-ir-reviewed-20261015/index.html) | [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_REVIEWED_20261015_READER_722.epub) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/04_OPENLOGIC_fa-IR_REVIEWED_20261015_HTML_READER_722.zip) | [LaTeX](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/01_OPENLOGIC_fa-IR_REVIEWED_20261015_CUMULATIVE_SOURCE_722.tex) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/02_OPENLOGIC_fa-IR_REVIEWED_20261015_COMPLETE_WEB_EPUB_SOURCE_722.zip) |
-| اصلاح‌های ۱۴ اکتبر ۲۰۲۶ | [آنلاین](https://kokunoyumeto.github.io/OpenLogic-translations/readers/fa-ir-canon-20261014/index.html) | [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/05_OPENLOGIC_fa-IR_CANON_20261014_READER_722.epub) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/07_OPENLOGIC_fa-IR_CANON_20261014_HTML_READER_722.zip) | [LaTeX](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_CANON_20261014_CUMULATIVE_SOURCE_722.tex) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/06_OPENLOGIC_fa-IR_CANON_20261014_HTML_COMPLETE_SOURCE_722.zip) |
-| EPUB و HTML همگام با R11 | [فایل HTML](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/06_OPENLOGIC_fa-IR_R11_REFLOWABLE_READER_722.html) | [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/05_OPENLOGIC_fa-IR_R11_REFLOWABLE_READER_722.epub) |  | [LaTeX](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/03_OPENLOGIC_fa-IR_R11_REFLOWABLE_CUMULATIVE_SOURCE_722.tex) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r11-20261001/04_OPENLOGIC_fa-IR_R11_REFLOWABLE_COMPLETE_SOURCE_722.zip) |
-| EPUB و HTML نسخه‌ی R10 (۲۹ سپتامبر ۲۰۲۶) | [فایل HTML](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r10-20260929/06_OPENLOGIC_fa-IR_COMPLETE_REFLOWABLE_HTML_R10_OLP-0722.html) | [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r10-20260929/03_OPENLOGIC_fa-IR_COMPLETE_REFLOWABLE_EPUB_R10_OLP-0722.epub) |  | [LaTeX](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r10-20260929/04_OPENLOGIC_fa-IR_CUMULATIVE_EDITABLE_LATEX_EPUB_HTML_R10_OLP-0722.tex) | [ZIP](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/download/fa-ir-olp-0722-complete-r10-20260929/05_OPENLOGIC_fa-IR_COMPLETE_EPUB_HTML_SOURCE_R10_OLP-0722.zip) |
+- `open-logic-complete-fa.pdf`
+- `open-logic-debug-fa.pdf`
 
-### پوشه‌ها
+The source filenames stay unchanged. `latexmk` writes `<source>-fa.pdf`, including commands run in `content/`. The matching auxiliary files use the same suffix. Each driver supplies its original basename as `\oljobname`, so the complete-text tags are loaded.
 
-فایل‌های ریشه‌ی مخزن دارایی‌های انتشارهای پیشین هستند. [`source/`](source/) منبع LaTeX، [`build/`](build/) برنامه‌های ساخت و آزمون، و [`evidence/`](evidence/) سوابق وارسی را نگه می‌دارند. [همراه اختیاری به خط لاتین](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/tag/pes-latn-ir-graphemic-access-r1-20260907) حروف نوشته‌شده‌ی فارسی را با نگاشتی مستند و برگشت‌پذیر به خط لاتین نشان می‌دهد. Inter-Farsi آزمایشی ویرایشی جداگانه و همچنان در دست ساخت است.
+<!-- olp-release:begin -->
+## انتشار کنونی / Current release: [`fa-ir-olp-0722-a699128f-20261211`](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/tag/fa-ir-olp-0722-a699128f-20261211)
 
-## منابع و اعتبار
+- `01-open-logic-fa-complete-a699128f.pdf` — متن کامل فارسی / complete text, Persian (`latexmk open-logic-complete` → `open-logic-complete-fa.pdf`)
+- `02-open-logic-fa-repository-a699128f.zip` — مخزن کامل این انتشار / this release's complete repository
+- `SHA256SUMS.txt` — SHA-256
 
-- اثر انگلیسی: [The Open Logic Project](https://openlogicproject.org/)، ویراست [`9620cc73`](https://github.com/OpenLogicProject/OpenLogic/tree/9620cc73f9c8e0ad003c514a5d3748f29611c4c0)؛ بازبینی ۲۸ نوامبر ۲۰۲۶ بر پایه‌ی ویراست [`2e19d095`](https://github.com/OpenLogicProject/OpenLogic/tree/2e19d0957dca5effe1e739efb13018573bbc41ce).
-- شاهدهای زبانی فارسی که برای انتخاب اصطلاح‌ها خوانده شده‌اند، در «منابع و اصلاح‌ها» و در `web/review` نام برده شده‌اند.
-- [مجموعه‌ی ترجمه‌های OpenLogic](https://kokunoyumeto.github.io/OpenLogic-translations/).
-
-## مجوز
-
-متن اصلی و این ترجمه: CC BY 4.0 ([LICENSE.md](LICENSE.md)). قلم‌ها و ابزارهای همراه مجوزهای خود را دارند؛ این مجوزها در ZIP منبع آمده‌اند.
+پرونده‌های انتشار پیشین [`fa-ir-olp-0722-complete-r11-20261001`](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/tag/fa-ir-olp-0722-complete-r11-20261001) — از جمله خوانشگرهای EPUB و HTML — در همان انتشار در دسترس می‌مانند. The files of the earlier release [`fa-ir-olp-0722-complete-r11-20261001`](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/tag/fa-ir-olp-0722-complete-r11-20261001), including its EPUB and HTML readers, remain available in that release.
+<!-- olp-release:end -->

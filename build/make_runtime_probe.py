@@ -1,4 +1,20 @@
 """Create a one-pass diagnostic using current preamble and fixed historic BBL."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from pathlib import Path
 import argparse
 import hashlib
@@ -6,8 +22,8 @@ import json
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCALE = ROOT / 'source/locale/fa-IR'
-driver = LOCALE / 'open-logic-standalone-fa-IR.tex'
+LOCALE = ROOT
+driver = _olp_live_path(ROOT, 'open-logic-standalone-fa-IR.tex')
 bbl = ROOT / 'tmp/pdfs/standalone/20260904T160648332Z-05caf6e0aaa8475abd7899c4ee8744e1/primary/open-logic-standalone-fa-IR.bbl'
 assert hashlib.sha256(bbl.read_bytes()).hexdigest() == '9e546e03a82d6d0ec2712d385e935a99b6f8c1b9ce9680252ba67203d8689609'
 source = driver.read_text(encoding='utf-8')
@@ -68,7 +84,7 @@ output = (preamble + r'\begin{document}' + '\n' +
           r'\input{standalone/runtime-fixes.tex}' + '\n' +
           r'\section*{آزمون پس از اصلاح}' + fixture + r'\clearpage' + '\n' +
           bib_wrapper + '\n' + r'\end{document}' + '\n').encode('utf-8')
-target = LOCALE / 'standalone-probe-runtime.tex'
+target = _olp_live_path(ROOT, 'standalone-probe-runtime.tex')
 receipt = {'schema':'standalone-runtime-probe-fixture-v1',
            'driver_sha256':hashlib.sha256(driver.read_bytes()).hexdigest(),
            'bbl_sha256':hashlib.sha256(bbl.read_bytes()).hexdigest(),

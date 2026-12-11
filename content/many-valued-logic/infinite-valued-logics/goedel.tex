@@ -1,0 +1,126 @@
+% Part: many-valued-logic
+% Chapter: infinite-valued-logics
+% Section: goedel
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[fa]{mvl}{inf}{god}
+
+\olsection{منطق‌های گودل (Gödel)}
+
+\begin{editorial}
+  این بخش پیش‌نویسی بسیار کوتاه درباره‌ی منطق بی‌نهایت‌ارزشی گودل است.
+\end{editorial}
+
+\begin{defn}\ollabel{def:goedel} منطق بی‌نهایت‌ارزشی گودل، یعنی
+$\LogGod[\infty]$، با ماتریس زیر تعریف می‌شود:
+\begin{enumerate}
+  \item زبان گزاره‌ای استاندارد~$\Lang L_0$ با~$\lfalse$، $\lnot$،
+  $\land$، $\lor$ و~$\lif$.
+  \item مجموعه‌ی ارزش‌های صدق~$V_\infty$.
+  \item $1$ تنها ارزش ممتاز است؛ یعنی~$V^+ = \{1\}$.
+  \item تابع‌های صدق را به صورت زیر تعریف می‌کنیم:
+  \begin{align*}
+    \tf{\lfalse} & = 0\\
+    \tf{\lnot}[\LogGod](x) & = \begin{cases}
+      1 & \text{اگر } x =0\\
+      0 & \text{در غیر این صورت}
+    \end{cases}\\
+    \tf{\land}[\LogGod](x,y) & = \min(x,y)\\
+    \tf{\lor}[\LogGod](x,y) & = \max(x,y)\\
+    \tf{\lif}[\LogGod](x,y) & = \begin{cases}
+      1 & \text{اگر } x \le y\\
+      y & \text{در غیر این صورت.}
+    \end{cases}
+    \end{align*}
+\end{enumerate}
+برای~$m\ge2$، منطقِ~$m$ارزشیِ گودل نیز به همین شیوه تعریف می‌شود، جز اینکه~$V = V_m$.
+\end{defn}
+
+\begin{prop}
+  منطق~$\LogGod[3]$ که با~\olref[thr][god]{defn:goedel} تعریف شده،
+  همان~$\LogGod[3]$ تعریف‌شده با~\olref{def:goedel} است.
+\end{prop}
+
+\begin{proof}
+  این امر با مقایسه‌ی جدول‌های صدق رابط‌ها در
+  \olref[thr][god]{defn:goedel} با جدول‌های صدقی که معادلات
+  \olref{def:goedel} تعیین می‌کنند روشن می‌شود:
+  \begin{center}
+    \begin{tabular}{c|c} 
+      $\tf{\lnot}[\LogGod[3]]$ & \\ 
+      \hline  
+      $1$ & $0$ \\ 
+      $1/2$ & $0$ \\
+      $0$ & $1$ 
+    \end{tabular}
+    \quad
+    \begin{tabular}{c|ccc} 
+      $\tf{\land}[\LogGod]$ & $1$ & $1/2$ & $0$ \\ 
+      \hline 
+      $1$ & $1$ & $1/2$ & $0$ \\ 
+      $1/2$ & $1/2$ & $1/2$ & $0$\\ 
+      $0$ & $0$ & $0$ & $0$ 
+    \end{tabular}
+    \\[2ex]
+    \begin{tabular}{c|ccc} 
+      $\tf{\lor}[\LogGod]$ & $1$ & $1/2$ & $0$ \\ 
+      \hline 
+      $1$ & $1$ & $1$ & $1$ \\ 
+      $1/2$ & $1$ & $1/2$ & $1/2$ \\
+      $0$ & $1$ & $1/2$ & $0$ 
+    \end{tabular}
+    \quad
+    \begin{tabular}{c|ccc} 
+      $\tf{\lif}[\LogGod]$ & $1$ & $1/2$ & $0$ \\ 
+      \hline 
+      $1$ & $1$ & $1/2$ & $0$ \\ 
+      $1/2$ & $1$ & $1$ & $0$  \\ 
+      $0$ & $1$ & $1$ & $1$ 
+    \end{tabular}
+  \end{center} 
+\end{proof}
+
+\begin{prop}\ollabel{prop:god-infty-m}
+  اگر~$\Gamma \Entails[\LogGod[\infty]] !B$، آنگاه برای همه‌ی
+  $m \ge 2$، $\Gamma \Entails[\LogGod[m]] !B$.
+\end{prop}
+
+\begin{proof}
+  اثبات را به عنوان تمرین واگذار می‌کنیم.
+\end{proof}
+
+\begin{prob}
+  \olref[mvl][inf][god]{prop:god-infty-m} را ثابت کنید.
+\end{prob}
+
+اگر مجموعه‌ی مقدماتِ~$\Gamma$ متناهی باشد، عکس این گزاره نیز برقرار است.
+
+مانند~$\LogGod[3]$، در~$\LogGod[\infty]$ همه‌ی فرمول‌های معتبرِ
+شهودگرایانه همیشه‌درست‌اند. فرمول‌های زیر که در منطق سه‌ارزشی گودل
+همیشه‌درست نبودند، در~$\LogGod[\infty]$ نیز همیشه‌درست نیستند:
+\begin{align*}
+  & p \lor \lnot p && (p \lif q) \lif (\lnot p \lor q) \\
+  & \lnot\lnot p \lif p && \lnot(\lnot p \land \lnot q) \lif (p \lor q) \\
+  & ((p \lif q) \lif p) \lif p && \lnot(p \lif q) \lif (p \land \lnot q)
+\end{align*}
+مثال~$(p \lif q) \lor (q \lif p)$ که فرمولی نامعتبر از دید
+شهودگرایانه اما همیشه‌درست در~$\LogGod[3]$ است، در~$\LogGod[\infty]$ نیز
+همیشه‌درست است. در واقع، می‌توان~$\LogGod[\infty]$ را با افزودن شِمای
+$(!A \lif !B) \lor (!B \lif !A)$ به منطق شهودگرایانه مشخص کرد. این نتیجه را
+مایکل دامت \OLPLatinParen{Michael Dummett} نشان داد؛ از این رو~$\LogGod[\infty]$ را اغلب منطق
+گودل--دامت~$\Log{LC}$ می‌نامند.
+
+\begin{prob}
+  نشان دهید~$(p \lif q) \lor (q \lif p)$ فرمول همیشه‌درستِ
+  $\LogGod[\infty]$ است.
+\end{prob}
+
+\begin{prob}
+  نشان دهید~$(p \lif q) \lor (q \lif r) \lor (r \lif s)$، که
+  فرمول همیشه‌درستِ~$\LogGod[3]$ است، در~$\LogGod[\infty]$ همیشه‌درست نیست.
+\end{prob}
+
+\end{document}

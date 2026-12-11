@@ -1,14 +1,30 @@
 """Static checks for the generated standard-Farsi numeral profile."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from pathlib import Path
 import hashlib
 import json
 
 
 ROOT = Path(__file__).resolve().parents[5]
-LOCALE = ROOT / "source/locale/fa-IR"
-DRIVER = LOCALE / "open-logic-standalone-fa-IR.tex"
+LOCALE = ROOT
+DRIVER = _olp_live_path(ROOT, "open-logic-standalone-fa-IR.tex")
 GENERATOR = ROOT / "build/make_standalone_driver.py"
-PROBE = LOCALE / "standalone-probe-farsi-numerals.tex"
+PROBE = _olp_live_path(ROOT, "standalone-probe-farsi-numerals.tex")
 FIXTURE = ROOT / "evidence/FARSI_NUMERAL_PROBE_FIXTURE.json"
 DOCUMENT_BOUNDARY = br"\begin{document}"
 PREAMBLE_IDENTITY = (8212, "c6e31f3488f61233b446d848d80c0cc04d319d99d6c77c1fa28addfc4907ce47")

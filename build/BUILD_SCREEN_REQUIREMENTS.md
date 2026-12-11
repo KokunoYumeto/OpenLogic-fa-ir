@@ -39,11 +39,11 @@
 
 ## ورودی‌ها
 
-- source/locale/fa-IR/open-logic-complete-fa-IR-screen.tex
-- source/locale/fa-IR/open-logic-closure-supplement-fa-IR-screen.tex
+- edition/previous-drivers/open-logic-complete-fa-IR-screen.tex
+- edition/previous-drivers/open-logic-closure-supplement-fa-IR-screen.tex
 - دو راه‌انداز چاپی متناظر و همهٔ ۷۲۲ فایل هدف در منبع OLP-0722
 - کتاب‌نامه و سبک BibTeX زیر source/bib/
-- خطوط تثبیت‌شدهٔ Scheherazade زیر 00_control/fonts/scheherazade-2.100/
+- خطوط تثبیت‌شدهٔ Scheherazade زیر fonts/scheherazade-2.100/
 - build/repair_rtl_link_rects_fa.py
 
 راه‌اندازهای صفحه‌نمایش فقط رفتار چیدمان را می‌افزایند. هیچ فایل هدف ترجمه،

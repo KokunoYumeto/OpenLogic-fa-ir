@@ -16,12 +16,12 @@
 
 برنامه از مخزن انتشار اجرا می‌شود و انتظار دارد:
 
-- `source/locale/fa-IR/open-logic-complete-fa-IR.tex`
-- `source/locale/fa-IR/open-logic-closure-supplement-fa-IR.tex`
+- `edition/previous-drivers/open-logic-complete-fa-IR.tex`
+- `edition/previous-drivers/open-logic-closure-supplement-fa-IR.tex`
 - همهٔ 722 فایل هدف فارسی نام‌برده در `CLOSURE_MANIFEST.csv`
 - اجتماع ورودی‌های `INPUT` در دو FLS نهایی، پس از کنارگذاشتن خروجی‌های ساخت
 - `source/bib/open-logic.bib` و`source/bib/natbib-oup.bst`
-- فایل‌های تثبیت‌شدهٔ Scheherazade زیر `00_control/fonts/scheherazade-2.100/`
+- فایل‌های تثبیت‌شدهٔ Scheherazade زیر `fonts/scheherazade-2.100/`
 
 FLS باید ثابت کند که خوانشگر به 642 فایل هدف و ضمیمه به 80 فایل دیگر
 می‌رسد و اجتماع آن‌ها بدون فقدان یا هم‌پوشانی اعلام‌نشده برابر 722 است.

@@ -1,0 +1,134 @@
+% Part: first-order-logic
+% Chapter: natural-deduction
+% Section: provability-consistency
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\iftag{FOL}
+      {\olfileid[fa]{fol}{ntd}{prv}}
+      {\olfileid[fa]{pl}{ntd}{prv}}
+
+\olsection{اشتقاق‌پذیری و سازگاری}
+
+اکنون چند خاصیت رابطه‌ی اشتقاق‌پذیری را اثبات می‌کنیم. این خواص
+به‌خودی‌خود جالب‌اند، اما هر یک در اثبات قضیه‌ی تمامیت نقشی خواهند داشت.
+
+\begin{prop}\ollabel{prop:provability-contr}
+  اگر $\Gamma \Proves !A$ برقرار باشد و $\Gamma \cup \{!A\}$ ناسازگار باشد، آنگاه
+  $\Gamma$ ناسازگار است.
+\end{prop}
+
+\begin{proof}
+اشتقاقی برای~$!A$ از~$\Gamma$ را با~$\delta_1$ و
+اشتقاقی برای~$\lfalse$ از $\Gamma \cup \{!A\}$ را با~$\delta_2$
+نشان دهید. آنگاه اشتقاق زیر را می‌سازیم:
+\begin{prooftree}
+\AxiomC{$\Gamma, \Discharge{!A}{1}$}
+\RightLabel{$\delta_2$}
+\DeduceC{$\lfalse$}
+\DischargeRule{\Intro{\lnot}}{1}
+\UnaryInfC{$\lnot !A$}
+\AxiomC{$\Gamma$}
+\RightLabel{$\delta_1$}
+\DeduceC{$!A$}
+\RightLabel{\Elim{\lnot}}
+\BinaryInfC{$\lfalse$}
+\end{prooftree}
+در اشتقاق جدید، فرض~$!A$~رفع شده است، پس این
+اشتقاقی از~$\Gamma$ است.
+\end{proof}
+
+\begin{prop}
+\ollabel{prop:prov-incons}
+$\Gamma \Proves !A$ برقرار است اگر و تنها اگر $\Gamma \cup \{\lnot !A\}$
+ناسازگار باشد.
+\end{prop}
+
+\begin{proof}
+نخست فرض کنید $\Gamma \Proves !A$ برقرار باشد؛ یعنی اشتقاقی مانند~$\delta_0$ برای
+~$!A$ از فرض‌های رفع‌نشده در~$\Gamma$ وجود دارد. اشتقاقی
+برای $\lfalse$ از $\Gamma \cup \{\lnot !A\}$ را به صورت زیر به دست
+می‌آوریم:
+\begin{prooftree}
+  \AxiomC{$\lnot !A$}
+  \AxiomC{$\Gamma$}
+  \RightLabel{$\delta_0$}
+  \DeduceC{$!A$}
+  \RightLabel{\Elim{\lnot}}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+
+اکنون فرض کنید $\Gamma \cup \{\lnot !A\}$ ناسازگار است و
+$\delta_1$~اشتقاق متناظر برای~$\lfalse$ از فرض‌های
+رفع‌نشده در~$\Gamma \cup \{\lnot !A\}$ باشد.
+اشتقاقی برای~$!A$ را تنها از~$\Gamma$ و با استفاده از~$\FalseCl$
+به دست می‌آوریم:
+\begin{prooftree}
+  \AxiomC{$\Gamma, \Discharge{\lnot !A}{1}$}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$\lfalse$}
+  \RightLabel{\FalseCl}
+  \DischargeRule{\FalseCl}{1}
+  \UnaryInfC{$!A$}
+\end{prooftree}
+\end{proof}
+
+\begin{prob}
+ثابت کنید $\Gamma \Proves \lnot !A$ برقرار است اگر و تنها اگر
+$\Gamma \cup \{!A\}$ ناسازگار باشد.
+\end{prob}
+
+\begin{prop}\ollabel{prop:explicit-inc}
+  اگر $\Gamma \Proves !A$ و $\lnot !A \in \Gamma$ برقرار باشند، آنگاه $\Gamma$
+  ناسازگار است.
+\end{prop}
+
+\begin{proof}
+  فرض کنید $\Gamma \Proves !A$ و $\lnot !A \in \Gamma$ برقرار باشند. در این صورت
+  اشتقاقی مانند~$\delta$ برای~$!A$ از~$\Gamma$ وجود دارد. این کاربرد
+  ساده‌ی قاعده‌ی $\Elim{\lnot}$ را در نظر بگیرید:
+  \begin{prooftree}
+    \AxiomC{$\lnot !A$}
+    \AxiomC{$\Gamma$}
+    \RightLabel{$\delta$}
+    \DeduceC{$!A$}
+    \RightLabel{\Elim{\lnot}}
+    \BinaryInfC{$\lfalse$}
+  \end{prooftree}
+  چون $\lnot !A \in \Gamma$ است، همه‌ی فرض‌های رفع‌نشده در
+  ~$\Gamma$ هستند؛ بنابراین این اشتقاق $\Gamma \Proves \lfalse$ را
+  نشان می‌دهد.
+\end{proof}
+
+\begin{prop}\ollabel{prop:provability-exhaustive}
+  اگر $\Gamma \cup \{!A\}$ و $\Gamma \cup \{\lnot !A\}$ هر دو
+  ناسازگار باشند، آنگاه $\Gamma$ ناسازگار است.
+\end{prop}
+
+\begin{proof}
+دو اشتقاق به نام‌های $\delta_1$ و $\delta_2$ داریم که به‌ترتیب،
+  اولی برای~$\lfalse$ از $\Gamma \cup \{ !A \}$ و دومی برای $\lfalse$ از
+  $\Gamma \cup \{ \lnot !A \}$ است. آنگاه اشتقاق زیر را
+  می‌سازیم:
+\begin{prooftree}
+\AxiomC{$\Gamma, \Discharge{\lnot !A}{2}$}
+\RightLabel{$\delta_2$}
+\DeduceC{$\lfalse$}
+\DischargeRule{\Intro{\lnot}}{2}
+\UnaryInfC{$\lnot \lnot !A$}
+\AxiomC{$\Gamma, \Discharge{!A}{1}$}
+\RightLabel{$\delta_1$}
+\DeduceC{$\lfalse$}
+\DischargeRule{\Intro{\lnot}}{1}
+\UnaryInfC{$\lnot !A$}
+\RightLabel{\Elim{\lnot}}
+\BinaryInfC{$\lfalse$}
+\end{prooftree}
+چون فرض‌های $!A$ و $\lnot !A$~رفع شده‌اند، این
+اشتقاقی برای~$\lfalse$ تنها از~$\Gamma$ است. پس $\Gamma$
+ناسازگار است.
+\end{proof}
+
+\end{document}

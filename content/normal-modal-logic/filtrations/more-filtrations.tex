@@ -1,0 +1,133 @@
+% Part: normal-modal-logic
+% Chapter: filtrations
+% Section: more-filtrations
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[fa]{nml}{fil}{acc}
+
+\olsection{تصفیه‌ها و خاصیت‌های رابطه‌ی دسترسی}
+
+همان‌گونه که یاد شد، تصفیه‌های مدل‌های کلی، مسلسل و بازتابی نیز
+همواره، به‌ترتیب، کلی، مسلسل یا بازتابی‌اند. اما هر تصفیه‌ای از
+یک مدل متقارن یا متعدی، لزوماً به‌ترتیب متقارن یا متعدی نیست. با این حال،
+در برخی موارد می‌توان تصفیه‌ها را چنان تعریف کرد که این خاصیت‌ها برقرار
+بمانند. برای این کار، همچون تعریف درشت‌ترین تصفیه پیش می‌رویم، اما
+شرط‌های دیگری نیز به تعریف~$R^*$ می‌افزاییم. فرض کنید~$\Gamma$ نسبت به زیرفرمول‌ها بسته باشد. رابطه‌های~$C_i(u,v)$ میان جهان‌های~$u$ و
+$v$ در مدل~$\mModel{M} =\tuple{W, R, V}$ را که در
+\olref{tab:Cn-filtrations} آمده‌اند در نظر بگیرید. می‌توانیم~$R^*[u][v]$
+را بر پایه‌ی ترکیب‌هایی از این شرط‌ها تعریف کنیم. برای نمونه، اگر مقرر
+کنیم~$R^*[u][v]$ برقرار است اگر و تنها اگر شرط~$C_1(u,v)$ برقرار باشد، دقیقاً
+درشت‌ترین تصفیه را به دست می‌آوریم. حال اگر مدل اصلی متقارن باشد و مقرر کنیم
+$R^*[u][v]$ برقرار است اگر و تنها اگر هر دو شرط~$C_1(u,v)$ و~$C_2(u, v)$
+برقرار باشند، باز هم یک تصفیه به دست می‌آوریم. رابطه‌ی این تصفیه زیرمجموعه‌ی
+رابطه‌ی درشت‌ترین تصفیه است، اما ممکن است با آن برابر باشد: هر زوج‌جهانی که
+هر دو شرط~$C_1(u,v)$ و~$C_2(u,v)$ را برآورده کند، شرط~$C_1(u,v)$ را نیز
+به‌تنهایی برآورده می‌کند.
+
+\begin{table}[ht]
+  \centering
+  \begin{tabular}{|ll|}
+    \hline
+    \multirow{2}{*}{$C_1(u,v)$:}
+    \iftag{prvBox}{&
+      اگر $\Box!A \in \Gamma$ و $\mSat{M}{\Box!A}[u]$ برقرار باشند،
+      آنگاه $\mSat{M}{!A}[v]$ برقرار است؛\iftag{prvDiamond}{ و}{}\\}{}
+    \iftag{prvDiamond}{&
+      اگر $\Diamond!A \in \Gamma$ و $\mSat{M}{!A}[v]$ برقرار باشند،
+      آنگاه $\mSat{M}{\Diamond!A}[u]$ برقرار است؛ \\}{}
+    \hline
+    \multirow{2}{*}{$C_2(u,v)$:} 
+    \iftag{prvBox}{&
+      اگر $\Box!A \in \Gamma$ و $\mSat{M}{\Box!A}[v]$ برقرار باشند،
+      آنگاه $\mSat{M}{!A}[u]$ برقرار است؛\iftag{prvDiamond}{ و}{}\\}{}
+    \iftag{prvDiamond}{&
+      اگر $\Diamond!A \in \Gamma$ و $\mSat{M}{!A}[u]$ برقرار باشند،
+      آنگاه $\mSat{M}{\Diamond!A}[v]$ برقرار است؛ \\}{}
+    \hline
+    \multirow{2}{*}{$C_3(u,v)$:}
+    \iftag{prvBox}{&
+      اگر $\Box!A \in \Gamma$ و $\mSat{M}{\Box!A}[u]$ برقرار باشند،
+      آنگاه $\mSat{M}{\Box!A}[v]$ برقرار است؛\iftag{prvDiamond}{ و}{}\\}{}
+    \iftag{prvDiamond}{&
+      اگر $\Diamond!A \in \Gamma$ و $\mSat{M}{\Diamond!A}[v]$ برقرار باشند،
+      آنگاه $\mSat{M}{\Diamond!A}[u]$ برقرار است؛ \\}{}
+    \hline
+    \multirow{2}{*}{$C_4(u,v)$:}
+    \iftag{prvBox}{&
+      اگر $\Box!A \in \Gamma$ و $\mSat{M}{\Box!A}[v]$ برقرار باشند،
+      آنگاه $\mSat{M}{\Box!A}[u]$ برقرار است؛\iftag{prvDiamond}{ و}{}\\}{}
+    \iftag{prvDiamond}{&
+      اگر $\Diamond!A \in \Gamma$ و $\mSat{M}{\Diamond!A}[u]$ برقرار باشند،
+      آنگاه $\mSat{M}{\Diamond!A}[v]$ برقرار است؛ \\}{}
+    \hline
+    \end{tabular}
+  \caption{شرط‌های مربوط به جهان‌های ممکن برای تعریف تصفیه‌ها.}
+  \ollabel{tab:Cn-filtrations}
+\end{table}
+
+\begin{thm}\ollabel{thm:more-filtrations}
+  فرض کنید~$\mModel{M} =\tuple{W,R,V}$ مدلی باشد و~$\Gamma$ نسبت به زیرفرمول‌ها بسته باشد. فرض کنید~$W^*$ و~$V^*$ همچون
+  \olref[fil]{defn:filtration} تعریف شده باشند. آنگاه حکم‌های زیر برقرارند:
+  \begin{enumerate}
+  \item فرض کنید~$R^*[u][v]$ برقرار است اگر و تنها اگر $C_1(u, v) \land
+    C_2(u,v)$ برقرار باشد. آنگاه~$R^*$ متقارن است، و اگر~$\mModel{M}$ متقارن باشد،
+    $\mModel{M^*} = \tuple{W^*,R^*,V^*}$ یک تصفیه است.
+  \item فرض کنید~$R^*[u][v]$ برقرار است اگر و تنها اگر $C_1(u, v)
+    \land C_3(u,v)$ برقرار باشد. آنگاه~$R^*$ متعدی است، و اگر~$\mModel{M}$ متعدی
+    باشد، $\mModel{M^*}=\tuple{W^*,R^*,V^*}$ یک تصفیه است.
+  \item فرض کنید~$R^*[u][v]$ برقرار است اگر و تنها اگر $C_1(u, v) \land C_2(u,v)
+    \land C_3(u,v) \land C_4(u,v)$ برقرار باشد. آنگاه~$R^*$ متقارن و متعدی است،
+    و اگر~$\mModel{M}$ متقارن و متعدی باشد،
+    $\mModel{M^*}=\tuple{W^*,R^*,V^*}$ یک تصفیه است.
+  \item فرض کنید~$R^*$ چنین تعریف شده باشد: $R^*[u][v]$ برقرار است اگر و تنها
+    اگر $C_1(u, v) \land C_3(u,v) \land C_4(u,v)$ برقرار باشد. آنگاه~$R^*$
+    متعدی و اقلیدسی است، و اگر~$\mModel{M}$ متعدی و اقلیدسی باشد،
+    $\mModel{M^*}=\tuple{W^*,R^*,V^*}$ یک تصفیه است.
+  \end{enumerate}
+\end{thm}
+
+\begin{proof}
+  \begin{enumerate}
+    \item بی‌درنگ روشن است که~$R^*$ متقارن است، زیرا $C_1(u,v)
+      \Leftrightarrow C_2(v,u)$ و $C_2(u,v) \Leftrightarrow
+      C_1(v,u)$ برقرارند. پس فقط باید نشان دهیم که اگر~$\mModel{M}$ متقارن
+      باشد، آنگاه~$\mModel{M^*}$ تصفیه‌ای نسبت به~$\Gamma$ است. شرط
+      $C_1(u,v)$ برقراریِ
+      \iftag{prvBox}{%
+        \iftag{prvDiamond}{%
+          \olref[fil]{defn:filtration-R2} و
+          \olref[fil]{defn:filtration-R3} از
+          \olref[fil]{defn:filtration}}{%
+          \olref[fil]{defn:filtration}\olref[fil]{defn:filtration-R2}}}{%
+        \olref[fil]{defn:filtration}\olref[fil]{defn:filtration-R3}}
+      را تضمین می‌کند. پس فقط باید
+      \olref[fil]{defn:filtration}\olref[fil]{defn:filtration-R1} را
+      وارسی کنیم؛ یعنی اینکه~$Ruv$ مستلزم~$R^*[u][v]$ است.
+
+      پس فرض کنید~$Ruv$ برقرار باشد. برای اثباتِ~$R^*[u][v]$ باید نشان دهیم که
+      $C_1(u,v)$ و~$C_2(u,v)$ برقرارند. برای~$C_1$:
+      \iftag{prvBox}{اگر $\Box!A \in\Gamma$ و
+        $\mSat{M}{\Box!A}[u]$ برقرار باشند، آنگاه $\mSat{M}{!A}[v]$ نیز برقرار است (زیرا
+        $Ruv$ برقرار است).\iftag{prvDiamond}{ به همین سان، }{}}{}\iftag{prvDiamond}{اگر
+        $\Diamond!A \in \Gamma$ و $\mSat{M}{!A}[v]$ برقرار باشند، آنگاه چون
+        $Ruv$ برقرار است، داریم~$\mSat{M}{\Diamond!A}[u]$.}{} برای~$C_2$:
+      \iftag{prvBox}{اگر $\Box!A \in \Gamma$ و
+        $\mSat{M}{\Box!A}[v]$ برقرار باشند، آنگاه به‌سبب تقارن، $Ruv$ مستلزم
+        $Rvu$ است و بنابراین~$\mSat{M}{!A}[u]$ برقرار است.\iftag{prvDiamond}{ به
+        همین سان، }{}}{}\iftag{prvDiamond}{اگر $\Diamond!A \in\Gamma$
+        و $\mSat{M}{!A}[u]$ برقرار باشند، آنگاه $\mSat{M}{\Diamond!A}[v]$ برقرار است (زیرا
+        بنا بر تقارن~$Rvu$ برقرار است).}{}
+    \item اثبات این بند را به عنوان تمرین واگذار می‌کنیم.
+    \item اثبات این بند را به عنوان تمرین واگذار می‌کنیم.
+    \item اثبات این بند را به عنوان تمرین واگذار می‌کنیم.
+  \end{enumerate}
+\end{proof}
+
+\begin{prob}
+  برهان~\olref[nml][fil][acc]{thm:more-filtrations} را کامل کنید.
+\end{prob}
+
+\end{document}

@@ -1,0 +1,130 @@
+% Part: model-theory
+% Chapter: basics
+% Section: isomorphism
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[fa]{mod}{bas}{iso}
+\olsection{ساختارهای ایزومرف}
+
+ساختارهای مرتبه‌ی اول از دو جهت می‌توانند شبیه هم باشند. یکی از این دو جهت
+آن است که جمله‌های یکسانی را صادق سازند. چنین
+ساختارهایی را \emph{هم‌ارز مقدماتی} می‌نامیم. اما ساختارها
+می‌توانند بسیار متفاوت باشند و بااین‌حال همان جمله‌ها را صادق
+سازند؛ برای نمونه، یکی ممکن است شمارا باشد و دیگری نباشد.
+علت این است که خاصیت‌های فراوانی از یک ساختار را نمی‌توان در
+زبان‌های مرتبه‌ی اول بیان کرد، خواه به این سبب که زبان به‌اندازه‌ی کافی
+غنی نیست و خواه به سبب محدودیت‌های بنیادی منطق مرتبه‌ی اول، مانند قضیه‌ی
+لوونهایم–اسکولم (Löwenheim–Skolem). پس نوع دقیق‌تری از شباهت
+ساختارها این است که از نظر بنیادی یکسان باشند؛
+یعنی تنها در اشیای تشکیل‌دهنده‌شان تفاوت کنند، نه در خاصیت‌های
+ساختاری‌شان. مفهوم \emph{ایزومرفیسم} راهی برای دقیق‌کردن این معناست.
+
+\begin{defn}
+\ollabel{defn:elem-equiv}
+دو ساختار~$\Struct{M}$ و~$\Struct M'$ را برای
+زبان واحد~$\Lang{L}$ در نظر بگیرید. می‌گوییم $\Struct{M}$
+\emph{با}~$\Struct M'$ \emph{هم‌ارز مقدماتی است}، و می‌نویسیم
+$\Struct{M} \equiv \Struct M'$، اگر و تنها اگر برای هر
+جمله‌ی~$!A$ از~$\Lang{L}$، $\Sat{M}{!A}$ اگر و تنها اگر
+$\Sat{M'}{!A}$.
+\end{defn}
+
+\begin{defn}
+\ollabel{defn:isomorphism} دو ساختار~$\Struct{M}$ و
+$\Struct M'$ را برای زبان واحد~$\Lang L$ در نظر بگیرید.
+می‌گوییم $\Struct{M}$ \emph{با}~$\Struct M'$ \emph{ایزومرف است}، و
+می‌نویسیم $\Struct{M} \simeq \Struct M'$، اگر و تنها اگر تابعی مانند
+$h \colon \Domain{M} \to \Domain{M'}$ با شرایط زیر وجود داشته باشد:
+\begin{enumerate}
+\item $h$ یک‌به‌یک است: اگر $h(x) = h(y)$، آنگاه $x = y$؛
+\item $h$ پوشاست: برای هر $y \in \Domain{M'}$، عضوی مانند
+  $x \in \Domain{M}$ وجود دارد که $h(x) = y$؛
+\item \ollabel{defn:iso-const}برای هر ثابت~$c$:
+  $h(\Assign{c}{M}) = \Assign{c}{M'}$؛
+\item \ollabel{defn:iso-pred}برای هر محمول~$n$موضعی $P$:
+  \[
+  \tuple{a_1, \dots, a_n}\in \Assign{P}{M} \quad\text{اگر و تنها اگر}\quad
+  \tuple{h(a_1), \dots, h(a_n)} \in \Assign{P}{M'};
+  \]
+\item \ollabel{defn:iso-func}برای هر تابع~$n$موضعی $f$:
+  \[
+  h(\Assign{f}{M}(a_1, \dots, a_n)) =
+  \Assign{f}{M'}(h(a_1), \dots, h(a_n)).
+  \]
+\end{enumerate}
+\end{defn}
+
+\begin{thm}
+\ollabel{thm:isom}
+اگر $\Struct{M} \iso \Struct M'$، آنگاه $\Struct{M} \elemequiv
+\Struct{M'}$.
+\end{thm}
+
+\begin{proof}
+فرض کنید $h$ ایزومرفیسمی از~$\Struct{M}$ به~$\Struct M'$ باشد. برای هر
+انتساب~$s$، $h \circ s$ ترکیب $h$ و~$s$ است؛ یعنی انتسابی در
+$\Struct{M'}$ که $(h \circ s)(x) = h(s(x))$. با استقرا بر $t$ و~$!A$
+می‌توان ادعاهای قوی‌تر زیر را اثبات کرد:
+\begin{enumerate}
+  \item[a.] $h(\Value{t}{M}[s]) = \Value{t}{M'}[h\circ s]$.
+  \item[b.] $\Sat{M}{!A}[s]$ اگر و تنها اگر
+  $\Sat{M'}{!A}[h \circ s]$.
+\end{enumerate}
+ادعای نخست با استقرا بر پیچیدگی~$t$ اثبات می‌شود.
+\begin{enumerate}
+\item اگر $t \ident c$، آنگاه $\Value{c}{M}[s] = \Assign{c}{M}$ و
+  $\Value{c}{M'}[h \circ s] = \Assign{c}{M'}$. پس
+  $h(\Value{t}{M}[s]) = h(\Assign{c}{M}) = \Assign{c}{M'}$ (بنا بر
+  \olref{defn:iso-const} از \olref{defn:isomorphism}) $=
+  \Value{t}{M'}[h \circ s]$.
+\item اگر $t \ident x$، آنگاه $\Value{x}{M}[s] = s(x)$ و
+  $\Value{x}{M'}[h \circ s] = h(s(x))$. پس
+  $h(\Value{x}{M}[s]) = h(s(x)) = \Value{x}{M'}[h \circ s]$.
+\item اگر $t \ident f(t_1, \dots, t_n)$، آنگاه
+  \begin{align*}
+    \Value{t}{M}[s] & = \Assign{f}{M}(\Value{t_1}{M}[s], \dots, \Value{t_n}{M}[s]) \quad\text{و}\\
+  \Value{t}{M'}[h \circ s] & = \Assign{f}{M'}(\Value{t_1}{M'}[h \circ
+    s], \dots, \Value{t_n}{M'}[h \circ s]).
+  \end{align*}
+  فرض استقرا این است که برای هر $i$،
+  $h(\Value{t_i}{M}[s]) = \Value{t_i}{M'}[h\circ s]$. بنابراین،
+  \begin{align}
+    h(\Value{t}{M}[s])
+    & = h(\Assign{f}{M}(\Value{t_1}{M}[s], \dots, \Value{t_n}{M}[s])) \notag\\
+    & = \Assign{f}{M'}(h(\Value{t_1}{M}[s]), \dots,
+    h(\Value{t_n}{M}[s])) \ollabel{iso-1}\\
+    & = \Assign{f}{M'}(\Value{t_1}{M'}[h \circ s], \dots,
+    \Value{t_n}{M'}[h \circ s]) \ollabel{iso-2}\\
+    & = \Value{t}{M'}[h\circ s] \notag
+  \end{align}
+  در اینجا، \olref{iso-1} از \olref{defn:iso-func} در
+  \olref{defn:isomorphism} و \olref{iso-2} از فرض استقرا نتیجه می‌شود.
+\end{enumerate}
+برهان بخش (b) را به‌عنوان تمرین انجام دهید.
+
+اگر $!A$ یک جمله باشد، انتساب‌های $s$ و~$h \circ s$ بی‌اثرند و
+$\Sat{M}{!A}$ اگر و تنها اگر $\Sat{M'}{!A}$.
+\end{proof}
+
+\begin{prob}
+برهان بخش (b) از \olref[mod][bas][iso]{thm:isom} را با جزئیات کامل
+کنید. حتماً مشخص کنید هر یک از پنج خاصیتی که در \olref[mod][bas][iso]{defn:isomorphism} ایزومرفیسم‌ها را مشخص می‌کنند در کجا به
+کار می‌رود.
+\end{prob}
+
+\begin{defn}
+یک \emph{خودریختی} ساختار~$\Struct{M}$ ایزومرفیسمی از~$\Struct{M}$
+به خودش است.
+\end{defn}
+
+\begin{prob}
+نشان دهید برای هر ساختار~$\Struct{M}$، اگر $X$ زیرمجموعه‌ای از دامنه‌ی~$\Struct{M}$
+باشد که بدون پارامتر تعریف‌پذیر است و $h$ خودریختی‌ای از~$\Struct{M}$ باشد، آنگاه
+$X = \Setabs{h(x)}{x \in X}$ (یعنی تصویر آن با اعمال~$h$ همان خود~$X$ است).
+\end{prob}
+
+
+\end{document}

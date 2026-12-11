@@ -1,0 +1,64 @@
+% Part: model-theory
+% Chapter: basics
+% Section: theory-of-m
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[fa]{mod}{bas}{thm}
+
+\section{نظریه‌ی یک ساختار}
+
+هر ساختار~$\Struct{M}$ برخی جمله‌ها را صادق و برخی را
+کاذب می‌سازد. مجموعه‌ی همه‌ی جمله‌هایی که آن ساختار صادق می‌سازد
+\emph{نظریه‌ی} آن نامیده می‌شود. این مجموعه در واقع یک نظریه است، زیرا
+هرچه از آن نتیجه شود باید در همه‌ی مدل‌هایش، از جمله~$\Struct{M}$، صادق
+باشد.
+
+\begin{defn}
+  برای ساختاری مانند~$\Struct M$، \emph{نظریه‌ی} $\Struct{M}$
+  مجموعه‌ی~$\Theory{M}$ از جمله‌هایی است که در~$\Struct{M}$ صادق‌اند؛
+  یعنی $\Theory{M} = \Setabs{!A}{\Sat{M}{!A}}$.
+\end{defn}
+
+اصطلاح «نظریه» را همچنین به‌طور غیررسمی برای اشاره به مجموعه‌هایی از
+جمله‌هایی با تفسیر مورد نظر به کار می‌بریم، خواه از نظر استنتاجی
+بسته باشند خواه نباشند.
+
+\begin{prop}
+برای هر $\Struct{M}$، $\Theory{M}$ کامل است.
+\end{prop}
+
+\begin{proof}
+برای هر جمله‌ی~$!A$، یا $\Sat{M}{!A}$ یا
+$\Sat{M}{\lnot !A}$ برقرار است؛ پس یا $!A \in \Theory{M}$ یا
+$\lnot !A \in \Theory{M}$ برقرار است.
+\end{proof}
+
+\begin{prop}\ollabel{prop:equiv}
+  اگر برای هر $!A \in \Theory{M}$، $\Struct{N} \models !A$، آنگاه
+  $\Struct{M} \elemequiv \Struct{N}$.
+\end{prop}
+
+\begin{proof}
+چون برای همه‌ی $!A \in \Theory{M}$ رابطه‌ی $\Sat{N}{!A}$ برقرار است، داریم
+$\Theory{M} \subseteq \Theory{N}$. اگر $\Sat{N}{!A}$ برقرار باشد، آنگاه
+$\Sat/{N}{\lnot !A}$ برقرار است، پس $\lnot !A \notin \Theory{M}$. چون
+$\Theory{M}$ کامل است، $!A \in \Theory{M}$ برقرار است. بنابراین
+$\Theory{N} \subseteq \Theory{M}$، و داریم
+$\Struct{M} \elemequiv \Struct{N}$.
+\end{proof}
+
+\begin{rem}\ollabel{remark:R}
+  $\Struct{R} = \langle\Real, <\rangle$ را در نظر بگیرید؛ یعنی
+  ساختاری که دامنه‌اش مجموعه‌ی~$\Real$ از اعداد حقیقی است، در
+  زبانی که تنها یک محمول دوموضعی دارد و آن را به
+  رابطه‌ی~$<$ روی اعداد حقیقی تفسیر می‌کنیم. آشکارا $\Struct{R}$
+  ناشماراست؛ اما چون $\Theory{R}$ آشکارا سازگار است، بنا بر
+  قضیه‌ی لوونهایم–اسکولم مدلی شمارا مانند $\Struct{S}$ دارد
+  و بنا بر \olref{prop:equiv}، $\Struct{R} \equiv \Struct{S}$. همچنین، چون $\Struct{R}$ و~$\Struct{S}$ ایزومرف نیستند، این نشان
+  می‌دهد که عکس \olref[iso]{thm:isom} به‌طور کلی برقرار نیست.
+\end{rem}
+
+\end{document}

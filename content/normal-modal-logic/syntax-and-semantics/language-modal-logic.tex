@@ -1,0 +1,107 @@
+% Part: normal-modal-logic
+% Chapter: syntax-and-semantics
+% Section: language-modal-logic
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[fa]{nml}{syn}{lan}
+
+\olsection{زبان منطق موجهات پایه}
+
+\begin{defn}
+زبان پایه‌ی منطق موجهات شامل موارد زیر است:
+\begin{enumerate}
+  \tagitem{prvFalse}{ثابت گزاره‌ایِ کذب، یعنی~$\lfalse$.}{}
+  \tagitem{prvTrue}{ثابت گزاره‌ایِ صدق، یعنی~$\ltrue$.}{}
+  \item مجموعه‌ای شمارای نامتناهی از متغیرهای گزاره‌ای:
+    $\Obj p_0$، $\Obj p_1$، $\Obj p_2$، \dots{}
+  \item رابط‌های گزاره‌ای: \startycommalist
+  \iftag{prvNot}{\ycomma $\lnot$ (نقیض)}{}%
+  \iftag{prvAnd}{\ycomma $\land$ (عطف)}{}%
+  \iftag{prvOr}{\ycomma $\lor$ (فصل)}{}%
+  \iftag{prvIf}{\ycomma $\lif$ (شرطی)}{}%
+  \iftag{prvIff}{\ycomma $\liff$ (دوشرطی)}{}.
+  \tagitem{prvBox}{عملگر موجهاتی~$\Box$.}{}
+  \tagitem{prvDiamond}{عملگر موجهاتی~$\Diamond$.}{}
+\end{enumerate}
+\end{defn}
+
+\begin{defn}
+\emph{فرمول‌های} زبان پایه‌ی موجهات به طور استقرایی چنین تعریف
+می‌شوند:
+\begin{enumerate}
+\tagitem{prvFalse}{$\lfalse$ یک فرمول اتمی است.}{}
+
+\tagitem{prvTrue}{$\ltrue$ یک فرمول اتمی است.}{}
+
+\item هر متغیر گزاره‌ای~$\Obj p_i$ یک فرمول (اتمی) است.
+
+\tagitem{prvNot}{اگر~$!A$ فرمول باشد، آنگاه~$\lnot !A$
+  نیز فرمول است.}{}
+
+\tagitem{prvAnd}{اگر~$!A$ و~$!B$ فرمول باشند، آنگاه
+  $(!A \land !B)$ فرمول است.}{}
+
+\tagitem{prvOr}{اگر~$!A$ و~$!B$ فرمول باشند، آنگاه
+  $(!A \lor !B)$ فرمول است.}{}
+
+\tagitem{prvIf}{اگر~$!A$ و~$!B$ فرمول باشند، آنگاه
+  $(!A \lif !B)$ فرمول است.}{}
+
+\tagitem{prvIff}{اگر~$!A$ و~$!B$ فرمول باشند، آنگاه
+  $(!A \liff !B)$ فرمول است.}{}
+
+\tagitem{prvBox}{اگر~$!A$ فرمول باشد، آنگاه~$\Box !A$
+  نیز فرمول است.}{}
+
+\tagitem{prvDiamond}{اگر~$!A$ فرمول باشد، آنگاه~$\Diamond !A$
+  نیز فرمول است.}{}
+
+\tagitem{limitClause}{هیچ عبارت دیگری فرمول نیست.}{}
+\end{enumerate}
+\end{defn}
+
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defBox,defDiamond}
+\begin{defn}
+فرمول‌های ساخته‌شده با عملگرهای تعریف‌شده را به صورت زیر
+می‌خوانیم:
+
+\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defBox,defDiamond}
+
+\tagitem{defTrue}{$\ltrue$ مخففِ
+  \iftag{prvFalse}{$\lnot\lfalse$}{$(!A \lor \lnot !A)$ برای یک
+    فرمول اتمیِ ثابت~$!A$} است.}{}
+
+\tagitem{defFalse}{$\lfalse$ مخففِ
+  \iftag{prvTrue}{$\lnot\ltrue$}{$(!A \land \lnot !A)$ برای یک
+    فرمول اتمیِ ثابت~$!A$} است.}{}
+
+\tagitem{defNot}{$\lnot !A$ مخففِ~$!A \lif \lfalse$ است.}{}
+
+\tagitem{defOr}{$!A \lor !B$ مخففِ
+  \iftag{prvAnd}{$\lnot(\lnot !A \land \lnot !B)$}{$\lnot !A \lif
+    !B$} است.}{}
+
+\tagitem{defAnd}{$!A \land !B$ مخففِ
+  \iftag{prvOr}{$\lnot(\lnot !A \lor \lnot !B)$}{$\lnot (!A \lif
+    \lnot !B)$} است.}{}
+
+\tagitem{defIf}{$!A \lif !B$ مخففِ
+  \iftag{prvOr}{$(\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$} است.}{}
+
+\tagitem{defIff}{$!A \liff !B$ مخففِ~$(!A \lif !B) \land (!B
+  \lif !A)$ است.}{}
+
+\tagitem{defBox}{$\Box !A$ مخففِ~$\lnot\Diamond\lnot !A$ است. }{}
+
+\tagitem{defDiamond}{$\Diamond !A$ مخففِ~$\lnot\Box\lnot !A$ است.}{}
+\end{tagenumerate}
+\end{defn}
+\end{tagblock}
+
+اگر فرمول~$!A$ شامل~$\Box$ یا~$\Diamond$ نباشد، آن را
+\emph{فاقد وجه} می‌نامیم.
+
+\end{document}

@@ -1,0 +1,22 @@
+% Native helper names; new adapter code MIT. Existing native words retain their source licence.
+\providecommand*\OLPNativeHelperNames{}
+\renewcommand*\OLPNativeHelperNames{%
+\renewcommand*\stageshier{\emph{مرحله‌ها بنیادی‌اند}}%
+\renewcommand*\stagesord{\emph{مراحل مرتب‌اند}}%
+\renewcommand*\stagesacc{\emph{مرحله‌ها انباشته می‌شوند}}%
+\renewcommand*\stagessucc{\emph{مرحله‌ها ادامه می‌یابند}}%
+\renewcommand*\stagesinf{\emph{مرحله‌ها به بی‌نهایت می‌رسند}}%
+\renewcommand*\limofsize{\emph{محدودیتِ اندازه}}%
+\renewcommand*\stagesinex{\emph{مرحله‌ها پایان‌ناپذیرند}}%
+\renewcommand*\stagescofin{\emph{مرحله‌ای پس از هر خانوادهٔ مرحله با شاخص‌های یک مجموعه هست}}%
+\crefname{equation}{معادله}{معادله‌ها}%
+\Crefname{equation}{معادله}{معادله‌ها}%
+}
+\RenewDocumentCommand\indcase{s t{!} m m +m}{%
+ \DeclareDocumentMacro\indfrm{#3}%
+ \DeclareDocumentMacro\indfrmp{#3}%
+ \DeclareDocumentMacro\indcomplex{#4}%
+ \IfBooleanTF{#1}{$#3$ اتمی است: }{$#3 \ident #4$: }%
+ \IfBooleanTF{#2}{مسئله.}{#5}}
+\AddToHook{begindocument/end}[olp-native-helper-names]{\OLPNativeHelperNames}
+\expandafter\addto\csname extraspersian\endcsname{\OLPNativeHelperNames}

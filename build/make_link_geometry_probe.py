@@ -12,7 +12,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 FIXTURE=ROOT/'build/probes/link-geometry/link-geometry-fixture.tex'
 PATCH=ROOT/'build/probes/link-geometry/link-geometry-intervention.tex'
-OUTPUT=ROOT/'source/locale/fa-IR/standalone-probe-bidi-links.tex'
+OUTPUT=ROOT/'edition/previous-drivers/standalone-probe-bidi-links.tex'
 
 
 def sha(data):return hashlib.sha256(data).hexdigest()

@@ -22,22 +22,22 @@ ROOT = HERE.parents[4]
 EVIDENCE = ROOT / "evidence/STANDALONE_BIDI_LAYOUT_QA.json"
 
 SOURCE_0371 = ROOT / (
-    "source/locale/fa-IR/content/lambda-calculus/church-rosser/"
+    "content/lambda-calculus/church-rosser/"
     "parallel-beta-eta-reduction.tex"
 )
 SURNAME_SOURCES = {
     "OLP-0394": ROOT
-    / "source/locale/fa-IR/content/many-valued-logic/three-valued-logics/lukasiewicz.tex",
+    / "content/many-valued-logic/three-valued-logics/lukasiewicz.tex",
     "OLP-0396": ROOT
-    / "source/locale/fa-IR/content/many-valued-logic/three-valued-logics/goedel.tex",
+    / "content/many-valued-logic/three-valued-logics/goedel.tex",
     "OLP-0397": ROOT
-    / "source/locale/fa-IR/content/many-valued-logic/three-valued-logics/multiple-designation.tex",
+    / "content/many-valued-logic/three-valued-logics/multiple-designation.tex",
     "OLP-0400": ROOT
-    / "source/locale/fa-IR/content/many-valued-logic/infinite-valued-logics/lukasiewicz.tex",
+    / "content/many-valued-logic/infinite-valued-logics/lukasiewicz.tex",
     "OLP-0404": ROOT
-    / "source/locale/fa-IR/content/many-valued-logic/sequent-calculus/rules-and-proofs.tex",
+    / "content/many-valued-logic/sequent-calculus/rules-and-proofs.tex",
     "OLP-0406": ROOT
-    / "source/locale/fa-IR/content/many-valued-logic/sequent-calculus/propositional-rules.tex",
+    / "content/many-valued-logic/sequent-calculus/propositional-rules.tex",
 }
 SURNAME_SOURCE_COUNTS = {
     "OLP-0394": 11,
@@ -76,10 +76,10 @@ SETUP_NAMES = {
     "OLP-0429": "normal_logics",
 }
 SOURCE_0429 = ROOT / (
-    "source/locale/fa-IR/content/normal-modal-logic/axioms-systems/normal-logics.tex"
+    "content/normal-modal-logic/axioms-systems/normal-logics.tex"
 )
 MASTER_CONFIG = ROOT / "source/open-logic-config.sty"
-LOCALE_CONFIG = ROOT / "source/locale/fa-IR/open-logic-config.sty"
+LOCALE_CONFIG = ROOT / "open-logic-config.sty"
 OPEN_LOGIC_STYLE = ROOT / "source/sty/open-logic.sty"
 DEFER_STYLE = ROOT / "source/sty/open-logic-defer.sty"
 MODULE = STANDALONE / "bidi-layout.tex"
@@ -604,8 +604,8 @@ def check_module(module: str) -> None:
         "rules-and-proofs.tex",
         "propositional-rules.tex",
         "normal-logics.tex",
-        r"\input{source/locale/fa-IR/content",
-        r"\subfile{source/locale/fa-IR/content",
+        r"\input{content",
+        r"\subfile{content",
         r"\RenewDocumentCommand \olFaLTR",
     ):
         assert token not in module, f"forbidden source/config coupling: {token}"

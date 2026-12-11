@@ -6,6 +6,22 @@ their exact current SHA-256 values are supplied.
 """
 from __future__ import annotations
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 from pathlib import Path
 import argparse
 import hashlib
@@ -13,13 +29,13 @@ import json
 
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCALE = ROOT / "source/locale/fa-IR"
-DRIVER = LOCALE / "open-logic-standalone-fa-IR.tex"
-TARGET = LOCALE / "standalone-probe-source-corrections.tex"
+LOCALE = ROOT
+DRIVER = _olp_live_path(ROOT, "open-logic-standalone-fa-IR.tex")
+TARGET = _olp_live_path(ROOT, "standalone-probe-source-corrections.tex")
 RECEIPT = ROOT / "evidence/SOURCE_CORRECTIONS_PROBE_FIXTURE.json"
-OVERLAY = LOCALE / "standalone/source-corrections.tex"
-ERRATA = LOCALE / "standalone-errata.tex"
-RUNTIME = LOCALE / "standalone/runtime.tex"
+OVERLAY = _olp_live_path(ROOT, "standalone/source-corrections.tex")
+ERRATA = _olp_live_path(ROOT, "standalone-errata.tex")
+RUNTIME = _olp_live_path(ROOT, "standalone/runtime.tex")
 DOCUMENT_BOUNDARY = br"\begin{document}"
 
 # These identities come from the accepted 2026-09-04 native diagnostic and
@@ -216,7 +232,7 @@ def generate() -> tuple[bytes, bytes, dict[str, object]]:
     require_identity("Generated source-corrections probe TeX", target_data, ACCEPTED_PROBE_IDENTITY)
     require_identity("Accepted native QA", ACCEPTED_NATIVE_QA.read_bytes(), ACCEPTED_NATIVE_QA_IDENTITY)
     require_identity("Accepted complete visual QA", ACCEPTED_VISUAL_QA.read_bytes(), ACCEPTED_VISUAL_QA_IDENTITY)
-    source_records = [file_record(LOCALE / relative) for _, relative in UNITS]
+    source_records = [file_record(_olp_live_path(ROOT, relative)) for _, relative in UNITS]
     for row, (unit, _) in zip(source_records, UNITS, strict=True):
         row["unit_id"] = unit
 

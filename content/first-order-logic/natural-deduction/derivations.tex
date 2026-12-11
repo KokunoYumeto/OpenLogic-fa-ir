@@ -1,0 +1,106 @@
+% Part: first-order-logic
+% Chapter: natural-deduction
+% Section: derivations
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\iftag{FOL}
+      {\olfileid[fa]{fol}{ntd}{der}}
+      {\olfileid[fa]{pl}{ntd}{der}}
+
+\olsection{اشتقاق‌ها}
+
+\begin{explain}
+گفته‌ایم فرض چیست و قواعد استنتاج را نیز ارائه کرده‌ایم.
+اشتقاق‌ها در استنتاج طبیعی به‌طور استقرایی از این‌ها تولید
+می‌شوند: هر اشتقاق یا به‌تنهایی یک فرض است، یا از یک، دو یا سه
+اشتقاق تشکیل می‌شود که استنتاجی درست پس از آن‌ها آمده است.
+\end{explain}
+
+\begin{defn}[اشتقاق]
+\Article{derivation} \emph{اشتقاق} برای جمله‌ی~$!A$ از
+فرض‌های~$\Gamma$، درختی متناهی از جمله‌هاست که شرایط زیر را
+برآورده می‌کند:
+\begin{enumerate}
+\item بالاترین جمله‌های درخت یا عضو $\Gamma$ هستند یا
+  استنتاجی در درخت آن‌ها را رفع می‌کند.
+\item پایین‌ترین جمله‌ی درخت~$!A$ است.
+\item هر جمله‌ی درخت جز جمله‌ی~$!A$ در پایین، مقدمه‌ی کاربرد درستی
+  از یک قاعده‌ی استنتاج است که نتیجه‌اش بی‌واسطه زیر آن جمله در
+  درخت قرار دارد.
+\end{enumerate}
+آنگاه می‌گوییم $!A$~\emph{نتیجه‌ی} اشتقاق است و فرض‌های
+رفع‌نشده‌ی آن عضو $\Gamma$ هستند.
+
+اگر اشتقاقی برای $!A$ از~$\Gamma$ وجود داشته باشد، می‌گوییم
+$!A$~\emph{اشتقاق‌پذیر} از~$\Gamma$ است، یا به زبان نمادین:
+$\Gamma \Proves !A$. اگر اشتقاقی برای~$!A$ وجود داشته باشد که در
+آن هر فرض رفع شده است، می‌نویسیم~$\Proves !A$.
+\end{defn}
+
+\begin{ex}
+هر فرض به‌تنهایی اشتقاقی است. پس برای مثال، $!A$ به‌تنهایی
+اشتقاقی است و $!B$ به‌تنهایی نیز چنین است. می‌توانیم با
+اعمال مثلاً قاعده‌ی $\Intro{\land}$ به این‌ها اشتقاق تازه‌ای
+به دست آوریم:
+\begin{prooftree}
+\AxiomC{$!A$}
+\AxiomC{$!B$}
+\RightLabel{\Intro{\land}}
+\BinaryInfC{$!A \land !B$}
+\end{prooftree}
+این قواعد کلی‌اند: می‌توانیم $!A$ و~$!B$ را در این قاعده با
+جمله‌های دلخواه، برای مثال با $!C$ و~$!D$، جایگزین کنیم. در این صورت
+نتیجه $!C \land !D$ خواهد بود و بنابراین
+\begin{prooftree}
+\AxiomC{$!C$}
+\AxiomC{$!D$}
+\RightLabel{\Intro{\land}}
+\BinaryInfC{$!C \land !D$}
+\end{prooftree}
+یک اشتقاق درست است. البته می‌توانیم فرض‌ها را نیز جابه‌جا کنیم
+تا $!D$ نقش~$!A$ و $!C$ نقش~$!B$ را بازی کند. ازاین‌رو،
+\begin{prooftree}
+\AxiomC{$!D$}
+\AxiomC{$!C$}
+\RightLabel{\Intro{\land}}
+\BinaryInfC{$!D \land !C$}
+\end{prooftree}
+نیز یک اشتقاق درست است.
+
+اکنون می‌توانیم قاعده‌ای دیگر، مثلاً $\Intro{\lif}$، را اعمال کنیم که
+به ما اجازه می‌دهد یک شرطی را نتیجه بگیریم و هر فرضی را که با مقدم آن
+شرطی یکسان است رفع کنیم. پس هر دو درخت زیر اشتقاق‌های
+درستی هستند:
+\begin{prooftree}
+\AxiomC{$\Discharge{!C}{1}$}
+\AxiomC{$!D$}
+\RightLabel{\Intro{\land}}
+\BinaryInfC{$!C \land !D$}
+\DischargeRule{\Intro{\lif}}{1}
+\UnaryInfC{$!C \lif (!C \land !D)$}
+\DisplayProof\bottomAlignProof
+\AxiomC{$!C$}
+\AxiomC{$\Discharge{!D}{1}$}
+\RightLabel{\Intro{\land}}
+\BinaryInfC{$!C \land !D$}
+\DischargeRule{\Intro{\lif}}{1}
+\UnaryInfC{$!D \lif (!C \land !D)$}
+\end{prooftree}
+آن‌ها به‌ترتیب نشان می‌دهند که $!D \Proves !C \lif (!C \land !D)$ و
+$!C \Proves !D \lif (!C \land !D)$ برقرارند.
+
+به یاد داشته باشید که رفع فرض‌ها مجاز است، نه الزامی: ناچار نیستیم
+فرض‌ها را رفع کنیم. به‌ویژه، حتی اگر فرض‌های مورد نظر در اشتقاق
+نباشند نیز می‌توانیم قاعده را اعمال کنیم. برای نمونه، اشتقاق زیر مجاز
+است، هرچند هیچ فرضی به صورت~$!A$ برای رفع شدن وجود ندارد:
+\begin{prooftree}
+  \AxiomC{$!B$}
+  \DischargeRule{\Intro{\lif}}{1}
+  \UnaryInfC{$!A \lif !B$}
+\end{prooftree}
+\end{ex}
+
+\end{document}

@@ -1,0 +1,406 @@
+% Part: first-order-logic
+% Chapter: axiomatic-deduction
+% Section: provability
+
+% verification of properties of provability needed for maximally
+% consistent sets in the completeness chapter.
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\iftag{FOL}
+      {\olfileid[fa]{fol}{axd}{prv}}
+      {\olfileid[fa]{pl}{axd}{prv}}
+
+\olsection{خواص اشتقاق‌پذیری}
+
+\begin{prop}[یکنوایی] اگر $\Gamma \subseteq \Delta$ و $\Gamma \Proves !A$ برقرار باشند،
+آنگاه $\Delta \Proves !A$ نیز برقرار است.
+\end{prop}
+
+\begin{proof}
+هر زیرمجموعه‌ی متناهی $\Gamma_0 \subseteq \Gamma$ زیرمجموعه‌ای متناهی
+از~$\Delta$ نیز هست؛ پس هر اشتقاقی برای $\Gamma_0 \Proves !A$
+نشان می‌دهد که $\Delta \Proves !A$ برقرار است.
+\end{proof}
+
+\begin{prop}\ollabel{prop:provability}
+$\Gamma \Proves !A$ برقرار است اگر و تنها اگر $\Gamma\cup \{\lnot!A \}$ ناسازگار باشد.
+\end{prop}
+
+\begin{proof}
+اگر $\Gamma \Proves !A$ برقرار باشد، زیرمجموعه‌ای متناهی
+$\Gamma_0\subseteq\Gamma$ وجود دارد که $\Gamma_0\Proves !A$ برقرار باشد.
+در نتیجه، با افزودن $\lnot !A$ و به‌کارگیری یک نمونه‌ی اصل گزاره‌ای و
+قاعده‌ی MP، داریم
+$\Gamma_0\cup\{\lnot !A\}\Proves\lfalse$؛ بنابراین
+$\Gamma\cup\{\lnot !A\}$ ناسازگار است.
+
+برعکس، فرض کنید $\Gamma\cup\{\lnot !A\}$ ناسازگار باشد. در این صورت
+مجموعه‌ای متناهی
+$\Delta\subseteq\Gamma\cup\{\lnot !A\}$ وجود دارد که
+$\Delta\Proves\lfalse$ برقرار باشد. فرض کنید
+$\Gamma_0=\Delta\setminus\{\lnot !A\}$ باشد؛ آنگاه
+زیرمجموعه‌ی $\Gamma_0\subseteq\Gamma$ متناهی است و، بنا بر یکنوایی،
+$\Gamma_0\cup\{\lnot !A\}\Proves\lfalse$ برقرار است. بنا بر قضیه‌ی استنتاج،
+$\Gamma_0\Proves\lnot !A\lif\lfalse$ برقرار است، و از یک نمونه‌ی \textbf{Ax0}
+و MP نتیجه می‌شود که $\Gamma_0\Proves !A$ برقرار است. پس $\Gamma\Proves !A$ برقرار است.
+\end{proof}
+
+\begin{prop}\ollabel{prop:provability-properties}
+\begin{enumerate}
+\item \ollabel{prop:provability-contr}
+اگر $\Gamma \Proves !A$ و $\Gamma\cup \{ !A\} \Proves \lfalse$ برقرار باشند،
+آنگاه $\Gamma$ ناسازگار است.
+
+\item \ollabel{prop:provability-lnot}
+اگر $\Gamma \cup \{!A\}\Proves \lfalse$ برقرار باشد،
+آنگاه $\Gamma \Proves \lnot !A$ برقرار است.
+
+\item \ollabel{prop:provability-exhaustive}
+اگر $\Gamma \cup \{!A\}\Proves \lfalse$ و
+$\Gamma \cup \{\lnot !A\} \Proves \lfalse$ برقرار باشند،
+آنگاه $\Gamma \Proves \lfalse$ برقرار است.
+
+\tagitem{prvOr}{\ollabel{prop:provability-lor-left}
+اگر $\Gamma \cup \{!A\}\Proves \lfalse$ و
+$\Gamma \cup \{!B\}\Proves \lfalse$ برقرار باشند،
+آنگاه $\Gamma \cup \{!A \lor !B\} \Proves \lfalse$ برقرار است.}{}
+
+\tagitem{prvOr}{\ollabel{prop:provability-lor-right}
+اگر $\Gamma\Proves !A$ یا $\Gamma\Proves !B$ برقرار باشد،
+آنگاه $\Gamma\Proves !A \lor !B$ برقرار است.}{}
+
+\tagitem{prvAnd}{\ollabel{prop:provability-land-left}
+اگر $\Gamma\Proves !A \land !B$ برقرار باشد،
+آنگاه $\Gamma\Proves !A$ و $\Gamma\Proves !B$ برقرارند.}{}
+
+\tagitem{prvAnd}{\ollabel{prop:provability-land-right}
+اگر $\Gamma\Proves !A$ و $\Gamma\Proves !B$ برقرار باشند،
+آنگاه $\Gamma\Proves !A \land !B$ برقرار است.}{}
+
+\tagitem{prvIf}{\ollabel{prop:provability-mp}
+اگر $\Gamma\Proves !A$ و $\Gamma\Proves !A \lif !B$ برقرار باشند،
+آنگاه $\Gamma\Proves !B$ برقرار است.}{}
+
+\tagitem{prvIf}{\ollabel{prop:provability-lif}
+اگر $\Gamma\Proves \lnot !A$ یا $\Gamma\Proves !B$ برقرار باشد،
+آنگاه $\Gamma\Proves !A \lif !B$ برقرار است.}{}
+\end{enumerate}
+\end{prop}
+
+\begin{proof}
+\begin{enumerate}
+\item
+مجموعه‌های متناهی $\Gamma_0,\Gamma_1\subseteq\Gamma$ را چنان برگزینید که
+$\Gamma_0\cup\{!A\}\Proves\lfalse$ و $\Gamma_1\Proves !A$ برقرار باشند.
+
+\begin{derivation}
+1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & \foreignlanguage{persian}{فرض} \\
+2. & $\Gamma_1 \Proves !A$ & \foreignlanguage{persian}{فرض} \\
+3. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & \foreignlanguage{persian}{برش} \\
+\end{derivation}
+
+چون $\Gamma_0 \subseteq \Gamma$ و $\Gamma_1 \subseteq \Gamma$ برقرارند،
+داریم $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$؛ پس
+$\Gamma \Proves \lfalse$ برقرار است.
+
+\item
+یک مجموعه‌ی متناهی $\Gamma_0\subseteq\Gamma$ را چنان برگزینید که
+$\Gamma_0\cup\{!A\}\Proves\lfalse$ برقرار باشد.
+
+\begin{derivation}
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & \foreignlanguage{persian}{فرض} \\
+2. & $\Gamma_0 \Proves !A \lif \lfalse$ & \foreignlanguage{persian}{قضیه‌ی استنتاج} \\
+3. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0 \\
+4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\
+\end{derivation}
+
+از $\Gamma_0\subseteq\Gamma$ نتیجه می‌شود که
+$\Gamma\Proves\lnot !A$ برقرار است.
+
+\item
+مجموعه‌های متناهی $\Gamma_0,\Gamma_1\subseteq\Gamma$ را چنان برگزینید که
+$\Gamma_0\cup\{!A\}\Proves\lfalse$ و
+$\Gamma_1\cup\{\lnot !A\}\Proves\lfalse$ برقرار باشند.
+
+\begin{derivation}
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & \foreignlanguage{persian}{فرض} \\
+2. & $\Gamma_0 \Proves !A \lif \lfalse$ & \foreignlanguage{persian}{قضیه‌ی استنتاج} \\
+3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & \foreignlanguage{persian}{فرض} \\
+4. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0 \\
+5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4 \\
+6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & \foreignlanguage{persian}{برش 3, 5} \\
+\end{derivation}
+
+چون $\Gamma_0 \subseteq \Gamma$ و $\Gamma_1 \subseteq \Gamma$ برقرارند،
+داریم $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$؛ بنابراین
+$\Gamma \Proves \lfalse$ برقرار است.
+
+% prop:provability-lor-left
+\tagitem{defOr}{}{
+\iftag{probOr}{تمرین.}{تمرین.}}
+
+% prop:provability-lor-right
+\tagitem{defOr}{}{\iftag{probOr}{تمرین.}{
+فرض کنید $\Gamma\Proves !A$ برقرار باشد و یک مجموعه‌ی متناهی
+$\Gamma_0\subseteq\Gamma$ چنان باشد که $\Gamma_0\Proves !A$ برقرار باشد.
+
+\begin{derivation}
+1. & $\Gamma_0 \Proves !A$ & \foreignlanguage{persian}{فرض} \\
+2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0 \\
+3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
+\end{derivation}
+
+پس $\Gamma \Proves !A \lor !B$ برقرار است. برهان حالت
+$\Gamma \Proves !B$ مشابه است.}}
+
+% prop:provability-land-left
+\tagitem{defAnd}{}{\iftag{probAnd}{تمرین}{
+فرض کنید $\Gamma\Proves !A\land !B$ برقرار باشد و یک مجموعه‌ی متناهی
+$\Gamma_0\subseteq\Gamma$ چنان باشد که
+$\Gamma_0\Proves !A\land !B$ برقرار باشد.
+
+\begin{derivation}
+1. & $\Gamma_0 \Proves !A \land !B$ & \foreignlanguage{persian}{فرض} \\
+2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0 \\
+3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
+\end{derivation}
+
+ازاین‌رو $\Gamma \Proves !A$ برقرار است. اشتقاقی مشابه نشان می‌دهد که
+$\Gamma \Proves !B$ برقرار است.}}
+
+% prop:provability-land-right
+\tagitem{defAnd}{}{\iftag{probAnd}{تمرین.}{تمرین.}}
+
+% prop:provability-mp
+\tagitem{defIf}{}{\iftag{probIf}{تمرین.}{
+یک مجموعه‌ی متناهی $\Gamma_0\subseteq\Gamma$ را چنان برگزینید که هم
+$\Gamma_0 \Proves !A$ و هم $\Gamma_0 \Proves !A \lif !B$ برقرار باشند.
+
+\begin{derivation}
+1. & $\Gamma_0 \Proves !A$ & \foreignlanguage{persian}{فرض} \\
+2. & $\Gamma_0 \Proves !A \lif !B $ & \foreignlanguage{persian}{فرض} \\
+3. & $\Gamma_0 \Proves !B$ & MP 1, 2 \\
+\end{derivation}
+
+چون $\Gamma_0\subseteq\Gamma$ برقرار است، نتیجه می‌گیریم که
+$\Gamma\Proves !B$ برقرار است.}}
+
+% prop:provability-lif
+\tagitem{defIf}{}{\iftag{probIf}{تمرین.}{
+نخست فرض کنید $\Gamma\Proves\lnot !A$ برقرار باشد و یک مجموعه‌ی متناهی
+$\Gamma_0\subseteq\Gamma$ چنان باشد که
+$\Gamma_0\Proves\lnot !A$ برقرار باشد.
+
+\begin{derivation}
+1. & $\Gamma_0 \Proves \lnot !A$ & \foreignlanguage{persian}{فرض} \\
+2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0 \\
+3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2 \\
+\end{derivation}
+
+برهان حالت $\Gamma\Proves !B$ مشابه است:
+
+\begin{derivation}
+1. & $\Gamma_0 \Proves !B$ & \foreignlanguage{persian}{فرض} \\
+2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0 \\
+3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2 \\
+\end{derivation}}}
+
+\end{enumerate}
+\end{proof}
+
+\begin{probtag}{probOr,probAnd,probIf}
+برهان \olref[fol][axd][prv]{prop:provability-properties} را کامل کنید.
+\end{probtag}
+
+\begin{thm}[تعمیم]\ollabel{thm:Generalization}
+اگر $\Gamma \Proves !A$ برقرار باشد و $x$ در هیچ فرمولِ متعلق به $\Gamma$
+آزاد نباشد، آنگاه $\Gamma \Proves \lforall[x][!A]$ برقرار است.
+\end{thm}
+
+\begin{proof}
+با استقرا روی $\mathsf{Thm}_\Gamma$ پیش می‌رویم: اگر $!A$ یک اصل باشد،
+$\lforall[x][!A]$ نیز یک اصل است. اگر $!A\in\Gamma$ برقرار باشد، آنگاه $x$ در
+$!A$ آزاد نیست؛ پس $!A\lif\lforall[x][!A]$ یک اصل
+(\textbf{Ax3}) است و با MP نتیجه می‌گیریم که
+$\Gamma\Proves\lforall[x][!A]$ برقرار است. اکنون فرض کنید $!A$ با MP از
+$\Gamma\Proves !B$ و $\Gamma\Proves !B\lif !A$ به دست آید. بنا بر فرض
+استقرا،
+$\Gamma\Proves\lforall[x][!B]$ و
+$\Gamma\Proves\lforall[x][(!B\lif !A)]$ برقرارند. اما بنا بر \textbf{Ax2}، رابطه‌ی
+\[
+\Gamma \Proves
+\lforall[x][(!B \lif !A)] \lif
+(\lforall[x][!B] \lif \lforall[x][!A]),
+\]
+نیز برقرار است و دو بار به‌کارگیری MP نتیجه‌ی مطلوب
+$\Gamma\Proves\lforall[x][!A]$ را می‌دهد.
+\end{proof}
+
+\begin{thm}\ollabel{thm:WeakGen}
+(\emph{تعمیم ضعیف برای ثابت‌ها})
+اگر $\Gamma\Proves !A$ برقرار باشد و $c$ ثابتی باشد که در $\Gamma$
+ظاهر نمی‌شود، آنگاه متغیری $x$ که در $!A$ ظاهر نمی‌شود وجود دارد به‌طوری
+که $\Gamma\Proves\lforall[x][\Subst{!A}{x}{c}]$ برقرار باشد و برهانی برای آن وجود داشته باشد که شامل $c$ نباشد.
+\end{thm}
+
+\begin{proof}
+فرض کنید $!A_1,\ldots,!A_n$ برهانی برای $!A$ از $\Gamma$ باشد، به‌طوری
+که $!A=!A_n$ برقرار باشد. متغیری $x$ را برگزینید که در
+$!A_1,\ldots,!A_n$ ظاهر نشود، و دنباله‌ی جدید
+\[
+\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}
+\]
+را در نظر بگیرید. این دنباله برهانی برای
+$\Subst{!A}{x}{c}$ از $\Gamma$ است. در واقع، برای هر
+$i=1,\ldots,n$:
+\begin{itemize}
+\item اگر $!A_i$ یک اصل باشد، $\Subst{!A_i}{x}{c}$ نیز یک اصل است؛
+\item اگر $!A_i\in\Gamma$ برقرار باشد، چون $c$ در $\Gamma$ ظاهر نمی‌شود، داریم
+$\Subst{!A_i}{x}{c}=!A_i\in\Gamma$؛
+\item اگر $!A_i$ از $!A_j$ و $!A_j\lif !A_i$ به دست آمده باشد، آنگاه
+$\Subst{!A_i}{x}{c}$ با MP از $\Subst{!A_j}{x}{c}$ و
+\[
+\Subst{(!A_j \lif !A_i)}{x}{c}
+=
+\Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}
+\]
+به دست می‌آید.
+\end{itemize}
+روشن است که ثابت $c$ دیگر در دنباله‌ی جدید ظاهر نمی‌شود.
+اکنون $\Gamma'$ را مجموعه‌ی آن فرمول‌ها از $\Gamma$ بگیرید که در
+اشتقاق مربوط به $\Subst{!A}{x}{c}$ ظاهر می‌شوند؛ در این صورت
+$x$ در هیچ فرمول متعلق به $\Gamma'$ آزاد نیست و
+$\Gamma'\Proves\Subst{!A}{x}{c}$ برقرار است. بنا بر تعمیم
+(\olref{thm:Generalization})،
+$\Gamma'\Proves\lforall[x][\Subst{!A}{x}{c}]$ برقرار است؛ سپس از یکنوایی نتیجه می‌گیریم که
+$\Gamma\Proves\lforall[x][\Subst{!A}{x}{c}]$ برقرار است، چنان‌که می‌خواستیم.
+\end{proof}
+
+\begin{explain}
+هدف ما این است که در \olref{thm:WeakGen} شرط «$x$ اصلاً در $!A$ ظاهر
+نمی‌شود» را با دو شرط ضعیف‌تر جایگزین کنیم: $x$ در $!A$ آزاد نباشد و
+برای $c$ در $!A$، آزاد برای جانشانی باشد. روشن است که این کار را می‌توان با
+تغییر یک متغیر مقید انجام داد؛ پس ابتدا همین مطلب را اثبات می‌کنیم.
+\end{explain}
+
+\begin{lem}
+\ollabel{lem:free-for}
+اگر $x$ برای $c$ در $!A$ آزاد برای جانشانی باشد و $y$ در $!A$ آزاد نباشد، آنگاه
+$x$ برای $y$ در $\Subst{!A}{y}{c}$، آزاد برای جانشانی است.
+\end{lem}
+
+\begin{proof}
+اگر $x$ برای $y$ در $\Subst{!A}{y}{c}$، آزاد برای جانشانی نباشد، آنگاه
+یک رخداد آزاد $y$ در $\Subst{!A}{y}{c}$ در دامنه‌ی اثر یک سور
+$\lforall[x]$ قرار می‌گیرد. اما بنا بر فرض، $y$ در $!A$ آزاد نیست؛ پس
+همه‌ی چنین رخدادهایی از جانشینی $\Subst{}{y}{c}$ پدید آمده‌اند.
+بنابراین یک رخداد $c$ در دامنه‌ی اثر $\lforall[x]$ قرار می‌گیرد و $x$ برای
+$c$ در $!A$، آزاد برای جانشانی نیست.
+\end{proof}
+
+\begin{lem}[تغییر متغیر مقید]
+\ollabel{lem:ChangeBdVar}
+اگر $x$ و $y$ در $!A$ آزاد نباشند و هر دو برای $c$ در $!A$،
+آزاد برای جانشانی باشند، آنگاه رابطه‌ی
+\[
+\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
+\lforall[y][\Subst{!A}{y}{c}]
+\]
+برقرار است و برهانی برای آن وجود دارد که شامل $c$ نباشد.
+\end{lem}
+
+\begin{proof}
+بنا بر فرض‌ها، $y$ برای $c$ در $!A$، آزاد برای جانشانی است و $x$ در
+$!A$ آزاد نیست؛ پس بنا بر \olref{lem:free-for}، $y$ برای $x$ در
+$\Subst{!A}{x}{c}$، آزاد برای جانشانی است. بنابراین فرمول
+\[
+\bigl(\lforall[x][\Subst{!A}{x}{c}]\bigr) \lif
+\bigl(\Subst{!A}{x}{c} \Subst{}{y}{x}\bigr)
+\]
+یک اصل (\textbf{Ax1}) است. چون $x$ در $!A$ آزاد نیست، داریم
+$\Subst{!A}{x}{c}\Subst{}{y}{x}=\Subst{!A}{y}{c}$؛ پس داریم
+\[
+\Proves \lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{y}{c}.
+\]
+قضیه‌ی استنتاج نتیجه می‌دهد که
+$\lforall[x][\Subst{!A}{x}{c}]\Proves\Subst{!A}{y}{c}$ برقرار است.
+چون $y$ در $!A$ آزاد نیست، در
+$\lforall[x][\Subst{!A}{x}{c}]$ نیز آزاد نیست؛ بنابراین با تعمیم داریم
+\[
+\lforall[x][\Subst{!A}{x}{c}]
+\Proves \lforall[y][\Subst{!A}{y}{c}],
+\]
+و قضیه‌ی استنتاج بار دیگر نتیجه‌ی زیر را به دست می‌دهد:
+\[
+\Proves
+\lforall[x][\Subst{!A}{x}{c}]
+\lif
+\lforall[y][\Subst{!A}{y}{c}].
+\]
+برهان
+\[
+\Proves
+\lforall[y][\Subst{!A}{y}{c}]
+\lif
+\lforall[x][\Subst{!A}{x}{c}]
+\]
+کاملاً متقارن است؛ پس نتیجه با Taut به دست می‌آید.
+\end{proof}
+
+\begin{thm}[تعمیم قوی برای ثابت‌ها]
+\ollabel{thm:StrongGen}
+اگر $\Gamma\Proves !A$ برقرار باشد، ثابت $c$ در $\Gamma$ ظاهر نشود، و
+$x$ در $!A$ آزاد نباشد ولی برای $c$ در $!A$، آزاد برای جانشانی باشد،
+آنگاه
+$\Gamma\Proves\lforall[x][\Subst{!A}{x}{c}]$ برقرار است.
+\end{thm}
+
+\begin{proof}
+چون $\Gamma\Proves !A$ برقرار است و $c$ در $\Gamma$ ظاهر نمی‌شود، بنا بر تعمیم
+ضعیف متغیری به نام $y$ که در $!A$ ظاهر نمی‌شود وجود دارد
+به‌طوری که
+$\Gamma\Proves\lforall[y][\Subst{!A}{y}{c}]$ برقرار است.
+چون $y$ اصلاً در $!A$ ظاهر نمی‌شود، در $!A$ آزاد نیست و برای $c$ در
+$!A$ نیز آزاد برای جانشانی است. همچنین، بنا بر فرض، $x$ در $!A$ آزاد نیست
+و برای $c$ در $!A$، آزاد برای جانشانی است. پس شرایط تغییر متغیر
+مقید برقرارند و رابطه‌ی
+\[
+\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
+\lforall[y][\Subst{!A}{y}{c}].
+\]
+برقرار است. ازاین‌رو
+$\Gamma\Proves\lforall[x][\Subst{!A}{x}{c}]$ برقرار است.
+\end{proof}
+
+\begin{thm}
+\ollabel{thm:provability-quantifiers}
+\begin{tagenumerate}{prvEx,prvAll}
+\tagitem{prvEx}{
+اگر $\Gamma\Proves !A(t)$ برقرار باشد، آنگاه
+$\Gamma\Proves\lexists[x][!A(x)]$ برقرار است.}{}
+\tagitem{prvAll}{
+اگر $\Gamma\Proves\lforall[x][!A(x)]$ برقرار باشد، آنگاه
+$\Gamma\Proves !A(t)$ برقرار است.}{}
+\end{tagenumerate}
+\end{thm}
+
+\begin{proof}
+\begin{tagenumerate}{prvEx,prvAll}
+%%Need axioms for exists
+\tagitem{prvEx}{تمرین.}{}
+\tagitem{prvAll}{
+فرض کنید $\Gamma_0\Proves\lforall[x][!A(x)]$ برقرار باشد.
+
+\begin{derivation}
+1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & \foreignlanguage{persian}{فرض} \\
+2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\
+3. & $\Gamma_0 \Proves \Subst{!A}{t}{x}$ & MP 1, 2 \\
+\end{derivation}}{}
+
+\end{tagenumerate}
+\end{proof}
+
+\end{document}

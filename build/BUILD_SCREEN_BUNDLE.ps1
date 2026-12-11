@@ -37,8 +37,8 @@ $entries = @(
   @{Source="evidence\inventories\RAW_SCREEN_BUILD_EVIDENCE_SHA256.tsv"; Destination="inventories/RAW_SCREEN_BUILD_EVIDENCE_SHA256.tsv"},
   @{Source="evidence\inventories\SCREEN_SOURCE_BINDING_SHA256.tsv"; Destination="inventories/SCREEN_SOURCE_BINDING_SHA256.tsv"},
   @{Source=$inventoryRelative; Destination="inventories/SCREEN_BUNDLE_SHA256.tsv"},
-  @{Source="source\locale\fa-IR\open-logic-complete-fa-IR-screen.tex"; Destination="source/locale/fa-IR/open-logic-complete-fa-IR-screen.tex"},
-  @{Source="source\locale\fa-IR\open-logic-closure-supplement-fa-IR-screen.tex"; Destination="source/locale/fa-IR/open-logic-closure-supplement-fa-IR-screen.tex"}
+  @{Source="edition\previous-drivers\open-logic-complete-fa-IR-screen.tex"; Destination="edition/previous-drivers/open-logic-complete-fa-IR-screen.tex"},
+  @{Source="edition\previous-drivers\open-logic-closure-supplement-fa-IR-screen.tex"; Destination="edition/previous-drivers/open-logic-closure-supplement-fa-IR-screen.tex"}
 )
 
 $resolvedEntries = @()

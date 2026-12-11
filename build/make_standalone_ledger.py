@@ -5,6 +5,22 @@ are written. --check performs exact deterministic byte comparison without writes
 """
 from __future__ import annotations
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 import argparse
 import csv
 import hashlib
@@ -16,8 +32,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCALE = ROOT / "source/locale/fa-IR"
-OUT = LOCALE / "standalone"
+LOCALE = ROOT
+OUT = _olp_live_path(ROOT, "standalone")
 MANIFEST = ROOT / "evidence/controls/CLOSURE_MANIFEST.csv"
 MANIFEST_HASH = "ea3fa09516af7dd55851026ad597820544fc8750aa628f9d28780be02377b9a5"
 LEDGER = ROOT / "evidence/STANDALONE_INTEGRATION_LEDGER.json"
@@ -145,7 +161,7 @@ def generate() -> dict[Path, bytes]:
     edges: dict[str, list[dict]] = {}
     texts: dict[str, str] = {}
     for row in rows:
-        data = (LOCALE / row["source_path"]).read_bytes()
+        data = (_olp_live_path(ROOT, row["source_path"])).read_bytes()
         if sha(data) != row["fa_IR_sha256"].lower():
             raise ValueError("Baseline target changed: " + row["source_path"])
         text = uncomment(data.decode("utf-8-sig"))
@@ -244,7 +260,7 @@ def generate() -> dict[Path, bytes]:
                 label_remaps.append({"id": identifier, "source_label": label, "standalone_label": mapped})
         placements.append({
             "id": identifier, "source_path": row["source_path"], "source_sha256": row["fa_IR_sha256"].lower(),
-            "source_bytes": len((LOCALE / row["source_path"]).read_bytes()), "source_role": row["source_role"],
+            "source_bytes": len((_olp_live_path(ROOT, row["source_path"])).read_bytes()), "source_role": row["source_role"],
             "former_reader_reachable": identifier in primary, "placement_order": item["order"],
             "placement_parent": item["parent"], "placement_mechanism": item["via"],
             "namespace": namespace, "inclusion_mode": mode,

@@ -5,6 +5,22 @@ probe or fixture receipt unless the caller supplies its exact current SHA-256.
 """
 from __future__ import annotations
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 from pathlib import Path
 import argparse
 import hashlib
@@ -12,9 +28,9 @@ import json
 
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCALE = ROOT / "source/locale/fa-IR"
-DRIVER = LOCALE / "open-logic-standalone-fa-IR.tex"
-TARGET = LOCALE / "standalone-probe-farsi-numerals.tex"
+LOCALE = ROOT
+DRIVER = _olp_live_path(ROOT, "open-logic-standalone-fa-IR.tex")
+TARGET = _olp_live_path(ROOT, "standalone-probe-farsi-numerals.tex")
 RECEIPT = ROOT / "evidence/FARSI_NUMERAL_PROBE_FIXTURE.json"
 DOCUMENT_BOUNDARY = br"\begin{document}"
 HISTORICAL_FULL_DRIVER_IDENTITY = (
@@ -142,7 +158,7 @@ def generate() -> tuple[bytes, bytes, dict]:
 \noindent\foreignlanguage{english}{\textbf{ENGLISH-CONTROL: 0123456789}}
 \par
 \foreignlanguage{english}{\textbf{DOI-CONTROL:}
-}
+\babelsublr{}}
 \par
 \foreignlanguage{english}{\textbf{BARE-URL-CONTROL:}}
 \url{https://example.org/v3/item/456}

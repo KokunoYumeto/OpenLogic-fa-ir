@@ -1,0 +1,93 @@
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[fa]{sth}{ordinals}{opps}
+\olsection{اردینال‌های جانشین و حدی}
+
+در چند فصل آینده بسیار از اردینال‌ها استفاده خواهیم کرد. بنابراین معرفی
+چند مفهوم ساده سودمند خواهد بود.
+
+\begin{defn}
+برای هر اردینال~$\alpha$، \emph{جانشین} آن
+$\ordsucc{\alpha}=\alpha\cup\{\alpha\}$ است. می‌گوییم~$\alpha$ یک اردینال \emph{جانشین} است اگر برای یک اردینال~$\beta$،
+$\ordsucc{\beta}=\alpha$ برقرار است. می‌گوییم~$\alpha$ یک اردینال \emph{حدی}
+است اگر و تنها اگر نه~$\alpha$ تهی باشد و نه اردینال جانشین.
+\end{defn}
+\noindent
+نتیجه‌ی زیر نشان می‌دهد که این مفهوم درستی از \emph{جانشین} است:
+
+\begin{prop}
+برای هر اردینال~$\alpha$:
+\begin{enumerate}
+	\item $\alpha \in \ordsucc{\alpha}$؛
+	\item $\ordsucc{\alpha}$ یک اردینال است؛
+	\item هیچ اردینال~$\beta$ وجود ندارد به‌طوری‌که
+	$\alpha \in \beta \in \ordsucc{\alpha}$ برقرار است.
+	\end{enumerate}
+\end{prop}
+
+\begin{proof}
+بدیهی است که~$\alpha\in\alpha\cup\{\alpha\}=\ordsucc{\alpha}$ برقرار است.
+همچنین~$\ordsucc{\alpha}$ مجموعه‌ای متعدی از اردینال‌ها است و بنابراین
+بنا بر~\olref[basic]{corordtransitiveord} یک اردینال است. و ممکن نیست
+$\alpha\in\beta\in\ordsucc{\alpha}$، زیرا در آن صورت یا
+$\beta\in\alpha$ یا~$\beta=\alpha$، برخلاف~\olref[basic]{ordordered}.
+\end{proof}
+\noindent
+این نتیجه گونه‌ای از برهان با استقرای ترامتناهی را نیز مجاز می‌سازد:
+
+\begin{thm}[استقرای ترامتناهی ساده]\ollabel{simpletransrecursion}
+فرض کنید~$\phi(x)$ فرمولی باشد به‌طوری‌که:
+\begin{enumerate}
+	\item $\phi(\emptyset)$؛ و
+	\item برای هر اردینال~$\alpha$، اگر~$\phi(\alpha)$، آنگاه
+	$\phi(\ordsucc{\alpha})$؛ و
+	\item اگر~$\alpha$ اردینال حدی و
+	$(\forall \beta \in \alpha)\phi(\beta)$ باشد، آنگاه~$\phi(\alpha)$ برقرار باشد.
+\end{enumerate}
+آنگاه~$\forall \alpha \phi(\alpha)$ برقرار است.
+\end{thm}
+
+\begin{proof}
+عکس نقیض را اثبات می‌کنیم. پس فرض کنید اردینالی وجود دارد که
+$\lnot\phi$ را ارضا می‌کند؛ و فرض کنید~$\gamma$ کمترین چنین اردینالی باشد. آنگاه یا
+$\gamma = \emptyset$، یا~$\gamma = \ordsucc{\alpha}$ برای یک~$\alpha$
+چنان‌که~$\phi(\alpha)$؛ یا~$\gamma$ اردینال حدی است و~$(\forall \beta \in \gamma)\phi(\beta)$.
+\end{proof}
+\noindent
+آخرین نمادگذاری زیر بعداً سودمند خواهد بود:
+
+\begin{defn}\ollabel{defsupstrict}
+اگر~$X$ مجموعه‌ای از اردینال‌ها باشد، آنگاه
+$\supstrict(X)=\bigcup_{\alpha \in X}\ordsucc{\alpha}$ برقرار است.
+\end{defn}
+\noindent
+در اینجا «lsub» مخفف «کمترین کران بالای اکید» است.\footnote{برخی کتاب‌ها
+برای این مفهوم از «$\text{sup}(X)$» استفاده می‌کنند. اما کتاب‌های دیگری
+«$\text{sup}(X)$» را برای کمترین کران بالای \emph{غیراکید}، یعنی صرفاً
+$\bigcup X$، به کار می‌برند. اگر~$X$ بزرگ‌ترین عضوی مانند~$\alpha$ داشته
+باشد، این دو مفهوم از هم جدا می‌شوند: کمترین کران بالای \emph{اکید}
+$\ordsucc{\alpha}$ است، درحالی‌که کمترین کران بالای \emph{غیراکید}
+صرفاً~$\alpha$ است.} نتیجه‌ی زیر این مطلب را توضیح می‌دهد:
+
+\begin{prop}
+اگر~$X$ مجموعه‌ای از اردینال‌ها باشد، $\supstrict(X)$ کمترین اردینال
+بزرگ‌تر از هر اردینال عضو~$X$ است.
+\end{prop}
+
+\begin{proof}
+فرض کنید~$Y=\Setabs{\ordsucc{\alpha}}{\alpha \in X}$، به‌طوری‌که
+$\supstrict(X)=\bigcup Y$ برقرار باشد. چون اردینال‌ها متعدی‌اند و هر عضو یک اردینال خود اردینال است، $\supstrict(X)$ مجموعه‌ای متعدی از اردینال‌ها است و بنابراین بنا بر~\olref[basic]{corordtransitiveord} یک اردینال است.
+
+اگر~$\alpha\in X$، آنگاه~$\ordsucc{\alpha}\in Y$، پس
+$\ordsucc{\alpha}\subseteq\bigcup Y=\supstrict(X)$ و بنابراین
+$\alpha\in\supstrict(X)$ برقرار است. پس~$\supstrict(X)$ از هر اردینال عضو~$X$
+اکیداً بزرگ‌تر است.
+
+برعکس، اگر~$\alpha\in\supstrict(X)$، آنگاه برای یک~$\beta\in X$،
+$\alpha\in\ordsucc{\beta}\in Y$، به‌طوری‌که~$\alpha\leq\beta\in X$ برقرار است. پس~$\supstrict(X)$
+\emph{کمترین} کران بالای اکید برای~$X$ است.
+\end{proof}
+
+\end{document}

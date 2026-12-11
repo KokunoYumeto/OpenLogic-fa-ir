@@ -3,6 +3,22 @@
 Not a proof of construction of a universal TM: checks the corrected final
 output-validation phase against the source's unary-output definition.
 """
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from itertools import product
 from pathlib import Path
 import hashlib
@@ -11,7 +27,7 @@ import json
 ROOT = Path(__file__).resolve().parents[1]
 EN = Path('C:/interlanguage-production/openlogic-interfarsi/repo/source/upstream')
 REL = 'content/turing-machines/undecidability/universal-tm.tex'
-BASE = ROOT / 'source/locale/fa-IR' / REL
+BASE = _olp_live_path(ROOT, REL)
 EXPECTED = '7fc0a70aaaccbdf6ecb21cf1f2dc686f65c4593f035922371f3df5b6847967df'
 
 def digest(path):
@@ -70,7 +86,7 @@ paths = {
     'english_universal_tm': EN / REL,
     'english_output_definition': EN / 'content/turing-machines/machines-computations/configuration.tex',
     'english_unary_definition': EN / 'content/turing-machines/machines-computations/unary-numbers.tex',
-    'corrigendum': ROOT / 'source/locale/fa-IR/standalone-errata.tex',
+    'corrigendum': ROOT / 'edition/previous-drivers/standalone-errata.tex',
     'test_script': Path(__file__),
 }
 report = {

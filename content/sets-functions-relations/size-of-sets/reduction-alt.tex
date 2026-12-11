@@ -1,0 +1,139 @@
+% Part:sets-functions-relations
+% Chapter: size-of-sets
+% Section: reduction-alt
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[fa]{sfr}{siz}{red-alt}
+
+\olsection{کاهش}
+
+\begin{editorial}
+  این بخش ناشمارابودن را از راه کاهش ثابت می‌کند و با نتایجِ
+  \olref[nen-alt]{sec} مطابقت دارد. روایتی جایگزین و اندکی مشروح‌تر که
+  با نتایجِ \olref[nen]{sec} مطابقت دارد، در \olref[red]{sec} آمده است.
+\end{editorial}
+
+با استدلالی قطری ثابت کردیم که $\Bin^\omega$ ناشمارا است.
+با استدلال قطریِ مشابهی نشان دادیم که $\Pow{\Nat}$ ناشمارا
+است. اما برای اثبات اینکه $\Pow{\Nat}$
+ناشمارا است، راه دیگری نیز داریم: کافی است نشان دهیم که \emph{اگر
+$\Pow{\Nat}$ شمارا باشد، آنگاه $\Bin^\omega$ نیز
+شمارا است}. چون می‌دانیم $\Bin^\omega$ ناشمارا است،
+نتیجه می‌شود که $\Pow{\Nat}$ نیز ناشمارا است.
+
+این کار را \emph{کاهش‌دادن} یک مسئله به مسئله‌ای دیگر می‌نامند. در این
+مورد، مسئله‌ی شمردن $\Bin^\omega$ را به مسئله‌ی شمردن
+$\Pow{\Nat}$ کاهش می‌دهیم. اگر راه‌حلی برای مسئله‌ی دوم، یعنی شمارشی از
+$\Pow{\Nat}$، داشته باشیم، راه‌حلی برای مسئله‌ی نخست، یعنی شمارشی از
+$\Bin^\omega$، نیز خواهیم داشت.
+
+برای کاهش مسئله‌ی شمردن مجموعه‌ی~$B$ به مسئله‌ی شمردن مجموعه‌ی~$A$،
+روشی ارائه می‌کنیم که شمارشی از~$A$ را به شمارشی از~$B$ تبدیل کند.
+آسان‌ترین راه برای این کار تعریف یک نگاشت پوشا مانند
+$f\colon A \to B$ است. اگر $x_1$، $x_2$، \dots{} شمارشی از مجموعه‌ی~$A$
+باشد، آنگاه با حذف تکرارها از فهرستِ $f(x_1)$، $f(x_2)$، \dots{}، شمارشی از مجموعه‌ی~$B$ به دست می‌آید.
+در اینجا، به دنبال یک نگاشت پوشا مانند $f\colon \Pow{\Nat}
+\to \Bin^\omega$ هستیم.
+
+\begin{prob}
+نشان دهید که اگر یک تابعِ یک‌به‌یک مانند $g\colon B \to A$ وجود داشته
+باشد و $B$~ناشمارا باشد، آنگاه $A$ نیز ناشمارا است. برای این کار
+نشان دهید که چگونه می‌توانید با استفاده از~$g$، شمارشی از~$A$ را به شمارشی از~$B$
+تبدیل کنید.
+\end{prob}
+
+\begin{proof}[برهانِ {\olref[nen-alt]{thm:nonenum-pownat}} از راه کاهش]
+
+  برای انجام کاهش، فرض کنید $\Pow{\Nat}$ شمارا است و بنابراین
+  شمارشی از آن به‌صورت $N_{1}$، $N_{2}$، $N_{3}$، \dots{} وجود دارد.
+
+  تابع $f \colon \Pow{\Nat} \to \Bin^\omega$ را چنین تعریف
+  کنید: $f(N)$ رشته‌ی $s$ است که در آن $s(n) = 1$ است اگر و تنها
+  اگر $n \in N$ باشد؛ در غیر این صورت $s(n) = 0$ است.
+
+  این تعریف به‌روشنی تابعی را مشخص می‌کند، زیرا هرگاه $N \subseteq \Nat$ باشد،
+  هر $n \in \Nat$ یا عضو $N$ است یا نیست. برای نمونه،
+  مجموعه‌ی اعداد طبیعی زوج، یعنی $2\Nat = \Setabs{2n}{n \in \Nat} = \{0,2, 4, 6,
+  \dots\}$، به رشته‌ی $1010101\dots$ نگاشته می‌شود؛
+  $\emptyset$ به $0000\dots$ نگاشته می‌شود و $\Nat$ به
+  $1111\dots$ نگاشته می‌شود.
+
+  این نگاشت همچنین پوشا است: هر رشته‌ای از $0$ها و $1$ها با
+  مجموعه‌ای از اعداد طبیعی متناظر است؛ اعضای این مجموعه دقیقاً شماره‌ی
+  جایگاه‌هایی هستند که رشته در آن‌ها $1$ دارد. دقیق‌تر
+  بگوییم، اگر $s \in \Bin^\omega$ باشد، آنگاه $N
+  \subseteq \Nat$ را چنین تعریف کنید:
+  \[
+  N = \Setabs{n \in \Nat}{s(n) = 1}
+  \]
+  آنگاه $f(N) = s$ است؛ این را می‌توان با مراجعه به تعریفِ~$f$ بررسی کرد.
+
+  اکنون فهرست زیر را در نظر بگیرید:
+  \[
+  f(N_1), f(N_2), f(N_3), \dots
+  \]
+  چون $f$ پوشا است، هر عضوِ $\Bin^\omega$ باید حاصل اعمال~$f$ بر
+  ورودی‌ای باشد و بنابراین باید در فهرست بیاید. پس این
+  فهرست باید همه‌ی اعضای~$\Bin^\omega$ را بشمارد.
+
+  بنابراین اگر $\Pow{\Nat}$ شمارا بود، $\Bin^\omega$ نیز
+  شمارا می‌بود. اما $\Bin^\omega$ ناشمارا است
+  (\olref[nen-alt]{thm:nonenum-bin-omega}). پس $\Pow{\Nat}$
+  ناشمارا است.
+\end{proof}
+
+%\begin{explain}
+%It is easy to be confused about the direction the reduction goes in.
+%For instance, پوشای function $g \colon \Bin^\omega \to X$
+%does \emph{not} establish that $X$ is ناشمارا.  (Consider $g
+%\colon \Bin^\omega \to \Bin$ defined by $g(s) = s(1)$, the function
+%that maps a sequence of $0$'s and $1$'s to its second عضو.  It
+%is surjective, because some sequences have $0$ at index one and some have
+%$1$ there. But $\Bin$ is finite.)  Note also that the function $f$ must
+%be surjective, or otherwise the argument does not go through:
+%$f(x_1)$, $f(x_2)$, \dots{} would then not be guaranteed to include
+%all the اعضای of~$B$. For instance, $h\colon \Nat \to
+%\Bin^\omega$ defined by
+%\[
+%h(n) = \underbrace{000\dots0}_{\text{$n$ $0$'s}}111\dots
+%\]
+%is a function, but $\Nat$ is شمارا.
+%\end{explain}
+
+\begin{prob}\label{sfr:siz:red-alt:prob:nat-nat}
+  با استدلالی کاهشی نشان دهید که مجموعه‌ی~$X$، یعنی مجموعه‌ی همه‌ی تابع‌های
+  $f\colon \Nat \to \Nat$، ناشمارا است. (راهنمایی: یک نگاشت
+  پوشا از $X$ به~$\Bin^\omega$ ارائه کنید.)
+\end{prob}
+
+\begin{prob}
+با استدلالی کاهشی نشان دهید که مجموعه‌ی همه‌ی \emph{مجموعه‌های} زوج‌های
+اعداد طبیعی، یعنی $\Pow{\Nat \times \Nat}$، ناشمارا است.
+\end{prob}
+
+\begin{prob}
+با استدلالی کاهشی نشان دهید که $\Nat^\omega$، یعنی مجموعه‌ی دنباله‌های
+نامتناهیِ اعداد طبیعی، ناشمارا است.
+\end{prob}
+
+%\begin{prob}
+%Let $P$ be the set of functions from $\Nat$ to the set $\{0\}$, and let $Q$ be the set of \emph{partial}
+%functions from the set of positive integers to the set $\{0\}$. Show
+%that $P$~is شمارای and $Q$~is not. (Hint: reduce the problem
+%of enumerating $\Bin^\omega$ to enumerating~$Q$).
+%\end{prob}
+
+\begin{prob}
+فرض کنید $S$ مجموعه‌ی همه‌ی نگاشت‌های پوشا از $\Nat$ به مجموعه‌ی
+$\{0,1\}$ باشد؛ یعنی $S$ از همه‌ی نگاشت‌های پوشای~$f \colon \Nat
+\to \Bin$ تشکیل می‌شود. نشان دهید که $S$ ناشمارا است.
+\end{prob}
+
+\begin{prob}
+نشان دهید که مجموعه‌ی~$\Real$، یعنی مجموعه‌ی همه‌ی اعداد حقیقی، ناشمارا است.
+\end{prob}
+
+\end{document}

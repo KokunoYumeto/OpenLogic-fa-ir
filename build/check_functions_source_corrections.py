@@ -6,6 +6,22 @@ extraction, and page layout remain separate guarded-build gates.
 """
 from __future__ import annotations
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 from pathlib import Path
 import argparse
 from collections import Counter, defaultdict
@@ -15,22 +31,22 @@ import re
 
 
 ROOT = Path(__file__).resolve().parents[1]
-FA = ROOT / "source/locale/fa-IR"
-OVERLAY = FA / "standalone/source-corrections.tex"
-ERRATA = FA / "standalone-errata.tex"
-BODY = FA / "standalone/body.tex"
-RUNTIME = FA / "standalone/runtime.tex"
-TYPOGRAPHY = FA / "standalone/typography.tex"
-DRIVER = FA / "open-logic-standalone-fa-IR.tex"
-GENERATED_LEDGER = FA / "standalone/generated-ledger.tex"
-DERIVED_ROOT = FA / "standalone/generated-source-corrections"
+FA = ROOT
+OVERLAY = _olp_live_path(ROOT, "standalone/source-corrections.tex")
+ERRATA = _olp_live_path(ROOT, "standalone-errata.tex")
+BODY = _olp_live_path(ROOT, "standalone/body.tex")
+RUNTIME = _olp_live_path(ROOT, "standalone/runtime.tex")
+TYPOGRAPHY = _olp_live_path(ROOT, "standalone/typography.tex")
+DRIVER = _olp_live_path(ROOT, "open-logic-standalone-fa-IR.tex")
+GENERATED_LEDGER = _olp_live_path(ROOT, "standalone/generated-ledger.tex")
+DERIVED_ROOT = _olp_live_path(ROOT, "standalone/generated-source-corrections")
 DERIVED_CONTENT = DERIVED_ROOT / "content"
 DERIVED_MANIFEST = DERIVED_ROOT / "MANIFEST.json"
 DERIVED_GENERATOR = ROOT / "build/generate_source_correction_overlays.py"
 UTF8_BOM = b"\xef\xbb\xbf"
 FIXTURE = ROOT / "evidence/SOURCE_CORRECTIONS_PROBE_FIXTURE.json"
-SOURCE_ROOT = FA / "content/sets-functions-relations"
-CONTENT_ROOT = FA / "content"
+SOURCE_ROOT = _olp_live_path(ROOT, "content/sets-functions-relations")
+CONTENT_ROOT = _olp_live_path(ROOT, "content")
 
 STAGING = Path(
     "C:/interlanguage-task-state/openlogic-internationalization/persian-openlogic/"
@@ -985,7 +1001,7 @@ def validate_fixture(source_files: dict[str, Path]) -> dict[str, object]:
         "sha256": "F983E663C874FCEE8B2065E15FFCA1B3AB7C08174FA5EC970B7E96366E2C05D2",
     }
     continuity_files = {
-        "accepted_probe_tex": ROOT / "source/locale/fa-IR/standalone-probe-source-corrections.tex",
+        "accepted_probe_tex": ROOT / "edition/previous-drivers/standalone-probe-source-corrections.tex",
         "accepted_native_qa": ROOT / "evidence/SOURCE_CORRECTIONS_NATIVE_PROBE_QA.json",
         "accepted_complete_visual_qa": ROOT / "evidence/SOURCE_CORRECTIONS_NATIVE_PROBE_VISUAL_QA.json",
     }

@@ -1,4 +1,20 @@
 """Bounded countermodel regressions plus explicit unbounded reasoning notes."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from pathlib import Path
 from itertools import product
 import hashlib
@@ -6,7 +22,7 @@ import json
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-FA = ROOT / 'source/locale/fa-IR'
+FA = ROOT
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -29,14 +45,14 @@ body = re.sub(r'%[^\n]*', '', body)
 normalize = lambda s: re.sub(r'\s+', '', s)
 expected = r'\IfNoValueTF{#1}{\forall}{\forall#1}\IfNoValueTF{#2}\relax{\,#2}'
 assert normalize(body) == normalize(expected)
-locale = (FA / 'open-logic-config.sty').read_text(encoding='utf-8')
+locale = (_olp_live_path(ROOT, 'open-logic-config.sty')).read_text(encoding='utf-8')
 assert r'\lforall' not in re.sub(r'%[^\n]*', '', locale)
 antecedent = r'\Subst{!A}{x}{c}'
 consequent = r'\Subst{!A}{x}{c}\Subst{}{y}{x}'
 expanded_wide_argument = r'\forall x\,' + antecedent + r'\lif' + consequent
 expanded_narrow_argument = (r'\forall x\,' + antecedent) + r'\lif' + consequent
 assert expanded_wide_argument == expanded_narrow_argument
-note = (FA / 'standalone-errata.tex').read_text(encoding='utf-8')
+note = (_olp_live_path(ROOT, 'standalone-errata.tex')).read_text(encoding='utf-8')
 assert r'\bigl(\lforall[x][\Subst{!A}{x}{c}]\bigr)' in note
 assert 'خطای معناییِ فرمولِ' in note and 'چاپ‌شده را اثبات نمی‌کند' in note
 
@@ -50,9 +66,9 @@ for n in range(1001):
     numeral_value = successor(numeral_value)
 assert altered_addition(1, 1) == 1 and 1+1 == 2
 
-paths = [FA / 'content/model-theory/models-of-arithmetic/non-standard-models.tex',
-         FA / 'content/first-order-logic/axiomatic-deduction/provability.tex',
-         FA / 'standalone-errata.tex', config_path, FA / 'open-logic-config.sty', Path(__file__)]
+paths = [_olp_live_path(ROOT, 'content/model-theory/models-of-arithmetic/non-standard-models.tex'),
+         _olp_live_path(ROOT, 'content/first-order-logic/axiomatic-deduction/provability.tex'),
+         _olp_live_path(ROOT, 'standalone-errata.tex'), config_path, _olp_live_path(ROOT, 'open-logic-config.sty'), Path(__file__)]
 report = {
     'schema': 'standalone-logic-corrigenda-regression-v2', 'status': 'PASS',
     'supersedes_classification_only': 'LOGIC_CORRIGENDA_QA.json; historical receipt preserved',

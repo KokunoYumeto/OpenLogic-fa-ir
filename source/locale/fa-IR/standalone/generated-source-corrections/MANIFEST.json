@@ -1,6 +1,6 @@
 {
   "checker_path": "build/check_functions_source_corrections.py",
-  "checker_sha256": "08cc941074e016624e891e85349d88741cddd177ca8443fb786639d859569dac",
+  "checker_sha256": "c2f0a9f8906904778e2e5d8bcac201994faf2d259b4ad8812057e5513397f3f7",
   "files": [
     {
       "derived_bytes": 9067,
@@ -13,10 +13,10 @@
           "replacement_sha256": "c25a8ba85a976ac69de99805d0a1935036495d16940a0aba0e5f8d02d2c31757"
         }
       ],
-      "source_bytes": 8901,
+      "source_bytes": 10507,
       "source_id": "OLP-0220",
-      "source_path": "source/locale/fa-IR/content/computability/recursive-functions/sequences.tex",
-      "source_sha256": "bb59145b1e2aaeb2129422762ffcc5695cf46f532b7114049cb555179bdd2ef8",
+      "source_path": "content/computability/recursive-functions/sequences.tex",
+      "source_sha256": "cc947762e177e5f8de1624cad07a37c6ec76855fc8322920ab15188aa4424666",
       "utf8_bom_preserved": false
     },
     {
@@ -30,10 +30,10 @@
           "replacement_sha256": "18be06a38b386739fd97479a04ea6d199ac4237734cf0a1fbfcfbb0e1e7c94f4"
         }
       ],
-      "source_bytes": 3282,
+      "source_bytes": 3394,
       "source_id": "OLP-0526",
-      "source_path": "source/locale/fa-IR/content/counterfactuals/minimal-change-semantics/antecedent-strengthening.tex",
-      "source_sha256": "9012ee2fdb4513376bf00dab86743b4558f46a59b8234bf8123e7e099285e895",
+      "source_path": "content/counterfactuals/minimal-change-semantics/antecedent-strengthening.tex",
+      "source_sha256": "19cee98a4531e0d367ba8323ea99d3ee8b64f486a9cd42db86e429d39d49b36d",
       "utf8_bom_preserved": false
     },
     {
@@ -47,10 +47,10 @@
           "replacement_sha256": "fca7dc53971f1c3b13814542ef0d75c918247c5ee32ee334b659a4cd37dc12c6"
         }
       ],
-      "source_bytes": 4684,
+      "source_bytes": 4962,
       "source_id": "OLP-0527",
-      "source_path": "source/locale/fa-IR/content/counterfactuals/minimal-change-semantics/transitivity.tex",
-      "source_sha256": "0ca04f829161d135bc9501a5213f8fc699faee387130ef9e06fc242e4dea1a59",
+      "source_path": "content/counterfactuals/minimal-change-semantics/transitivity.tex",
+      "source_sha256": "d31d1df350256befd994ec51b387e0ca5ec6a062ff8c8a662aeaf9f9c5c179a2",
       "utf8_bom_preserved": false
     },
     {
@@ -74,10 +74,10 @@
           "replacement_sha256": "948cf6c2a666916df9e1f18e6ed112450cf1b82ea3651aa41476e5addf0e69ad"
         }
       ],
-      "source_bytes": 15694,
+      "source_bytes": 15757,
       "source_id": "OLP-0179",
-      "source_path": "source/locale/fa-IR/content/first-order-logic/beyond/intuitionistic-logic.tex",
-      "source_sha256": "ff0733f6aa24eebeb90981c6c6a4ccbd878fc197c2abb79649adb5b082824f91",
+      "source_path": "content/first-order-logic/beyond/intuitionistic-logic.tex",
+      "source_sha256": "de447ff2fc1f7abfaf1ab21cfaaf0f7b254bcd1bef78db946790187ff13b1d8d",
       "utf8_bom_preserved": false
     },
     {
@@ -106,10 +106,10 @@
           "replacement_sha256": "1f173df44d339d47d6375294d4aed57ca795d01dab34d38bee07e147951b60e3"
         }
       ],
-      "source_bytes": 6250,
+      "source_bytes": 6279,
       "source_id": "OLP-0180",
-      "source_path": "source/locale/fa-IR/content/first-order-logic/beyond/modal-logics.tex",
-      "source_sha256": "47b263bcf4da43c9f390b7e5a8c8c285f5ebb7b91e17b4e7fdb92db62f9a8929",
+      "source_path": "content/first-order-logic/beyond/modal-logics.tex",
+      "source_sha256": "542334ff096d06a2627b40c969573551aa16d72ee015f2bd7f92f553ae697dc6",
       "utf8_bom_preserved": false
     },
     {
@@ -128,10 +128,10 @@
           "replacement_sha256": "1e9e8131976bcdf017d7661eac1dc25a9a802b3b0eb63d876832429ce0283971"
         }
       ],
-      "source_bytes": 9773,
+      "source_bytes": 11321,
       "source_id": "OLP-0133",
-      "source_path": "source/locale/fa-IR/content/first-order-logic/completeness/identity.tex",
-      "source_sha256": "c3731eeaf405d2703c54d6ec9d8ce460404dc07f4ea814a0e9e264f9f4bd2fee",
+      "source_path": "content/first-order-logic/completeness/identity.tex",
+      "source_sha256": "2dcdb611a7421a5aecd646ea769035674df61db9c1b195c456ccaa4cd1376ac3",
       "utf8_bom_preserved": false
     },
     {
@@ -145,10 +145,10 @@
           "replacement_sha256": "a4f664fdb7574555f01246865c42d08d8c16b61efb089d3c2863549f82b2464f"
         }
       ],
-      "source_bytes": 6435,
+      "source_bytes": 7198,
       "source_id": "OLP-0091",
-      "source_path": "source/locale/fa-IR/content/first-order-logic/natural-deduction/proof-theoretic-notions.tex",
-      "source_sha256": "462e7eae7f7167718d48dbeaa322f31d2d13a0372b71ea169812a9f284dca178",
+      "source_path": "content/first-order-logic/natural-deduction/proof-theoretic-notions.tex",
+      "source_sha256": "a79118d882d5709b566980a39c497f4f9ed71be4ca602ffd54aad5475d2bc961",
       "utf8_bom_preserved": false
     },
     {
@@ -162,10 +162,10 @@
           "replacement_sha256": "006615b3a50462d13f5a5c2da97c1dcc8a067dd81fe7620357f934a1936a27b8"
         }
       ],
-      "source_bytes": 17601,
+      "source_bytes": 20548,
       "source_id": "OLP-0164",
-      "source_path": "source/locale/fa-IR/content/first-order-logic/syntax-and-semantics/assignments.tex",
-      "source_sha256": "b177da8800cbd10172d1174075c55a2f5ecd68b6231451ca4847f785b8f4dea7",
+      "source_path": "content/first-order-logic/syntax-and-semantics/assignments.tex",
+      "source_sha256": "ba759849781688a3cb5a65268ce7b9168366555f9dc5eb456829ef7fd5c94ce9",
       "utf8_bom_preserved": false
     },
     {
@@ -179,10 +179,10 @@
           "replacement_sha256": "bae983030f9e5116434e66acc32e9609f68542c7f89d78628f624f5f5b44b540"
         }
       ],
-      "source_bytes": 6423,
+      "source_bytes": 6954,
       "source_id": "OLP-0165",
-      "source_path": "source/locale/fa-IR/content/first-order-logic/syntax-and-semantics/extensionality.tex",
-      "source_sha256": "d74041167152da05317cb088d33aafb03d596909d59147bc747951ebed3a5f81",
+      "source_path": "content/first-order-logic/syntax-and-semantics/extensionality.tex",
+      "source_sha256": "e1c318dcbbfc133b0059504abd5e42785ec7ca3e1c14700e0acef3d3d7244a9c",
       "utf8_bom_preserved": false
     },
     {
@@ -196,10 +196,10 @@
           "replacement_sha256": "168fec467df8e97425245cb786145f56bf5982e12897f83b2ae2fdc109d00a23"
         }
       ],
-      "source_bytes": 14072,
+      "source_bytes": 16893,
       "source_id": "OLP-0286",
-      "source_path": "source/locale/fa-IR/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex",
-      "source_sha256": "4823606ada159ffd5e68e9b9680761b0674fec0a79cf3570fb2d58dea3c6d7cd",
+      "source_path": "content/incompleteness/arithmetization-syntax/proofs-in-lk.tex",
+      "source_sha256": "339bd8aa2a99ff0cacca56dd98f8354a81785f2c8ffb1d6ec6ddf096c13be545",
       "utf8_bom_preserved": false
     },
     {
@@ -213,10 +213,10 @@
           "replacement_sha256": "71b68b45f78fbc18c83267ee2228dd44e10457faac7e25998397061b84c5c8d2"
         }
       ],
-      "source_bytes": 9093,
+      "source_bytes": 9692,
       "source_id": "OLP-0379",
-      "source_path": "source/locale/fa-IR/content/lambda-calculus/lambda-definability/fixpoints.tex",
-      "source_sha256": "11298b621b02ac40e7e3f3962fc57bfa690f21daf6f7e5feb9a57078991428c7",
+      "source_path": "content/lambda-calculus/lambda-definability/fixpoints.tex",
+      "source_sha256": "6a88119735c30ce72171009c8e7fdc89805bfccecd88e93b379cbe28361e1a43",
       "utf8_bom_preserved": false
     },
     {
@@ -230,10 +230,10 @@
           "replacement_sha256": "53161fafc5e7dfc40dd01afaa8daf5ba3507c190007e8b206d2e20bce6ed1531"
         }
       ],
-      "source_bytes": 12883,
+      "source_bytes": 15140,
       "source_id": "OLP-0362",
-      "source_path": "source/locale/fa-IR/content/lambda-calculus/syntax/alpha.tex",
-      "source_sha256": "7dd420912e869e9aa49c71d390c687ab7270025b8b1069a6b292547aa6ec638b",
+      "source_path": "content/lambda-calculus/syntax/alpha.tex",
+      "source_sha256": "c2e68457ea695bc00f9aa0198a9d9ebf1d0308a4dcb48b097f61ed2060b7ffce",
       "utf8_bom_preserved": false
     },
     {
@@ -247,10 +247,10 @@
           "replacement_sha256": "34d721f1c50b780796fbb69f211e6ec01e58e7f91021d4c44ce6d982f7e8e47d"
         }
       ],
-      "source_bytes": 4846,
+      "source_bytes": 5306,
       "source_id": "OLP-0391",
-      "source_path": "source/locale/fa-IR/content/many-valued-logic/syntax-and-semantics/sublogics.tex",
-      "source_sha256": "3517f9bbafcb11b51143fb2c6ad4977004cbf838c50b20e7b74aa3a30491fa92",
+      "source_path": "content/many-valued-logic/syntax-and-semantics/sublogics.tex",
+      "source_sha256": "812ddd99ac2be9f7f580e85053cb803756c80909eca26e681ad84e30ebaa4f00",
       "utf8_bom_preserved": false
     },
     {
@@ -264,10 +264,10 @@
           "replacement_sha256": "1da5a31dc7440df7818395a0206e0cfa00010c2aa5a260d82991a5706a37fff0"
         }
       ],
-      "source_bytes": 9925,
+      "source_bytes": 10073,
       "source_id": "OLP-0193",
-      "source_path": "source/locale/fa-IR/content/model-theory/models-of-arithmetic/standard-models.tex",
-      "source_sha256": "f5d94a2dff491cc5f6d8a6bb3869ea96e1abe7ac5b3a8125461e482a1feee039",
+      "source_path": "content/model-theory/models-of-arithmetic/standard-models.tex",
+      "source_sha256": "bc22bc82a4cef40e2baa3dd592f1f5bb26d0f9d4ce1561261436416ec459820b",
       "utf8_bom_preserved": false
     },
     {
@@ -281,10 +281,10 @@
           "replacement_sha256": "846ae52c1ed7e78a18d5a5779e77bec3358d62e849e36caa9c4ef6f321d16046"
         }
       ],
-      "source_bytes": 6178,
+      "source_bytes": 6672,
       "source_id": "OLP-0599",
-      "source_path": "source/locale/fa-IR/content/set-theory/choice/banach.tex",
-      "source_sha256": "73d279e7d0ac690b685d232aa5817aa5bae2934c70f8d7dc83a6a488298dc421",
+      "source_path": "content/set-theory/choice/banach.tex",
+      "source_sha256": "198b540bfcbea2e6e7c37632ad5746cc40872464013e99812c06d5c376679006",
       "utf8_bom_preserved": false
     },
     {
@@ -298,10 +298,10 @@
           "replacement_sha256": "06a52661c47161df91752826be89afba5669e304555c694fb6eb72d7d7520315"
         }
       ],
-      "source_bytes": 8716,
+      "source_bytes": 10028,
       "source_id": "OLP-0570",
-      "source_path": "source/locale/fa-IR/content/set-theory/replacement/absinf.tex",
-      "source_sha256": "ad0f7d5272b418c04a6be416df53aab0a10df5922c5c041bc77c3500dd63fcff",
+      "source_path": "content/set-theory/replacement/absinf.tex",
+      "source_sha256": "09de20bbb9bcacaa1c7f60f1deaf6be1dd581be1b2c17bc3d91d9b3ae43a36df",
       "utf8_bom_preserved": false
     },
     {
@@ -315,10 +315,10 @@
           "replacement_sha256": "9007b1631da301da2537b28b32b65a5c50c21c7fc762e4b9c06bd67a8ff5da1a"
         }
       ],
-      "source_bytes": 4911,
+      "source_bytes": 4957,
       "source_id": "OLP-0569",
-      "source_path": "source/locale/fa-IR/content/set-theory/replacement/limofsize.tex",
-      "source_sha256": "6f6adeca73424069e15ef08d01fd6c53152859c5b50df348a3196c434888cab2",
+      "source_path": "content/set-theory/replacement/limofsize.tex",
+      "source_sha256": "1678a2f60c8d8544812091a7371fda7fdf23f4b1d0e468183f05ec527971d7c3",
       "utf8_bom_preserved": false
     },
     {
@@ -332,10 +332,10 @@
           "replacement_sha256": "d3f8cad77a3fe620cfbb59811e1de9bed887d9d9d9492df584dee63377912fe1"
         }
       ],
-      "source_bytes": 14343,
+      "source_bytes": 14824,
       "source_id": "OLP-0273",
-      "source_path": "source/locale/fa-IR/content/turing-machines/undecidability/trakhtenbrot.tex",
-      "source_sha256": "842bdfb7b060d3b09c37a16db8580825097d00d76e5c37c3ba56ed14b20ea1ac",
+      "source_path": "content/turing-machines/undecidability/trakhtenbrot.tex",
+      "source_sha256": "f318d11399e70ee8aee8c9cb23022108360c2405af3c93b5958a9822d5406bb3",
       "utf8_bom_preserved": false
     }
   ],

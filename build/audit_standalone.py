@@ -4,6 +4,22 @@ This is not a linguistic certificate. PDF text boxes are diagnostic; rendered
 pages still require visual inspection. Any structural PDF failure exits nonzero.
 """
 from __future__ import annotations
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 import argparse
 from collections import Counter
 import hashlib
@@ -12,7 +28,7 @@ from pathlib import Path
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCALE = ROOT / 'source/locale/fa-IR'
+LOCALE = ROOT
 AUDIT = Path('C:/interlanguage-task-state/openlogic-internationalization/persian-openlogic/SOURCE_READER_AUDIT.json')
 AUDIT_HASH = 'e16d8e3fcfe8fe1099e2dfcd572632469c2961087db1d0878aeb42fbf671d819'
 MANIFEST = Path('C:/interlanguage-task-state/openlogic-internationalization/persian-openlogic/standalone-staging/STAGED_FILE_MANIFEST.json')
@@ -41,7 +57,7 @@ def source_audit():
             failures.append({'path': row['path'], 'error': 'baseline bytes changed'})
     records = []
     for row in audit['records']:
-        path = LOCALE / row['source_path']
+        path = _olp_live_path(ROOT, row['source_path'])
         data = path.read_bytes()
         ok = len(data) == row['persian_bytes'] and sha(data) == row['persian_sha256'].lower()
         records.append({
@@ -64,7 +80,7 @@ def recorder_audit(fls, records):
             continue
         path = Path(line[6:].strip().strip('"'))
         if not path.is_absolute():
-            path = LOCALE / path
+            path = _olp_live_path(ROOT, path)
         inputs.add(str(path.resolve()).casefold())
     missing = [r['id'] for r in records if str((ROOT / r['path']).resolve()).casefold() not in inputs]
     return {'fls_sha256': sha(fls.read_bytes()), 'expected_units': len(records),

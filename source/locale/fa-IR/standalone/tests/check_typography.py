@@ -1,4 +1,20 @@
 """Pinned-source and formula-preservation checks. This script never runs TeX."""
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 from pathlib import Path
 import argparse
 import hashlib
@@ -265,7 +281,7 @@ def main():
     sources = {}
     for unit in sorted({r["unit"] for r in rules}):
         row = rows[unit]
-        path = ROOT / "source/locale/fa-IR" / row["source_path"]
+        path = _olp_live_path(ROOT, row["source_path"])
         data = path.read_bytes()
         assert sha(data) == row["source_sha256"]
         text = data.decode("utf-8")
@@ -298,7 +314,7 @@ def main():
 
     # Nested source resets to ordinary dollar catcode. It also has no matching
     # rule in the independent model, including its proof-tree arguments.
-    fragment = ROOT / "source/locale/fa-IR" / rows["OLP-0666"]["source_path"]
+    fragment = _olp_live_path(ROOT, rows["OLP-0666"]["source_path"])
     assert model_reflow("OLP-0666", fragment.read_text(encoding="utf-8"), rules) == []
     # Repeated math inside an existing display is paired, not toggled by mode.
     assert model_reflow("UNREGISTERED-UNIT", r"\[\AxiomC{$x$}\text{if $y$}\tag{$Q_1$}\]", rules) == []

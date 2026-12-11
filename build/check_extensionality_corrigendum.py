@@ -4,10 +4,10 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-source_path = ROOT / 'source/locale/fa-IR/content/sets-functions-relations/sets/basics.tex'
+source_path = ROOT / 'content/sets-functions-relations/sets/basics.tex'
 source = source_path.read_bytes()
 assert hashlib.sha256(source).hexdigest() == '129320e9eea66762b41c28c6970dbac6a87d84433aec529a18bde8ae903f849c'
-note_path = ROOT / 'source/locale/fa-IR/standalone-errata.tex'
+note_path = ROOT / 'edition/previous-drivers/standalone-errata.tex'
 note = note_path.read_text(encoding='utf-8')
 assert note.count(r'\OLSADeclareAfter{OLP-0005}') == 1
 assert 'یگانگی، نه وجود' in note and 'وجود داشته باشد' in note

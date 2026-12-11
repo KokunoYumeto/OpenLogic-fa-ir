@@ -1,0 +1,107 @@
+% Part: first-order-logic
+% Chapter: natural-deduction
+% Section: quantifier-rules
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[fa]{fol}{ntd}{qrl}
+
+\olsection{قواعد سورها}
+
+\subsection{قواعد $\lforall$}
+
+\begin{defish}
+\AxiomC{$!A(a)$}
+\RightLabel{\Intro{\lforall}}
+\UnaryInfC{$\lforall[x][\Atom{!A}{x}]$}
+\DisplayProof
+\hfill
+\AxiomC{$\lforall[x][\Atom{!A}{x}]$}
+\RightLabel{\Elim{\lforall}}
+\UnaryInfC{$!A(t)$}
+\DisplayProof
+\end{defish}
+
+در قواعد~$\lforall$، $t$ ترمی بسته است (ترمی که هیچ متغیری ندارد) و
+$a$~ثابتی است که نه در نتیجه‌ی~$\lforall[x][!A(x)]$ رخ می‌دهد و
+نه در هیچ فرضِ رفع‌نشده در اشتقاق منتهی به
+مقدمه‌ی~$!A(a)$. $a$ را \emph{متغیر ویژه‌ی} استنتاج
+\Intro{\lforall} می‌نامیم.\footnote{اصطلاح «متغیر ویژه» را به کار
+می‌بریم، هرچند $a$ در قاعده‌ی بالا یک ثابت است. این کاربرد دلایل تاریخی
+دارد.}
+
+\subsection{قواعد $\lexists$}
+
+\begin{defish}
+\AxiomC{$\Atom{!A}{t}$}
+\RightLabel{\Intro{\lexists}}
+\UnaryInfC{$\lexists[x][\Atom{!A}{x}]$}
+\DisplayProof
+\hfill
+\AxiomC{$\lexists[x][\Atom{!A}{x}]$}
+\AxiomC{[$\Atom{!A}{a}$]$^n$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{n}
+\BinaryInfC{$!C$}
+\DisplayProof
+\end{defish}
+
+باز هم $t$ ترمی بسته است و $a$~ثابتی است که در مقدمه‌ی
+$\lexists[x][!A(x)]$، در نتیجه‌ی~$!C$، یا در هیچ فرضِ
+رفع‌نشده در اشتقاق‌های منتهی به دو مقدمه رخ نمی‌دهد
+(جز فرض‌های $!A(a)$). $a$ را \emph{متغیر ویژه‌ی} استنتاج
+\Elim{\lexists} می‌نامیم.
+
+شرط‌های مربوط به رخ‌ندادنِ متغیر ویژه که برای دو قاعده‌ی
+\Intro{\lforall} و \Elim{\lexists} بیان کردیم،
+\emph{شرط متغیر ویژه} نامیده می‌شوند.
+
+\begin{explain}
+قراردادمان را به یاد آورید که هرگاه $!A$~فرمولی باشد که
+متغیر~$x$ در آن آزاد است، این امر را با نوشتن~$!A(x)$ نشان
+می‌دهیم. در همان بافت، $!A(t)$ مخفف~$\Subst{!A}{t}{x}$ است. پس می‌توانیم
+قاعده‌ی $\Intro\lexists$ را نیز چنین بنویسیم:
+\begin{prooftree}
+\AxiomC{$\Subst{!A}{t}{x}$}
+\RightLabel{\Intro{\lexists}}
+\UnaryInfC{$\lexists[x][!A]$}
+\end{prooftree}
+توجه کنید که ممکن است $t$ از پیش در~$!A$ رخ داده باشد؛ برای مثال، ممکن
+است $!A$~برابر با~$\Atom{\Obj P}{t,x}$ باشد. بنابراین استنتاج
+$\lexists[x][\Atom{\Obj P}{t,x}]$ از~$\Atom{\Obj P}{t,t}$ کاربردی درست
+از~$\Intro\lexists$ است؛ می‌توانید یک یا چند رخداد~$t$ در مقدمه را،
+و نه لزوماً همه‌ی آن‌ها را، با متغیر مقید~$x$ «جایگزین» کنید. با
+این حال، شرایط متغیر ویژه در $\Intro\lforall$ و~$\Elim\lexists$ ایجاب
+می‌کنند که ثابت~$a$ در~$!A$ رخ ندهد. پس نمی‌توان
+$\lforall[x][\Atom{\Obj P}{a,x}]$ را از $\Atom{\Obj P}{a,a}$ با
+استفاده از~$\Intro\lforall$ به‌درستی استنتاج کرد.
+\end{explain}
+
+\begin{explain}
+در \Intro{\lexists} و \Elim{\lforall}، ترم~$t$ می‌تواند هر ترم
+بسته‌ای باشد؛ در این دو قاعده شرط متغیر ویژه نداریم. از
+سوی دیگر، در قواعد \Elim{\lexists} و \Intro{\lforall}، شرط متغیر ویژه
+برای ثابت~$a$ باید مطابق توضیح‌های بالا رعایت شود. این شرط
+برای تضمین صحت دستگاه ضروری است؛ یعنی دستگاه تنها جمله‌هایی را از
+فرض‌های رفع‌نشده اشتقاق کند که از آن فرض‌ها نتیجه می‌شوند. بدون این
+شرط، اشتقاق زیر مجاز می‌بود:
+\begin{prooftree}
+  \AxiomC{$\lexists[x][!A(x)]$}
+  \AxiomC{$\Discharge{!A(a)}{1}$}
+  \RightLabel{*\Intro{\lforall}}
+  \UnaryInfC{$\lforall[x][!A(x)]$}
+  \RightLabel{\Elim{\lexists}}
+  \BinaryInfC{$\lforall[x][!A(x)]$}
+\end{prooftree}
+اما در حالت کلی، $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$ برقرار است.
+
+مطابق قرارداد این فصل، اشتقاق‌ها از جمله‌ها تشکیل می‌شوند. قواعد حذف
+سورها نیز تنها جانشینی ترم‌های بسته به‌جای متغیرها را مجاز می‌دانند؛
+بنابراین هر فرمولی که از مجموعه‌ای از جمله‌ها اشتقاق‌پذیر باشد، خود
+جمله است.
+\end{explain}
+
+
+\end{document}

@@ -1,0 +1,39 @@
+% Part: second-order-logic
+% Chapter: syntax-and-semantics
+% Section: semantic-notions
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[fa]{sol}{syn}{sem}
+\olsection{مفاهیم معناشناختی}
+
+\begin{explain}
+مفاهیم منطقی محوریِ \emph{اعتبار}، \emph{نتیجه‌ی منطقی} و
+\emph{ارضاپذیری} در منطق مرتبه‌ی دوم همان‌گونه تعریف می‌شوند که در
+منطق مرتبه‌ی اول، جز اینکه رابطه‌ی ارضای مبنا اکنون رابطه‌ی مربوط به
+فرمول‌های مرتبه‌ی دوم است. البته یک جمله‌ی مرتبه‌ی دوم
+فرمولی است که همه‌ی متغیرهای آن، از جمله متغیرهای محمولی و
+تابعی، مقید باشند.
+\end{explain}
+
+\begin{defn}[اعتبار]
+یک جمله‌ی~$!A$ \emph{معتبر} است، یعنی~$\Entails !A$، اگر و تنها اگر
+$\Sat{M}{!A}$ برای هر ساختار~$\Struct M$ برقرار باشد.
+\end{defn}
+
+\begin{defn}[نتیجه‌ی منطقی]
+مجموعه‌ای از جمله‌ها مانند~$\Gamma$ جمله‌ی~$!A$ را \emph{نتیجه می‌دهد}،
+یعنی~$\Gamma \Entails !A$، اگر و تنها اگر برای هر
+ساختار~$\Struct M$ که در آن~$\Sat{M}{\Gamma}$ برقرار است، داشته باشیم
+$\Sat{M}{!A}$.
+\end{defn}
+
+\begin{defn}[ارضاپذیری]
+مجموعه‌ای از جمله‌ها مانند~$\Gamma$ \emph{ارضاپذیر} است هرگاه
+$\Sat{M}{\Gamma}$ برای ساختاری مانند~$\Struct M$ برقرار باشد. اگر
+$\Gamma$ ارضاپذیر نباشد، آن را \emph{ارضاناپذیر} می‌نامیم.
+\end{defn}
+
+\end{document}

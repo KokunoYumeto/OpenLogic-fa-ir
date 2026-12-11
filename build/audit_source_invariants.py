@@ -3,6 +3,22 @@
 Exact inventory parity is useful evidence, not proof of prose equivalence.
 Differences are persisted, never normalized away as automatic acceptance.
 """
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 import hashlib
 import json
 from collections import Counter
@@ -122,7 +138,7 @@ rows = []
 for row in map(json.loads, INDEX.read_text(encoding='utf-8').splitlines()):
     en_bytes = (EN / row['local_path']).read_bytes()
     assert hashlib.sha256(en_bytes).hexdigest().upper() == row['source_sha256']
-    fa_bytes = (ROOT / 'source/locale/fa-IR' / row['source_path']).read_bytes()
+    fa_bytes = (_olp_live_path(ROOT, row['source_path'])).read_bytes()
     english, persian = [strip_comments(x.decode('utf-8-sig')) for x in (en_bytes, fa_bytes)]
     math = delta(math_inventory(english), math_inventory(persian))
     projected_math = delta(Counter(prose_projection(x) for x in math_inventory(english).elements()),

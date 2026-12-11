@@ -777,7 +777,7 @@ def validate_fixture() -> tuple[dict[str, object], list[dict[str, object]], list
     errata = _validate_file_record(
         dependencies.get("errata"),
         label="fixture errata",
-        expected_path="source/locale/fa-IR/standalone-errata.tex",
+        expected_path="edition/previous-drivers/standalone-errata.tex",
         pinned_identity=ERRATA_IDENTITY,
     )
 

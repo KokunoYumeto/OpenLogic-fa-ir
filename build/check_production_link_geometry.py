@@ -6,6 +6,22 @@ It never launches TeX; a fresh complete-reader build remains mandatory.
 """
 from __future__ import annotations
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 from pathlib import Path
 import argparse
 import hashlib
@@ -15,11 +31,11 @@ import sys
 
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCALE = ROOT / "source/locale/fa-IR"
-BODY = LOCALE / "standalone/body.tex"
-PRODUCTION = LOCALE / "standalone/link-geometry.tex"
-RUNTIME_FIXES = LOCALE / "standalone/runtime-fixes.tex"
-DRIVER = LOCALE / "open-logic-standalone-fa-IR.tex"
+LOCALE = ROOT
+BODY = _olp_live_path(ROOT, "standalone/body.tex")
+PRODUCTION = _olp_live_path(ROOT, "standalone/link-geometry.tex")
+RUNTIME_FIXES = _olp_live_path(ROOT, "standalone/runtime-fixes.tex")
+DRIVER = _olp_live_path(ROOT, "open-logic-standalone-fa-IR.tex")
 NATIVE_QA = ROOT / "evidence/LINK_GEOMETRY_NATIVE_PROBE_QA.json"
 VISUAL_QA = ROOT / "evidence/LINK_GEOMETRY_NATIVE_PROBE_VISUAL_QA.json"
 PROBE_INTERVENTION = ROOT / "build/probes/link-geometry/link-geometry-intervention.tex"

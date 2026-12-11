@@ -1,0 +1,143 @@
+% Part: normal-modal-logic
+% Chapter: completeness
+% Section: complete-consistent-sets
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[fa]{nml}{com}{ccs}
+
+\olsection{مجموعه‌های کاملِ~$\Sigma$-سازگار}
+
+فرض کنید~$\Sigma$ مجموعه‌ای از فرمول‌های موجهاتی باشد؛ آن‌ها را
+اصول موضوع یا اصول تعریف‌کننده‌ی یک منطق موجهاتی نرمال در نظر بگیرید. مجموعه‌ی
+$\Gamma$، $\Sigma$-سازگار است اگر و تنها اگر
+$\Gamma \Proves/[\Sigma] \lfalse$ برقرار باشد؛ یعنی هیچ اشتقاقی از
+$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif \lfalse)\dots)$ از~$\Sigma$
+وجود نداشته باشد که هر~$!A_i \in \Gamma$ برقرار باشد. در ساخت مدل «کانونی»،
+هر جهان را نوع خاصی از مجموعه‌ی~$\Sigma$-سازگار در نظر می‌گیریم: مجموعه‌ای که
+نه‌تنها~$\Sigma$-سازگار، بلکه به این معنا بیشینه‌سازگار است که
+ارزش صدق هر فرمول موجهاتی را تعیین می‌کند: برای هر~$!A$، یا
+$!A \in \Gamma$ یا~$\lnot !A \in \Gamma$ برقرار است.
+
+\begin{defn}
+  مجموعه‌ی~$\Gamma$ \emph{کاملِ~$\Sigma$-سازگار} است اگر و تنها اگر
+  $\Sigma$-سازگار باشد و برای هر~$!A$، یا~$!A \in \Gamma$ یا
+  $\lnot !A \in \Gamma$ برقرار باشد.
+\end{defn}
+
+مجموعه‌های کاملِ~$\Sigma$-سازگار~$\Gamma$ چند خاصیت سودمند دارند. نخست
+آنکه نسبت به استنتاج بسته‌اند؛ یعنی اگر~$\Gamma \Proves[\Sigma] !A$ برقرار باشد،
+آنگاه~$!A \in \Gamma$ برقرار است. این امر به‌ویژه بدان معناست که هر نمونه از
+فرمول~$!A \in \Sigma$ نیز عضو~$\Gamma$ است. علاوه بر این، عضویت
+در~$\Gamma$ شرایط صدق رابط‌های گزاره‌ای را بازتاب می‌دهد. این امر هنگام
+تعریف «مدل کانونی» مهم خواهد بود.
+
+\begin{prop}\ollabel{prop:ccs-properties}
+  فرض کنید~$\Gamma$ کاملِ~$\Sigma$-سازگار باشد. آنگاه حکم‌های زیر برقرارند:
+  \begin{enumerate}
+  \item \ollabel{prop:ccs-closed}%
+    $\Gamma$ در~$\Sigma$ بسته نسبت به استنتاج است.
+  \item \ollabel{prop:ccs-sigma}%
+    $\Sigma \subseteq \Gamma$ برقرار است.
+  \tagitem{prvFalse}{\ollabel{prop:ccs-lfalse}%
+    $\lfalse \notin \Gamma$ برقرار است.}{}
+  \tagitem{prvTrue}{\ollabel{prop:ccs-ltrue}%
+    $\ltrue \in \Gamma$ برقرار است.}{}
+  \item \ollabel{prop:ccs-lnot}%
+    $\lnot!A \in \Gamma$ برقرار است اگر و تنها اگر~$!A \notin \Gamma$ برقرار باشد.
+  \tagitem{prvAnd}{\ollabel{prop:ccs-land}%
+    $!A \land !B \in \Gamma$ برقرار است اگر و تنها اگر~$!A \in \Gamma$ و~$!B \in \Gamma$ برقرار باشند.}{}
+  \tagitem{prvOr}{\ollabel{prop:ccs-lor}%
+    $!A \lor !B \in \Gamma$ برقرار است اگر و تنها اگر~$!A \in \Gamma$ یا~$!B \in \Gamma$ برقرار باشد.}{}
+  \tagitem{prvIf}{\ollabel{prop:ccs-lif}%
+    $!A \lif !B \in \Gamma$ برقرار است اگر و تنها اگر~$!A \notin \Gamma$ یا~$!B \in \Gamma$ برقرار باشد.}{}
+  \tagitem{prvIff}{\ollabel{prop:ccs-liff}%
+    $!A \liff !B \in \Gamma$ برقرار است اگر و تنها اگر یا هر دو رابطه‌ی
+    $!A \in \Gamma$ و~$!B \in \Gamma$، یا هر دو رابطه‌ی
+    $!A \notin \Gamma$ و~$!B \notin \Gamma$ برقرار باشند.}{}
+  \end{enumerate}
+\end{prop}
+
+\begin{proof}
+  \begin{enumerate}
+  \item فرض کنید~$\Gamma \Proves[\Sigma] !A$ برقرار باشد اما~$!A \notin \Gamma$.
+    چون~$\Gamma$ کامل و $\Sigma$-سازگار است، $\lnot!A \in \Gamma$ برقرار است.
+    این امر~$\Gamma$ را ناسازگار می‌کند، زیرا
+    $!A, \lnot !A \Proves[\Sigma] \lfalse$ برقرار است.
+    
+  \item اگر~$!A \in \Sigma$ برقرار باشد، آنگاه~$\Gamma \Proves[\Sigma] !A$
+    برقرار است و بنا بر بسته‌بودن نسبت به استنتاج، یعنی بند~\olref{prop:ccs-closed}،
+    $!A \in \Gamma$ برقرار است.
+    
+  \tagitem{prvFalse}{اگر~$\lfalse \in \Gamma$ برقرار باشد، آنگاه
+    $\Gamma \Proves[\Sigma] \lfalse$ برقرار است؛ پس~$\Gamma$ نسبت به~$\Sigma$
+    ناسازگار خواهد بود.}{}
+  
+  \tagitem{prvTrue}{$\Gamma \Proves[\Sigma] \ltrue$ برقرار است؛ پس بنا بر
+    بسته‌بودن نسبت به استنتاج، یعنی بند~\olref{prop:ccs-closed}،
+    $\ltrue \in \Gamma$ برقرار است.}{}
+
+\item اگر~$\lnot!A \in \Gamma$ برقرار باشد، آنگاه بنا بر سازگاری
+    $!A \notin \Gamma$ برقرار است؛ و اگر~$!A \notin \Gamma$ برقرار باشد،
+    چون~$\Gamma$ کامل و $\Sigma$-سازگار است، $\lnot!A \in \Gamma$ برقرار است.
+    
+  \tagitem{prvAnd}{\iftag{probAnd}{این مورد را به عنوان تمرین واگذار می‌کنیم.}{فرض کنید
+      $!A \land !B \in \Gamma$ برقرار باشد. چون~$(!A \land !B) \lif !A$
+      نمونه‌ای از یک فرمول همیشه‌درست است، بنا بر بسته‌بودن نسبت به استنتاج، یعنی بند
+      \olref{prop:ccs-closed}، $!A \in \Gamma$ برقرار است. به همین ترتیب،
+      $!B \in \Gamma$ نیز برقرار است. از سوی دیگر، فرض کنید هم~$!A \in \Gamma$ و
+      هم~$!B \in \Gamma$ برقرار باشند. آنگاه از بسته‌بودن نسبت به استنتاج
+      نتیجه می‌شود که~$(!A \land !B) \in \Gamma$ برقرار است، زیرا
+      $!A \lif (!B \lif (!A \land !B))$ نمونه‌ای از یک فرمول همیشه‌درست است.}}{}
+
+  \tagitem{prvOr}{\iftag{probOr}{این مورد را به عنوان تمرین واگذار می‌کنیم.}{فرض کنید~$!A \lor !B \in
+      \Gamma$ و~$!A \notin \Gamma$ و~$!B \notin \Gamma$ برقرار باشند. چون
+      $\Gamma$ کامل و $\Sigma$-سازگار است، $\lnot!A \in \Gamma$ و
+      $\lnot !B \in \Gamma$ برقرارند. آنگاه~$\lnot(!A \lor !B) \in \Gamma$ برقرار است،
+      زیرا~$\lnot !A \lif (\lnot !B \lif \lnot (!A \lor !B))$
+      نمونه‌ای از یک فرمول همیشه‌درست است. این بدان معناست که~$\Gamma$ نسبت به
+      $\Sigma$ ناسازگار است، که تناقض است. برعکس، اگر~$!A \in \Gamma$ برقرار باشد،
+      چون~$!A \lif (!A \lor !B)$ نمونه‌ای از یک فرمول همیشه‌درست است، بنا بر
+      بسته‌بودن نسبت به استنتاج~$!A \lor !B \in \Gamma$ برقرار است؛ اگر
+      $!B \in \Gamma$ برقرار باشد نیز به همین ترتیب نتیجه می‌گیریم.}}{}
+  
+  \tagitem{prvIf}{\iftag{probIf}{این مورد را به عنوان تمرین واگذار می‌کنیم.}{فرض کنید~$!A \lif !B \in
+      \Gamma$ و~$!A \in \Gamma$ برقرار باشند؛ آنگاه~$\Gamma \Proves[\Sigma] !B$
+      برقرار است و از بسته‌بودن نسبت به استنتاج نتیجه می‌شود که~$!B \in \Gamma$ برقرار است.
+      برعکس، اگر~$!A \lif !B \notin \Gamma$ برقرار باشد، چون~$\Gamma$ کامل و $\Sigma$-سازگار
+      است، $\lnot (!A \lif !B) \in \Gamma$ برقرار است. چون
+      $\lnot(!A \lif !B) \lif !A$ نمونه‌ای از یک فرمول همیشه‌درست است، بنا بر
+      بسته‌بودن نسبت به استنتاج~$!A \in \Gamma$ برقرار است. چون
+      $\lnot(!A \lif !B) \lif \lnot !B$ نمونه‌ای از یک فرمول همیشه‌درست است،
+      $\lnot !B \in \Gamma$ برقرار است. پس چون~$\Gamma$ نسبت به~$\Sigma$ سازگار
+      است، $!B \notin \Gamma$ برقرار است.}}{}
+  
+  \tagitem{prvIff}{\iftag{probIff}{این مورد را به عنوان تمرین واگذار می‌کنیم.}{فرض کنید
+      $!A \liff !B \in \Gamma$ برقرار باشد. اگر~$!A \in \Gamma$ برقرار باشد، آنگاه
+      $!B \in \Gamma$ برقرار است، زیرا~$(!A \liff !B) \lif (!A \lif !B)$
+      نمونه‌ای از یک فرمول همیشه‌درست است. به همین ترتیب، اگر~$!B \in \Gamma$ برقرار باشد،
+      $!A \in \Gamma$ نیز برقرار است. پس یا هر دو رابطه‌ی~$!A \in \Gamma$ و~$!B \in
+      \Gamma$ برقرارند، یا نه~$!A \in \Gamma$ و نه~$!B \in \Gamma$ برقرار است.
+      
+      برعکس، فرض کنید~$!A \liff !B \notin \Gamma$ برقرار باشد. چون~$\Gamma$
+      کامل و $\Sigma$-سازگار است، $\lnot (!A \liff !B) \in \Gamma$ برقرار است.
+      چون~$\lnot(!A \liff !B) \lif (!A \lif \lnot !B)$ نمونه‌ای از یک
+      فرمول همیشه‌درست است، اگر~$!A \in \Gamma$ برقرار باشد، آنگاه
+      $\lnot !B \in \Gamma$ برقرار است؛ و چون~$\Gamma$ نسبت به~$\Sigma$ سازگار
+      است، $!B \notin \Gamma$ برقرار است. به همین ترتیب، اگر~$!B \in \Gamma$
+      برقرار باشد، آنگاه~$!A \notin \Gamma$ برقرار است. همچنین
+      $\lnot(!A \liff !B) \lif (!A \lor !B)$ نمونه‌ای از یک فرمول همیشه‌درست است؛
+      پس بنا بر بسته‌بودن نسبت به استنتاج و بند~\olref{prop:ccs-lor}،
+      دست‌کم یکی از این دو فرمول عضو مجموعه است. بنابراین، نه هر دو رابطه‌ی~$!A \in \Gamma$ و
+      $!B \in \Gamma$، و نه هر دو رابطه‌ی~$!A \notin \Gamma$ و
+      $!B \notin \Gamma$ برقرارند.}}{}
+  \end{enumerate}
+\end{proof}
+
+\begin{probtag}{probAnd,probOr,probIf,probIff}
+  برهانِ \olref[nml][com][ccs]{prop:ccs-properties} را کامل کنید.
+\end{probtag}
+
+\end{document}

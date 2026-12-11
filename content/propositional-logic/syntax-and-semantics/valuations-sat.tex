@@ -1,0 +1,202 @@
+% Part: propositional-logic
+% Chapter: syntax-and-semantics
+% Section: valuations-sat
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[fa]{pl}{syn}{val}
+
+\olsection{ارزش‌گذاری‌ها و ارضا}
+
+\begin{defn}[ارزش‌گذاری‌ها]
+فرض کنید $\{\True, \False\}$ مجموعه‌ی دو ارزش صدق، یعنی «صادق» و
+«کاذب»، باشد.
+\emph{ارزش‌گذاری} برای $\Lang{L_0}$ تابعی مانند~$\pAssign{v}$ است که
+به متغیرهای گزاره‌ای زبان یکی از دو ارزش $\True$ یا $\False$
+را نسبت می‌دهد؛ یعنی $\pAssign{v} \colon
+\PVar \to \{\True, \False \}$.
+\end{defn}
+
+\begin{defn}
+  به‌ازای ارزش‌گذاری~$\pAssign{v}$، تابع ارزش‌یابی
+  $\pValue{v} \colon \Frm[L_0] \to \{\True, \False \}$ را به‌طور
+  استقرایی چنین تعریف می‌کنیم:
+  \begin{align*}
+    \iftag{prvFalse}{\pValue{v}(\lfalse) & = \False; \\}{}
+    \iftag{prvTrue}{\pValue{v}(\ltrue) & = \True; \\}{}
+    \pValue{v}(\Obj p_n) & = \pAssign{v}(\Obj p_n); \\
+    \iftag{prvNot}{\pValue{v}(\lnot !A) & = \begin{cases}
+        \True & \text{اگر } \pValue{v}(!A) = \False;\\
+        \False & \text{در غیر این صورت.}
+      \end{cases} \\ }{}
+    \iftag{prvAnd}{\pValue{v}(!A \land !B) & = \begin{cases}
+        \True &
+        \text{اگر $\pValue{v}(!A) = \True$ و $\pValue{v}(!B) = \True$؛}\\
+        \False &
+        \text{اگر $\pValue{v}(!A) = \False$ یا $\pValue{v}(!B) = \False$}.
+      \end{cases}\\}{}
+    \iftag{prvOr}{\pValue{v}(!A \lor !B) & = \begin{cases}
+        \True &
+        \text{اگر $\pValue{v}(!A) = \True$ یا $\pValue{v}(!B) = \True$؛}\\
+        \False &
+        \text{اگر $\pValue{v}(!A) = \False$ و $\pValue{v}(!B) = \False$}.
+      \end{cases}\\}{}
+    \iftag{prvIf}{\pValue{v}(!A \lif !B) & = \begin{cases}
+        \True &
+        \text{اگر $\pValue{v}(!A) = \False$ یا $\pValue{v}(!B) = \True$؛}\\
+        \False &
+        \text{اگر $\pValue{v}(!A) = \True$ و $\pValue{v}(!B) = \False$}.
+      \end{cases}\\}{}
+    \iftag{prvIff}{\pValue{v}(!A \liff !B) & = \begin{cases}
+        \True &
+        \text{اگر $\pValue{v}(!A) = \pValue{v}(!B)$؛}\\
+        \False &
+        \text{اگر $\pValue{v}(!A) \neq \pValue{v}(!B)$}.
+      \end{cases}}{}
+\end{align*}
+\end{defn}
+
+\begin{explain}
+بندها با جدول‌های صدق زیر متناظرند:
+\begin{center}
+\iftag{prvNot}{
+  \begin{tabular}{|c||c|} \hline
+    $!A$ & $ \lnot !A$ \\
+    \hline \hline
+    $\True$ & $\False$ \\
+    $\False$ & $\True$ \\
+    \hline
+  \end{tabular}
+}{}
+\iftag{prvAnd}{
+  \begin{tabular}{|cc||c|} \hline
+    $!A$ & $!B$ & $!A \land !B$ \\
+    \hline \hline
+    $\True$ & $\True$ & $\True$ \\
+    $\True$ & $\False$ & $\False$ \\
+    $\False$ & $\True$ & $\False$ \\
+    $\False$ & $\False$ & $\False$ \\
+    \hline
+  \end{tabular}
+}{}
+\iftag{prvOr}{
+  \begin{tabular}{|cc||c|} \hline
+    $!A$ & $!B$ & $!A \lor !B$ \\
+    \hline \hline
+    $\True$ & $\True$ & $\True$ \\
+    $\True$ & $\False$ & $\True$ \\
+    $\False$ & $\True$ & $\True$ \\
+    $\False$ & $\False$ & $\False$ \\
+    \hline
+  \end{tabular}
+}{}%
+\iftag{notprvNot,notprvAnd,notprvOr,notprvIf}{}{\\[1em]}
+\iftag{prvIf}{
+  \begin{tabular}{|cc||c|} \hline
+    $!A$ & $!B$ & $!A \lif !B$ \\
+    \hline \hline
+    $\True$ & $\True$ & $\True$ \\
+    $\True$ & $\False$ & $\False$ \\
+    $\False$ & $\True$ & $\True$ \\
+    $\False$ & $\False$ & $\True$ \\
+    \hline
+  \end{tabular}
+}{}
+\iftag{prvIff}{
+  \begin{tabular}{|cc||c|} \hline
+    $!A$ & $!B$ & $!A \liff !B$ \\
+    \hline \hline
+    $\True$ & $\True$ & $\True$ \\
+    $\True$ & $\False$ & $\False$ \\
+    $\False$ & $\True$ & $\False$ \\
+    $\False$ & $\False$ & $\True$ \\
+    \hline
+  \end{tabular}
+}{}
+\end{center}
+\end{explain}
+
+\begin{prob}
+فرض کنید به $\Lang{L_0}$ رابط سه‌موضعیِ $\diamondsuit$ را با
+ارزش‌یابیِ زیر بیفزاییم:
+\begin{gather*}
+  \pValue{v}(\diamondsuit( !A , !B , !C ) ) = \begin{cases}
+    \pValue{v}( !B ) &
+    \text{اگر $\pValue{v}(!A) = \True$؛}\\
+    \pValue{v}( !C ) &
+    \text{اگر $\pValue{v}(!A) = \False $}.
+  \end{cases}
+\end{gather*}
+جدول صدق این رابط را بنویسید.
+\end{prob}
+
+\begin{thm}[تعیین موضعی]
+\ollabel{thm:LocalDetermination} فرض کنید $\pAssign{v_1}$ و
+ $\pAssign{v_2}$ ارزش‌گذاری‌هایی باشند که به متغیرهای گزاره‌ایِ
+رخ‌داده در $!A$ ارزش یکسانی نسبت می‌دهند؛ یعنی هرگاه $\Obj p_n$ در همان
+فرمول~$!A$ رخ دهد، رابطه‌ی $\pAssign{v_1}(\Obj p_n) =
+\pAssign{v_2}(\Obj p_n)$ برقرار باشد. آنگاه $\pValue{v_1}$ و $\pValue{v_2}$ نیز
+روی~$!A$ توافق دارند؛ یعنی $\pValue{v_1}(!A) = \pValue{v_2}(!A)$ برقرار است.
+\end{thm}
+
+\begin{proof}
+برهان با استقرا بر $!A$ است.
+\end{proof}
+
+\begin{defn}[ارضا]
+\ollabel{defn:satisfaction} مفهوم
+  \emph{ارضا شدنِ فرمول~$!A$ در
+  ارزش‌گذاری~$\pAssign{v}$}، یعنی $\pSat{v}{!A}$، را می‌توانیم
+  به‌طور استقرایی به شرح زیر تعریف کنیم.
+  (نماد $\pSat/{v}{!A}$ را برای بیان «چنین نیست که
+  $\pSat{v}{!A}$» به کار می‌بریم.)
+\begin{enumerate}
+\tagitem{prvFalse}{%
+  \indcase{!A}{\lfalse}{$\pSat/{v}{\indfrm}$ برقرار است.}}{}
+
+\tagitem{prvTrue}{%
+  \indcase{!A}{\ltrue}{$\pSat{v}{\indfrm}$ برقرار است.}}{}
+
+\item \indcase{!A}{\Obj p_i}{$\pSat{v}{\indfrm}$ برقرار است اگر و تنها اگر
+  $\pAssign{v}(\Obj p_i) = \True$ برقرار باشد.}
+
+\tagitem{prvNot}{%
+  \indcase{!A}{\lnot !B}{$\pSat{v}{\indfrm}$ برقرار است اگر و تنها اگر
+    $\pSat/{v}{!B}$ برقرار باشد.}}{}
+
+\tagitem{prvAnd}{%
+  \indcase{!A}{(!B \land !C)}{$\pSat{v}{\indfrm}$ برقرار است اگر و تنها اگر
+    $\pSat{v}{!B}$ و $\pSat{v}{!C}$ برقرار باشند.}}{}
+
+\tagitem{prvOr}{%
+  \indcase{!A}{(!B \lor !C)}{$\pSat{v}{\indfrm}$ برقرار است اگر و تنها اگر
+    $\pSat{v}{!B}$ یا $\pSat{v}{!C}$ (یا هر دو) برقرار باشند.}}{}
+
+\tagitem{prvIf}{%
+  \indcase{!A}{(!B \lif !C)}{$\pSat{v}{\indfrm}$ برقرار است اگر و تنها اگر
+    $\pSat/{v}{!B}$ یا $\pSat{v}{!C}$ (یا هر دو) برقرار باشند.}}{}
+
+\tagitem{prvIff}{%
+  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ برقرار است اگر و تنها اگر
+    یا هر دو رابطه‌ی $\pSat{v}{!B}$ و $\pSat{v}{!C}$ برقرار باشند، یا نه
+    $\pSat{v}{!B}$ و نه $\pSat{v}{!C}$ برقرار باشد.}}{}
+\end{enumerate}
+اگر $\Gamma$ مجموعه‌ای از فرمول‌ها باشد، رابطه‌ی $\pSat{v}{\Gamma}$ برقرار
+است اگر و تنها اگر برای هر~$!A \in \Gamma$، رابطه‌ی $\pSat{v}{!A}$ برقرار باشد.
+\end{defn}
+
+\begin{prop}\ollabel{prop:sat-value}
+  رابطه‌ی $\pSat{v}{!A}$ برقرار است اگر و تنها اگر $\pValue{v}(!A) = \True$ باشد.
+\end{prop}
+
+\begin{proof}
+  برهان با استقرا بر~$!A$ است.
+\end{proof}
+
+\begin{prob}
+  \olref[pl][syn][val]{prop:sat-value} را ثابت کنید.
+\end{prob}
+
+\end{document}

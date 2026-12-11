@@ -23,10 +23,10 @@
 
 | ورودی | بایت | SHA-256 |
 |---|---:|---|
-| source/locale/fa-IR/open-logic-complete-fa-IR-screen.tex | 2,154 | 5CD40F62DCAD37678CC41E5D660FB1FE0FECF30E9CE3CBEEB466DE4BEA64A9FA |
-| source/locale/fa-IR/open-logic-closure-supplement-fa-IR-screen.tex | 2,182 | 98459D24BF0BABF26FF86CBD118B290D17FAEBBD4E7DDBFFCCC3C9E75B57077E |
-| source/locale/fa-IR/open-logic-complete-fa-IR.tex | 6,502 | E27F85DBD8C039CCDD8A42FD037414A2AD716173E8142E40D136480767EB70E4 |
-| source/locale/fa-IR/open-logic-closure-supplement-fa-IR.tex | 16,275 | 72E222C7983DBC7B445475B9D0CC69294BB775DCF976EFF20648245A0A1688F8 |
+| edition/previous-drivers/open-logic-complete-fa-IR-screen.tex | 2,154 | 5CD40F62DCAD37678CC41E5D660FB1FE0FECF30E9CE3CBEEB466DE4BEA64A9FA |
+| edition/previous-drivers/open-logic-closure-supplement-fa-IR-screen.tex | 2,182 | 98459D24BF0BABF26FF86CBD118B290D17FAEBBD4E7DDBFFCCC3C9E75B57077E |
+| edition/previous-drivers/open-logic-complete-fa-IR.tex | 6,502 | E27F85DBD8C039CCDD8A42FD037414A2AD716173E8142E40D136480767EB70E4 |
+| edition/previous-drivers/open-logic-closure-supplement-fa-IR.tex | 16,275 | 72E222C7983DBC7B445475B9D0CC69294BB775DCF976EFF20648245A0A1688F8 |
 
 FLS نهایی ۷۴۸ ورودی محلی استفاده‌شده را ثبت می‌کند. چهار فایل بالا تنها
 تفاوت‌های چیدمانی نسبت به بستهٔ انتشار پیشین‌اند؛ ۷۴۴ ورودی محلی دیگر
