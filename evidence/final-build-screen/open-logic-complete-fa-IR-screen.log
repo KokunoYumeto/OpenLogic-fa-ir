@@ -47,8 +47,7 @@ Inserting `tracingstacklevels' in `input_level_string'.
 /tex/latex/memoir/memoir.cls
 Document Class: memoir 2025/11/04 v3.8.4b configurable book, report, article do
 cument class
-(<USER_HOME>/AppData/Local/Programs/MiKTeX/tex/latex/xpatch/xpatch.sty (C:/
-Users/<USER>/AppData/Local/Programs/MiKTeX/tex/latex/l3kernel/expl3.sty
+(<USER_HOME>/AppData/Local/Programs/MiKTeX/tex/latex/xpatch/xpatch.sty (<USER_HOME>/AppData/Local/Programs/MiKTeX/tex/latex/l3kernel/expl3.sty
 Package: expl3 2026-03-20 L3 programming layer (loader) 
 
 (<USER_HOME>/AppData/Local/Programs/MiKTeX/tex/latex/l3backend/l3backend-lu
@@ -460,8 +459,7 @@ Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
 g))) (<USER_HOME>/AppData/Local/Programs/MiKTeX/tex/latex/gitinfo2/gitinfo2
 .sty
 Package: gitinfo2 2015/11/22 v2.0.7 git revision information
-(<USER_HOME>/AppData/Local/Programs/MiKTeX/tex/latex/xstring/xstring.sty (C
-:/Users/<USER>/AppData/Local/Programs/MiKTeX/tex/generic/xstring/xstring.tex
+(<USER_HOME>/AppData/Local/Programs/MiKTeX/tex/latex/xstring/xstring.sty (<USER_HOME>/AppData/Local/Programs/MiKTeX/tex/generic/xstring/xstring.tex
 \xs_counta=\count345
 \xs_countb=\count346
 )
@@ -5365,13 +5363,11 @@ pdf_literal, 23 pdf_action nodes
 xgyrepagella-italic.otf><<USER_HOME>/AppData/Local/Programs/MiKTeX/fonts/ope
 ntype/public/tex-gyre/texgyrepagella-bolditalic.otf><<<USER_HOME>\AppData\Lo
 cal\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi600\cmbrmi10.pk>><<<USER_HOME>
-\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi720\cmbrmi10.pk>><C:/Us
-ers/<USER>/AppData/Local/Programs/MiKTeX/fonts/opentype/public/tex-gyre/texgyreh
+\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi720\cmbrmi10.pk>><<USER_HOME>/AppData/Local/Programs/MiKTeX/fonts/opentype/public/tex-gyre/texgyreh
 eros-regular.otf><<<USER_HOME>\AppData\Local\MiKTeX\fonts/pk/ljfour/public/c
 mbright/dpi1037\cmbrmi10.pk>><<USER_HOME>/AppData/Local/Programs/MiKTeX/font
 s/opentype/public/tex-gyre/texgyrepagella-italic.otf><<USER_HOME>/AppData/Lo
-cal/Programs/MiKTeX/fonts/opentype/public/tex-gyre/texgyrepagella-bold.otf><C:/U
-sers/<USER>/AppData/Local/Programs/MiKTeX/fonts/opentype/public/tex-gyre/texgyre
+cal/Programs/MiKTeX/fonts/opentype/public/tex-gyre/texgyrepagella-bold.otf><<USER_HOME>/AppData/Local/Programs/MiKTeX/fonts/opentype/public/tex-gyre/texgyre
 pagella-regular.otf><<USER_HOME>/AppData/Local/Programs/MiKTeX/fonts/opentyp
 e/public/tex-gyre/texgyrepagella-bold.otf><<USER_HOME>/AppData/Local/Program
 s/MiKTeX/fonts/opentype/public/lm/lmmono12-regular.otf><<USER_HOME>/AppData/
@@ -5379,8 +5375,7 @@ Local/Programs/MiKTeX/fonts/opentype/public/tex-gyre/texgyrepagella-regular.otf>
 <../../../00_control/fonts/scheherazade-2.100/Scheherazade-Regular.ttf><../../..
 /00_control/fonts/scheherazade-2.100/Scheherazade-Bold.ttf><<USER_HOME>/AppD
 ata/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><<USERS_ROOT>/us
-er/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:
-/Users/<USER>/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi1
+er/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><<USER_HOME>/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi1
 2.pfb><<USER_HOME>/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts
 /cm/cmmi8.pfb><<USER_HOME>/AppData/Local/Programs/MiKTeX/fonts/type1/public/
 amsfonts/cm/cmr10.pfb><<USER_HOME>/AppData/Local/Programs/MiKTeX/fonts/type1

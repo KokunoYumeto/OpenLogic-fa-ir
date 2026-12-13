@@ -43,9 +43,9 @@
   \iftag{defIf}{\ycomma $\lif$ (شرطی)}{}%
   \iftag{defIff}{\ycomma $\liff$ (دوشرطی)}{}%
   \iftag{defFalse}{\ycomma $\lfalse$ (کذب)}{}%
-  \iftag{defTrue}{\ycomma $\ltrue$ (صدق)}{}}{}.
+  \iftag{defTrue}{\ycomma $\ltrue$ (صدق)}{}.}{}
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{explain}
 نماد تعریف‌شده رسماً جزئی از زبان نیست، بلکه به‌عنوان اختصاری غیرصوری
 معرفی می‌شود: چنین نمادی به ما امکان می‌دهد فرمول‌هایی را کوتاه کنیم که
@@ -126,11 +126,11 @@ $\Obj p_i$ متناظر است. پس «فرمول اتمی» یعنی هر فر�
 دوموضعی~$\ast$ ساخته شده است، اغلب بیرونی‌ترین جفت پرانتز را حذف می‌کنیم
 و فقط~$!B \ast !C$ می‌نویسیم.
 
-\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
+\begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse}
 \begin{defn}
 فرمول‌های ساخته‌شده با عملگرهای تعریف‌شده را باید چنین فهمید:
 
-\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defEx,defAll}
+\begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff}
 
 \tagitem{defTrue}{$\ltrue$ اختصارِ
   \iftag{prvFalse}{$\lnot\lfalse$}{$(!A \lor \lnot !A)$ برای یک

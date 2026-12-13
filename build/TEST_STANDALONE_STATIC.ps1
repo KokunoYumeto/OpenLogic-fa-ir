@@ -56,7 +56,7 @@ Add-Type -Path $helperPath -ErrorAction Stop
 $guardType = [Interlanguage.StandaloneTeX.V1.Guard]
 Assert-True ($guardType::QuoteArgument('') -ceq '""') 'Empty argument quoting'
 Assert-True ($guardType::QuoteArgument('a"b') -ceq '"a\"b"') 'Embedded quote escaping'
-Assert-True ($guardType::QuoteArgument('C:\path with spaces\') -ceq '"C:\path with spaces\\"') 'Trailing slash doubling'
+Assert-True ($guardType::QuoteArgument('path with spaces\') -ceq '"path with spaces\\"') 'Trailing slash doubling'
 $rejected = $false
 try { $guardType::QuoteArgument("a`0b") | Out-Null } catch { $rejected = $true }
 Assert-True $rejected 'NUL argument rejection'

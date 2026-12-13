@@ -95,9 +95,13 @@
 \AddToHook{cmd/photocredits/before}[olp-native-backmatter]{\selectlanguage{\ollanguage}}
 \AddToHook{package/marginnote/after}{\input{\olpath/locale/\ollangid/open-logic-debug-margin-flow.sty}}
 
-% Observed Arabic and Persian final-align-row numeric parentheses reversed.
-% Match the exact automatic argument token; native manual tags retain the
-% saved original renderer and their exact pixels, fonts and inline math.
+% A final align row can reverse the parentheses surrounding LTR tags.
+% Use the automatic number direction for explicit math, modal and star tags.
+% Keep Persian prose and reference arguments on the original renderer.
+\ExplSyntaxOn
+\cs_new_protected:Npn \OLPFaMathTagTF #1
+ { \regex_match:nnTF { \A ( \c{Hy@make@anchor} )? ( \x{24} | \c{Ax} | \c{Dual} | K\Z | Dual\Z | \x{2A}\Z ) } { #1 } }
+\ExplSyntaxOff
 \makeatletter
 \AddToHook{begindocument/end}{%
  \let\OLPOriginalTagForm\tagform@
@@ -108,7 +112,9 @@
   \ifx\OLPCurrentTagArgument\OLPAutomaticTagArgument
    \maketag@@@{\babelsublr{(\ignorespaces#1\unskip\@@italiccorr)}}%
   \else
-   \OLPOriginalTagForm{#1}%
+   \OLPFaMathTagTF{#1}%
+     {\maketag@@@{\babelsublr{(\ignorespaces#1\unskip\@@italiccorr)}}}%
+     {\OLPOriginalTagForm{#1}}%
   \fi
   \endgroup}%
 }
@@ -118,3 +124,93 @@
 \input{\olpath/locale/\ollangid/open-logic-reference-ui.sty}
 
 \input{\olpath/locale/\ollangid/open-logic-native-helpers.sty}
+
+\makeatletter
+% Bussproofs sets the antecedent with its arrow and the succedent in
+% separate boxes. In tables and ordinary text, join those boxes and the
+% premises left-to-right. End this scope at the completed tree.
+\AddToHook{begindocument/end}{%
+  \let\OLPFaOldAxiom\prepAxiom
+  \let\OLPFaOldDisplay\DisplayProof
+  \def\prepAxiom{%
+    \ifnum\theLevel=0\relax
+      \ifmmode\else
+        \ifnum\textdirection=1\relax
+          \ifvmode\if@inlabel\leavevmode\fi\fi%
+          \begingroup\bbl@setdirs\z@\chardef\bbl@thetextdir\z@\relax
+          \def\DisplayProof{\OLPFaOldDisplay\endgroup\ignorespaces}%
+        \fi
+      \fi
+    \fi
+    \OLPFaOldAxiom}}
+\makeatother
+\makeatletter
+% In the one-column normalization table the trailing conversion arrow
+% belongs to the same left-to-right cell as its source proof.
+\AddToHook{env/longtable/begin}{%
+  \ifboolexpr{test {\ifdefstring{\theolpart}{pt}} and
+              test {\ifdefstring{\theolchapter}{nor}} and
+              test {\ifdefstring{\theolsection}{per}}}{%
+    \let\OLPFaCellAxiom\prepAxiom
+    \def\prepAxiom{%
+      \ifnum\theLevel=0\relax
+        \bbl@setdirs\z@\chardef\bbl@thetextdir\z@\relax
+      \fi
+      \OLPFaCellAxiom}%
+  }{}}
+\makeatother
+\directlua{dofile("\luaescapestring{\olpath/locale/\ollangid/open-logic-item-order.lua}")}
+\directlua{dofile("\luaescapestring{\olpath/locale/\ollangid/open-logic-figure-layout.lua}")}
+
+% TeX's display numbering follows the direction of the outer paragraph.
+% In a right-to-left proof use the physical left for the closing square.
+\makeatletter
+\AddToHook{begindocument/end}[olp-fa-proof-ends]{%
+  \gdef\endcenter{%
+    \@endtrivlist
+      {\PotEndMark{%
+        \rightskip0pt%
+        \settowidth{\leftskip}%
+          { \csname mark\thm@romannum{curr\InTheoType ctr}\InTheoType
+                   \thm@romannum{end\InTheoType ctr}\endcsname}%
+        \advance\leftskip\@flushglue\hskip\@flushglue}}}%
+  \xpatchcmd{\OLPRTLBracketMark}{\leqno\hbox}{\eqno\hbox}{}{\PackageError{olp-fa-qed}{Unexpected bracket display}{}}%
+  \xpatchcmd{\SetTagPlusEndMark}{\llap{\hss\PotEndMark{\raisebox{-1.3em}}}}%
+   {\ifnum\bbl@thetextdir>\z@\PotEndMark{\OLPRTLDispMark}\else\llap{\hss\PotEndMark{\raisebox{-1.3em}}}\fi}%
+   {}{\PackageError{olp-fa-qed}{Unexpected alignment tag}{}}%
+}
+\DeclareHookRule{begindocument/end}{olp-fa-proof-ends}{after}{olp-fa-rtl-polish}
+\makeatother
+% The proof with Tennenbaum's construction ends in an active exclamation.
+% Its terminal punctuation leaves no glue for ntheorem's end-mark test.
+\makeatletter
+\AddToHook{env/proof/end}[olp-fa-reals-end]{%
+  \ifboolexpr{test {\ifdefstring{\theolpart}{sfr}} and
+              test {\ifdefstring{\theolchapter}{arith}} and
+              test {\ifdefstring{\theolsection}{real}}}{%
+    \ifsetendmark
+      \ifhmode
+        \unskip\nobreak\hfill\nobreak\proofSymbol
+        \setendmarkfalse
+        \typeout{OLP-FINAL-PUNCTUATION-QED=paper}%
+      \fi
+    \fi
+  }{}}
+\makeatother
+
+% One formula is the header of six adjoining valuation columns. The
+% parentheses and the connective cells must follow the mathematical order.
+\makeatletter
+\AddToHook{env/tabular/begin}[olp-fa-truth-heading]{%
+  \ifboolexpr{test {\ifdefstring{\theolpart}{mvl}} and
+              test {\ifdefstring{\theolchapter}{thr}} and
+              test {\ifdefstring{\theolsection}{luk}}}{%
+    \let\OLPFaTruthTable\tabular
+    \def\tabular#1{%
+      \ifstrequal{#1}{cc|cccccc}{%
+        \bbl@setdirs\z@\chardef\bbl@thetextdir\z@\relax
+        \typeout{OLP-FA-TRUTH-HEADING=source-order}%
+      }{}%
+      \OLPFaTruthTable{#1}}%
+  }{}}
+\makeatother

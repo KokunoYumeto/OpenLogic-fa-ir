@@ -6305,13 +6305,11 @@ pdf_literal, 28 pdf_action nodes
 xgyrepagella-italic.otf><<LOCAL_USER_ROOT>/AppData/Local/Programs/MiKTeX/fonts/ope
 ntype/public/tex-gyre/texgyrepagella-bolditalic.otf><<<LOCAL_USER_ROOT>\AppData\Lo
 cal\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi375\cmbrmi8.pk>><<<LOCAL_USER_ROOT>\
-AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi525\cmbrmi8.pk>><C:/User
-s/<USER>/AppData/Local/Programs/MiKTeX/fonts/opentype/public/tex-gyre/texgyreher
+AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmbright/dpi525\cmbrmi8.pk>><<USER_HOME>/AppData/Local/Programs/MiKTeX/fonts/opentype/public/tex-gyre/texgyreher
 os-regular.otf><<<LOCAL_USER_ROOT>\AppData\Local\MiKTeX\fonts/pk/ljfour/public/cmb
 right/dpi600\cmbrmi10.pk>><<LOCAL_USER_ROOT>/AppData/Local/Programs/MiKTeX/fonts/o
 pentype/public/tex-gyre/texgyrepagella-italic.otf><<LOCAL_USER_ROOT>/AppData/Local
-/Programs/MiKTeX/fonts/opentype/public/tex-gyre/texgyrepagella-bold.otf><C:/User
-s/<USER>/AppData/Local/Programs/MiKTeX/fonts/opentype/public/tex-gyre/texgyrepag
+/Programs/MiKTeX/fonts/opentype/public/tex-gyre/texgyrepagella-bold.otf><<USER_HOME>/AppData/Local/Programs/MiKTeX/fonts/opentype/public/tex-gyre/texgyrepag
 ella-regular.otf><<LOCAL_USER_ROOT>/AppData/Local/Programs/MiKTeX/fonts/opentype/p
 ublic/tex-gyre/texgyrepagella-bold.otf><<LOCAL_USER_ROOT>/AppData/Local/Programs/M
 iKTeX/fonts/opentype/public/tex-gyre/texgyrepagella-regular.otf><<LOCAL_USER_ROOT>
@@ -6329,8 +6327,7 @@ onts/type1/public/amsfonts/cm/cmmi7.pfb><<LOCAL_USER_ROOT>/AppData/Local/Program
 MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><<LOCAL_USER_ROOT>/AppData/Local/P
 rograms/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><<LOCAL_USER_ROOT>/AppData
 /Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><<LOCAL_USER_ROOT>
-/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/User
-s/<USER>/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><
+/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><<USER_HOME>/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><
 <LOCAL_USER_ROOT>/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr
 6.pfb><<LOCAL_USER_ROOT>/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts
 /cm/cmr7.pfb><<LOCAL_USER_ROOT>/AppData/Local/Programs/MiKTeX/fonts/type1/public/a
@@ -6341,8 +6338,7 @@ eX/fonts/type1/public/amsfonts/cm/cmsy5.pfb><<LOCAL_USER_ROOT>/AppData/Local/Pro
 ams/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><<LOCAL_USER_ROOT>/AppData/Loc
 al/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><<LOCAL_USER_ROOT>/App
 Data/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><<USER_HOME>l
-oris/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/
-Users/<USER>/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/euler/euf
+oris/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><<USER_HOME>/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/euler/euf
 m10.pfb><<LOCAL_USER_ROOT>/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfon
 ts/euler/eufm5.pfb><<LOCAL_USER_ROOT>/AppData/Local/Programs/MiKTeX/fonts/type1/pu
 blic/amsfonts/euler/eufm7.pfb><<LOCAL_USER_ROOT>/AppData/Local/Programs/MiKTeX/fon

@@ -76,11 +76,11 @@ $\Gamma\Sequent\Delta$ عبارت است از
     \RightLabel{\RightR{\lif}}
     \UnaryInf$\fCenter (!A \land !B) \lif !A$
   \end{prooftree}
-  عدد گودلِ اشتقاق تک‌گرهیِ متشکل از سکوئنت آغازین برابر
+  عدد گودلِ سکوئنت آغازین برابر
   $p_0=\tuple{0,\Gn{!A\Sequent !A}}$ خواهد بود. عدد گودلِ
   اشتقاق منتهی به نتیجه‌ی~$\LeftR{\land}$ برابر
   $p_1=\tuple{1,p_0,\Gn{!A\land !B\Sequent !A},9}$ خواهد بود
-  (مؤلفه‌ی $1$ نشان می‌دهد که~$\LeftR{\land}$ یک مقدمه دارد؛ $p_0$ رمز اشتقاق فرعی است،
+  (مؤلفه‌ی $1$ نشان می‌دهد که~$\LeftR{\land}$ یک مقدمه دارد،
   مؤلفه‌ی بعد عدد گودل نتیجه‌ی
   $!A\land !B\Sequent !A$ است و~$9$ عدد رمزکننده‌ی~$\LeftR{\land}$ است).
   بنابراین عدد گودل کل اشتقاق برابر
@@ -179,11 +179,11 @@ $\fn{FollowsBy}_R(p)$ شرط $\fn{Node}(p)$ را نیز منظور می‌کنی
   $\fn{FollowsBy}_{\RightR{\land}}(p)$ برقرار است اگر و تنها اگر
 \begin{align*}
 & \fn{Node}(p) \land \bexists{g < p}{\bexists{d < p}{\bexists{a < p}{\bexists{b < p}{\quad}}}} \\
-& \qquad \fn{EndSeq}(p) =
+& \qquad \fn{EndSequent}(p) =
   \tuple{g, d \concat
     \tuple{\Gn{(} \concat a \concat \Gn{\land} \concat b \concat \Gn{)}}} \land {} \\
-& \qquad \fn{EndSeq}((p)_1) = \tuple{g, d \concat \tuple{a}} \land {}\\
-& \qquad \fn{EndSeq}((p)_2) = \tuple{g, d \concat \tuple{b}} \land {}\\
+& \qquad \fn{EndSequent}((p)_1) = \tuple{g, d \concat \tuple{a}} \land {}\\
+& \qquad \fn{EndSequent}((p)_2) = \tuple{g, d \concat \tuple{b}} \land {}\\
 & \qquad (p)_0 = 2 \land \fn{LastRule}(p) = 10.
 \end{align*}
 سطرها به‌ترتیب بیان می‌کنند «دنباله‌ای~($\Gamma$) با عدد گودل~$g$،
@@ -204,12 +204,12 @@ $\Gamma\Sequent\Delta,\lexists[x][!A]$ و سکوئنت پایانی~$\pi_1$
 \begin{align*}
   & \fn{Node}(p) \land \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
   & \qquad \fn{Var}(x) \land \fn{ClTerm}(t) \land {}\\
-  & \qquad \fn{EndSeq}(p) =
+  & \qquad \fn{EndSequent}(p) =
   \tuple{
     g,
     d \concat \tuple{\Gn{\lexists} \concat x \concat a}
   } \land {}\\
-  & \qquad \fn{EndSeq}((p)_1) =
+  & \qquad \fn{EndSequent}((p)_1) =
   \tuple{
     g,
     d \concat \tuple{\fn{Subst}(a, t, x)}
@@ -222,7 +222,7 @@ $\Gamma\Sequent\Delta,\lexists[x][!A]$ و سکوئنت پایانی~$\pi_1$
   [(\fn{LastRule}(p) = 1 \land
   \fn{FollowsBy}_{\LeftR\Weakening}(p)) \lor \dots \lor {}\\
   (\fn{LastRule}(p) = 20 \land \fn{FollowsBy}_{\eq}(p)) \lor {}\\
-  (p)_0 = 0 \land \fn{InitSeq}(\fn{EndSeq}(p))]
+  (p)_0 = 0 \land \fn{InitSeq}(\fn{EndSequent}(p))]
 \end{multline*}
 سطر نخست شکلِ رمز گره و فرزندان مستقیمش و معتبر بودن سکوئنت‌های
 پایانیِ آن‌ها را تضمین می‌کند. سطر آخر حالتی را پوشش می‌دهد که $p$ فقط یک سکوئنت
@@ -280,20 +280,20 @@ $y$ عدد گودل جمله‌ی~$!A$ و~$x$ رمز یک اشتقاق~$\Log{LK}
 
 بنا بر گزاره‌ی پیشین، خاصیت~$\fn{Deriv}(x)$ که برقرار است اگر و تنها
 اگر $x$ رمز اشتقاق درست~$\pi$ در~$\Log{LK}$ باشد بازگشتی اولیه
-است. اگر $x$ چنین رمزی باشد، $\fn{EndSeq}(x)$ رمز سکوئنت پایانی
-$\pi$ است؛ پس $(\fn{EndSeq}(x))_0$ رمز سمت چپ سکوئنت پایانی و
-$(\fn{EndSeq}(x))_1$ رمز سمت راست آن است. بنابراین می‌توانیم
+است. اگر $x$ چنین رمزی باشد، $\fn{EndSequent}(x)$ رمز سکوئنت پایانی
+$\pi$ است؛ پس $(\fn{EndSequent}(x))_0$ رمز سمت چپ سکوئنت پایانی و
+$(\fn{EndSequent}(x))_1$ رمز سمت راست آن است. بنابراین می‌توانیم
 «سمت راست سکوئنت پایانی~$\pi$ برابر~$!A$ است» را با
-$\len{(\fn{EndSeq}(x))_1}=1\land
-((\fn{EndSeq}(x))_1)_0=y$ بیان کنیم. سمت چپ سکوئنت پایانی~$\pi$
+$\len{(\fn{EndSequent}(x))_1}=1\land
+((\fn{EndSequent}(x))_1)_0=y$ بیان کنیم. سمت چپ سکوئنت پایانی~$\pi$
 البته خودبه‌خود متناهی است؛ فقط باید بیان کنیم هر جمله‌ی آن در~$\Gamma$
 است. پس می‌توانیم $\Prf[\Gamma](x,y)$ را چنین تعریف کنیم:
 \begin{align*}
 &
 \fn{Deriv}(x) \land {} \\
 & \bforall{i <
-  \len{(\fn{EndSeq}(x))_0}}{R_\Gamma(((\fn{EndSeq}(x))_0)_i)} \land {}\\
-& \len{(\fn{EndSeq}(x))_1} = 1 \land ((\fn{EndSeq}(x))_1)_0 = y.
+  \len{(\fn{EndSequent}(x))_0}}{R_\Gamma(((\fn{EndSequent}(x))_0)_i)} \land {}\\
+& \len{(\fn{EndSequent}(x))_1} = 1 \land ((\fn{EndSequent}(x))_1)_0 = y.
 \end{align*}
 \end{proof}
 

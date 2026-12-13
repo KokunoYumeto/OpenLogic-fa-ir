@@ -29,9 +29,9 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCALE = ROOT
-AUDIT = Path('C:/interlanguage-task-state/openlogic-internationalization/persian-openlogic/SOURCE_READER_AUDIT.json')
+AUDIT = Path('openlogic-internationalization/persian-openlogic/SOURCE_READER_AUDIT.json')
 AUDIT_HASH = 'e16d8e3fcfe8fe1099e2dfcd572632469c2961087db1d0878aeb42fbf671d819'
-MANIFEST = Path('C:/interlanguage-task-state/openlogic-internationalization/persian-openlogic/standalone-staging/STAGED_FILE_MANIFEST.json')
+MANIFEST = Path('openlogic-internationalization/persian-openlogic/standalone-staging/STAGED_FILE_MANIFEST.json')
 MANIFEST_HASH = '97864216624a65e137332d70f6563515c3a17b304362e4267d2d589d4ded4103'
 
 def sha(data):

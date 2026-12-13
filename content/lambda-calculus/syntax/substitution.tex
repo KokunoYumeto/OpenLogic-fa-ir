@@ -77,7 +77,7 @@ $x$ به آن ارجاع می‌دهد) را بازمی‌گرداند. پس ح�
     باید تعریف شده باشد؛ افزون بر این، $x \neq y$، $y \notin \FV{N}$
     و~$x \notin \FV{P}$. در نتیجه:
     \begin{multline*}
-      \FV{\Subst{\lambd[y][P]}{N}{x}} = \\
+      \FV{\Subst{\lambd[y][P]}{N}{x}} \\
     \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} &&
       \text{بنا بر \olref{defn:substitution-4}}\\
@@ -115,7 +115,7 @@ $x$ به آن ارجاع می‌دهد) را بازمی‌گرداند. پس ح�
     تعریف شده، $x \neq y$ و~$y \notin \FV{N}$؛ همچنین چون~$x \in
     \FV{\lambd[y][P]}$، داریم~$x \in \FV{P}$. اکنون:
     \begin{multline*}
-      \FV{\Subst{(\lambd[y][P])}{N}{x}} = \\
+      \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\

@@ -32,6 +32,27 @@
 \input{\olpath/locale/\ollangid/open-logic-citation-direction.sty}
 \input{\olpath/locale/\ollangid/open-logic-bibliography-direction.sty}
 
+% Standalone drivers inherit a debug source link. The output suffix
+% belongs to the PDF job, never to the original section filename.
+\edef\olfilename{\oljobname.tex}
+\edef\olfilebase{\directlua{
+ local dir = lfs.currentdir():gsub(string.char(92),"/")
+ local rel = dir:match("/locale/fa/(content/.*)$")
+ if rel then tex.sprint(-2,rel.."/") end
+}}
+% Avoid empty end lists. Photo-bearing texts and nonempty bibliographies
+% continue through the usual debug commands.
+\newif\ifFaPhotoUsed
+\NewCommandCopy\FaPhotoList\photocredits
+\AddToHook{begindocument/end}{%
+  \NewCommandCopy\FaActualPhoto\olphoto
+  \renewcommand*\olphoto{\global\FaPhotoUsedtrue\FaActualPhoto}}
+\renewcommand*\photocredits{\ifFaPhotoUsed\FaPhotoList\fi}
+\NewCommandCopy\FaActualBiblio\thebibliography
+\renewcommand*\thebibliography[1]{%
+  \ifstrequal{#1}{0}{\let\bibsection\relax}{}%
+  \FaActualBiblio{#1}}
+
 \begin{document}
 
 This file should not be compiled on its own. It is merely a template to

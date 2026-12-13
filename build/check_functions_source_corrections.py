@@ -49,17 +49,17 @@ SOURCE_ROOT = _olp_live_path(ROOT, "content/sets-functions-relations")
 CONTENT_ROOT = _olp_live_path(ROOT, "content")
 
 STAGING = Path(
-    "C:/interlanguage-task-state/openlogic-internationalization/persian-openlogic/"
+    "openlogic-internationalization/persian-openlogic/"
     "standalone-staging/STAGED_FILE_MANIFEST.json"
 )
 STAGING_SHA256 = "97864216624a65e137332d70f6563515c3a17b304362e4267d2d589d4ded4103"
 
 FUNCTIONS_AUDIT = Path(
-    "C:/interlanguage-task-state/openlogic-internationalization/source-audits/"
+    "openlogic-internationalization/source-audits/"
     "2026-09-04-functions"
 )
 SIZE_AUDIT = Path(
-    "C:/interlanguage-task-state/openlogic-internationalization/source-audits/"
+    "openlogic-internationalization/source-audits/"
     "2026-09-04-size-of-sets"
 )
 AUDIT_REVIEW_FUNCTIONS = FUNCTIONS_AUDIT / "REVIEW.md"

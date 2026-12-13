@@ -24,7 +24,7 @@ import re
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[4]
 STANDALONE = HERE.parent
-STAGING = Path("C:/interlanguage-task-state/openlogic-internationalization/persian-openlogic/standalone-staging/STAGED_FILE_MANIFEST.json")
+STAGING = Path("openlogic-internationalization/persian-openlogic/standalone-staging/STAGED_FILE_MANIFEST.json")
 STAGING_SHA = "97864216624a65e137332d70f6563515c3a17b304362e4267d2d589d4ded4103"
 PREVIOUS_EVIDENCE = ROOT / "evidence/STANDALONE_TYPOGRAPHY_QA.json"
 PREVIOUS_EVIDENCE_SHA = "d8f6f53d77fe91c9d6781a745f873e260202ff5f9aa20ae43f0eef1235006164"

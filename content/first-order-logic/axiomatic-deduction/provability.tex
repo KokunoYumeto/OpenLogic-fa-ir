@@ -29,25 +29,6 @@
 $\Gamma \Proves !A$ برقرار است اگر و تنها اگر $\Gamma\cup \{\lnot!A \}$ ناسازگار باشد.
 \end{prop}
 
-\begin{proof}
-اگر $\Gamma \Proves !A$ برقرار باشد، زیرمجموعه‌ای متناهی
-$\Gamma_0\subseteq\Gamma$ وجود دارد که $\Gamma_0\Proves !A$ برقرار باشد.
-در نتیجه، با افزودن $\lnot !A$ و به‌کارگیری یک نمونه‌ی اصل گزاره‌ای و
-قاعده‌ی MP، داریم
-$\Gamma_0\cup\{\lnot !A\}\Proves\lfalse$؛ بنابراین
-$\Gamma\cup\{\lnot !A\}$ ناسازگار است.
-
-برعکس، فرض کنید $\Gamma\cup\{\lnot !A\}$ ناسازگار باشد. در این صورت
-مجموعه‌ای متناهی
-$\Delta\subseteq\Gamma\cup\{\lnot !A\}$ وجود دارد که
-$\Delta\Proves\lfalse$ برقرار باشد. فرض کنید
-$\Gamma_0=\Delta\setminus\{\lnot !A\}$ باشد؛ آنگاه
-زیرمجموعه‌ی $\Gamma_0\subseteq\Gamma$ متناهی است و، بنا بر یکنوایی،
-$\Gamma_0\cup\{\lnot !A\}\Proves\lfalse$ برقرار است. بنا بر قضیه‌ی استنتاج،
-$\Gamma_0\Proves\lnot !A\lif\lfalse$ برقرار است، و از یک نمونه‌ی \textbf{Ax0}
-و MP نتیجه می‌شود که $\Gamma_0\Proves !A$ برقرار است. پس $\Gamma\Proves !A$ برقرار است.
-\end{proof}
-
 \begin{prop}\ollabel{prop:provability-properties}
 \begin{enumerate}
 \item \ollabel{prop:provability-contr}
@@ -93,8 +74,7 @@ $\Gamma \cup \{!B\}\Proves \lfalse$ برقرار باشند،
 \begin{proof}
 \begin{enumerate}
 \item
-مجموعه‌های متناهی $\Gamma_0,\Gamma_1\subseteq\Gamma$ را چنان برگزینید که
-$\Gamma_0\cup\{!A\}\Proves\lfalse$ و $\Gamma_1\Proves !A$ برقرار باشند.
+فرض کنید $\Gamma_0 \cup \{!A\} \Proves \lfalse$ برقرار باشد.
 
 \begin{derivation}
 1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & \foreignlanguage{persian}{فرض} \\
@@ -144,8 +124,7 @@ $\Gamma \Proves \lfalse$ برقرار است.
 
 % prop:provability-lor-right
 \tagitem{defOr}{}{\iftag{probOr}{تمرین.}{
-فرض کنید $\Gamma\Proves !A$ برقرار باشد و یک مجموعه‌ی متناهی
-$\Gamma_0\subseteq\Gamma$ چنان باشد که $\Gamma_0\Proves !A$ برقرار باشد.
+فرض کنید $\Gamma_0 \Proves !A$ برقرار باشد.
 
 \begin{derivation}
 1. & $\Gamma_0 \Proves !A$ & \foreignlanguage{persian}{فرض} \\
@@ -158,9 +137,7 @@ $\Gamma \Proves !B$ مشابه است.}}
 
 % prop:provability-land-left
 \tagitem{defAnd}{}{\iftag{probAnd}{تمرین}{
-فرض کنید $\Gamma\Proves !A\land !B$ برقرار باشد و یک مجموعه‌ی متناهی
-$\Gamma_0\subseteq\Gamma$ چنان باشد که
-$\Gamma_0\Proves !A\land !B$ برقرار باشد.
+فرض کنید $\Gamma_0 \Proves !A \land !B$ برقرار باشد.
 
 \begin{derivation}
 1. & $\Gamma_0 \Proves !A \land !B$ & \foreignlanguage{persian}{فرض} \\
@@ -190,9 +167,7 @@ $\Gamma\Proves !B$ برقرار است.}}
 
 % prop:provability-lif
 \tagitem{defIf}{}{\iftag{probIf}{تمرین.}{
-نخست فرض کنید $\Gamma\Proves\lnot !A$ برقرار باشد و یک مجموعه‌ی متناهی
-$\Gamma_0\subseteq\Gamma$ چنان باشد که
-$\Gamma_0\Proves\lnot !A$ برقرار باشد.
+نخست فرض کنید $\Gamma \Proves \lnot !A$ برقرار باشد.
 
 \begin{derivation}
 1. & $\Gamma_0 \Proves \lnot !A$ & \foreignlanguage{persian}{فرض} \\

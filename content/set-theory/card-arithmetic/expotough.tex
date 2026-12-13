@@ -57,22 +57,13 @@ $\cardexpo{\cardfont{a}}{\cardfont{b}}$ در هنگام سروکارداشتن �
 \begin{align*}
 	\cardexpo{2}{\cardfont{b}} &\leq
 	\cardexpo{\cardfont{a}}{\cardfont{b}}\text{، زیرا $2 \leq \cardfont{a}$}\\
-	&\leq \cardexpo{(\cardexpo{2}{\cardfont{a}})}{\cardfont{b}}
-	\text{، بنا بر \olref[opps]{cantorcor}}\\
+	&\leq \cardexpo{(2^\cardfont{a})}{\cardfont{b}}
+	\text{، بنا بر \olref[opps]{lem:SizePowerset2Exp}}\\
 	&= \cardexpo{2}{\cardfont{a} \cardtimes \cardfont{b}}
 	\text{، بنا بر \olref{simplecardexpo}} \\
 	&= \cardexpo{2}{\cardfont{b}}
-	\text{، با توضیح زیر}.
+	\text{، بنا بر \olref[simp]{cardplustimesmax}}
 \end{align*}
-برای تساوی آخر، حتی اگر کاردینال پایه متناهی باشد، داریم:
-\[
-\cardfont{b}\leq\cardfont{a}\cardtimes\cardfont{b}
-\leq\cardfont{b}\cardtimes\cardfont{b}=\cardfont{b}.
-\]
-نامساوی نخست با ثابت‌گرفتن یک عضو از پایه‌ی ناتهی به دست می‌آید و
-نامساوی دوم از شمول پایه در توان نتیجه می‌شود. تنها در تساوی آخر از
-\olref[simp]{cardplustimesmax} استفاده می‌کنیم، که در آن هر دو عامل
-نامتناهی‌اند.
 \end{proof}
 
 واقعاً نباید انتظار داشته باشیم که بتوان این را بیش از این ساده کرد،

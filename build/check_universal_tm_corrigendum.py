@@ -25,7 +25,7 @@ import hashlib
 import json
 
 ROOT = Path(__file__).resolve().parents[1]
-EN = Path('C:/interlanguage-production/openlogic-interfarsi/repo/source/upstream')
+EN = Path('openlogic-interfarsi/repo/source/upstream')
 REL = 'content/turing-machines/undecidability/universal-tm.tex'
 BASE = _olp_live_path(ROOT, REL)
 EXPECTED = '7fc0a70aaaccbdf6ecb21cf1f2dc686f65c4593f035922371f3df5b6847967df'

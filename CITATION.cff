@@ -1,20 +1,12 @@
 cff-version: 1.2.0
 message: "لطفاً برای استناد به این ویرایش از فرادادهٔ زیر استفاده کنید."
-title: "متن منطق باز — ویرایش کامل فارسی ایران R11"
+title: "متن منطق باز به فارسی ایران / Open Logic Text in Iranian Persian"
 type: book
 authors:
   - name: "Open Logic Project"
-version: "OLP-0722-FA-IR-COMPLETE-R11-20261001"
-date-released: 2026-10-01
+version: "fa-ir-olp-0722-a699128f-20261213"
 license: CC-BY-4.0
 repository-code: "https://github.com/KokunoYumeto/OpenLogic-fa-ir"
-url: "https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/tag/fa-ir-olp-0722-complete-r11-20261001"
 abstract: >-
-  ویرایش کامل فارسی ایران از متن منطق باز: PDF ۱٬۱۹۷ صفحه‌ای با همهٔ
-  ۷۲۲ واحد در ۷۷۴ جایگاه، LaTeX مستقیم همان PDF و ZIP کامل منبع
-  قابل‌بازتولید. ساخت پیمانه‌ای و دو ساخت مستقل از منبع مستقیم
-  بایت‌به‌بایت یکسان‌اند. این ویرایش مستقل تأیید Open Logic Project را
-  ادعا نمی‌کند. برگردان و ویرایش این تبار با OpenAI Codex و مدل‌های
-  GPT-5.6 Sol، GPT-6 Astra و GPT-6 Sol، همگی با سطح تلاش Ultra، انجام
-  شده‌اند؛ بازبینی اصلاحی R11 و فرادادهٔ جاری با OpenAI Codex —
-  GPT-5.6 Sol, Ultra انجام شده‌اند و بازبینی انسانی ادعا نمی‌شود.
+  ویرایش مستقل فارسی ایران شامل همه‌ی ۷۲۲ واحد متن انگلیسی پروژه‌ی منطق باز در بازنگری a699128f است.
+  This independent Iranian Persian edition covers all 722 units of the Open Logic Project text at revision a699128f.

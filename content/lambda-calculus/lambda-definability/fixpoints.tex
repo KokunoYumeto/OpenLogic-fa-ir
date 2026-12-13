@@ -34,10 +34,10 @@ $\fn{Add}'$ دارد)، می‌توانیم این فرایند را ادامه 
 درست نیست. اگر رخداد~$\fn{Fac}$ در طرف راست را با خود تعریف~$\fn{Fac}$
 جایگزین کنیم، به عبارت زیر می‌رسیم:
 \begin{align*}
-  \fn{Fac} & \ident \lambd[n][\fn{IsZero}\, n\, \num{1} \\
+  \fn{Fac} & \ident \lambd[n][\fn{IsZero}\, n\, \num{1}] \\
     & \qquad (\fn{Mult}\, n
   ((\lambd[n][\fn{IsZero} \, n \, \num 1\, (\fn{Mult}\, n\, (\fn{Fac}
-    (\fn{Pred}\, n)))]) (\fn{Pred}\, n)))]
+    (\fn{Pred}\, n)))]) (\fn{Pred}\, n)))
 \end{align*}
 و هنوز~$\fn{Fac}$ را از طرف راست حذف نکرده‌ایم. روشن است که اگر این
 فرایند را تکرار کنیم، تعریف پیوسته بلندتر می‌شود و هرگز ترم لامبدای
@@ -163,9 +163,9 @@ Y_C \ident \lambd[g][(\lambd[x][g(xx)])(\lambd[x][g(xx)])].
 ترکیب‌گر کری از نظر کاهش پیشرو خاصیت ضعیف‌تری از ترکیب‌گر تورینگ دارد:
 داریم
 $Y_Cg \equal[\beta] g(Y_Cg)$، اما رابطه‌ی کاهش پیشروِ
-$Y_Cg \bred g(Y_Cg)$ را به طور کلی نمی‌توان تضمین کرد؛ در نتیجه،
-کاهش یک‌گامی در این جهت نیز به طور کلی تضمین نمی‌شود. فرض کنید~$V$ ترم
-$\lambd[x][g(xx)]$ باشد؛ پس~$Y_Cg \ident (\lambd[g][VV])g$. آنگاه
+$Y_C g \bred g(Y_C g)$ برقرار نیست. فرض کنید~$V$
+ترم
+$\lambd[x][g(xx)]$ باشد؛ پس~$Y_C \ident \lambd[g][VV]$. آنگاه
 \begin{align*}
   VV & \ident (\lambd[x][g(xx)])V \red g(VV)
   \text{ و بنابراین}\\

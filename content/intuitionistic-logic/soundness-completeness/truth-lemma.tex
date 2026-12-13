@@ -24,22 +24,10 @@ $\Delta$ می‌سازیم مرتبط می‌کند.
     \item \indcase{!A}{\lfalse}{چون~$\Delta(\sigma)$ اول است، سازگار
       است، پس~$\Delta(\sigma) \Proves/ \indfrm$ برقرار است. بنا بر تعریف،
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.}
-    \item \indcase{!A}{p}{بنا بر تعریف~$\mSat{{}}{}$ و ارزش‌گذاری و بسته‌بودن مجموعه‌ی اول نسبت به اشتقاق،
+    \item \indcase{!A}{p}{بنا بر تعریف~$\mSat{{}}{}$،
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$ اگر و تنها اگر
       $\sigma \in V(p)$؛ یعنی~$\Delta(\sigma) \Proves \indfrm$ برقرار است.}
-    \item \indcase{!A}{\lnot !B}{این حالت همان حالت شرطی با
-      $!C = \lfalse$ است. اگر~$\Delta(\sigma) \Proves/ \lnot !B$،
-      آنگاه~$\Delta(\sigma) \cup \{!B\} \Proves/ \lfalse$ برقرار است. برای~$n$
-      چنان‌که~$\tuple{!B_n,!C_n}=\tuple{!B,\lfalse}$، جهان~$\sigma.n$
-      امتدادی است که در آن~$\Delta(\sigma.n) \Proves !B$ و
-      $\Delta(\sigma.n) \Proves/ \lfalse$ برقرار است. بنا بر فرض استقرا،
-      $\mSat{M(\Delta)}{!B}[\sigma.n]$؛ پس
-      $\mSat/{M(\Delta)}{\lnot !B}[\sigma]$ برقرار است. برعکس، اگر
-      $\Delta(\sigma) \Proves \lnot !B$ و~$R\sigma\sigma'$، آنگاه
-      $\Delta(\sigma) \subseteq \Delta(\sigma')$؛ بنابراین
-      $\Delta(\sigma') \Proves/ !B$، زیرا~$\Delta(\sigma')$ سازگار
-      است. بنا بر فرض استقرا، $\mSat/{M(\Delta)}{!B}[\sigma']$ برقرار است. پس
-      $\mSat{M(\Delta)}{\lnot !B}[\sigma]$ برقرار است.}
+    \item \indcase!{!A}{\lnot !B}{}
     \item \indcase{!A}{!B \land
       !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ اگر و تنها اگر
       $\mSat{M(\Delta)}{!B}[\sigma]$ و

@@ -27,7 +27,7 @@ import re
 import unicodedata
 
 ROOT = Path(__file__).resolve().parents[1]
-EN = Path('C:/interlanguage-production/openlogic-interfarsi/repo')
+EN = Path('openlogic-interfarsi/repo')
 INDEX = EN / 'corpus/source-index.jsonl'
 assert hashlib.sha256(INDEX.read_bytes()).hexdigest() == '4974d40e4ea7ffe915b7d2f6725d1535a34d9a897e04aab2cedcdf2553a581f2'
 

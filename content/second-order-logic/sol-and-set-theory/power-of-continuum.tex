@@ -110,7 +110,7 @@ $Z \subseteq X$ را رمزگذاری کند.
 \lexists[X][\lexists[R][((\fn{Aleph}_0(X) \land
       \fn{Pow}(Y, R, X)) \land \\
       \lforall[x][\lforall[y][((Y(x) \land {}
-      Y(y) \land \lforall[z][R(x,z) \liff R(y,z)]) \lif \eq[x][y])]])]]
+      Y(y) \land \lforall[z][(R(x,z) \liff R(y,z))]) \lif \eq[x][y])]])]]
 \end{multline*}
 بیان می‌کند که~$\cardeq{s(Y)}{\Real}$.
 \end{prop}
@@ -129,7 +129,7 @@ $Z \subseteq X$ را رمزگذاری کند.
 $\cardeq{\Domain{M}}{\Real}$ اگر و تنها اگر
 \begin{multline*}
   \Sat{M}{\lexists[X][\lexists[Y][\lexists[R][(\fn{Aleph}_0(X) \land \fn{Pow}(Y, R, X) \land \\
-      \lforall[x][\lforall[y][((Y(x) \land Y(y) \land \lforall[z][R(x,z) \liff R(y,z)]) \lif \eq[x][y])]] \land {} \\
+      \lforall[x][\lforall[y][((Y(x) \land Y(y) \land \lforall[z][(R(x,z) \liff R(y,z))]) \lif \eq[x][y])]] \land {} \\
       \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land {} \\
       \lforall[x][Y(u(x))] \land {} \\ \lforall[y][(Y(y) \lif \lexists[x][\eq[y][u(x)]])])])]]]}.
         \end{multline*}
