@@ -1,19 +1,12 @@
-# Engine for فارسی; give the engine explicitly in content subdirectories.
+# تنظیمات latexmk برای متن کامل، کتاب‌های درسی و بخش‌ها
 $pdf_mode = 4;
 
-# BEGIN OLP COVERAGE PREFLIGHT
-# A clone needs Python 3.11+ and the unchanged upstream beside locale/<langid>.
-if (-e 'tools/update_coverage.py' && -e '../../sty/open-logic.sty') {
-  my $olp_coverage_python = $ENV{'PYTHON'} || 'python3';
-  system($olp_coverage_python, 'tools/update_coverage.py', '--upstream', '../..') == 0
-    or die "Open Logic coverage preflight failed; no build was started.\n";
-}
-# END OLP COVERAGE PREFLIGHT
-
-# Keep source filenames; identify this language on every output.
+# نام زبان به نام PDF افزوده می‌شود: open-logic-complete-fa.pdf
 $jobname = '%A-fa';
 
-# BEGIN OLP CREDIT FIELD LOADER V1
-die "Unexpected original credit-field engine command.\n" unless $lualatex eq 'lualatex %O %S';
-$lualatex = 'lualatex %O "\AddToHook{begindocument/before}[olp-credit-field-loader]{\input{\olpath/locale/\ollangid/open-logic-credit-field-direction.sty}}\input{%S}"';
-# END OLP CREDIT FIELD LOADER V1
+# واژه‌نامهٔ کتاب‌های درسی
+add_cus_dep('glo','gls',0,'olgloss');
+sub olgloss {
+  my ($base)=@_;
+  return system('makeindex','-s',"$base.ist",'-t',"$base.glg",'-o',"$base.gls","$base.glo");
+}

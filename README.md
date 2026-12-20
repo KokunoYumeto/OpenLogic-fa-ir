@@ -1,72 +1,42 @@
-# متن منطق باز به فارسی ایران
+# متن منطق باز به فارسی
 
-ویرایش فارسی ایران هر ۷۲۲ واحد متن انگلیسی پروژه‌ی منطق باز در بازنگری `a699128f` را در بر دارد. این ویرایش ۱۲۸۶ اصلاح پیشنهادی متن انگلیسی را در بر دارد که هنوز در دست بررسی نگهدارندگان متن اصلی‌اند و در پرونده‌ی `PROPOSED_CORRECTIONS_CARRIED.tsv` فهرست شده‌اند.
+این مخزن ترجمهٔ فارسی [Open Logic Text](https://openlogicproject.org/) است، کتاب درسی آزاد و بخش‌بخشِ منطق برای دانشجویانی که یک درس مقدماتی منطق صوری را گذرانده‌اند. موضوع‌ها: مجموعه‌ها، رابطه‌ها و تابع‌ها؛ منطق گزاره‌ای و منطق مرتبهٔ اول؛ نظریهٔ مدل؛ محاسبه‌پذیری؛ ماشین‌های تورینگ؛ ناتمامیت؛ منطق مرتبهٔ دوم؛ حساب لامبدا؛ منطق‌های چندارزشی، موجهات و شهودگرایانه و شرطی‌های خلاف واقع؛ نظریهٔ برهان؛ نظریهٔ مجموعه‌ها؛ روش‌های اثبات؛ تاریخ منطق.
 
-متن انگلیسی را همکاران پروژه‌ی منطق باز نوشته‌اند. GPT-5.6 Sol in OpenAI Codex at reasoning effort ultra و GPT-6 Astra in OpenAI Codex at reasoning effort ultra نسخه‌های پیشین فارسی را ترجمه، تصحیح و حروف‌چینی کردند. GPT-6 Sol in OpenAI Codex at reasoning effort ultra یادداشت‌های انتشار را به فارسی برگرداند و در بازبینی‌های بعدی و آماده‌سازی نسخه‌های بازچینش‌پذیر مشارکت کرد. Claude Opus 5.5 (Anthropic) at effort max تغییرهای املایی اکتبر را اعمال کرد و ویرایش نوامبر را ساخت، وارسی و منتشر کرد. GPT-6 Astra (ChatGPT Pro mode) هر ۷۲۲ واحد را با متن انگلیسی نوامبر سنجید و بازبینی کرد و انتقال به ساختار جدید و مستندات آن را آماده کرد. Gemini 4 Neon (Google) at extra high effort به‌روزرسانی بر پایه‌ی a699128f، تنظیمات حروف‌چینی راست‌به‌چپ با LuaLaTeX و ابزارهای بسته‌بندی را آماده کرد. GPT-6 Astra (ChatGPT Pro mode) تغییرها و اصلاح‌های پیشنهادی را با منابع انگلیسی سنجید و این انتشار را آماده کرد. این ترجمه‌ی مستقل با هوش مصنوعی انجام شده است. ادعای بازبینی انسانی، بازبینی گویشور بومی یا تأیید پروژه‌ی منطق باز نداریم.
+**[دریافت متن کامل (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/open-logic-complete-fa.pdf)**
 
-## ساخت و اصلاح
+## ساخت
 
-نسخه‌ی `a699128f` مخزن اصلی OpenLogic را بگیرید و این مخزن را در `OpenLogic/locale/fa` قرار دهید. دو فرمان نخست را در همین پوشه اجرا کنید تا متن کامل و نسخه‌ی اشکال‌زدایی ساخته شوند. فرمان‌های بعدی فصل مجموعه‌ها و بخش نخست آن را جداگانه می‌سازند. برای اصلاح متن، پرونده‌ی مربوط را در `content/` تغییر دهید و درخواست ادغام بفرستید. برای پیشنهاد معادل تازه، پس از بررسی `TERMS.tsv`، اصطلاح و معادل پیشنهادی را در یک مسئله بنویسید.
-
-```sh
-latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -lualatex sets
-latexmk -lualatex basics
-```
-
-## Open Logic Text in Iranian Persian
-
-All 722 units correspond to the English text at `a699128f`. This edition carries 1286 proposed corrections to the English text that are still under upstream review and are listed in `PROPOSED_CORRECTIONS_CARRIED.tsv`.
-
-Check out OpenLogic at `a699128f`. Place this repository in `OpenLogic/locale/fa` and start in that directory. Use TeX Live with LuaLaTeX, latexmk and BibTeX, keep the bundled Scheherazade files in `fonts/` and make Latin Modern, including Latin Modern Mono, and the TeX Gyre Pagella and Heros families available to LuaLaTeX. The first two commands build the reader and diagnostic PDF. The last two build a chapter and a section independently.
+این مخزن ساختار ترجمه‌های OpenLogic را دنبال می‌کند ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): آن را به نام `locale/fa` درون مخزن OpenLogic بگیرید. به یک توزیع تازهٔ TeX با LuaLaTeX و latexmk نیاز است. پروندهٔ `latexmkrc` موتور LuaLaTeX را برمی‌گزیند و `-fa` را به نام PDFها می‌افزاید. قلم فارسی در `fonts/` است و قلم‌ها و تنظیمات راست‌به‌چپ در `open-logic-rtl.tex`.
 
 ```sh
+git clone https://github.com/OpenLogicProject/OpenLogic
+cd OpenLogic/assets
+git clone https://github.com/OpenLogicProject/photos
+git clone https://github.com/OpenLogicProject/portraits
+cd ../locale
+git clone https://github.com/KokunoYumeto/OpenLogic-fa-ir fa
+cd fa
 latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -lualatex sets
-latexmk -lualatex basics
+cd content/first-order-logic/completeness
+latexmk -r ../../../latexmkrc completeness
 ```
 
-Use the corresponding filename for any part, chapter, or standalone section. The files in `include/` are templates loaded by content files.
+دو سطر آخر یک فصل را می‌سازند. هر بخش یا قسمت را نیز می‌توان به همین شکل ساخت.
 
-Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the source revision and hashes.
+*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/fa` of an OpenLogic checkout and run `latexmk` (LuaLaTeX) as above, on the complete text or on any section, chapter or part. It compiles with the version of OpenLogic that uses `cleveref` and with the one that uses `zref-clever`. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue. This text still contains corrections of ours that the English text does not have yet (pull requests 470 to 484 and others). They are being taken out; [list](https://github.com/KokunoYumeto/OpenLogic-fa-ir/blob/archive/edition-2026-12/PROPOSED_CORRECTIONS_CARRIED.tsv).
 
-The Open Logic Project contributors wrote the English text. GPT-5.6 Sol in OpenAI Codex at reasoning effort ultra and GPT-6 Astra in OpenAI Codex at reasoning effort ultra translated, corrected and typeset the earlier Persian readers. GPT-6 Sol in OpenAI Codex at reasoning effort ultra localized the release notes and worked on later revisions and reflowable editions. Claude Opus 5.5 (Anthropic) at effort max applied the October spelling changes and built, checked and released the November revision. GPT-6 Astra (ChatGPT Pro mode) revised the 722 units against the November English text and prepared the layout migration and its documentation. Gemini 4 Neon (Google) at extra high effort prepared the update to a699128f, LuaLaTeX adjustments for right-to-left text and packaging tools. GPT-6 Astra (ChatGPT Pro mode) checked the changes and the proposed corrections against the English sources and prepared this release. This independent AI translation has no claim of human or native-speaker review or endorsement by the Open Logic Project.
+## اصلاح‌ها
 
-## Provenance and earlier instructions
+اصلاح‌های متن را به صورت *pull request* برای پرونده‌های `content/` بفرستید. اگر به نظرتان اصطلاحی باید جور دیگری ترجمه شود، یک *issue* باز کنید: «X باید Y ترجمه شود». اصطلاحات در [TERMS.tsv](TERMS.tsv) آمده‌اند. در متن فارسی اصطلاحات مستقیم نوشته شده‌اند، نه با فرمان‌های `!!{…}`.
 
-The [Persian release record](edition/README.original.md) describes the earlier translation and revision history.
+این ترجمه هنوز اصلاح‌هایی را در بر دارد که ما برای متن انگلیسی پیشنهاد کرده‌ایم و هنوز در آن نیامده‌اند (*pull request*های ۴۷۰ تا ۴۸۴ و موارد دیگر). این اصلاح‌ها در حال بیرون آمدن از متن‌اند؛ [فهرست آن‌ها](https://github.com/KokunoYumeto/OpenLogic-fa-ir/blob/archive/edition-2026-12/PROPOSED_CORRECTIONS_CARRIED.tsv) در شاخهٔ بایگانی است.
 
-Use the commands above for this directory layout. The earlier instructions refer to previous versions.
+## سپاس و مجوز
 
-[Contribution guide](CONTRIBUTING.md) · [Terminology](TERMS.tsv) · [Source status](STATUS.tsv) · [Historical migration record](README_MIGRATION.json)
+متن اصلی اثر [Open Logic Project](https://openlogicproject.org/) و همکاران آن است. منبع هر بخش در پرونده‌های `content/` آمده است.
 
-[Persian publication files](EDITIONS.tsv)
+ترجمه، بازبینی و حروف‌چینی کار هوش مصنوعی است (مجموعهٔ KokunoYumeto) و هیچ انسانی آن را بازبینی نکرده است. نسخه‌های پیشین را GPT-5.6 Sol و GPT-6 Astra در OpenAI Codex (reasoning effort ultra) ترجمه، تصحیح و حروف‌چینی کردند و GPT-6 Sol در OpenAI Codex (reasoning effort ultra) در بازبینی‌های بعدی کار کرد. Claude Opus 5.5 (Anthropic, effort max) تغییرهای املایی اکتبر ۲۰۲۶ را اعمال کرد و ویرایش نوامبر را ساخت و وارسی کرد. GPT-6 Astra (ChatGPT Pro mode) هر ۷۲۲ بخش را با متن انگلیسی نوامبر ۲۰۲۶ سنجید و بازبینی کرد. Gemini 4 Neon (Google, effort extra high) به‌روزرسانی به متن انگلیسی دسامبر ۲۰۲۶ را آماده کرد. ساختار کنونی: Claude Opus 5.5 (Anthropic, effort max). نسخه‌های پیشین با یادداشت‌ها و پرونده‌هایشان در شاخهٔ [archive/edition-2026-12](https://github.com/KokunoYumeto/OpenLogic-fa-ir/tree/archive/edition-2026-12) و در [انتشارها](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases) هستند.
 
-[CITATION.cff](CITATION.cff) · [LICENSE.md](LICENSE.md)
+این متن با [مجوز کریتیو کامنز ـ ارجاع ۴٫۰ بین‌المللی](https://creativecommons.org/licenses/by/4.0/deed.fa) منتشر می‌شود. [عکس‌ها](https://github.com/OpenLogicProject/photos) شرایط خود را دارند که در بخش اعتبار عکس‌ها در پایان کتاب آمده است. قلم Scheherazade با SIL Open Font License منتشر شده است (`fonts/OFL.txt`).
 
-[Earlier Persian guide](edition/README.before-instruction-migration.md) · [Earlier English guide](edition/README.en.before-instruction-migration.md)
-
-The new documentation is licensed under CC BY 4.0.
-
-## پرونده‌های خروجی / Output filenames (26.12)
-
-- `open-logic-complete-fa.pdf`
-- `open-logic-debug-fa.pdf`
-
-The complete and diagnostic builds use the suffix `-fa`. The diagnostic PDF is for local checks.
-
-<!-- olp-release:begin -->
-## پرونده‌های انتشار / Release files
-
-`fa-ir-olp-0722-a699128f-20261213`
-
-- `01-open-logic-fa-complete-a699128f.pdf` — متن کامل فارسی / complete text, Persian (`latexmk open-logic-complete` → `open-logic-complete-fa.pdf`)
-- `02-open-logic-fa-repository-a699128f.zip` — مخزن کامل این انتشار / this release's complete repository
-- `SHA256SUMS.txt` — SHA-256
-
-پرونده‌های انتشار پیشین [`fa-ir-olp-0722-complete-r11-20261001`](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/tag/fa-ir-olp-0722-complete-r11-20261001) — از جمله خوانشگرهای EPUB و HTML — در همان انتشار در دسترس می‌مانند. The files of the earlier release [`fa-ir-olp-0722-complete-r11-20261001`](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/tag/fa-ir-olp-0722-complete-r11-20261001), including its EPUB and HTML readers, remain available in that release.
-<!-- olp-release:end -->
+[ترجمه‌های دیگر](https://kokunoyumeto.github.io/OpenLogic-translations/)

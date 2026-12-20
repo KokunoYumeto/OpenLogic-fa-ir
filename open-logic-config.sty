@@ -1,14 +1,5 @@
-% Shared locale adaptation; original Open Logic definitions retain CC BY 4.0.
-\NeedsTeXFormat{LaTeX2e}
-\ProvidesFile{open-logic-config.sty}[2026/08/13 Persian (Iran) locale configuration]
-
-% نویسه‌های لاتینِ ضعیف از نظر جهت، مانند نشانی‌ها و شناسه‌ها، باید
-% در متن راست‌به‌چپ به‌صورت یک پارهٔ چپ‌به‌راست حروف‌چینی شوند.
-\providecommand*{\olFaLTR}[1]{%
-  \foreignlanguage{english}{\babelsublr{#1}}}
-
-% فارسی حرف تعریف نامعین ندارد؛ ازاین‌رو صورت‌های !!{element} و
-% !!a{element} هر دو بدون حرف تعریف حروف‌چینی می‌شوند.
+% اصطلاحات ترجمهٔ فارسی. این پرونده پس از open-logic-config.sty خودِ پروژه
+% خوانده می‌شود و تنها آنچه را که تفاوت دارد در بر دارد.
 \settexttoken{element}{عضو}{اعضا}
 \settexttoken{formula}{فرمول}{فرمول‌ها}
 \settexttoken{sentence}{جمله}{جمله‌ها}
@@ -71,392 +62,45 @@
 \settexttoken{lambda defined}{تعریف‌شده با لامبدا}{تعریف‌شده با لامبدا}
 \settexttoken{lambda definable}{تعریف‌پذیر با لامبدا}{تعریف‌پذیر با لامبدا}
 \settexttoken{parameter}{پارامتر}{پارامترها}
-\definetoken{a}{element}{}
-\definetoken{A}{element}{}
-\definetoken{a}{formula}{}
-\definetoken{A}{formula}{}
-\definetoken{a}{sentence}{}
-\definetoken{A}{sentence}{}
-\definetoken{a}{constant}{}
-\definetoken{A}{constant}{}
-\definetoken{a}{variable}{}
-\definetoken{A}{variable}{}
-\definetoken{a}{function}{}
-\definetoken{A}{function}{}
-\definetoken{a}{predicate}{}
-\definetoken{A}{predicate}{}
-\definetoken{a}{decidable}{}
-\definetoken{A}{decidable}{}
-\definetoken{a}{language}{}
-\definetoken{A}{language}{}
-\definetoken{a}{subformula}{}
-\definetoken{A}{subformula}{}
-\definetoken{a}{value}{}
-\definetoken{A}{value}{}
-\definetoken{a}{complete}{}
-\definetoken{A}{complete}{}
-\definetoken{a}{domain}{}
-\definetoken{A}{domain}{}
-\definetoken{a}{main operator}{}
-\definetoken{A}{main operator}{}
-\definetoken{a}{undischarged}{}
-\definetoken{A}{undischarged}{}
-\definetoken{a}{axiomatizable}{}
-\definetoken{A}{axiomatizable}{}
-\definetoken{a}{derivability}{}
-\definetoken{A}{derivability}{}
-\definetoken{a}{operator}{}
-\definetoken{A}{operator}{}
-\definetoken{a}{propositional variable}{}
-\definetoken{A}{propositional variable}{}
-\definetoken{a}{denumerable}{}
-\definetoken{A}{denumerable}{}
-\definetoken{a}{structure}{}
-\definetoken{A}{structure}{}
-\definetoken{a}{valuation}{}
-\definetoken{A}{valuation}{}
-\definetoken{a}{derivation}{}
-\definetoken{A}{derivation}{}
-\definetoken{a}{proof}{}
-\definetoken{A}{proof}{}
-\definetoken{a}{introduction}{}
-\definetoken{A}{introduction}{}
-\definetoken{a}{elimination}{}
-\definetoken{A}{elimination}{}
-\definetoken{a}{tableau}{}
-\definetoken{A}{tableau}{}
-\definetoken{a}{signed formula}{}
-\definetoken{A}{signed formula}{}
-\definetoken{a}{injective}{}
-\definetoken{A}{injective}{}
-\definetoken{a}{injection}{}
-\definetoken{A}{injection}{}
-\definetoken{a}{surjective}{}
-\definetoken{A}{surjective}{}
-\definetoken{a}{surjection}{}
-\definetoken{A}{surjection}{}
-\definetoken{a}{bijective}{}
-\definetoken{A}{bijective}{}
-\definetoken{a}{bijection}{}
-\definetoken{A}{bijection}{}
-\definetoken{a}{enumerable}{}
-\definetoken{A}{enumerable}{}
-\definetoken{a}{nonenumerable}{}
-\definetoken{A}{nonenumerable}{}
-
-\babelfont{rm}[Ligatures=TeX]{TeX Gyre Pagella}
-\babelfont{sf}[Ligatures=TeX]{TeX Gyre Heros}
-\babelfont{tt}{Latin Modern Mono}
-% the revised units (28 Nov 2026) write Latin letters the Persian font lacks (Ł, ł, ś in Łukasiewicz): their
-% glyphs come from the document's Latin font, inside the same word (a font fallback keeps the bidi run whole)
-\directlua{luaotfload.add_fallback("olpfalatin", {"TeX Gyre Pagella:mode=harf;"})}
-\babelfont[persian]{rm}[
-  Path=\olpath/locale/\ollangid/fonts/scheherazade-2.100/,
-  UprightFont=Scheherazade-Regular.ttf,
-  BoldFont=Scheherazade-Bold.ttf,
-  AutoFakeSlant=0.15,
-  Renderer=Node,
-  RawFeature={fallback=olpfalatin},
-  Scale=1.08
-]{Scheherazade-Regular.ttf}
-\babelfont[persian]{sf}[
-  Path=\olpath/locale/\ollangid/fonts/scheherazade-2.100/,
-  UprightFont=Scheherazade-Regular.ttf,
-  BoldFont=Scheherazade-Bold.ttf,
-  AutoFakeSlant=0.15,
-  Renderer=Node,
-  RawFeature={fallback=olpfalatin},
-  Scale=1.08
-]{Scheherazade-Regular.ttf}
-
-\providecommand*{\lr}[1]{\babelsublr{#1}}% the revised units (28 Nov 2026) write left-to-right runs with xepersian's \lr
-% maxwidth, which the English of 2e19d095 defines with adjustbox (max width=\textwidth); here the body is set
-% in a saved box and scaled down only when wider than the line, because adjustbox reads the body as an argument
-% and breaks under Persian babel's active characters.
-\ifcsname maxwidth\endcsname\else
-\newsavebox{\OLMaxWidthBox}
-\newenvironment{maxwidth}
-  {\begin{center}\begin{lrbox}{\OLMaxWidthBox}}
-  {\end{lrbox}%
-   \ifdim\wd\OLMaxWidthBox>\linewidth
-     \scalebox{\fpeval{\linewidth/\wd\OLMaxWidthBox}}{\usebox{\OLMaxWidthBox}}%
-   \else
-     \usebox{\OLMaxWidthBox}%
-   \fi
-   \end{center}}
-\fi
-
-% Keep Polish names in the Latin font even inside Persian prose. The pinned
-% Scheherazade release intentionally has no L-with-stroke glyphs.
-\DeclareRobustCommand{\OLPolishUpperL}{\foreignlanguage{english}{Ł}}
-\DeclareRobustCommand{\OLPolishLowerL}{\foreignlanguage{english}{ł}}
-\renewcommand*{\L}{\OLPolishUpperL}
-\renewcommand*{\l}{\OLPolishLowerL}
-
-% Avoid the legacy control-slot glyph used by TeX's short bar accent.
-\renewcommand*{\bar}[1]{\overline{#1}}
-
-% Preserve complemented bold theory names visually and in text extraction.
-\ExplSyntaxOn
-\cs_new:Npn \ol_build_theory_bar:n #1
-  { \mathord{\text{\foreignlanguage{english}{\bfseries #1\char"0305}}} }
-\RenewDocumentCommand \Th { m }
-  {
-    \tl_if_head_eq_meaning:nNTF {#1} \bar
-      { \exp_args:No \ol_build_theory_bar:n { \tl_tail:n {#1} } }
-      { \mathbf{#1} }
-  }
-\ExplSyntaxOff
-
-
-\setlength{\emergencystretch}{3em}
-\ifdefined\setpnumwidth\setpnumwidth{3em}\setrmarg{4em}\fi
-\usetikzlibrary{babel}
-\AddToHook{begindocument/end}{
-% Keep the counter expansion purely numeric.  cleveref stores these tokens in
-% its sorting metadata and cannot parse a bidi wrapper as a counter value.
-\newcommand*{\OLFaChapterCounter}[1]{%
-  \number\value{chapter}.\number\value{#1}}
-\renewcommand*{\thesection}{\OLFaChapterCounter{section}}
-\renewcommand*{\thethm}{\OLFaChapterCounter{thm}}
-\renewcommand*{\theex}{\OLFaChapterCounter{thm}}
-\renewcommand*{\thelem}{\OLFaChapterCounter{thm}}
-\renewcommand*{\theprop}{\OLFaChapterCounter{thm}}
-\renewcommand*{\thecor}{\OLFaChapterCounter{thm}}
-\renewcommand*{\thedefn}{\OLFaChapterCounter{thm}}
-\renewcommand*{\theprob}{\OLFaChapterCounter{prob}}
-\renewcommand*{\thefigure}{\OLFaChapterCounter{figure}}
-
-}
-\input{\olpath/locale/\ollangid/open-logic-fa-IR-build-fixes.tex}
-
-% === FA SYSTEMIC LUALATEX/BABEL RTL BIDI & TYPOGRAPHY POLISH ===
-% 1. Suppress untranslated English indefinite articles 'a'/'A' on all remaining tokens
 \settexttoken{relational model}{مدل رابطه‌ای}{مدل‌های رابطه‌ای}
-\definetoken{a}{relational model}{}\definetoken{A}{relational model}{}
-\definetoken{a}{falsity}{}\definetoken{A}{falsity}{}
-\definetoken{a}{truth}{}\definetoken{A}{truth}{}
-\definetoken{a}{conditional}{}\definetoken{A}{conditional}{}
-\definetoken{a}{biconditional}{}\definetoken{A}{biconditional}{}
-\definetoken{a}{identity}{}\definetoken{A}{identity}{}
-\definetoken{a}{derive}{}\definetoken{A}{derive}{}
-\definetoken{a}{derivable}{}\definetoken{A}{derivable}{}
-\definetoken{a}{nonderivability}{}\definetoken{A}{nonderivability}{}
-\definetoken{a}{prove}{}\definetoken{A}{prove}{}
-\definetoken{a}{proving}{}\definetoken{A}{proving}{}
-\definetoken{a}{provable}{}\definetoken{A}{provable}{}
-\definetoken{a}{height}{}\definetoken{A}{height}{}
-\definetoken{a}{depth}{}\definetoken{A}{depth}{}
-\definetoken{a}{hp}{}\definetoken{A}{hp}{}
-\definetoken{a}{free for}{}\definetoken{A}{free for}{}
-\definetoken{a}{axiomatized}{}\definetoken{A}{axiomatized}{}
-\definetoken{a}{axiomatizability}{}\definetoken{A}{axiomatizability}{}
-\definetoken{a}{computably enumerable}{}\definetoken{A}{computably enumerable}{}
-\definetoken{a}{c.e.}{}\definetoken{A}{c.e.}{}
-\definetoken{a}{represents}{}\definetoken{A}{represents}{}
-\definetoken{a}{discharge}{}\definetoken{A}{discharge}{}
-\definetoken{a}{discharged}{}\definetoken{A}{discharged}{}
-\definetoken{a}{lambda define}{}\definetoken{A}{lambda define}{}
-\definetoken{a}{lambda defined}{}\definetoken{A}{lambda defined}{}
-\definetoken{a}{lambda definable}{}\definetoken{A}{lambda definable}{}
-\definetoken{a}{parameter}{}\definetoken{A}{parameter}{}
 
-% 2. Clean space between Part caption ('بخش') and Roman numerals
-\ifdefined\partnamenum\renewcommand*{\partnamenum}{\enspace}\fi
-
-% 3. RTL-aware \text{...} in math mode (ensures Persian prose inside math renders RTL with breathing space)
-\ExplSyntaxOn
-\regex_const:Nn \c_olp_fa_persian_regex { [\x{0600}-\x{06FF}\x{0750}-\x{077F}\x{08A0}-\x{08FF}\x{FB50}-\x{FDFF}\x{FE70}-\x{FEFF}] }
-\AddToHook{begindocument/end}[olp-fa-rtl-math-text]{%
-  \NewCommandCopy{\OLPFaOrigText}{\text}%
-  \DeclareRobustCommand{\text}[1]{{\ifmmode
-      \regex_match:NnTF \c_olp_fa_persian_regex { #1 }
-        {\mkern4mu\OLPFaOrigText{\foreignlanguage{persian}{\setlength{\mathsurround}{1.5pt}#1}}\mkern4mu}%
-        {\OLPFaOrigText{#1}}%
-    \else
-      \regex_match:NnTF \c_olp_fa_persian_regex { #1 }
-        {\mbox{\foreignlanguage{persian}{\setlength{\mathsurround}{1.5pt}#1}}}%
-        {\mbox{#1}}%
-    \fi
-  }}%
-  \pdfstringdefDisableCommands{\def\text#1{#1}}%
-}
-\ExplSyntaxOff
-
+% فارسی حرف تعریف نامعین ندارد: !!a{element} همان !!{element} است.
 \makeatletter
-\newif\ifOLPInDispQED
-% CRITICAL: Run olp-fa-rtl-polish BEFORE open-logic-fa-IR-build-fixes.tex's 'olfa' hook
-% so olfa captures our RTL-aware \] into \__olfa_display_close:.
-\DeclareHookRule{begindocument/end}{olp-fa-rtl-polish}{before}{olfa}
-\AddToHook{begindocument/end}[olp-fa-rtl-polish]{%
-  % 4. Localized tableau Assumption label (\TAss)
-  \DeclareDocumentMacro\TAss{\foreignlanguage{persian}{فرض}}%
-  % 5. Breathing space around inline math & \ensuremath macros in RTL prose
-  \setlength{\mathsurround}{1.5pt}%
-  \addto\extraspersian{\setlength{\mathsurround}{1.5pt}}%
-  \addto\noextraspersian{\setlength{\mathsurround}{0pt}}%
-  % 6. Right-aligned footnote rule (deterministic TLT hbox) + breathing space after mark
-  \renewcommand\footnoterule{%
-    \kern-3\p@
-    \ifnum\bbl@thetextdir>\z@
-      \hbox to\columnwidth{\bbl@setdirs\z@\hfill\vrule\@width.4\columnwidth\@height.4\p@}%
-    \else
-      \hrule\@width.4\columnwidth\@height.4\p@
-    \fi
-    \kern2.6\p@}%
-  \ifdefined\footmarkstyle
-    \footmarkstyle{\textsuperscript{#1}\kern0.25em}%
-  \fi
-  % 7. LTR derivation, oltableau, direct tableau, tikzpicture, sidewaysfigure, and prooftree (LuaTeX-native)
-  \renewenvironment{derivation}{%
-    \if@inlabel\leavevmode\nopagebreak\@nobreaktrue\fi
-    \begin{center}\leavevmode\hbox\bgroup\bbl@setdirs\z@\chardef\bbl@thetextdir\z@\setlength{\mathsurround}{0pt}%
-    \begin{tabular}[b]{@{}rll@{}}}%
-    {\end{tabular}\egroup\hskip1sp\relax\end{center}}%
-  \renewenvironment{oltableau}{%
-    \if@inlabel\leavevmode\nopagebreak\@nobreaktrue\fi
-    \center\leavevmode\hbox\bgroup\bbl@setdirs\z@\chardef\bbl@thetextdir\z@\setlength{\mathsurround}{0pt}\tableau{}}%
-    {\endtableau\egroup\hskip1sp\relax\endcenter}%
-  \AddToHook{env/tableau/before}{\begingroup\bbl@setdirs\z@\chardef\bbl@thetextdir\z@\setlength{\mathsurround}{0pt}}%
-  \AddToHook{env/tableau/after}{\endgroup}%
-  \AddToHook{env/tikzpicture/before}{\begingroup\bbl@setdirs\z@\chardef\bbl@thetextdir\z@\setlength{\mathsurround}{0pt}}%
-  \AddToHook{env/tikzpicture/after}{\endgroup}%
-  \AddToHook{env/sidewaysfigure/before}{\begingroup\bbl@setdirs\z@\chardef\bbl@thetextdir\z@\setlength{\mathsurround}{0pt}}%
-  \AddToHook{env/sidewaysfigure/after}{\endgroup}%
-  \AddToHook{env/verbatim/begin}{\bbl@setdirs\z@\chardef\bbl@thetextdir\z@}%
-  \tikzset{every picture/.append style={execute at begin picture={\linespread{1.0}\selectfont\setlength{\mathsurround}{0pt}}}}%
-  \renewenvironment{prooftree}{%
-    \if@inlabel\leavevmode\nopagebreak\@nobreaktrue\fi
-    \begin{center}\leavevmode\hbox\bgroup\ifnum\bbl@thetextdir>\z@\bbl@setdirs\z@\chardef\bbl@thetextdir\z@\fi
-    \setlength{\mathsurround}{0pt}\bottomAlignProof}%
-    {\DisplayProof\egroup\hskip1sp\relax\end{center}}%
-  % 8. Prevent theorem/proof heading protrusion above lists & LTR level-2 labels
-  \AtBeginEnvironment{enumerate}{\if@inlabel\leavevmode\nopagebreak\@nobreaktrue\fi}%
-  \AtBeginEnvironment{itemize}{\if@inlabel\leavevmode\nopagebreak\@nobreaktrue\fi}%
-  \renewcommand{\labelenumii}{\babelsublr{(\alph{enumii})}}%
-  % 9. Widen ToC section numwidth for 5-character numbers (19.10-84.10)
-  \ifdefined\cftsectionnumwidth\setlength{\cftsectionnumwidth}{3.5em}\fi
-  % 10. Clean breathing space before QED square in RTL prose (flush-left in displays)
-  \gdef\proofSymbol{\ifOLPInDispQED\else\ifnum\bbl@thetextdir>\z@\kern0.6em\fi\fi\openbox}%
-  % 11. LuaTeX-native RTL ntheorem QED endmarks (LEFT margin in RTL for center, \], align*/gather*/multline*, eqnarray*, trivlist)
-  \gdef\endcenter{%
-    \@endtrivlist
-      {\PotEndMark{%
-        \ifnum\bbl@thetextdir>\z@
-          \leftskip0pt%
-          \settowidth{\rightskip}%
-            { \csname mark\thm@romannum{curr\InTheoType ctr}\InTheoType
-                     \thm@romannum{end\InTheoType ctr}\endcsname}%
-          \advance\rightskip\@flushglue\hskip\@flushglue
-        \else
-          \rightskip0pt%
-          \settowidth{\leftskip}%
-            { \csname mark\thm@romannum{curr\InTheoType ctr}\InTheoType
-                     \thm@romannum{end\InTheoType ctr}\endcsname}%
-          \advance\leftskip\@flushglue\hskip\@flushglue
-        \fi}}}%
-  \gdef\OLPRTLBracketMark#1{%
-    \ifdim\predisplaysize=-\maxdimen
-      \eqno\hb@xt@.01pt{\hb@xt@\displaywidth{\hss\OLPInDispQEDtrue\m@th\normalfont#1}\hss}%
-    \else
-      \leqno\hbox{\OLPInDispQEDtrue\m@th\normalfont#1}%
-    \fi}%
-  \gdef\]{%
-    \stepcounter{end\InTheoType ctr}%
-    \@ifundefined{mark\thm@romannum{curr\InTheoType ctr}%
-                  \InTheoType\thm@romannum{end\InTheoType ctr}}{\relax}%
-      {\ifx\csname\InTheoType Symbol\endcsname\@empty\else
-          \end{array}\fi}%
-    \addtocounter{end\InTheoType ctr}{-1}%
-    \relax\ifmmode
-      \ifinner
-        \@badmath
-      \else
-        \ifnum\bbl@thetextdir>\z@
-          \PotEndMark{\OLPRTLBracketMark}%
-        \else
-          \PotEndMark{\eqno}%
-        \fi
-        \global\@ignoretrue$$%
-      \fi
-    \else
-      \@badmath
-    \fi
-    \ignorespaces}%
-  \gdef\OLPRTLDispMark#1{\hbox to\z@{\bbl@setdirs\z@\hss\hbox to\displaywidth{\bbl@setdirs\z@\OLPInDispQEDtrue\m@th\normalfont#1\hss}}}%
-  \gdef\SetOnlyEndMark{%
-    \global\tag@true
-    \ifnum\bbl@thetextdir>\z@
-      \gdef\df@tag{\PotEndMark{\OLPRTLDispMark}[\ifhmode\else\hbox to .1pt{}\fi]}%
-    \else
-      \iftagsleft@
-        \gdef\df@tag{\hbox to \displaywidth{\hss\PotEndMark{\maketag@@@}}}%
-      \else
-        \gdef\df@tag{\PotEndMark{\maketag@@@}[\ifhmode\else\hbox to .1pt{}\fi]}%
-      \fi
-    \fi}%
-  \let\OLPOrigEndTheorem\@endtheorem
-  \gdef\@endtheorem{%
-    \edef\OLPTmpType{\InTheoType}%
-    \def\OLPProofType{proof}%
-    \ifx\OLPTmpType\OLPProofType
-      \ifsetendmark
-        \ifhmode
-          \ifdim\lastskip>\z@\else\hskip1sp\fi
-        \fi
-        \ifvmode
-          \ifnum\value{endproofctr}=\z@
-            \nopagebreak\par\noindent\hfill\csname proofSymbol\endcsname\par
-            \setendmarkfalse
-          \fi
-        \fi
-      \fi
-    \fi
-    \OLPOrigEndTheorem}%
-  \gdef\PotEndMark#1{%
-    \@ifnextchar[%]
-      {\PotEndMark@opt{#1}}{\SetEndMark{\InTheoType}{#1}{\relax}}}%
-  \gdef\endtrivlist{%
-    \@endtrivlist{\PotEndMark{\unskip\nobreak\hfill\penalty50\hbox{}\nobreak\hfill}}}%
-  \@namedef{endeqnarray*}{%
-    \let\reserved@a\relax
-    \ifcase\@eqcnt \def\reserved@a{& & &}\or \def\reserved@a{& &}%
-     \or \def\reserved@a{&}\else
-       \let\reserved@a\@empty
-       \@latex@error{Too many columns in eqnarray environment}\@ehc\fi
-    \reserved@a {\normalfont \normalcolor \ifnum\bbl@thetextdir>\z@\PotEndMark{\OLPRTLDispMark}\else\PotEndMark{}\fi}%
-    \global\@eqnswtrue\global\@eqcnt\z@\cr
-    \egroup
-    \global\advance\c@equation\m@ne
-    $$\global\@ignoretrue}%
-  % 12. Breathing kern around \OLPLatinPhrase / \OLPLatinParen in RTL + 8 \textsc rule/axiom macros
-  \def\OLPLatinKern{1.2pt}%
-  \DeclareRobustCommand\OLPLatinPhrase[1]{%
-    \ifnum\bbl@thetextdir>\z@
-      \ifhmode\kern\OLPLatinKern\fi\foreignlanguage{english}{#1}\ifhmode\kern\OLPLatinKern\fi
-    \else
-      \foreignlanguage{english}{#1}%
-    \fi}%
-  \DeclareRobustCommand\OLPLatinParen[1]{%
-    \ifnum\bbl@thetextdir>\z@
-      \ifhmode\kern\OLPLatinKern\fi\foreignlanguage{english}{(#1)}\ifhmode\kern\OLPLatinKern\fi
-    \else
-      \foreignlanguage{english}{(#1)}%
-    \fi}%
-  \pdfstringdefDisableCommands{\def\OLPLatinPhrase#1{#1}\def\OLPLatinParen#1{(#1)}\def\OLPRuleSC#1{#1}}%
-  \DeclareRobustCommand{\OLPRuleSC}[1]{%
-    \ifmmode
-      \text{\OLPLatinPhrase{\textsc{#1}}}%
-    \else
-      \OLPLatinPhrase{\textsc{#1}}%
-    \fi}%
-  \ifdefined\MP\renewcommand{\MP}{\OLPRuleSC{mp}}\fi
-  \ifdefined\QR\renewcommand{\QR}{\OLPRuleSC{qr}}\fi
-  \ifdefined\Hyp\renewcommand{\Hyp}{\OLPRuleSC{Hyp}}\fi
-  \ifdefined\Nec\renewcommand{\Nec}{\OLPRuleSC{nec}}\fi
-  \ifdefined\RK\renewcommand{\RK}{\OLPRuleSC{rk}}\fi
-  \ifdefined\Dual\renewcommand{\Dual}{\OLPRuleSC{dual}}\fi
-  \ifdefined\Taut\renewcommand{\Taut}{\OLPRuleSC{taut}}\fi
-  \ifdefined\PL\renewcommand{\PL}{\OLPRuleSC{pl}}\fi
+\RenewDocumentCommand \@printtoken { t^ ta m !ts } {%
+  \IfBooleanTF {#1}%
+    {\IfBooleanTF {#2}%
+      {\ifcsstring{TOK@A@#3}{}%
+        {\IfBooleanTF {#4}{\printtoken{P}{#3}}{\printtoken{S}{#3}}}%
+        {\Article{#3}~\IfBooleanTF {#4}{\printtoken{p}{#3}}{\printtoken{s}{#3}}}}%
+      {\IfBooleanTF {#4}{\printtoken{P}{#3}}{\printtoken{S}{#3}}}}%
+    {\IfBooleanTF {#2}%
+      {\ifcsstring{TOK@a@#3}{}{}{\article{#3}~}}%
+      {}%
+     \IfBooleanTF {#4}{\printtoken{p}{#3}}{\printtoken{s}{#3}}}%
 }
 \makeatother
+
+% واژه‌هایی که در قاعده‌ها و برهان‌های موردی می‌آیند
+\RenewDocumentCommand{\TAss}{}{فرض}
+\RenewDocumentCommand \indcase { s t{!} m m +m }{%
+  \DeclareDocumentMacro \indfrm {#3}%
+  \DeclareDocumentMacro \indfrmp {#3}%
+  \DeclareDocumentMacro \indcomplex {#4}%
+  \IfBooleanTF{#1}{$#3$ اتمی است: }{$#3 \ident #4$: }%
+  \IfBooleanTF{#2}{مسئله.}{#5}}
+
+% اصل‌های مربوط به مرحله‌های سلسله‌مراتب مجموعه‌ها
+\renewcommand\stageshier{\emph{مرحله‌ها بنیادی‌اند}}
+\renewcommand\stagesord{\emph{مراحل مرتب‌اند}}
+\renewcommand\stagesacc{\emph{مرحله‌ها انباشته می‌شوند}}
+\renewcommand\stagessucc{\emph{مرحله‌ها ادامه می‌یابند}}
+\renewcommand\stagesinf{\emph{مرحله‌ها به بی‌نهایت می‌رسند}}
+\renewcommand\limofsize{\emph{محدودیتِ اندازه}}
+\renewcommand\stagesinex{\emph{مرحله‌ها پایان‌ناپذیرند}}
+\renewcommand\stagescofin{\emph{مرحله‌ای پس از هر خانوادهٔ مرحله با شاخص‌های یک مجموعه هست}}
+
+% نام منطق‌ها در سرصفحه تغییر نمی‌کند (G2i، نه G2I)
+\AddToNoCaseChangeList{\Log}
+
+% حروف‌چینی: اندکی انعطاف در سطرها
+\setlength{\emergencystretch}{3em}

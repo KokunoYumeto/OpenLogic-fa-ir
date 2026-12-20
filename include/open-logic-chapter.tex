@@ -15,48 +15,16 @@
 % babel language name of your translation
 \newcommand*{\ollangid}{fa}
 \newcommand*{\ollanguage}{persian}
-
+% cleveref has no names for Persian. They are in open-logic-locale.sty.
 \newcommand*{\olreferencelanguage}{english}
-\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
-\input{\olpath/locale/\ollangid/open-logic-jobname.sty}
+
+\input{\olpath/locale/\ollangid/open-logic-rtl.tex}
 \input{\olpath/sty/open-logic.sty}
-\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
 \input{\olpath/sty/open-logic-debug.sty}
 
 \def\thechapter{\theolchapter}
 
 \pagestyle{openlogic}
-
-% Exact native Persian citation, bibliography and page-furniture scopes.
-\input{\olpath/locale/\ollangid/open-logic-citation-direction.sty}
-\input{\olpath/locale/\ollangid/open-logic-bibliography-direction.sty}
-
-% Standalone drivers inherit a debug source link. The output suffix
-% belongs to the PDF job, never to the original section filename.
-\edef\olfilename{\oljobname.tex}
-\edef\olfilebase{\directlua{
- local dir = lfs.currentdir():gsub(string.char(92),"/")
- local rel = dir:match("/locale/fa/(content/.*)$")
- if rel then tex.sprint(-2,rel.."/") end
-}}
-% Avoid empty end lists. Photo-bearing texts and nonempty bibliographies
-% continue through the usual debug commands.
-\newif\ifFaPhotoUsed
-\NewCommandCopy\FaPhotoList\photocredits
-\AddToHook{begindocument/end}{%
-  \NewCommandCopy\FaActualPhoto\olphoto
-  \renewcommand*\olphoto{\global\FaPhotoUsedtrue\FaActualPhoto}}
-\renewcommand*\photocredits{\ifFaPhotoUsed\FaPhotoList\fi}
-\NewCommandCopy\FaActualBiblio\thebibliography
-\renewcommand*\thebibliography[1]{%
-  \ifstrequal{#1}{0}{\let\bibsection\relax}{}%
-  \FaActualBiblio{#1}}
-% Assign the supplied identifier before memoir prints the chapter number.
-\NewCommandCopy\FaStandaloneChapter\olchapter
-\RenewDocumentCommand\olchapter{o m m m}{%
-  \olchapterid[fa]{#2}{#3}%
-  \IfNoValueTF{#1}{\FaStandaloneChapter{#2}{#3}{#4}}%
-                  {\FaStandaloneChapter[#1]{#2}{#3}{#4}}}
 
 \begin{document}
 

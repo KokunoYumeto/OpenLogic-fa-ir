@@ -77,9 +77,9 @@ $\Gamma \cup \{!B\}\Proves \lfalse$ برقرار باشند،
 فرض کنید $\Gamma_0 \cup \{!A\} \Proves \lfalse$ برقرار باشد.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & \foreignlanguage{persian}{فرض} \\
-2. & $\Gamma_1 \Proves !A$ & \foreignlanguage{persian}{فرض} \\
-3. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & \foreignlanguage{persian}{برش} \\
+1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & فرض \\
+2. & $\Gamma_1 \Proves !A$ & فرض \\
+3. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & برش \\
 \end{derivation}
 
 چون $\Gamma_0 \subseteq \Gamma$ و $\Gamma_1 \subseteq \Gamma$ برقرارند،
@@ -91,8 +91,8 @@ $\Gamma \Proves \lfalse$ برقرار است.
 $\Gamma_0\cup\{!A\}\Proves\lfalse$ برقرار باشد.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & \foreignlanguage{persian}{فرض} \\
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & \foreignlanguage{persian}{قضیه‌ی استنتاج} \\
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & فرض \\
+2. & $\Gamma_0 \Proves !A \lif \lfalse$ & قضیه‌ی استنتاج \\
 3. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0 \\
 4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\
 \end{derivation}
@@ -106,12 +106,12 @@ $\Gamma_0\cup\{!A\}\Proves\lfalse$ و
 $\Gamma_1\cup\{\lnot !A\}\Proves\lfalse$ برقرار باشند.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & \foreignlanguage{persian}{فرض} \\
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & \foreignlanguage{persian}{قضیه‌ی استنتاج} \\
-3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & \foreignlanguage{persian}{فرض} \\
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & فرض \\
+2. & $\Gamma_0 \Proves !A \lif \lfalse$ & قضیه‌ی استنتاج \\
+3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & فرض \\
 4. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0 \\
 5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4 \\
-6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & \foreignlanguage{persian}{برش 3, 5} \\
+6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & برش 3, 5 \\
 \end{derivation}
 
 چون $\Gamma_0 \subseteq \Gamma$ و $\Gamma_1 \subseteq \Gamma$ برقرارند،
@@ -127,7 +127,7 @@ $\Gamma \Proves \lfalse$ برقرار است.
 فرض کنید $\Gamma_0 \Proves !A$ برقرار باشد.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A$ & \foreignlanguage{persian}{فرض} \\
+1. & $\Gamma_0 \Proves !A$ & فرض \\
 2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0 \\
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
@@ -140,7 +140,7 @@ $\Gamma \Proves !B$ مشابه است.}}
 فرض کنید $\Gamma_0 \Proves !A \land !B$ برقرار باشد.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A \land !B$ & \foreignlanguage{persian}{فرض} \\
+1. & $\Gamma_0 \Proves !A \land !B$ & فرض \\
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0 \\
 3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
 \end{derivation}
@@ -157,8 +157,8 @@ $\Gamma \Proves !B$ برقرار است.}}
 $\Gamma_0 \Proves !A$ و هم $\Gamma_0 \Proves !A \lif !B$ برقرار باشند.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !A$ & \foreignlanguage{persian}{فرض} \\
-2. & $\Gamma_0 \Proves !A \lif !B $ & \foreignlanguage{persian}{فرض} \\
+1. & $\Gamma_0 \Proves !A$ & فرض \\
+2. & $\Gamma_0 \Proves !A \lif !B $ & فرض \\
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2 \\
 \end{derivation}
 
@@ -170,7 +170,7 @@ $\Gamma\Proves !B$ برقرار است.}}
 نخست فرض کنید $\Gamma \Proves \lnot !A$ برقرار باشد.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves \lnot !A$ & \foreignlanguage{persian}{فرض} \\
+1. & $\Gamma_0 \Proves \lnot !A$ & فرض \\
 2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0 \\
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2 \\
 \end{derivation}
@@ -178,7 +178,7 @@ $\Gamma\Proves !B$ برقرار است.}}
 برهان حالت $\Gamma\Proves !B$ مشابه است:
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves !B$ & \foreignlanguage{persian}{فرض} \\
+1. & $\Gamma_0 \Proves !B$ & فرض \\
 2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0 \\
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2 \\
 \end{derivation}}}
@@ -370,7 +370,7 @@ $\Gamma\Proves !A(t)$ برقرار است.}{}
 فرض کنید $\Gamma_0\Proves\lforall[x][!A(x)]$ برقرار باشد.
 
 \begin{derivation}
-1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & \foreignlanguage{persian}{فرض} \\
+1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & فرض \\
 2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\
 3. & $\Gamma_0 \Proves \Subst{!A}{t}{x}$ & MP 1, 2 \\
 \end{derivation}}{}

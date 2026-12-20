@@ -1,13 +1,10 @@
-% بومی‌سازی فارسی ایران برای پروژهٔ منطق باز
-
-% نام‌های نمایشی؛ کلیدهای داخلی پروژه بدون تغییر مانده‌اند.
+% متن‌های ثابت ترجمهٔ فارسی
 
 \setlocalecaption{persian}{photocredits}{اعتبار عکس‌ها}
 \setlocalecaption{persian}{history}{ملاحظات تاریخی}
 \setlocalecaption{persian}{reading}{برای مطالعهٔ بیشتر}
 \setlocalecaption{persian}{appendix}{پیوست}
 \setlocalecaption{persian}{appendices}{پیوست‌ها}
-
 \setlocalecaption{persian}{theorem}{قضیه}
 \setlocalecaption{persian}{example}{مثال}
 \setlocalecaption{persian}{definition}{تعریف}
@@ -21,7 +18,6 @@
 \setlocalecaption{persian}{note}{یادداشت}
 \setlocalecaption{persian}{case}{حالت}
 \setlocalecaption{persian}{convention}{قرارداد}
-
 \setlocalecaption{persian}{OLP}{پروژهٔ منطق باز}
 \setlocalecaption{persian}{OLT}{متن منطق باز}
 \setlocalecaption{persian}{OLTlink}{https://github.com/OpenLogicProject/OpenLogic}
@@ -30,60 +26,218 @@
 \setlocalecaption{persian}{editorialboard}{هیئت تحریریه}
 \setlocalecaption{persian}{contributors}{مشارکت‌کنندگان}
 
-% نام‌هایی که cleveref هنگام ارجاع می‌افزاید.
-\addto\extraspersian{%
-\crefname{part}{بخش}{بخش‌ها}%
-\Crefname{part}{بخش}{بخش‌ها}%
-\crefname{chapter}{فصل}{فصل‌ها}%
-\Crefname{chapter}{فصل}{فصل‌ها}%
-\crefname{section}{بخش}{بخش‌ها}%
-\Crefname{section}{بخش}{بخش‌ها}%
-\crefname{page}{صفحه}{صفحه‌ها}%
-\Crefname{page}{صفحه}{صفحه‌ها}%
-\crefname{thm}{قضیه}{قضیه‌ها}%
-\Crefname{thm}{قضیه}{قضیه‌ها}%
-\crefname{ex}{مثال}{مثال‌ها}%
-\Crefname{ex}{مثال}{مثال‌ها}%
-\crefname{defn}{تعریف}{تعریف‌ها}%
-\Crefname{defn}{تعریف}{تعریف‌ها}%
-\crefname{lem}{لم}{لم‌ها}%
-\Crefname{lem}{لم}{لم‌ها}%
-\crefname{prop}{گزاره}{گزاره‌ها}%
-\Crefname{prop}{گزاره}{گزاره‌ها}%
-\crefname{prob}{مسئله}{مسئله‌ها}%
-\Crefname{prob}{مسئله}{مسئله‌ها}%
-\crefname{rem}{ملاحظه}{ملاحظات}%
-\Crefname{rem}{ملاحظه}{ملاحظات}%
-\crefname{cor}{نتیجه}{نتیجه‌ها}%
-\Crefname{cor}{نتیجه}{نتیجه‌ها}%
-\crefname{axiom}{اصل موضوع}{اصل‌های موضوع}%
-\Crefname{axiom}{اصل موضوع}{اصل‌های موضوع}%
-\crefname{note}{یادداشت}{یادداشت‌ها}%
-\Crefname{note}{یادداشت}{یادداشت‌ها}%
-\crefname{case}{حالت}{حالت‌ها}%
-\Crefname{case}{حالت}{حالت‌ها}%
-\crefname{conv}{قرارداد}{قراردادها}%
-\Crefname{conv}{قرارداد}{قراردادها}%
-\crefname{figure}{شکل}{شکل‌ها}%
-\Crefname{figure}{شکل}{شکل‌ها}%
-\crefname{table}{جدول}{جدول‌ها}%
-\Crefname{table}{جدول}{جدول‌ها}%
-\crefname{equation}{معادله}{معادله‌ها}%
-\Crefname{equation}{معادله}{معادله‌ها}%
+% babel sets the fixed texts of a language that it loads from its locale files
+% inside a language switch. The address of the source has to stay without it.
+\babelensure[exclude=\OLTlinkname]{persian}
+
+% Names for cross-references. The texts use \zcref and \zcpageref.
+\ifdefined\zcsetup
+% sty/open-logic.sty loads zref-clever.
+% Examples, lemmas, propositions, corollaries and definitions share the theorem
+% counter, and exercises restart in every chapter. Without this line, lists of
+% references to several chapters come out in the wrong order.
+\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter}}
+% In an appendix, a section keeps the name of a section.
+\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section}}}
+\zcDeclareLanguage{persian}
+\zcsetup{cap=false,lang=persian}
+\zcLanguageSetup{persian}{
+  namesep={\nobreakspace},
+  pairsep={ و },
+  listsep={، },
+  lastsep={ و },
+  tpairsep={ و },
+  tlistsep={، },
+  tlastsep={ و },
+  rangesep={--},
+  type=appendix,
+    name-sg={پیوست},
+    name-pl={پیوست‌ها},
+    Name-sg={پیوست},
+    Name-pl={پیوست‌ها},
+  type=axiom,
+    name-sg={اصل موضوع},
+    name-pl={اصل‌های موضوع},
+    Name-sg={اصل موضوع},
+    Name-pl={اصل‌های موضوع},
+  type=case,
+    name-sg={حالت},
+    name-pl={حالت‌ها},
+    Name-sg={حالت},
+    Name-pl={حالت‌ها},
+  type=chapter,
+    name-sg={فصل},
+    name-pl={فصل‌ها},
+    Name-sg={فصل},
+    Name-pl={فصل‌ها},
+  type=conv,
+    name-sg={قرارداد},
+    name-pl={قراردادها},
+    Name-sg={قرارداد},
+    Name-pl={قراردادها},
+  type=corollary,
+    name-sg={نتیجه},
+    name-pl={نتیجه‌ها},
+    Name-sg={نتیجه},
+    Name-pl={نتیجه‌ها},
+  type=definition,
+    name-sg={تعریف},
+    name-pl={تعریف‌ها},
+    Name-sg={تعریف},
+    Name-pl={تعریف‌ها},
+  type=equation,
+    name-sg={معادله},
+    name-pl={معادله‌ها},
+    Name-sg={معادله},
+    Name-pl={معادله‌ها},
+    refbounds-first-sg={,(,),},
+    refbounds={(,,,)},
+  type=example,
+    name-sg={مثال},
+    name-pl={مثال‌ها},
+    Name-sg={مثال},
+    Name-pl={مثال‌ها},
+  type=figure,
+    name-sg={شکل},
+    name-pl={شکل‌ها},
+    Name-sg={شکل},
+    Name-pl={شکل‌ها},
+  type=lemma,
+    name-sg={لم},
+    name-pl={لم‌ها},
+    Name-sg={لم},
+    Name-pl={لم‌ها},
+  type=note,
+    name-sg={یادداشت},
+    name-pl={یادداشت‌ها},
+    Name-sg={یادداشت},
+    Name-pl={یادداشت‌ها},
+  type=page,
+    name-sg={صفحه},
+    name-pl={صفحه‌ها},
+    Name-sg={صفحه},
+    Name-pl={صفحه‌ها},
+  type=part,
+    name-sg={بخش},
+    name-pl={بخش‌ها},
+    Name-sg={بخش},
+    Name-pl={بخش‌ها},
+  type=problem,
+    name-sg={مسئله},
+    name-pl={مسئله‌ها},
+    Name-sg={مسئله},
+    Name-pl={مسئله‌ها},
+  type=proposition,
+    name-sg={گزاره},
+    name-pl={گزاره‌ها},
+    Name-sg={گزاره},
+    Name-pl={گزاره‌ها},
+  type=remark,
+    name-sg={ملاحظه},
+    name-pl={ملاحظات},
+    Name-sg={ملاحظه},
+    Name-pl={ملاحظات},
+  type=section,
+    name-sg={بخش},
+    name-pl={بخش‌ها},
+    Name-sg={بخش},
+    Name-pl={بخش‌ها},
+  type=table,
+    name-sg={جدول},
+    name-pl={جدول‌ها},
+    Name-sg={جدول},
+    Name-pl={جدول‌ها},
+  type=theorem,
+    name-sg={قضیه},
+    name-pl={قضیه‌ها},
+    Name-sg={قضیه},
+    Name-pl={قضیه‌ها},
 }
+% keep the names declared here for the types that the style files set up without a name
+\AddToHook{begindocument/end}[olp-locale-reference-names]{%
+ \zcRefTypeSetup{equation}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{axiom}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{case}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{conv}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{note}{name-sg,name-pl,Name-sg,Name-pl}%
+}
+\else
+% sty/open-logic.sty loads cleveref: pass \zcref on to it.
+\makeatletter
+\DeclareRobustCommand*\zcref[2][]{%
+  \def\olzcreftype{#1}\def\olzcrefS{S}\def\olzcrefrange{range}%
+  \ifx\olzcreftype\olzcrefS \Cref{#2}%
+  \else\ifx\olzcreftype\olzcrefrange \olzcrefranges#2\@nil
+  \else \cref{#2}\fi\fi}
+\def\olzcrefranges#1,#2\@nil{\crefrange{#1}{#2}}
+\DeclareRobustCommand*\zcpageref[1]{\cpageref{#1}}
+\makeatother
+\newcommand*\olreferencenames{%
+  \Crefname{axiom}{اصل موضوع}{اصل‌های موضوع}%
+  \Crefname{case}{حالت}{حالت‌ها}%
+  \Crefname{chapter}{فصل}{فصل‌ها}%
+  \Crefname{conv}{قرارداد}{قراردادها}%
+  \Crefname{cor}{نتیجه}{نتیجه‌ها}%
+  \Crefname{defn}{تعریف}{تعریف‌ها}%
+  \Crefname{ex}{مثال}{مثال‌ها}%
+  \Crefname{figure}{شکل}{شکل‌ها}%
+  \Crefname{lem}{لم}{لم‌ها}%
+  \Crefname{note}{یادداشت}{یادداشت‌ها}%
+  \Crefname{page}{صفحه}{صفحه‌ها}%
+  \Crefname{part}{بخش}{بخش‌ها}%
+  \Crefname{prob}{مسئله}{مسئله‌ها}%
+  \Crefname{probd}{مسئله}{مسئله}%
+  \Crefname{prop}{گزاره}{گزاره‌ها}%
+  \Crefname{rem}{ملاحظه}{ملاحظات}%
+  \Crefname{section}{بخش}{بخش‌ها}%
+  \Crefname{table}{جدول}{جدول‌ها}%
+  \Crefname{thm}{قضیه}{قضیه‌ها}%
+  \Crefname{equation}{معادله}{معادله‌ها}%
+  \crefname{axiom}{اصل موضوع}{اصل‌های موضوع}%
+  \crefname{case}{حالت}{حالت‌ها}%
+  \crefname{chapter}{فصل}{فصل‌ها}%
+  \crefname{conv}{قرارداد}{قراردادها}%
+  \crefname{cor}{نتیجه}{نتیجه‌ها}%
+  \crefname{defn}{تعریف}{تعریف‌ها}%
+  \crefname{ex}{مثال}{مثال‌ها}%
+  \crefname{figure}{شکل}{شکل‌ها}%
+  \crefname{lem}{لم}{لم‌ها}%
+  \crefname{note}{یادداشت}{یادداشت‌ها}%
+  \crefname{page}{صفحه}{صفحه‌ها}%
+  \crefname{part}{بخش}{بخش‌ها}%
+  \crefname{prob}{مسئله}{مسئله‌ها}%
+  \crefname{probd}{مسئله}{مسئله}%
+  \crefname{prop}{گزاره}{گزاره‌ها}%
+  \crefname{rem}{ملاحظه}{ملاحظات}%
+  \crefname{section}{بخش}{بخش‌ها}%
+  \crefname{table}{جدول}{جدول‌ها}%
+  \crefname{thm}{قضیه}{قضیه‌ها}%
+  \crefname{equation}{معادله}{معادله‌ها}%
+  \creflabelformat{equation}{##2\babelsublr{(##1)}##3}%
+  \def\crefpairconjunction{ و }%
+  \def\crefmiddleconjunction{، }%
+  \def\creflastconjunction{ و }%
+  \def\crefpairgroupconjunction{ و }%
+  \def\crefmiddlegroupconjunction{، }%
+  \def\creflastgroupconjunction{ و }%
+  \def\crefrangeconjunction{--}%
+  \crefname{appendix}{پیوست}{پیوست‌ها}\Crefname{appendix}{پیوست}{پیوست‌ها}%
+  \crefname{subappendix}{پیوست}{پیوست‌ها}\Crefname{subappendix}{پیوست}{پیوست‌ها}%
+}
+% here, so that cleveref prepares its formats for lists, and again after babel
+% has switched the language
+\olreferencenames
+\AddToHook{begindocument/end}{\olreferencenames}
+\fi
 
-% متن‌های ثابت مجوز و شناسنامه.
-% متن رسمی مجوز: https://creativecommons.org/licenses/by/4.0/
-
+% متن‌های مجوز، جلد و صفحه‌های آغازین
 \renewcommand*{\ollicensetext}[3]
   {\textit{#1}،
   اثر #2،
   با #3 منتشر شده است.}
 \renewcommand*{\olshortlicensetext}[1]
-  {\textit{\href{\OLTlinkname}{\olFaLTR{\jobname}}}
-  \olFaLTR{\ifgitinfo}\space
-  اثر #1 /
-  \href{http://creativecommons.org/licenses/by/4.0/}{\olFaLTR{CC--BY}}.}
+  {\babelsublr{\textit{\href{\OLTlinkname}{\jobname}} \ifgitinfo}، اثر
+  \babelsublr{#1 / \href{http://creativecommons.org/licenses/by/4.0/}{CC--BY}}.}
 \renewcommand*{\oluselicensetext}
   {این اثر بر پایهٔ
   \textit{\href{\OLTlinkname}{\OLTname}}
@@ -94,8 +248,8 @@
   به‌کار رفته است.}
 \renewcommand*{\olshortuselicensetext}[2]
   {\textit{#1}، اثر #2، بر پایهٔ
-  \href{http://openlogicproject.org/}{\olFaLTR{OLP}} /
-  \href{http://creativecommons.org/licenses/by/4.0/}{\olFaLTR{CC--BY}}.}
+  \href{http://openlogicproject.org/}{OLP} /
+  \href{http://creativecommons.org/licenses/by/4.0/}{CC--BY}.}
 
 \renewcommand*{\olremixedby}
   {بازترکیب‌شده به‌دست \OLPauthor}
@@ -103,7 +257,7 @@
   {پروژهٔ منطق باز مایل است از حمایت سخاوتمندانهٔ
   \href{https://taylorinstitute.ucalgary.ca/}{مؤسسهٔ تیلور برای
   آموزش و یادگیری} در دانشگاه کلگری و نیز برنامهٔ منابع آموزشی باز
-  آلبرتا (\olFaLTR{ABOER})، که با سرمایه‌گذاری دولت آلبرتا امکان‌پذیر
+  آلبرتا (ABOER)، که با سرمایه‌گذاری دولت آلبرتا امکان‌پذیر
   شده است، قدردانی کند.}
 \renewcommand*{\olillustrations}
   {تصویرهای روی جلد را
@@ -113,25 +267,11 @@
   کریتیو کامنز ـ ارجاع ـ غیرتجاری ۴٫۰ بین‌المللی}
   به‌کار رفته‌اند.}
 \renewcommand*{\olcolophon}
-  {این اثر با قلم‌های \olFaLTR{Baskervald X} و
-  \olFaLTR{Nimbus Sans} و به‌کمک \LaTeX{} حروف‌چینی شده است.}
+  {این اثر با قلم‌های Scheherazade و
+  TeX Gyre Pagella و به‌کمک \LaTeX{} حروف‌چینی شده است.}
 \renewcommand*{\olbookrevision}
   {این نسخه از \emph{\OLPbooktitle} بازبینی
-  \olFaLTR{\gitAbbrevHash{} (\gitAuthorDate)} است؛ محتوای آن بر پایهٔ
-  بازبینی \olFaLTR{\OLPrevision} از \emph{\OLTname} تولید شده است.
+  \gitAbbrevHash{} (\gitAuthorDate) است؛ محتوای آن بر پایهٔ
+  بازبینی \OLPrevision از \emph{\OLTname} تولید شده است.
   دریافت رایگان از:\\[.5ex]
   \url{\OLPsourcelink}}
-
-% Keep the repository URL directly expandable in footer hyperlinks.
-\usetikzlibrary{babel}
-\AddToHook{begindocument/end}{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
-\expandafter\addto\csname extraspersian\endcsname{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
-
-\makeatletter
-\AddToHook{begindocument/end}{%
- \typeout{OLP-ENSURE-BEFORE: \expandafter\meaning\csname bbl@e@persian\endcsname}%
- \expandafter\xpatchcmd\csname bbl@e@persian\endcsname{\today}{\today\OLTlinkname}%
-  {\typeout{OLP-URL-ENSURE-EXCLUSION-MATCHED}}{\PackageError{olp-url-probe}{Exact exclusion token not found}{Stop}}%
- \typeout{OLP-ENSURE-AFTER: \expandafter\meaning\csname bbl@e@persian\endcsname}%
-}
-\makeatother
