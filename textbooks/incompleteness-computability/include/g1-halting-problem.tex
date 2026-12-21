@@ -1,0 +1,145 @@
+% Part: incompleteness
+% Chapter: computability-incompleteness
+% Section: g1-halting-problem
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[fa]{inc}{cpi}{hal}
+\olsection{ناتمامیت از راه مسئله‌ی توقف}
+
+\begin{thm}\ollabel{thm:undecidable}
+اگر $\Th{T}$ نظریه‌ای $\omega$-سازگار باشد که همه‌ی رابطه‌های بازگشتی
+اولیه را بازنمایی کند، آنگاه $\Th{T}$ تصمیم‌ناپذیر است.
+\end{thm}
+
+\begin{proof}
+  چون $\Th{T}$ همه‌ی توابع بازگشتی اولیه را بازنمایی می‌کند، به‌ویژه
+  محمول $T$ کلینی را بازنمایی می‌کند. یعنی، یک
+  !!{formula} مانند~$!T(e, x, s)$ وجود دارد چنان‌که:
+  \begin{enumerate}
+    \item\ollabel{case:def} اگر $\cfind{e}(n) \fdefined$، آنگاه $k \in \Nat$ وجود دارد
+    چنان‌که $\Th{T} \Proves !T(\num{e}, \num{n}, \num{k})$، و
+    \item\ollabel{case:undef} اگر $\cfind{e}(n) \fundefined$، آنگاه برای هر $k \in \Nat$ داریم
+    $\Th{T} \Proves \lnot !T(\num{e}, \num{n}, \num{k})$.
+  \end{enumerate}
+  نشان خواهیم داد که اگر $\Th{T}$ $\omega$-سازگار باشد و همه‌ی رابطه‌های
+  بازگشتی اولیه را بازنمایی کند، آنگاه می‌توانیم درباره‌ی
+  مجموعه‌ی $K = \Setabs{e}{\cfind{e}(e) \fdefined}$، یعنی «مسئله‌ی خودتوقف»،
+  تصمیم بگیریم.
+
+  چون $\Th{T}$ یک نظریه است، نسبت به نتیجه‌ی منطقی بسته است.
+  به‌ویژه اگر $\Th{T} \Proves !T(\num{e}, \num{e}, \num{k})$، آنگاه
+  همچنین $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$. همراه
+  با~\olref{case:def}، این بدان معناست که اگر $\cfind{e}(e) \fdefined$،
+  آنگاه $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$. از سوی
+  دیگر، چون $\Th{T}$ $\omega$-سازگار است، نمی‌توانیم هم‌زمان هم داشته باشیم
+  که $\Th{T} \Proves \lnot !T(\num{e}, \num{e}, \num{k})$ برای همه‌ی $k
+  \in \Nat$ و هم $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e},
+  z)]$. پس، بنا بر \olref{case:undef}، اگر $\cfind{e}(e) \fundefined$، آنگاه $\Th{T} \Proves/
+  \lexists[z][!T(\num{e}, \num{n}, z)]$. در مجموع، داریم که
+  $\cfind{e}(e) \fdefined$ اگر و تنها اگر $\Th{T} \Proves \lexists[z][!T(\num{e},
+  \num{n}, z)]$.
+
+  اگر $\Th{T}$ تصمیم‌پذیر بود، آنگاه این به ما اجازه می‌داد پاسخ دهیم
+  که آیا $\cfind{e}(e)$ تعریف شده است، یعنی آیا $e \in K$، از راه تصمیم‌گیری
+  در این باره که آیا $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$ است.
+  بااین‌حال، $K$ تصمیم‌ناپذیر است (\olref[cmp][thy][ncp]{thm:K}).
+\end{proof}
+
+\begin{thm}
+  \ollabel{thm:complete-decidable}
+  اگر $\Th{T}$ یک نظریه‌ی !!a{complete}، سازگار و !!{c.e.} باشد، آنگاه
+  $\Th{T}$ تصمیم‌پذیر است.
+\end{thm}
+
+\begin{proof}
+  به‌طور غیرصوری، می‌توانیم همه‌ی قضیه‌های یک نظریه‌ی !!a{c.e.} را به‌شیوه‌ای محاسبه‌پذیر برشماریم.
+  برای تصمیم‌گیری اینکه آیا $\Th{T} \Proves !A$ برای یک $!A$ داده‌شده برقرار است، کافی است
+  در میان این شمارش همه‌ی قضیه‌ها جست‌وجو کنیم تا آنکه یا
+  $!A$ یا~$\lnot !A$ را بیابیم. چون $\Th{T}$ !!{complete} است، این باید
+  سرانجام رخ دهد. هنگامی که $!A$ در شمارش ظاهر می‌شود
+  می‌دانیم که $\Th{T} \Proves !A$. سازگاری تضمین می‌کند که تنها یکی از $!A$ یا
+  $\lnot !A$ قضیه است. بدین‌ترتیب، هنگامی که $\lnot !A$ در شمارش ظاهر می‌شود
+  می‌دانیم که $\Th{T} \Proves/ !A$.
+
+  به‌طور صوری‌تر، چون $\Th{T}$ کامل، سازگار و
+  به‌وسیله‌ی تابع محاسبه‌پذیری مانند~$f$ شمرده‌شده است،
+  متمم مجموعه‌ی اعداد گودلِ قضیه‌های $\Th{T}$ برابر است با
+  \[\Complement{\Gn{\Th{T}}} = \Setabs{n}{\lexists[k][(\lnot
+  \fn{Sent}(n) \lor (\Gn{\lnot} \concat f(k)) = n)]},\] ($\Gn{!A} \in
+  \Nat \setminus \Gn{\Th{T}}$ اگر و تنها اگر $!A$ اصلاً جمله نباشد یا
+  نقیض آن قضیه‌ای از~$\Th{T}$ باشد. بنا بر
+  \olref[cmp][thy][eqc]{thm:exists-char}، $\Complement{\Gn{\Th{T}}}$
+  !!{c.e.} است، و بنابراین بنا بر \olref[cmp][thy][cmp]{thm:ce-comp}، $\Th{T}$
+  تصمیم‌پذیر است.
+\end{proof}
+
+\begin{cor}
+  اگر $\Th{T}$ $\omega$-سازگار و !!{c.e.} باشد و همه‌ی رابطه‌های
+  بازگشتی اولیه را بازنمایی کند، آنگاه ناتمام است.
+\end{cor}
+
+\begin{proof}
+  فرض کنید $\Th{T}$ کامل باشد. چون نظریه‌های $\omega$-سازگار
+  سازگارند، $\Th{T}$ سازگار و بنا بر
+  \olref{thm:complete-decidable} تصمیم‌پذیر است. این با
+  \olref{thm:undecidable} در تناقض است.
+\end{proof}
+
+این برهان قضیه‌ی اول ناتمامیت گودل
+نمونه‌ای از یک جمله‌ی تصمیم‌ناپذیر، به آن شیوه‌ای که برهان از راه لم قطری
+به دست می‌دهد، فراهم نمی‌کند (\olref[inc][inp][1in]{sec} را ببینید).
+
+\begin{thm}\ollabel{thm:g1} فرض کنید $\Th{T}$ نظریه‌ای $\omega$-سازگار و
+  !!{c.e.} باشد که همه‌ی رابطه‌های بازگشتی اولیه را بازنمایی می‌کند.
+  آنگاه یک !!a{sentence} مانند~$G$ وجود دارد چنان‌که $\Th{T} \Proves/ G$ و
+  $\Th{T} \Proves/ \lnot G$. جمله‌ی~$G$ را می‌توان به‌طور صریح از
+  شمارش محاسبه‌پذیرِ~$\Th{T}$ مشخص کرد.
+\end{thm}
+
+\begin{proof}
+  فرض کنید $f$ شمارشی محاسبه‌پذیر از~$\Th{T}$ باشد. تابع
+  $g(e)$ را در نظر بگیرید که $0$ را برمی‌گرداند اگر جست‌وجو برای برهانی از
+  $\lnot\lexists[z][!T(\num{e}, \num{e}, z)]$ با استفاده از~$f$ موفقیت‌آمیز باشد،
+  و در غیر این صورت تعریف‌نشده است. فرض کنید $k$ نمایه‌ی~$g$ باشد، یعنی $g
+  = \cfind{k}$. آنگاه $g(e) \fdefined$ اگر و تنها اگر $\Th{T} \Proves
+  \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$ بنا بر تعریف~$g$.
+  در نتیجه، یک $m$ وجود دارد چنان‌که $T(k, e, m)$ اگر و تنها اگر $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$. با قرار دادن $e = k$،
+  داریم که یک $m$ وجود دارد چنان‌که $T(k, k, m)$ اگر و تنها اگر $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$.
+
+  فرض کنید $g(k) \fdefined$، یعنی $\cfind{k}(k) \fdefined$، یعنی
+  برای یک $m$، رابطه‌ی $T(k, k, m)$ برقرار باشد. بنا بر هم‌ارزی پیشین،
+  داریم که $\Th{T} \Proves \lnot\lexists[z][!T(\num{k}, \num{k},
+  z)]$. از سوی دیگر، چون $\Th{T}$ رابطه‌ی~$T$ را بازنمایی می‌کند، داریم که
+  $\Th{T} \Proves !T(\num{k}, \num{k}, \num{m})$، و بنابراین همچنین $\Th{T}
+  \Proves \lexists[z][!T(\num{k}, \num{k}, z)]$. این با
+  سازگاریِ~$\Th{T}$ در تناقض است. می‌توانیم نتیجه بگیریم که $g(k) \fundefined$،
+  یعنی $\Th{T} \Proves/ \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$.
+
+  چون $g(k) \fundefined$، رابطه‌ی $T(k, k, m)$ برای هیچ~$m$ برقرار نیست. چون
+  $\Th{T}$ رابطه‌ی~$T$ را بازنمایی می‌کند، داریم که $\Th{T} \Proves \lnot
+  !T(\num{k}, \num{k}, \num{m})$ برای همه‌ی~$m$. چون $\Th{T}$
+  $\omega$-سازگار است، $\Th{T} \Proves/ \lexists[z][!T(\num{k},
+  \num{k}, z)]$.
+
+  نشان داده‌ایم که می‌توانیم جمله‌ی $G$ را
+  $\lnot\lexists[z][!T(\num{k}, \num{k}, z)]$ در نظر بگیریم. اگر توصیفی صریح
+  از~$g$ داشته باشیم، می‌توانیم نمایه‌ی~$k$ برای~$g$ را تعیین کنیم. همراه
+  با توصیفی صریح از~$T$ و برهانی مؤثر بر
+  بازنمایی‌پذیریِ~$T$ در~$\Th{T}$ به‌صورت یک !!a{formula} مانند~$!T$، داریم
+  که $G$ را می‌توان به‌طور مؤثر از شمارش محاسبه‌پذیرِ
+  $\Th{T}$ یافت.
+\end{proof}
+
+به یاد داشته باشید که $\lexists[z][!T(\num{e}, \num{k}, z)]$ «می‌گوید که»
+$\cfind{e}(k)\fdefined$. در نتیجه، $\lexists[z][!T(\num{k},
+\num{k}, z)]$ «می‌گوید که» $g(k) = \cfind{k}(k)\fdefined$، یا اینکه
+$g$ بر خود متوقف می‌شود. پس به بیان دیگر، $g$ در جست‌وجوی برهانی
+در~$\Th{T}$ برای فرمولی است که می‌گوید «$g$ بر خود متوقف نمی‌شود» و
+اگر چنین برهانی وجود داشته باشد متوقف می‌شود، اما اگر وجود نداشته باشد متوقف نمی‌شود.
+
+\end{document}

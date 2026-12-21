@@ -1,4 +1,4 @@
-% اصطلاحات ترجمهٔ فارسی. این پرونده پس از open-logic-config.sty خودِ پروژه
+% اصطلاحات ترجمه‌ی فارسی. این پرونده پس از open-logic-config.sty خودِ پروژه
 % خوانده می‌شود و تنها آنچه را که تفاوت دارد در بر دارد.
 \settexttoken{element}{عضو}{اعضا}
 \settexttoken{formula}{فرمول}{فرمول‌ها}
@@ -64,20 +64,10 @@
 \settexttoken{parameter}{پارامتر}{پارامترها}
 \settexttoken{relational model}{مدل رابطه‌ای}{مدل‌های رابطه‌ای}
 
-% فارسی حرف تعریف نامعین ندارد: !!a{element} همان !!{element} است.
+% فارسی حرف تعریف نامعین و حروف بزرگ ندارد: !!a{element} و !!A{element} و !!^{element} همان !!{element} است.
 \makeatletter
 \RenewDocumentCommand \@printtoken { t^ ta m !ts } {%
-  \IfBooleanTF {#1}%
-    {\IfBooleanTF {#2}%
-      {\ifcsstring{TOK@A@#3}{}%
-        {\IfBooleanTF {#4}{\printtoken{P}{#3}}{\printtoken{S}{#3}}}%
-        {\Article{#3}~\IfBooleanTF {#4}{\printtoken{p}{#3}}{\printtoken{s}{#3}}}}%
-      {\IfBooleanTF {#4}{\printtoken{P}{#3}}{\printtoken{S}{#3}}}}%
-    {\IfBooleanTF {#2}%
-      {\ifcsstring{TOK@a@#3}{}{}{\article{#3}~}}%
-      {}%
-     \IfBooleanTF {#4}{\printtoken{p}{#3}}{\printtoken{s}{#3}}}%
-}
+  \IfBooleanTF {#4}{\printtoken{p}{#3}}{\printtoken{s}{#3}}}
 \makeatother
 
 % واژه‌هایی که در قاعده‌ها و برهان‌های موردی می‌آیند
@@ -97,10 +87,13 @@
 \renewcommand\stagesinf{\emph{مرحله‌ها به بی‌نهایت می‌رسند}}
 \renewcommand\limofsize{\emph{محدودیتِ اندازه}}
 \renewcommand\stagesinex{\emph{مرحله‌ها پایان‌ناپذیرند}}
-\renewcommand\stagescofin{\emph{مرحله‌ای پس از هر خانوادهٔ مرحله با شاخص‌های یک مجموعه هست}}
+\renewcommand\stagescofin{\emph{مرحله‌ای پس از هر خانواده‌ی مرحله با شاخص‌های یک مجموعه هست}}
 
 % نام منطق‌ها در سرصفحه تغییر نمی‌کند (G2i، نه G2I)
 \AddToNoCaseChangeList{\Log}
 
 % حروف‌چینی: اندکی انعطاف در سطرها
 \setlength{\emergencystretch}{3em}
+
+% نماد تعریف \coloneq در mathpazo تعریف نشده است و کتاب نظریه‌ی مجموعه‌ها (\defis) آن را به کار می‌برد
+\providecommand*{\coloneq}{\mathrel{\mathop:}=}

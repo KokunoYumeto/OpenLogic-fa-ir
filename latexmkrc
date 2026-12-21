@@ -4,7 +4,7 @@ $pdf_mode = 4;
 # نام زبان به نام PDF افزوده می‌شود: open-logic-complete-fa.pdf
 $jobname = '%A-fa';
 
-# واژه‌نامهٔ کتاب‌های درسی
+# واژه‌نامه‌ی کتاب‌های درسی
 # Glossary: makeindex reads a copy of the .glo with the page numbers plain (right-to-left books write
 # them as \babelsublr{N}); the group headings it writes get plain labels g1, g2, ..., because for a key
 # outside ASCII it writes the first byte of the first letter (the index style does not print them)

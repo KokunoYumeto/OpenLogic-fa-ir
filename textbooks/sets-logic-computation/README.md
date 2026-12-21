@@ -2,27 +2,27 @@
 
 [![مجموعه‌ها، منطق، محاسبه](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/slc-fa.png)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/slc-screen-fa.pdf)
 
-_مجموعه‌ها، منطق، محاسبه_ ترجمهٔ فارسی کتاب
+_مجموعه‌ها، منطق، محاسبه_ ترجمه‌ی فارسی کتاب
 _[Sets, Logic, Computation](https://slc.openlogicproject.org/)_، کتاب درسی
-مقدماتی فرامنطق اثر ریچارد زک است. این کتاب نظریهٔ ساده‌انگارانهٔ مجموعه‌ها،
-منطق مرتبهٔ اول، حساب سکوئنت و استنتاج طبیعی، قضیه‌های تمامیت، فشردگی و
-لوونهایم–اسکولم، ماشین‌های تورینگ، و تصمیم‌ناپذیری مسئلهٔ توقف و منطق مرتبهٔ
+مقدماتی فرامنطق اثر ریچارد زک است. این کتاب نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها،
+منطق مرتبه‌ی اول، حساب سکوئنت و استنتاج طبیعی، قضیه‌های تمامیت، فشردگی و
+لوونهایم–اسکولم، ماشین‌های تورینگ، و تصمیم‌ناپذیری مسئله‌ی توقف و منطق مرتبه‌ی
 اول را پوشش می‌دهد. مخاطب آن دانشجویان کارشناسی با اندکی آشنایی با منطق صوری،
 مثلاً در سطح کتاب _[forall x](https://forallx.openlogicproject.org)_، هستند.
 
-- [نسخهٔ نمایشگر (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/slc-screen-fa.pdf)
-- [نسخهٔ چاپی (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/slc-print-fa.pdf)
+- [نسخه‌ی نمایشگر (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/slc-screen-fa.pdf)
+- [نسخه‌ی چاپی (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/slc-print-fa.pdf)
 - [جلد (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/slc-print-cover-fa.pdf)
 
 این ترجمه کار هوش مصنوعی است و هیچ انسانی آن را بازبینی نکرده است. پیشگفتار،
-خلاصهٔ فصل‌ها و واژه‌نامهٔ این کتاب را Gemini 4 Neon (Google) با تلاش بسیار
-بالا ترجمه کرده است؛ فصل‌ها همان فصل‌های [ترجمهٔ فارسی متن منطق
-باز](https://github.com/KokunoYumeto/OpenLogic-fa-ir/blob/main/README.md) (مجموعهٔ KokunoYumeto) هستند و نام مدل‌هایی که آن‌ها را
-ترجمه کرده‌اند در پروندهٔ README آن ترجمه آمده است.
+خلاصه‌ی فصل‌ها و واژه‌نامه‌ی این کتاب را Gemini 4 Neon (Google) با تلاش بسیار
+بالا ترجمه کرده است؛ فصل‌ها همان فصل‌های [ترجمه‌ی فارسی متن منطق
+باز](https://github.com/KokunoYumeto/OpenLogic-fa-ir/blob/main/README.md) (مجموعه‌ی KokunoYumeto) هستند و نام مدل‌هایی که آن‌ها را
+ترجمه کرده‌اند در پرونده‌ی README آن ترجمه آمده است.
 
-این پوشه تنها پرونده‌های LaTeX و تصویرهای ویژهٔ این کتاب را در بر دارد. باقی
+این پوشه تنها پرونده‌های LaTeX و تصویرهای ویژه‌ی این کتاب را در بر دارد. باقی
 مطالب در _[Open Logic Text](https://github.com/OpenLogicProject/OpenLogic/)_
-و ترجمهٔ فارسی آن قرار دارند.
+و ترجمه‌ی فارسی آن قرار دارند.
 
 برای ساخت:
 
@@ -31,10 +31,10 @@ _[Sets, Logic, Computation](https://slc.openlogicproject.org/)_، کتاب در�
   [عکس‌ها](https://github.com/OpenLogicProject/photos) در `assets/photos` و
   [چهره‌نگاره‌ها](https://github.com/OpenLogicProject/portraits) در
   `assets/portraits`.
-- ترجمهٔ فارسی را به نام `locale/fa` درون آن نسخه همسان‌سازی (clone) کنید.
+- ترجمه‌ی فارسی را به نام `locale/fa` درون آن نسخه همسان‌سازی (clone) کنید.
 - در `locale/fa/textbooks/sets-logic-computation/` دستور
   `latexmk -r ../../latexmkrc slc-screen.tex` یا به سادگی `make` را اجرا
-  کنید. به یک توزیع تازهٔ TeX با LuaLaTeX و latexmk نیاز است.
+  کنید. به یک توزیع تازه‌ی TeX با LuaLaTeX و latexmk نیاز است.
 
 با git:
 ```
@@ -48,8 +48,8 @@ cd fa/textbooks/sets-logic-computation
 latexmk -r ../../latexmkrc slc-screen.tex
 ```
 
-`slc-screen.tex` نسخهٔ رنگی برای خواندن روی نمایشگر (`slc-screen-fa.pdf`) و
-`slc-print.tex` نسخهٔ سیاه‌وسفید برای چاپ (`slc-print-fa.pdf`) را می‌سازد. هر
+`slc-screen.tex` نسخه‌ی رنگی برای خواندن روی نمایشگر (`slc-screen-fa.pdf`) و
+`slc-print.tex` نسخه‌ی سیاه‌وسفید برای چاپ (`slc-print-fa.pdf`) را می‌سازد. هر
 دو `slc.tex` را بار می‌کنند که خود کتاب را در بر دارد؛ آن نیز متن‌های ترجمه‌شده
 را از `locale/fa/content/` وارد می‌کند.
 
@@ -70,5 +70,5 @@ author:
 - Richard Zach
 - Open Logic Project
 description: |
-  ترجمهٔ فارسی انجام‌شده با هوش مصنوعی از Sets, Logic, Computation، کتاب درسی آزاد فرامنطق اثر ریچارد زک: نظریهٔ برهان و نظریهٔ مدل منطق مرتبهٔ اول، قضیهٔ تمامیت، محاسبه‌پذیری با ماشین‌های تورینگ و تصمیم‌ناپذیری منطق مرتبهٔ اول
+  ترجمه‌ی فارسی انجام‌شده با هوش مصنوعی از Sets, Logic, Computation، کتاب درسی آزاد فرامنطق اثر ریچارد زک: نظریه‌ی برهان و نظریه‌ی مدل منطق مرتبه‌ی اول، قضیه‌ی تمامیت، محاسبه‌پذیری با ماشین‌های تورینگ و تصمیم‌ناپذیری منطق مرتبه‌ی اول
 ---

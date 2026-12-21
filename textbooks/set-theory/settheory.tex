@@ -1,0 +1,347 @@
+% !TeX root = ./settheory-screen.tex
+% settheory.tex
+%
+% driver file settheory.tex to produce text
+
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{خلاصه}\addcontentsline{toc}{section}{خلاصه}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
+
+\problemsperchapter
+
+\allowdisplaybreaks
+
+\frontmatter
+
+\OLPfrontmatter
+
+\input{include/preface}
+
+\mainmatter
+
+\part{پیش‌درآمد}
+
+\olchapter{his}{set}{تاریخ و اسطوره‌شناسی}
+
+برای درک اهمیت فلسفی نظریه‌ی مجموعه‌ها، سودمند خواهد بود
+تصوری داشته باشیم از اینکه اصلاً چرا نظریه‌ی مجموعه‌ها پدید آمد. برای درک
+این موضوع، سودمند است اندکی به تاریخ و
+اسطوره‌شناسی ریاضیات بیندیشیم. پس پیش از آنکه اصلاً به بحث درباره‌ی نظریه‌ی
+مجموعه‌ها بپردازیم، با یک «تاریخ» بسیار کوتاه آغاز می‌کنیم. اما این واژه را
+در گیومه‌ی تردید می‌گذاریم، زیرا بسیار کوتاه، به‌شدت گزینشی،
+و تا حدی بحث‌برانگیز است.
+
+\olimport*[history/set-theory]{infinitesimals}
+\olimport*[history/set-theory]{limits}
+\olimport*[history/set-theory]{pathologies}
+\olimport*[history/set-theory]{mythology}
+
+\section{نقشه‌ی راه}
+
+بخشی از درسِ بخش پیشین این است که تاریخ
+ریاضیات تا حد زیادی به‌دست فاتحان نوشته شده است. آن‌ها انگیزه‌ها و مقاصد
+خود را داشتند؛ انگیزه‌های فلسفی و ریاضی. مطالعه‌ی جدیِ
+تاریخ ریاضیات به‌جد دشوار (و ارزشمند) است، و
+جغد مینروا تنها هنگام غروب پرواز می‌کند.
+
+با همه‌ی این‌ها، تردیدناپذیر است که نتایج «نامتعارف»
+مستلزم پدیدآمدن ابزارهای ریاضی تازه‌ی شگفت‌انگیز و
+بازاندیشی در معیارهای استحکام ریاضی بودند. برای نمونه، آن‌ها
+ایجاب می‌کردند که پیوستار («خط حقیقی») را به شیوه‌ای خاص
+بینگاریم، و تابع‌ها را به‌منزله‌ی نگاشت‌های نقطه‌به‌نقطه در نظر بگیریم. و در
+پایان، بسط کامل همه‌ی این ابزارها مستلزم بسط مستحکم
+نظریه‌ی مجموعه‌ها بود. ادامه‌ی این کتاب بخشی از
+این روند را توضیح خواهد داد.
+
+\Olref[sfr][][]{part} نسخه‌ای از نظریه‌ی \emph{ساده‌انگارانه‌ی} مجموعه‌ها را
+ارائه خواهد کرد که به‌آسانی برای بسط همه‌ی ریاضیاتی که
+هم‌اکنون توصیف شد بسنده است. این کار قدری زمان خواهد برد. اما تا پایان
+\olref[sfr][][]{part} در جایگاهی خواهیم بود که درک کنیم چگونه
+اعداد حقیقی را به‌عنوان مجموعه‌هایی خاص در نظر بگیریم، و چگونه تابع‌های روی
+آن‌ها---از جمله منحنی‌های پُرکننده‌ی فضا---را به‌عنوان مجموعه‌هایی \emph{دیگر} بینگاریم.
+
+اما \emph{ساده‌انگاریِ} این نظریه‌ی مجموعه‌ها در
+\olref[sth][][]{part} آشکار خواهد شد، هنگامی که با پارادوکس‌های نظریه‌ی مجموعه‌ها و
+نیاز ملموس به توصیف دقیق‌ترِ امور روبه‌رو شویم. در این نقطه،
+باید بررسی اصل‌موضوعیِ مجموعه‌ها را پیش ببریم، که با استفاده از آن می‌توانیم
+همه‌ی نتایج ساده‌انگارانه‌ی خود را بازیابی کنیم، در حالی که (امیدوارانه)
+از پارادوکس‌ها پرهیز می‌کنیم. (جغد استحکام ریاضی نیز تنها هنگام
+غروب پرواز می‌کند.)
+
+\OLEndChapterHook
+
+\olpart{sfr}{نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها}
+
+\section*{مقدمه‌ای بر \Olref[sfr][][]{part}}
+
+در \olref[sfr][][]{part}، مجموعه‌ها را به شیوه‌ای ساده‌انگارانه و غیرصوری
+بررسی خواهیم کرد. \Olref[sfr][set][]{chap} این ایده‌ی پایه را معرفی خواهد کرد که مجموعه‌ها
+گردایه‌هایی هستند که به‌طور گسترشی در نظر گرفته می‌شوند، و چند عمل بسیار
+ابتدایی را معرفی خواهد کرد. سپس \zcref[range]{sfr:rel::chap,sfr:fun::chap}
+توضیح خواهند داد که نظریه‌ی مجموعه‌ها چگونه به ما اجازه می‌دهد درباره‌ی رابطه‌ها و
+(ازاین‌رو) تابع‌ها سخن بگوییم.
+
+آنگاه \zcref[S,range]{sfr:siz::chap,sfr:infinite::chap} برخی از
+دستاوردهای آغازین نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها را بررسی خواهند کرد. در
+\olref[sfr][siz][]{chap}، بررسی می‌کنیم که چگونه می‌توان مجموعه‌ها را از حیث
+اندازه‌شان مقایسه کرد. در \olref[sfr][arith][]{chap}، بررسی می‌کنیم که چگونه
+می‌توان اعداد صحیح، گویا و حقیقی را به نظریه‌ی مجموعه‌ها به‌اضافه‌ی
+حساب پایه کاهش داد. در \olref[sfr][infinite][]{chap}، بررسی می‌کنیم که چگونه
+می‌توان حساب پایه را در درون نظریه‌ی مجموعه‌ها پیاده‌سازی کرد.
+
+تکرار می‌کنیم که همه‌ی این‌ها \emph{به‌طور ساده‌انگارانه} انجام خواهد شد. اما هر آنچه
+در \olref[sfr][][]{part} انجام می‌دهیم می‌تواند کاملاً مستحکم و دقیق در
+نظریه‌ی صوری مجموعه‌ها که در \olref[sth][][]{part} معرفی می‌کنیم، انجام شود.
+
+\olchapter{sfr}{set}{آغاز کار}
+
+\olimport*[sets-functions-relations/sets]{basics}
+\olimport*[sets-functions-relations/sets]{subsets}
+\olimport*[sets-functions-relations/sets]{important-sets}
+\olimport*[sets-functions-relations/sets]{unions-and-intersections}
+\olimport*[sets-functions-relations/sets]{pairs-and-products}
+\olimport*[sets-functions-relations/sets]{russells-paradox}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{rel}{رابطه‌ها}
+
+\olimport*[sets-functions-relations/relations]{relations-as-sets}
+\olimport*[sets-functions-relations/relations]{reflections}
+\olimport*[sets-functions-relations/relations]{special-properties}
+\olimport*[sets-functions-relations/relations]{equivalence-relations}
+\olimport*[sets-functions-relations/relations]{orders}
+\olimport*[sets-functions-relations/relations]{operations}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{fun}{تابع‌ها}
+
+\olimport*[sets-functions-relations/functions]{function-basics}
+\olimport*[sets-functions-relations/functions]{function-kinds}
+\olimport*[sets-functions-relations/functions]{functions-relations}
+\olimport*[sets-functions-relations/functions]{inverses}
+\olimport*[sets-functions-relations/functions]{composition}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{siz}{اندازه‌ی مجموعه‌ها}
+
+\olimport*[sets-functions-relations/size-of-sets]{introduction}
+\olimport*[sets-functions-relations/size-of-sets]{enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{zig-zag}
+\olimport*[sets-functions-relations/size-of-sets]{pairing}
+\olimport*[sets-functions-relations/size-of-sets]{non-enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{reduction-alt}
+\olimport*[sets-functions-relations/size-of-sets]{equinumerous-sets}
+\olimport*[sets-functions-relations/size-of-sets]{comparing-size}
+\olimport*[sets-functions-relations/size-of-sets]{schroder-bernstein}
+\olimport*[history/set-theory]{cantor-plane}
+\olimport*[history/set-theory]{hilbert-curve}
+
+\OLEndChapterHook
+
+\olsetchapter{nosection}
+\chapter{حسابی‌سازی}
+
+در \olref[his][set][]{chap}، بخشی از زمینه‌ی تاریخی
+را درباره‌ی اینکه اصلاً \emph{چرا} نظریه‌ی مجموعه‌ها داریم بررسی کردیم.
+سپس \zcref[range]{sfr:set::chap,sfr:siz::chap} برخی از
+اصول نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها را مرور کردند. پس اکنون،
+به‌طور ساده‌انگارانه، درک می‌کنیم که چگونه رابطه‌ها و تابع‌ها را بسازیم و
+اندازه‌ی مجموعه‌ها را مقایسه کنیم، و \emph{چیزهایی از این دست}.
+
+با داشتن این اندوخته، می‌توانیم به سراغ برخی از دستاوردهای آغازین
+نظریه‌ی مجموعه‌ها برویم، یعنی کاهش‌دادن (به یک معنا) بخش‌های بزرگی
+از ریاضیات به نظریه‌ی مجموعه‌ها و حساب. هدف این
+فصل همین است.
+
+\olimport*[sets-functions-relations/arithmetization]{arithmetization}
+
+\chapter{مجموعه‌های نامتناهی}
+
+در فصل پیشین، نشان دادیم که چگونه می‌توان مجموعه‌ای از
+چیزها---اعداد صحیح، گویا و حقیقی---را با فرض قدری نظریه‌ی ساده‌انگارانه‌ی
+مجموعه‌ها و اعداد طبیعی ساخت. پرسش این فصل این است: آیا
+می‌توانیم \emph{خودِ} مجموعه‌ی اعداد طبیعی را با استفاده از نظریه‌ی
+مجموعه‌ها بسازیم؟
+
+\olimport*[sets-functions-relations/infinite]{infinite}
+\olresetchapter
+
+\OLEndPartHook
+
+\olpart{sth}{تصور تکراری}
+
+\section*{مقدمه‌ای بر \Olref[sth][][]{part}}
+
+\Olref[sfr][][]{part} مجموعه‌ها را به شیوه‌ای ساده‌انگارانه و غیرصوری بررسی کرد.
+اکنون زمان آن رسیده که این را دقیق‌تر کنیم و نظریه‌ای صوری از مجموعه‌ها ارائه دهیم.
+هدف \olref[sth][][]{part} همین است.
+
+نظریه‌ی صوری ما نظریه‌ای مرتبه‌ی اول با تنها یک محمول دوموضعی،
+یعنی $\in$، است. چند اصل موضوع وضع خواهیم کرد که بر
+رفتار رابطه‌ی عضویت حاکم‌اند. با این حال، این
+اصول موضوع را تنها هنگامی که به آن‌ها نیاز داریم معرفی می‌کنیم، و هم‌زمان که
+با آن‌ها روبه‌رو می‌شویم بررسی می‌کنیم که چگونه می‌توان آن‌ها را توجیه کرد. در نتیجه، اصول موضوع خود را
+\emph{در سراسر} فصل‌های پیشِ رو معرفی خواهیم کرد.
+
+با این همه، شاید برای خواننده سودمند باشد که فهرستی از همه‌ی
+اصول موضوع را در یک جا داشته باشد. پس، در اینجا \emph{همه‌ی} اصول موضوعی که در
+\olref[sth][][]{part} بررسی خواهیم کرد آمده است. همانند \olref[sfr][][]{part}،
+انتخاب حروف کوچک و بزرگ صرفاً بر پایه‌ی
+خوانایی است:
+
+\begin{defish}
+\emph{گسترش.}
+\[\forall A \forall B(\forall x(x \in A \liff x \in B) \lif A = B)\]
+\end{defish}
+
+\begin{defish}
+\emph{اجتماع.}
+\[
+\forall A \exists U \forall x(x \in U \liff (\exists b \in A)x \in b),
+\]
+یعنی، $\bigcup A$ برای هر مجموعه‌ی~$A$ وجود دارد.
+\end{defish}
+
+\begin{defish}
+\emph{زوج‌ها.}
+\[
+\forall a \forall b \exists P \forall x (x \in P \liff
+(x = a \lor x = b)),
+\]
+یعنی، $\{a, b\}$ برای هر $a$ و~$b$ وجود دارد.
+\end{defish}
+
+\begin{defish}
+\emph{مجموعه‌های توان.}
+\[
+\forall A \exists P \forall x(x \in P \liff (\forall z \in x)z \in A),
+\]
+یعنی، $\Pow{A}$ برای هر مجموعه‌ی~$A$ وجود دارد.
+\end{defish}
+
+\begin{defish}
+\emph{نامتناهی.}
+\begin{multline*}
+\exists I((\exists o \in I)\forall x(x \notin o) \land {}\\
+(\forall x \in I)(\exists s \in I)\forall z(z \in s \liff (z \in x \lor z = x))),
+\end{multline*}
+یعنی، مجموعه‌ای وجود دارد که $\emptyset$ را به‌عنوان یک !!a{element} در بر دارد و
+نسبت به $x \mapsto x \cup \{x\}$ بسته است.
+\end{defish}
+
+\begin{defish}
+\emph{خوش‌بنیادی.}
+\[
+\forall A(\forall x\, x \notin A \lor (\exists b \in A)(\forall x \in A)x \notin b),
+\]
+یعنی، $A = \emptyset$ یا $(\exists b \in A)A\cap b = \emptyset$.
+\end{defish}
+
+\begin{defish}
+\emph{خوش‌ترتیبی.}
+برای هر مجموعه‌ی $A$، رابطه‌ای وجود دارد که $A$ را خوش‌ترتیب می‌کند.
+(نوشتن این یکی در منطق مرتبه‌ی اول آن‌قدر دردسرساز است که زحمتش را به خود نمی‌دهیم.)
+\end{defish}
+
+\begin{defish}
+\emph{شِمای تصریح.}
+برای هر فرمول $\phi(x)$ که شامل~«$S$» نباشد:
+\[
+\forall A \exists S \forall x(x \in S \liff (\phi(x) \land x \in A)),
+\]
+یعنی، $\Setabs{x \in A}{\phi(x)}$ برای هر مجموعه‌ی~$A$ وجود دارد.
+\end{defish}
+
+\begin{defish}
+\emph{شِمای جای‌گذاری.} برای هر فرمول $\phi(x, y)$ که شامل~«$B$» نباشد:
+\[
+\forall A((\forall x \in A)\lexists![y][\phi(x,y)] \lif \exists B \forall y (y \in B \liff (\exists x \in A)\phi(x,y))),
+\]
+یعنی، $\Setabs{y}{(\exists x \in A)\phi(x,y)}$ برای هر $A$ وجود دارد، اگر $\phi$ «تابعی» باشد.
+\end{defish}
+
+در هر دو شِما، فرمول‌ها ممکن است شامل پارامترها باشند. در واقع،
+در سراسر \olref[sth][][]{part}، از این قرارداد پیروی می‌کنیم که هر
+فرمولی می‌تواند شامل پارامترها باشد. (برای یادآوری اینکه
+گفتنِ اینکه یک فرمول می‌تواند شامل پارامترها باشد چه معنایی دارد،
+\olref[sfr][infinite][induction]{sec} را ببینید.)
+
+\begin{description}
+\item[$\Zminus$] شامل گسترش، اجتماع، زوج‌ها، مجموعه‌های توان، نامتناهی و تصریح است.
+\item[$\Z$] شامل $\Zminus$ به‌اضافه‌ی خوش‌بنیادی است.
+\item[$\ZFminus$] شامل $\Z$ به‌اضافه‌ی جای‌گذاری است.
+\item[$\ZF$] شامل $\ZFminus$ به‌اضافه‌ی خوش‌بنیادی است.
+\item[$\ZFC$] شامل $\ZF$ به‌اضافه‌ی خوش‌ترتیبی است.
+\end{description}
+
+\olimport*[set-theory/story]{story}
+
+\chapter{گام‌هایی به سوی~$\Z$}
+
+در فصل پیشین، تصور تکراری از
+مجموعه را بررسی کردیم. در این فصل، خواهیم کوشید بیشتر اصول موضوع
+نظریه‌ی مجموعه‌های زرملو، یعنی~$\Z$، را استخراج کنیم. این رویکرد \emph{کاملاً}
+برگرفته از \citet{Boolos1971}، \citet{Scott1974}، و
+\citet{Shoenfield:AST} است.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/z]{z}
+\olresetchapter
+
+\olimport*[set-theory/ordinals]{ordinals}
+
+\olimport*[set-theory/spine]{spine}
+
+\olimport*[set-theory/replacement]{replacement}
+
+\olimport*[set-theory/ord-arithmetic]{ord-arithmetic}
+
+\olimport*[set-theory/cardinals]{cardinals}
+
+\chapter{حساب کاردینال‌ها}
+
+در \olref[sth][cardinals][]{chap}، نظریه‌ای برای کاردینال‌ها بسط دادیم.
+گام بعدی ما طرح کلیِ نظریه‌ای برای حساب کاردینال‌هاست. این
+فصل به‌اختصار برخی از واقعیت‌های مقدماتی را خلاصه می‌کند، و سپس
+به برخی از دشواری‌ها اشاره می‌کند، که از قضا شگفت‌انگیز
+و از نظر فلسفی غنی از آب درمی‌آیند.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/card-arithmetic]{card-arithmetic}
+\olresetchapter
+
+\olimport*[set-theory/choice]{choice}
+
+\stopproblems
+\def\ifproblems#1{}
+
+\appendix
+\part*{پیوست}\addcontentsline{toc}{part}{پیوست}
+\def\figurename{شکل}
+\setlength{\olphotowidth}{.45\textwidth}
+
+\chapter{زندگی‌نامه‌ها}
+
+\olimport*[history/biographies]{georg-cantor}
+
+\olimport*[history/biographies]{kurt-goedel}
+
+\olimport*[history/biographies]{bertrand-russell}
+
+\olimport*[history/biographies]{alfred-tarski}
+
+\olimport*[history/biographies]{ernst-zermelo}
+
+\backmatter
+
+\clearpage
+
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic}
+
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "برای استناد به این ترجمه، Open Logic Project را به عنوان نویسنده و نسخهٔ به‌کاررفته را ذکر کنید."
+message: "برای استناد به این ترجمه، Open Logic Project را به عنوان نویسنده و نسخه‌ی به‌کاررفته را ذکر کنید."
 title: "متن منطق باز به فارسی"
 type: software
 authors:
@@ -7,7 +7,7 @@ authors:
 repository-code: "https://github.com/KokunoYumeto/OpenLogic-fa-ir"
 license: CC-BY-4.0
 abstract: >-
-  ترجمهٔ فارسی Open Logic Text، در ساختار ترجمه‌های OpenLogic. ترجمه، بازبینی و حروف‌چینی کار هوش مصنوعی است و هیچ انسانی آن را بازبینی نکرده است.
+  ترجمه‌ی فارسی Open Logic Text، در ساختار ترجمه‌های OpenLogic. ترجمه، بازبینی و حروف‌چینی کار هوش مصنوعی است و هیچ انسانی آن را بازبینی نکرده است.
 preferred-citation:
   type: book
   title: "متن منطق باز به فارسی"

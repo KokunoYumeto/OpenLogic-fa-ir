@@ -698,7 +698,7 @@ Stages-keep-going	مرحله‌ها ادامه می‌یابند
 Stages-hit-infinity	مرحله‌ها به بی‌نهایت می‌رسند
 Limitation-of-size	محدودیتِ اندازه
 Stages-are-inexhaustible	مرحله‌ها پایان‌ناپذیرند
-Stages-are-super-cofinal	مرحله‌ای پس از هر خانوادهٔ مرحله با شاخص‌های یک مجموعه هست
+Stages-are-super-cofinal	مرحله‌ای پس از هر خانواده‌ی مرحله با شاخص‌های یک مجموعه هست
 is atomic	$#3$ اتمی است:
 exercise.	مسئله.
 equation	معادله
