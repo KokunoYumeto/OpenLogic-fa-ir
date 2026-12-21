@@ -1,0 +1,47 @@
+{
+  "schema": "openlogic-farsi-script-editions-v2",
+  "authority": "user_expansion_2026-09-04_and_exact_accepted_fa_IR_source",
+  "unit_scope": 722,
+  "editions": [
+    {
+      "id": "openlogic-fa-ir-perso-arabic",
+      "script": "Perso-Arabic",
+      "direction": "rtl",
+      "role": "authoritative_reader",
+      "state": "standalone_integration_and_QA_in_progress"
+    },
+    {
+      "id": "openlogic-fa-ir-latin",
+      "script": "Latin",
+      "direction": "ltr",
+      "role": "deterministic_transliteration_companion_not_an_independent_translation",
+      "state": "graphemic_full_source_preflight_pass_reader_profile_contract_frozen_generation_not_started",
+      "source_binding": "exact accepted 722-unit fa-IR source",
+      "variants": [
+        {
+          "id": "openlogic-fa-ir-latin-graphemic-audit",
+          "profile": "ol-pa-graphemic-latin-v1",
+          "profile_path": "evidence/FARSI_LATIN_PROFILE.json",
+          "purpose": "deterministic searchable audit projection",
+          "vowel_policy": "Never supply a vowel absent from the Perso-Arabic source; the exact source-span ledger is inverse authority.",
+          "state": "744_file_in_memory_preflight_pass_no_tree_or_pdf_generated"
+        },
+        {
+          "id": "openlogic-fa-ir-latin-reader",
+          "profile": "ol-fa-reader-latin-v1",
+          "profile_path": "evidence/FARSI_LATIN_READER_PROFILE.json",
+          "purpose": "reader-facing pronunciation-resolved transcription",
+          "vowel_policy": "Resolve short vowels, Ezafe, homographs, and contextual letter roles from explicit lexical and morphosyntactic evidence before rendering; unresolved readings fail closed.",
+          "state": "profile_contract_only_pronunciation_authority_not_yet_complete"
+        }
+      ]
+    }
+  ],
+  "protected_objects": ["formula", "TeX_control_sequence", "citation", "doi", "url", "hash", "identifier"],
+  "required_QA": ["source binding", "protected-object byte parity", "Unicode normalization", "roundtrip ambiguity accounting", "reader-pronunciation provenance", "unresolved-reading fail-closed behavior", "link and destination validation", "full-PDF visual inspection", "deterministic replay"],
+  "additional_script_admission": {
+    "automatic": false,
+    "required": ["attested deterministic mapping", "identified reader role", "complete 722-unit generation", "source/formula parity", "deterministic replay"],
+    "explicit_non_output": "No Urdu-language, Tajik-Cyrillic, or unattested historical-script standard-Farsi edition is implied by numeral or script similarity."
+  }
+}

@@ -1,0 +1,940 @@
+english (normalized)	agreement among recorded choices	choices	each choice <= its sources (status)	reading(s) in the published edition and its locale (S01 S02 S14 S15 S16)	other renderings found in the text or marked for replacement <= source
+height	one reading	1	ارتفاع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	ارتفاع	
+hp	one reading	1	hp <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	hp	
+depth	one reading	1	عمق <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	عمق	
+language	one reading	1	زبان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	زبان	زبان‌ها <= S03 (found in the 722 units before the revision (21 uses), not the decided rendering)
+formula	one reading	1	فرمول <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)); S16 (SLC textbook (main))	فرمول	فرمول‌ها <= S03 (found in the 722 units before the revision (481 uses), not the decided rendering)
+subformula	orthographic variants only (ZWNJ, kashida, hamza-ezafe or hyphen)	2	زیر‌فرمول <= S01 (current register (main)); S02 (edition register a699128f); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)) || زیرفرمول <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S16 (SLC textbook (main)); S17 (Gemini: confirmed in min/fa/content)	زیرفرمول | زیر‌فرمول	زیر-فرمول <= S03 (found in the 722 units before the revision (32 uses), not the decided rendering) || زیر‌فرمول <= S03 (found in the 722 units before the revision (44 uses), not the decided rendering) || زیر‌فرمول‌ها <= S03 (found in the 722 units before the revision (23 uses), not the decided rendering)
+sentence	one reading	1	جمله <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	جمله	جمله‌ها <= S03 (found in the 722 units before the revision (361 uses), not the decided rendering)
+variable	one reading	1	متغیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	متغیر	متغیرها <= S03 (found in the 722 units before the revision (211 uses), not the decided rendering)
+propositional variable	one reading	1	متغیر گزاره‌ای <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	متغیر گزاره‌ای	متغیرهای گزاره‌ای <= S03 (found in the 722 units before the revision (15 uses), not the decided rendering)
+constant symbol	one reading	1	ثابت <= S01 (current register (main)); S02 (edition register a699128f)	ثابت	
+predicate symbol	one reading	1	محمول <= S01 (current register (main)); S02 (edition register a699128f)	محمول	
+function symbol	one reading	1	تابع <= S01 (current register (main)); S02 (edition register a699128f)	تابع	
+logical operator	one reading	1	عملگر <= S01 (current register (main)); S02 (edition register a699128f)	عملگر	
+main operator	one reading	1	عملگر اصلی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	عملگر اصلی	عملگرهای اصلی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+free for	one reading	1	آزاد برای جانشانی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	آزاد برای جانشانی	
+identity predicate	one reading	1	همانی <= S01 (current register (main)); S02 (edition register a699128f)	همانی	
+conditional	one reading	1	شرطی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	شرطی	شرطی‌ها <= S03 (found in the 722 units before the revision (35 uses), not the decided rendering)
+biconditional	one reading	1	دوشرطی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	دوشرطی	
+falsity	one reading	1	کذب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	کذب	
+truth	one reading	1	صدق <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	صدق	صدق‌ها <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+structure	one reading	1	ساختار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)); S16 (SLC textbook (main))	ساختار	ساختارها <= S03 (found in the 722 units before the revision (122 uses), not the decided rendering)
+valuation	one reading	1	ارزش‌گذاری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	ارزش‌گذاری	ارزش‌گذاری‌ها <= S03 (found in the 722 units before the revision (10 uses), not the decided rendering)
+domain	one reading	1	دامنه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	دامنه	دامنه‌ها <= S03 (found in the 722 units before the revision (18 uses), not the decided rendering) || دامنه‌ی <= S03 (found in the 722 units before the revision (167 uses), not the decided rendering)
+value	one reading	1	ارزش <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	ارزش	ارزش‌ها <= S03 (found in the 722 units before the revision (56 uses), not the decided rendering) || مقدار <= S03 (found in the 722 units before the revision (163 uses), not the decided rendering)
+derivation	RECORDS DIFFER	2	اشتقاق <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)); S17 (Gemini: confirmed in min/fa/content) || برهان <= S01 (current register (main)); S02 (edition register a699128f)	اشتقاق | برهان	اشتقاق‌ها <= S03 (found in the 722 units before the revision (120 uses), not the decided rendering)
+derive	RECORDS DIFFER	2	اشتقاق <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)) || اثبات <= S01 (current register (main)); S02 (edition register a699128f)	اثبات | اشتقاق	
+derivable	RECORDS DIFFER	2	اشتقاق‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)) || اثبات‌پذیر <= S01 (current register (main)); S02 (edition register a699128f)	اثبات‌پذیر | اشتقاق‌پذیر	
+derivability	one reading	1	اشتقاق‌پذیری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)); S17 (Gemini: confirmed in min/fa/content)	اشتقاق‌پذیری	
+non-derivability	one reading	1	اشتقاق‌ناپذیری <= S01 (current register (main)); S02 (edition register a699128f)	اشتقاق‌ناپذیری	
+deriving	one reading	1	اثبات <= S01 (current register (main)); S02 (edition register a699128f)	اثبات	
+introduction	one reading	1	معرفی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	معرفی	
+elimination	one reading	1	حذف <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	حذف	
+tableau	one reading	1	تابلو <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)); S20 (olp2web (not used in any Persian release))	تابلو	تابلوها <= S03 (found in the 722 units before the revision (60 uses), not the decided rendering)
+signed formula	one reading	1	فرمول علامت‌دار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	فرمول علامت‌دار	فرمول نشاندار <= S03 (found in the 722 units before the revision (9 uses), not the decided rendering) || فرمول‌های علامت‌دار <= S03 (found in the 722 units before the revision (31 uses), not the decided rendering)
+complete	one reading	1	کامل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	کامل	تمامیت <= S03 (found in the 722 units before the revision (188 uses), not the decided rendering)
+axiomatizable	one reading	1	اصل‌موضوعی‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	اصل‌موضوعی‌پذیر	
+axiomatized	one reading	1	اصل‌بندی‌شده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	اصل‌بندی‌شده	
+axiomatizability	one reading	1	اصل‌موضوعی‌پذیری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	اصل‌موضوعی‌پذیری	
+represents	one reading	1	بازنمایی می‌کند <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	بازنمایی می‌کند	بازنمایی می‌کنند <= S03 (found in the 722 units before the revision (12 uses), not the decided rendering)
+discharge	one reading	1	رفع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	رفع	
+discharged	one reading	1	رفع‌شده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)); S16 (SLC textbook (main))	رفع‌شده	
+undischarged	one reading	1	رفع‌نشده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)); S16 (SLC textbook (main))	رفع‌نشده	
+enumerable	one reading	1	شمارا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	شمارا	
+non-enumerable	one reading	1	ناشمارا <= S01 (current register (main)); S02 (edition register a699128f)	ناشمارا	
+denumerable	one reading	1	شمارای نامتناهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	شمارای نامتناهی	
+element	one reading	1	عضو <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	عضو	اصول <= S03 (found in the 722 units before the revision (262 uses), not the decided rendering) || اعضا <= S03 (found in the 722 units before the revision (208 uses), not the decided rendering) || عناصر <= S03 (found in the 722 units before the revision (55 uses), not the decided rendering)
+injective	one reading	1	یک‌به‌یک <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)); S16 (SLC textbook (main))	یک‌به‌یک	
+injection	one reading	1	نگاشت یک‌به‌یک <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	نگاشت یک‌به‌یک	نگاشت‌های یک‌به‌یک <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+surjective	one reading	1	پوشا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)); S16 (SLC textbook (main))	پوشا	
+surjection	one reading	1	نگاشت پوشا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	نگاشت پوشا	نگاشت‌های پوشا <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+bijective	one reading	1	دوسویی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	دوسویی	
+bijection	one reading	1	تناظر دوسویی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)); S16 (SLC textbook (main))	تناظر دوسویی	تناظرهای دوسویی <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering)
+decidable	one reading	1	تصمیم‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	تصمیم‌پذیر	
+computably enumerable	one reading	1	محاسبه‌پذیرِ برشمردنی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	محاسبه‌پذیرِ برشمردنی	
+c.e.\@	one reading	1	م.ب. <= S01 (current register (main)); S02 (edition register a699128f)	م.ب.	
+parameter	one reading	1	پارامتر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	پارامتر	پارامترها <= S03 (found in the 722 units before the revision (7 uses), not the decided rendering)
+$\lambd$-define	one reading	1	با لامبدا تعریف می‌کند <= S01 (current register (main)); S02 (edition register a699128f)	با لامبدا تعریف می‌کند	
+$\lambd$-defined	one reading	1	تعریف‌شده با لامبدا <= S01 (current register (main)); S02 (edition register a699128f)	تعریف‌شده با لامبدا	
+$\lambd$-definable	one reading	1	تعریف‌پذیر با لامبدا <= S01 (current register (main)); S02 (edition register a699128f)	تعریف‌پذیر با لامبدا	
+basic law v	one reading	1	قانون اساسی پنجم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	قانون اساسی پنجم	
+cartesian product	one reading	1	ضرب دکارتی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ضرب دکارتی	حاصل‌ضرب دکارتی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+cauchy sequence	one reading	1	دنباله‌ی کوشی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	دنباله‌ی کوشی	
+church-rosser property	one reading	1	خاصیت چرچ--راسر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خاصیت چرچ--راسر	ویژگی چرچ--راسر <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+church-turing thesis	one reading	1	تز چرچ–تورینگ <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تز چرچ–تورینگ	تز چرچ--تورینگ <= S03 (found in the 722 units before the revision (18 uses), not the decided rendering)
+de bruijn index	one reading	1	نمایه‌ی دوبروین <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نمایه‌ی دوبروین	
+dedekind cut	one reading	1	برش ددکیند <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	برش ددکیند	
+fraenkel (mathematician)	one reading	1	فرانکل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرانکل	فرنکل <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+leibniz' law	one reading	1	قانون لایبنیتس <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	قانون لایبنیتس	
+level theory	one reading	1	نظریه‌ی ترازها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نظریه‌ی ترازها	
+polish notation	one reading	1	نمادگذاری لهستانی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نمادگذاری لهستانی	
+péter (rózsa)	one reading	1	پتر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پتر	پِتِر <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || پیتر <= S03 (found in the 722 units before the revision (15 uses), not the decided rendering)
+r-mingle	one reading	1	آر مینگل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	آر مینگل	R-Mingle <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+turing computable	one reading	1	تورینگ‌محاسبه‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تورینگ‌محاسبه‌پذیر	
+turing machine	one reading	1	ماشین تورینگ <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ماشین تورینگ	
+turing reducibility	one reading	1	کاهش‌پذیری تورینگ <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	کاهش‌پذیری تورینگ	
+a priori	one reading	1	پیشینی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پیشینی	
+abelian group	one reading	1	گروه آبلی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	گروه آبلی	
+absolute value	one reading	1	قدر مطلق <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	قدر مطلق	
+abstract logic	one reading	1	منطق انتزاعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق انتزاعی	
+abstraction	one reading	1	انتزاع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	انتزاع	
+access function	one reading	1	تابع دسترسی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تابع دسترسی	
+accessibility relation	one reading	1	رابطه‌ی دسترسی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رابطه‌ی دسترسی	رابطه‌ی دسترسی‌پذیری <= S03 (found in the 722 units before the revision (27 uses), not the decided rendering)
+accumulator	one reading	1	انباشتگر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	انباشتگر	
+active formula	one reading	1	فرمول فعال <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرمول فعال	
+additive inverse	one reading	1	معکوس جمعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	معکوس جمعی	وارون جمعی <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+admissibility	one reading	1	پذیرفتنی‌بودن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پذیرفتنی‌بودن	
+admissible	one reading	1	پذیرفتنی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پذیرفتنی	
+agglomeration	one reading	1	تجمیع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تجمیع	
+alethic	one reading	1	صدقی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	صدقی	
+analysis (mathematics)	one reading	1	آنالیز <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	آنالیز	تحلیل <= S03 (found in the 722 units before the revision (24 uses), not the decided rendering)
+analytic (philosophical)	one reading	1	تحلیلی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تحلیلی	
+antecedent	one reading	1	مقدم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مقدم	
+antecedent strengthening	one reading	1	تقویت مقدم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تقویت مقدم	
+antisymmetric	one reading	1	پادمتقارن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پادمتقارن	پادتقارن <= S03 (found in the 722 units before the revision (7 uses), not the decided rendering)
+application (lambda term)	one reading	1	کاربرد <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	کاربرد	
+argument (function)	one reading	1	آرگومان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	آرگومان	ورودی <= S03 (found in the 722 units before the revision (268 uses), not the decided rendering)
+arithmetical hierarchy	one reading	1	سلسله‌مراتب حسابی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سلسله‌مراتب حسابی	
+arithmetization	one reading	1	حسابی‌سازی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حسابی‌سازی	
+arity	one reading	1	تعداد موضع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعداد موضع	آریتی <= S03 (found in the 722 units before the revision (9 uses), not the decided rendering) || آریتیِ <= S03 (found in the 722 units before the revision (6 uses), not the decided rendering)
+assignment	one reading	1	انتساب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	انتساب	تخصیص <= S03 (found in the 722 units before the revision (49 uses), not the decided rendering) || گمارش <= S03 (found in the 722 units before the revision (73 uses), not the decided rendering)
+associative	one reading	1	شرکت‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شرکت‌پذیر	
+asymmetric	one reading	1	نامتقارن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نامتقارن	
+atomic	one reading	1	اتمی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اتمی	
+automorphism	one reading	1	خودریختی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خودریختی	
+axiom	one reading	1	اصل موضوع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S15 (locale (main)); S15 (locale (main)); S20 (olp2web (not used in any Persian release))	اصل موضوع	اصل موضوعه <= S03 (found in the 722 units before the revision (38 uses), not the decided rendering) || اصول موضوع <= S03 (found in the 722 units before the revision (165 uses), not the decided rendering)
+axiom of choice	one reading	1	اصل انتخاب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اصل انتخاب	
+axiom of infinity (principia)	one reading	1	اصل نامتناهی‌بودن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اصل نامتناهی‌بودن	اصل موضوعه‌ی نامتناهی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+axiom of infinity (set theory)	one reading	1	اصل وجود مجموعه‌ی نامتناهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اصل وجود مجموعه‌ی نامتناهی	اصل موضوعه‌ی نامتناهی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+axiom of reducibility	one reading	1	اصل کاهش‌پذیری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اصل کاهش‌پذیری	
+axiom schema	one reading	1	شِمای اصل موضوع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شِمای اصل موضوع	طرحواره‌ی اصل موضوع <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || طرح‌واره‌ی اصل موضوع <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+axiomatic	one reading	1	اصل‌موضوعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اصل‌موضوعی	
+axiomatization	one reading	1	اصل‌بندی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اصل‌بندی	اصل‌موضوعی‌سازی <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering) || اصل‌موضوع‌بندی <= S03 (found in the 722 units before the revision (6 uses), not the decided rendering)
+axiomatize	one reading	1	اصل‌بندی کردن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اصل‌بندی کردن	
+back-and-forth	one reading	1	پس‌وپیش <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پس‌وپیش	
+base case	one reading	1	حالت پایه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حالت پایه	
+beta reduction	one reading	1	کاهش بتا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	کاهش بتا	
+binary (function or predicate arity)	one reading	1	دوموضعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	دوموضعی	دوتایی <= S03 (found in the 722 units before the revision (22 uses), not the decided rendering) || دودویی <= S03 (found in the 722 units before the revision (12 uses), not the decided rendering)
+binary connective	one reading	1	رابط دوموضعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رابط دوموضعی	
+binary operation (algebra)	one reading	1	عمل دوتایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عمل دوتایی	
+binary operator	one reading	1	عملگر دودویی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عملگر دودویی	
+binary relation	one reading	1	رابطه‌ی دودویی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رابطه‌ی دودویی	رابطه‌ی دوتایی <= S03 (found in the 722 units before the revision (6 uses), not the decided rendering) || رابطه‌ی دوموضعی <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering)
+bisimilar	one reading	1	دوشبیه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	دوشبیه	
+bisimulation	one reading	1	دوشبیه‌سازی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	دوشبیه‌سازی	
+block (order)	one reading	1	بلوک <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بلوک	
+bound variable	one reading	1	متغیر مقید <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	متغیر مقید	
+bounded recursion	one reading	1	بازگشت کراندار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازگشت کراندار	
+bracketless term (local toy syntax)	one reading	1	ترم بی‌کروشه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترم بی‌کروشه	
+branch	one reading	1	شاخه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S20 (olp2web (not used in any Persian release))	شاخه	
+c.e.	one reading	1	م.ب. <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	م.ب.	
+calculus (analysis)	one reading	1	حساب دیفرانسیل و انتگرال <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حساب دیفرانسیل و انتگرال	
+canonical	one reading	1	کانونی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	کانونی	
+canonical model	one reading	1	مدل کانونی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مدل کانونی	
+cardinal	one reading	1	کاردینال <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	کاردینال	کاردینالی <= S03 (found in the 722 units before the revision (35 uses), not the decided rendering) || کاردینال‌ها <= S03 (found in the 722 units before the revision (37 uses), not the decided rendering)
+cardinal addition	one reading	1	جمع کاردینال‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جمع کاردینال‌ها	
+cardinal arithmetic	one reading	1	حساب کاردینال‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حساب کاردینال‌ها	حساب کاردینالی <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering)
+cardinal exponentiation	one reading	1	توان‌رسانی کاردینال‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	توان‌رسانی کاردینال‌ها	توان‌رسانی کاردینالی <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering)
+cardinal multiplication	one reading	1	ضرب کاردینال‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ضرب کاردینال‌ها	ضرب کاردینالی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+cardinality	one reading	1	اندازه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اندازه	توان مجموعه <= S03 (found in the 722 units before the revision (7 uses), not the decided rendering) || کاردینالیته <= S03 (found in the 722 units before the revision (10 uses), not the decided rendering)
+categorical	one reading	1	مقوله‌ای <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مقوله‌ای	
+categoricity	one reading	1	مقوله‌ای‌بودن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مقوله‌ای‌بودن	
+ceiling	one reading	1	سقف <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سقف	
+centered	one reading	1	مرکزدار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مرکزدار	
+characteristic formula	one reading	1	فرمول شاخص <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرمول شاخص	
+characteristic function	one reading	1	تابع مشخصه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تابع مشخصه	تابع مشخصه‌ی <= S03 (found in the 722 units before the revision (17 uses), not the decided rendering)
+choice function	one reading	1	تابع انتخاب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تابع انتخاب	
+choice set	one reading	1	مجموعه‌ی انتخاب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مجموعه‌ی انتخاب	
+class (set theory)	one reading	1	رده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رده	کلاس <= S03 (found in the 722 units before the revision (164 uses), not the decided rendering)
+closed assumption	one reading	1	فرض بسته <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرض بسته	
+closed term	one reading	1	ترم بسته <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترم بسته	
+closed under	one reading	1	بسته نسبت به <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S06 (use (style guide section 8))	بسته نسبت به	
+closure	one reading	1	بستار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بستار	بستارها <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+coarsest filtration	one reading	1	درشت‌ترین تصفیه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	درشت‌ترین تصفیه	
+code	one reading	1	رمز <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رمز	رمزها <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering) || کد <= S03 (found in the 722 units before the revision (233 uses), not the decided rendering) || کدِ <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+coding	one reading	1	رمزگذاری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رمزگذاری	کدگذاری <= S03 (found in the 722 units before the revision (29 uses), not the decided rendering)
+codomain	one reading	1	هم‌دامنه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	هم‌دامنه	هم‌دامنه‌ی <= S03 (found in the 722 units before the revision (9 uses), not the decided rendering)
+cofinal	one reading	1	هم‌پایان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	هم‌پایان	
+cofinality	one reading	1	هم‌پایانی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	هم‌پایانی	
+cofinite	one reading	1	هم‌متناهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	هم‌متناهی	
+colorc	one reading	1	قرمز <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	قرمز	
+colord	one reading	1	سبز <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سبز	
+colore	one reading	1	آبی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	آبی	
+commutative	one reading	1	جابجایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جابجایی	جابه‌جایی <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering)
+compactness	one reading	1	فشردگی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فشردگی	
+complement	one reading	1	متمم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	متمم	
+complete development (lambda calculus)	one reading	1	بسط کامل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بسط کامل	
+completeness	one reading	1	تمامیت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تمامیت	کامل‌بودن <= S03 (found in the 722 units before the revision (11 uses), not the decided rendering)
+complex number	one reading	1	عدد مختلط <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عدد مختلط	
+composition	one reading	1	ترکیب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترکیب	ترکیبِ <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+comprehension	one reading	1	ادراک <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ادراک	فراگیری <= S03 (found in the 722 units before the revision (14 uses), not the decided rendering) || مجموعه‌سازی <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering)
+computability	one reading	1	محاسبه‌پذیری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	محاسبه‌پذیری	
+computable	one reading	1	محاسبه‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	محاسبه‌پذیر	
+concatenation	one reading	1	الحاق <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	الحاق	
+configuration	one reading	1	پیکربندی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پیکربندی	پیکربندیِ <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || پیکربندی‌ها <= S03 (found in the 722 units before the revision (16 uses), not the decided rendering) || پیکربندی‌های <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering)
+confluence	one reading	1	همگرایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	همگرایی	
+confluent	one reading	1	همگرا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	همگرا	
+conjunct	one reading	1	جزء عطفی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جزء عطفی	عطف <= S03 (found in the 722 units before the revision (102 uses), not the decided rendering) || هموند <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+conjunction	one reading	1	عطف <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عطف	
+connected	one reading	1	همبند <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	همبند	
+connective	one reading	1	رابط <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S06 (use (style guide section 8))	رابط	ادات <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering) || رابط‌ها <= S03 (found in the 722 units before the revision (87 uses), not the decided rendering) || پیوندگر <= S03 (found in the 722 units before the revision (6 uses), not the decided rendering)
+consequent	one reading	1	تالی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تالی	
+consistency	one reading	1	سازگاری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سازگاری	
+consistent	one reading	1	سازگار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سازگار	
+constant	one reading	1	ثابت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	ثابت	ثابت‌ها <= S03 (found in the 722 units before the revision (90 uses), not the decided rendering)
+constant function	one reading	1	تابع ثابت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تابع ثابت	توابع ثابت <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+constructor	one reading	1	سازنده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سازنده	
+context	one reading	1	بافت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بافت	زمینه <= S03 (found in the 722 units before the revision (12 uses), not the decided rendering)
+context-sharing cut	one reading	1	برش با بافت مشترک <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	برش با بافت مشترک	
+contingent (propositional)	one reading	1	ممکن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ممکن	
+continuity	one reading	1	پیوستگی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پیوستگی	
+continuous	one reading	1	پیوسته <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پیوسته	
+contraction	one reading	1	انقباض <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S21 (olp2web (not used in any Persian release))	انقباض	
+contractum	one reading	1	حاصل انقباض <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حاصل انقباض	منقبضه <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || منقبضه‌ی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+contradiction	one reading	1	تناقض <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تناقض	
+contraposition	one reading	1	عکس نقیض <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عکس نقیض	
+converse well-founded	one reading	1	معکوساً خوش‌بنیاد <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	معکوساً خوش‌بنیاد	
+corollary	one reading	1	نتیجه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S15 (locale (main)); S15 (locale (main))	نتیجه	
+correspondence theory	one reading	1	نظریه‌ی تناظر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نظریه‌ی تناظر	
+countable	one reading	1	شمارا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شمارا	
+countable additivity	one reading	1	جمع‌پذیری شمارا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جمع‌پذیری شمارا	
+countable choice	one reading	1	انتخاب شمارا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	انتخاب شمارا	انتخاب شمارا. <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+counterexample	one reading	1	مثال نقض <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مثال نقض	پادمثال <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering) || پادنمونه <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+counterfactual	one reading	1	خلاف واقع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خلاف واقع	
+countermodel	one reading	1	پادمدل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پادمدل	مثال نقض <= S03 (found in the 722 units before the revision (9 uses), not the decided rendering)
+course-of-values recursion	one reading	1	بازگشت بر مقادیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازگشت بر مقادیر	
+covered structure	one reading	1	ساختار پوشیده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ساختار پوشیده	
+cumulative-iterative conception	one reading	1	تصور انباشتی و تکراری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تصور انباشتی و تکراری	تصور انباشتی-تکراری <= S03 (found in the 722 units before the revision (17 uses), not the decided rendering)
+currying	one reading	1	کری‌سازی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	کری‌سازی	
+cut	one reading	1	برش <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S21 (olp2web (not used in any Persian release))	برش	برشی <= S03 (found in the 722 units before the revision (30 uses), not the decided rendering) || برش‌هایی <= S03 (found in the 722 units before the revision (9 uses), not the decided rendering)
+cut elimination	one reading	1	حذف برش <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حذف برش	
+cut formula	one reading	1	فرمول برش <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرمول برش	
+cut rank	one reading	1	رتبه‌ی برش <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رتبه‌ی برش	
+decidability	one reading	1	تصمیم‌پذیری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تصمیم‌پذیری	
+decoding	one reading	1	رمزگشایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رمزگشایی	کدگشایی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+deduction	one reading	1	استنتاج <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	استنتاج	
+deduction theorem	one reading	1	قضیه‌ی استنتاج <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S16 (SLC textbook (main))	قضیه‌ی استنتاج	
+deductively closed	one reading	1	بسته نسبت به استنتاج <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بسته نسبت به استنتاج	استنتاجاً بسته <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || تحت استنتاج بسته <= S03 (found in the 722 units before the revision (6 uses), not the decided rendering)
+default logic	one reading	1	منطق پیش‌فرض <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق پیش‌فرض	منطق‌های پیش‌فرض <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+defeasible	one reading	1	ابطال‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ابطال‌پذیر	
+definability	one reading	1	تعریف‌پذیری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعریف‌پذیری	
+definable	one reading	1	تعریف‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعریف‌پذیر	
+definiendum	one reading	1	تعریف‌شونده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعریف‌شونده	
+definiens	one reading	1	تعریف‌کننده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعریف‌کننده	
+definition	one reading	1	تعریف <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S15 (locale (main)); S15 (locale (main))	تعریف	تعریفِ <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering) || تعریف‌های <= S03 (found in the 722 units before the revision (77 uses), not the decided rendering) || صوریِ <= S03 (found in the 722 units before the revision (10 uses), not the decided rendering)
+dense	one reading	1	چگال <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	چگال	
+deontic	one reading	1	تکلیفی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تکلیفی	
+derivative	one reading	1	مشتق <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مشتق	
+derived rule	one reading	1	قاعده‌ی مشتق <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	قاعده‌ی مشتق	قواعد مشتق <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+designated value	one reading	1	ارزش ممتاز <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ارزش ممتاز	ارزش‌های ممتاز <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+destructor	one reading	1	ویرانگر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ویرانگر	
+determinateness	one reading	1	تعین <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعین	
+determination (modal model)	one reading	1	تعیین‌گری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعیین‌گری	
+diamond property	one reading	1	خاصیت لوزی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خاصیت لوزی	
+difference quotient	one reading	1	خارج‌قسمت تفاضلی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خارج‌قسمت تفاضلی	
+differentiable	one reading	1	مشتق‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مشتق‌پذیر	
+differentiation	one reading	1	مشتق‌گیری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مشتق‌گیری	
+directed	one reading	1	جهت‌دار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جهت‌دار	
+directed graph	one reading	1	گراف جهت‌دار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	گراف جهت‌دار	گراف‌های جهت‌دار <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+discharge label	one reading	1	برچسب رفع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	برچسب رفع	برچسب ترخیص <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering)
+disjoint	one reading	1	جدا از هم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جدا از هم	
+disjoint sum	one reading	1	جمع مجزا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جمع مجزا	
+disjunct	one reading	1	جزء فصلی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جزء فصلی	فصل <= S03 (found in the 722 units before the revision (162 uses), not the decided rendering)
+disjunction	one reading	1	فصل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فصل	
+distributive	one reading	1	توزیع‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	توزیع‌پذیر	
+dynamic logic	one reading	1	منطق پویا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق پویا	
+edge	one reading	1	یال <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	یال	یال‌ها <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering)
+effective procedure	one reading	1	روش مؤثر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	روش مؤثر	
+eigenvariable	one reading	1	متغیر ویژه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	متغیر ویژه	متغیر ویژه‌ی <= S03 (found in the 722 units before the revision (45 uses), not the decided rendering)
+elementary	one reading	1	مقدماتی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مقدماتی	
+elementary equivalence	one reading	1	هم‌ارزی مقدماتی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	هم‌ارزی مقدماتی	
+elementary substructure	one reading	1	زیرساختار مقدماتی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	زیرساختار مقدماتی	
+embedding	one reading	1	نشاندن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نشاندن	
+empty set	one reading	1	مجموعه‌ی تهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S06 (use (style guide section 8)); S07 (human reader: the common term; keep)	مجموعه‌ی تهی	
+empty type	one reading	1	نوع تهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نوع تهی	
+end-sequent	one reading	1	سکوئنت پایانی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سکوئنت پایانی	دنباله‌ی پایانیِ <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering)
+endpoint (order)	one reading	1	نقطه‌ی انتهایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نقطه‌ی انتهایی	
+entailment	one reading	1	نتیجه‌ی منطقی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نتیجه‌ی منطقی	استلزام معنایی <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+entails	one reading	1	نتیجه می‌دهد <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نتیجه می‌دهد	مستلزم است <= S03 (found in the 722 units before the revision (6 uses), not the decided rendering) || مستلزمِ <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+enumerate	one reading	1	شمردن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شمردن	برشمرد <= S03 (found in the 722 units before the revision (107 uses), not the decided rendering) || برشمردن <= S03 (found in the 722 units before the revision (92 uses), not the decided rendering)
+enumeration	one reading	1	شمارش <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S07 (human reader: use this)	شمارش	برشماری <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering); S07 (human reader: replace by شمارش)
+epistemic	one reading	1	معرفتی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	معرفتی	
+equinumerous	one reading	1	هم‌توان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	هم‌توان	هم‌شمار <= S03 (found in the 722 units before the revision (12 uses), not the decided rendering)
+equivalence class	one reading	1	رده‌ی هم‌ارزی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رده‌ی هم‌ارزی	رده‌های هم‌ارزی <= S03 (found in the 722 units before the revision (12 uses), not the decided rendering) || رده‌ی هم‌ارزیِ <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering) || کلاس هم‌ارزی <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering) || کلاس‌های هم‌ارزی <= S03 (found in the 722 units before the revision (6 uses), not the decided rendering)
+equivalence relation	one reading	1	رابطه‌ی هم‌ارزی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S16 (SLC textbook (main))	رابطه‌ی هم‌ارزی	روابط هم‌ارزی <= S03 (found in the 722 units before the revision (11 uses), not the decided rendering)
+euclidean	one reading	1	اقلیدسی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اقلیدسی	
+evaluation (truth value)	one reading	1	ارزش‌یابی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ارزش‌یابی	
+exchange (structural rule)	one reading	1	تبادل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تبادل	
+excluded middle	one reading	1	طرد شق ثالث <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	طرد شق ثالث	
+exercise	one reading	1	مسئله <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مسئله	
+existential formula	one reading	1	فرمول وجودی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرمول وجودی	
+existential quantifier	one reading	1	سور وجودی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سور وجودی	
+expansion	one reading	1	بسط <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بسط	بسطِ <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+expressive	one reading	1	بیانگر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بیانگر	
+extension (of a concept)	one reading	1	مصداق یک مفهوم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مصداق یک مفهوم	
+extension (structure)	one reading	1	گسترش <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	گسترش	
+extensional	RECORDS DIFFER	2	مصداقی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)) || گسترشی <= S17 (Gemini: confirmed in min/fa/content)	مصداقی	
+extensionality	one reading	1	گسترش <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	گسترش	برون‌گرایی <= S03 (found in the 722 units before the revision (4 uses), not the decided rendering)
+extrinsic justification	one reading	1	توجیه بیرونی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	توجیه بیرونی	
+false	one reading	1	کاذب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	کاذب	نادرست <= S03 (found in the 722 units before the revision (23 uses), not the decided rendering)
+filtration	one reading	1	تصفیه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تصفیه	
+finest filtration	one reading	1	ریزترین تصفیه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ریزترین تصفیه	
+finitary (hilbert methods)	one reading	1	متناهی‌گرایانه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	متناهی‌گرایانه	متناهی <= S03 (found in the 722 units before the revision (868 uses), not the decided rendering)
+finite	one reading	1	متناهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	متناهی	
+finite model property	one reading	1	خاصیت مدل متناهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خاصیت مدل متناهی	
+finitism	one reading	1	متناهی‌گرایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	متناهی‌گرایی	
+first-order definable	one reading	1	تعریف‌پذیر در مرتبه‌ی اول <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعریف‌پذیر در مرتبه‌ی اول	تعریف‌پذیر مرتبه‌ی اول <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering)
+first-order logic	one reading	1	منطق مرتبه‌ی اول <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق مرتبه‌ی اول	
+fixed point	one reading	1	نقطه‌ی ثابت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نقطه‌ی ثابت	نقاط ثابت <= S03 (found in the 722 units before the revision (7 uses), not the decided rendering)
+fixpoint	one reading	1	نقطه‌ی ثابت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نقطه‌ی ثابت	نقاط ثابت <= S03 (found in the 722 units before the revision (7 uses), not the decided rendering)
+floor	one reading	1	کف <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	کف	
+formation rules	one reading	1	قواعد تشکیل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	قواعد تشکیل	قواعد ساخت <= S03 (found in the 722 units before the revision (20 uses), not the decided rendering)
+formation sequence	one reading	1	دنباله‌ی تشکیل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	دنباله‌ی تشکیل	دنباله‌ی ساخت <= S03 (found in the 722 units before the revision (52 uses), not the decided rendering)
+formula-building function	one reading	1	تابع فرمول‌ساز <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تابع فرمول‌ساز	توابع فرمول‌ساز <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+foundation	one reading	1	خوش‌بنیادی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خوش‌بنیادی	بنیاد <= S03 (found in the 722 units before the revision (92 uses), not the decided rendering)
+frame	one reading	1	قاب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	قاب	
+free group	one reading	1	گروه آزاد <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	گروه آزاد	
+free variable	one reading	1	متغیر آزاد <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	متغیر آزاد	متغیرهای آزاد <= S03 (found in the 722 units before the revision (41 uses), not the decided rendering)
+full (second-order semantics)	one reading	1	تام <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تام	کامل <= S03 (found in the 722 units before the revision (443 uses), not the decided rendering)
+full model	one reading	1	مدل تام <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مدل تام	
+full semantics	one reading	1	معناشناسی تام <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	معناشناسی تام	
+function	one reading	1	تابع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	تابع	تابعی <= S03 (found in the 722 units before the revision (330 uses), not the decided rendering) || تابع‌ها <= S03 (found in the 722 units before the revision (93 uses), not the decided rendering)
+function value	one reading	1	مقدار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مقدار	ارزش <= S03 (found in the 722 units before the revision (372 uses), not the decided rendering)
+functional (relation)	one reading	1	تابعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تابعی	
+functional (single-valued relation)	one reading	1	تک‌مقداری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تک‌مقداری	تابعی <= S03 (found in the 722 units before the revision (330 uses), not the decided rendering)
+fusion (mereology)	one reading	1	هم‌جوشی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	هم‌جوشی	
+future contingent	one reading	1	ممکنِ آینده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ممکنِ آینده	
+fuzzy	one reading	1	فازی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فازی	
+general recursion (set theory)	one reading	1	بازگشت عمومی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازگشت عمومی	
+general recursive	one reading	1	بازگشتی عمومی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازگشتی عمومی	
+gradient (of a line)	one reading	1	شیب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شیب	
+graph	one reading	1	گراف <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	گراف	نمودار <= S03 (found in the 722 units before the revision (43 uses), not the decided rendering) || نمودارِ <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+graph of a function	one reading	1	نمودار تابع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نمودار تابع	
+greatest common divisor	one reading	1	بزرگ‌ترین مقسوم‌علیه مشترک <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بزرگ‌ترین مقسوم‌علیه مشترک	
+halting problem	one reading	1	مسئله‌ی توقف <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مسئله‌ی توقف	
+height-preserving admissible	one reading	1	پذیرفتنی با حفظ ارتفاع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پذیرفتنی با حفظ ارتفاع	
+hereditarily finite sets	one reading	1	مجموعه‌های موروثاً متناهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مجموعه‌های موروثاً متناهی	
+hereditary property	one reading	1	خاصیت وراثتی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خاصیت وراثتی	
+homomorphism	one reading	1	همریختی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	همریختی	
+hypersequent	one reading	1	فراسکوئنت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فراسکوئنت	
+identity	one reading	1	همانی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	همانی	همانی‌ها <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+if and only if	one reading	1	اگر و تنها اگر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs))	اگر و تنها اگر	هرگاه و تنها هرگاه <= S03 (found in the 722 units before the revision (39 uses), not the decided rendering)
+image	one reading	1	تصویر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تصویر	تصویرِ <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+immediate subformula	one reading	1	زیرفرمول بلافصل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	زیرفرمول بلافصل	
+implication	one reading	1	استلزام <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	استلزام	الزام <= S03 (found in the 722 units before the revision (13 uses), not the decided rendering)
+impredicative	one reading	1	ناحملی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ناحملی	
+incompleteness	one reading	1	ناتمامیت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ناتمامیت	
+inconsistency	one reading	1	ناسازگاری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ناسازگاری	
+inconsistent	one reading	1	ناسازگار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ناسازگار	ناسازگارِ <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+index	one reading	1	نمایه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S20 (olp2web (not used in any Persian release))	نمایه	اندیس <= S03 (found in the 722 units before the revision (18 uses), not the decided rendering) || مجموعه‌ی اندیس <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || نمایه‌ای <= S03 (found in the 722 units before the revision (27 uses), not the decided rendering) || نمایه‌ی <= S03 (found in the 722 units before the revision (25 uses), not the decided rendering)
+index set	one reading	1	مجموعه‌ی نمایه‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مجموعه‌ی نمایه‌ها	
+induction	one reading	1	استقرا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	استقرا	
+induction basis	one reading	1	پایه‌ی استقرا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پایه‌ی استقرا	
+induction hypothesis	one reading	1	فرض استقرا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرض استقرا	
+induction schema	one reading	1	شِمای استقرا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شِمای استقرا	طرح‌واره‌ی استقرا <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+induction step	one reading	1	گام استقرا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	گام استقرا	
+inductive set	one reading	1	مجموعه‌ی استقرایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مجموعه‌ی استقرایی	
+inductively defined set	one reading	1	مجموعه‌ی تعریف‌شده به‌طور استقرایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مجموعه‌ی تعریف‌شده به‌طور استقرایی	
+infinite	one reading	1	نامتناهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نامتناهی	
+infinite-valued logic	one reading	1	منطق بی‌نهایت‌ارزشی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق بی‌نهایت‌ارزشی	منطق‌های بی‌نهایت‌ارزشی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+infinitesimal	one reading	1	بی‌نهایت‌کوچک <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بی‌نهایت‌کوچک	بی‌نهایت کوچک <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+initial segment	one reading	1	بخش ابتدایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بخش ابتدایی	قطعه‌ی آغازین <= S03 (found in the 722 units before the revision (13 uses), not the decided rendering) || قطعه‌ی آغازینِ <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering) || پاره‌های آغازین <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering) || پاره‌ی آغازین <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+initial sequent	one reading	1	سکوئنت آغازین <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سکوئنت آغازین	دنباله‌ی آغازین <= S03 (found in the 722 units before the revision (14 uses), not the decided rendering)
+integer	one reading	1	عدد صحیح <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عدد صحیح	
+intension	one reading	1	مفهوم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مفهوم	
+intensional	one reading	1	مفهومی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مفهومی	شدتی <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+interpolant	one reading	1	درون‌یاب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	درون‌یاب	درونیاب <= S03 (found in the 722 units before the revision (27 uses), not the decided rendering) || درون‌یابِ <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+interpolation	one reading	1	درون‌یابی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	درون‌یابی	درونیابی <= S03 (found in the 722 units before the revision (13 uses), not the decided rendering)
+interpretation	one reading	1	تفسیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تفسیر	تعبیر <= S03 (found in the 722 units before the revision (72 uses), not the decided rendering)
+intersection	one reading	1	اشتراک <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اشتراک	
+intrinsic justification	one reading	1	توجیه درونی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	توجیه درونی	
+intuitionism	one reading	1	شهودگرایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شهودگرایی	
+intuitionistic	one reading	1	شهودگرایانه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شهودگرایانه	شهودی <= S03 (found in the 722 units before the revision (105 uses), not the decided rendering)
+intuitionistic logic	one reading	1	منطق شهودگرایانه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق شهودگرایانه	منطق شهودی <= S03 (found in the 722 units before the revision (6 uses), not the decided rendering)
+invalid	one reading	1	نامعتبر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نامعتبر	
+inverse	one reading	1	معکوس <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	معکوس	وارون <= S03 (found in the 722 units before the revision (81 uses), not the decided rendering) || وارون (معکوس) <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || وارونِ <= S03 (found in the 722 units before the revision (4 uses), not the decided rendering)
+inversion (rule)	one reading	1	وارون‌سازی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	وارون‌سازی	
+invertibility	one reading	1	وارون‌پذیری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	وارون‌پذیری	
+invertible (rule)	one reading	1	وارون‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	وارون‌پذیر	
+irrational number	one reading	1	عدد گنگ <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عدد گنگ	
+irreflexive	one reading	1	پادبازتابی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پادبازتابی	غیربازتابی <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering) || نابازتابی <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+isomorphic	one reading	1	ایزومرف <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ایزومرف	همریخت <= S03 (found in the 722 units before the revision (73 uses), not the decided rendering) || هم‌ریخت <= S03 (found in the 722 units before the revision (54 uses), not the decided rendering)
+isomorphism	one reading	1	ایزومرفیسم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ایزومرفیسم	همریختی <= S03 (found in the 722 units before the revision (44 uses), not the decided rendering) || هم‌ریختی <= S03 (found in the 722 units before the revision (36 uses), not the decided rendering)
+iterator	one reading	1	تکرارگر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تکرارگر	
+lambda abstraction	one reading	1	انتزاع لامبدایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	انتزاع لامبدایی	
+lambda calculus	one reading	1	حساب لامبدا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حساب لامبدا	
+lambda definability	one reading	1	تعریف‌پذیری با لامبدا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعریف‌پذیری با لامبدا	تعریف‌پذیری لامبدایی <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+lambda definable	one reading	1	تعریف‌پذیر با لامبدا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	تعریف‌پذیر با لامبدا	
+lambda define	one reading	1	با لامبدا تعریف می‌کند <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	با لامبدا تعریف می‌کند	
+lambda defined	one reading	1	تعریف‌شده با لامبدا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	تعریف‌شده با لامبدا	
+least element	one reading	1	عضو ابتدا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عضو ابتدا	عضو کمینه <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || کوچک‌ترین عضو <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering)
+left inverse	one reading	1	معکوس چپ <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	معکوس چپ	وارون چپ <= S03 (found in the 722 units before the revision (7 uses), not the decided rendering) || وارون چپِ <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering) || وارون چپی <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+lemma	one reading	1	لم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S15 (locale (main)); S15 (locale (main))	لم	
+let x be	one reading	1	فرض کنید X … باشد <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs))	فرض کنید X … باشد	
+level (set theory)	one reading	1	تراز <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تراز	
+limit (analysis)	one reading	1	حد <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حد	
+limit ordinal	one reading	1	اردینال حدی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اردینال حدی	عدد ترتیبی حدی <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering)
+limitation of size	one reading	1	محدودیت اندازه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	محدودیت اندازه	
+linear order	one reading	1	ترتیب خطی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترتیب خطی	
+local determination	one reading	1	تعیین موضعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعیین موضعی	
+logical separation	one reading	1	جداسازی منطقی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جداسازی منطقی	
+logically inseparable	one reading	1	جدایی‌ناپذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جدایی‌ناپذیر	
+logicism	one reading	1	منطق‌گرایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق‌گرایی	
+major premise	one reading	1	مقدمه‌ی عمده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مقدمه‌ی عمده	
+many-one reduction	one reading	1	کاهش چندبه‌یک <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	کاهش چندبه‌یک	کاهش چندبه‌یکِ <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering)
+many-sorted	one reading	1	چندنوعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	چندنوعی	
+many-valued logic	one reading	1	منطق چندارزشی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق چندارزشی	
+material conditional	one reading	1	شرطی مادی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شرطی مادی	
+matrix	one reading	1	ماتریس <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ماتریس	
+maximally consistent	one reading	1	بیشینه‌سازگار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بیشینه‌سازگار	بیشینه سازگار <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+measurable	one reading	1	اندازه‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اندازه‌پذیر	
+mereological sum	one reading	1	مجموع جزءشناختی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مجموع جزءشناختی	
+mereology	one reading	1	جزءشناسی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جزءشناسی	
+metatheory	one reading	1	فرانظریه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرانظریه	فرامنطق <= S03 (found in the 722 units before the revision (7 uses), not the decided rendering)
+midsequent	one reading	1	سکوئنت میانی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سکوئنت میانی	دنباله‌ی میانی <= S03 (found in the 722 units before the revision (10 uses), not the decided rendering)
+minimal element	one reading	1	عضو مینیمال <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عضو مینیمال	عضو کمینه <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+minimal formation sequence	one reading	1	دنباله‌ی تشکیل کمینه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	دنباله‌ی تشکیل کمینه	دنباله‌ی ساخت کمینه <= S03 (found in the 722 units before the revision (4 uses), not the decided rendering)
+minimization	one reading	1	کمینه‌سازی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	کمینه‌سازی	
+minor premise	one reading	1	مقدمه‌ی فرعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مقدمه‌ی فرعی	
+modal	one reading	1	موجهاتی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	موجهاتی	
+modal logic	one reading	1	منطق موجهات <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق موجهات	
+modal-free	one reading	1	فاقد وجه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فاقد وجه	
+modality	one reading	1	وجه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	وجه	وجه‌ها <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+modally closed	one reading	1	بسته نسبت به عملگرهای موجهاتی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بسته نسبت به عملگرهای موجهاتی	از نظر موجهاتی بسته <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering) || به‌طور موجهاتی بسته <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+model	one reading	1	مدل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مدل	مدلِ <= S03 (found in the 722 units before the revision (16 uses), not the decided rendering) || مدلی <= S03 (found in the 722 units before the revision (153 uses), not the decided rendering)
+model theory	one reading	1	نظریه‌ی مدل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نظریه‌ی مدل	
+modus ponens	one reading	1	وضع مقدم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	وضع مقدم	
+modus tollens	one reading	1	رفع تالی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رفع تالی	
+monadic	one reading	1	یکانی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	یکانی	
+monotonic	one reading	1	یکنوا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	یکنوا	
+monotonicity	one reading	1	یکنوایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	یکنوایی	
+multiplicative inverse	one reading	1	معکوس ضربی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	معکوس ضربی	وارون ضربی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+multiset	one reading	1	چندمجموعه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	چندمجموعه	
+naive comprehension schema	one reading	1	شِمای ادراک ساده‌انگارانه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شِمای ادراک ساده‌انگارانه	
+naive set theory	one reading	1	نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها	نظریه‌ی طبیعی مجموعه‌ها <= S03 (found in the 722 units before the revision (7 uses), not the decided rendering)
+natural deduction	one reading	1	استنتاج طبیعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	استنتاج طبیعی	
+natural number	one reading	1	عدد طبیعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عدد طبیعی	اعداد طبیعی <= S03 (found in the 722 units before the revision (191 uses), not the decided rendering)
+necessitation	one reading	1	ضرورت‌بخشی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ضرورت‌بخشی	
+negation	one reading	1	نقیض <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نقیض	نفی <= S03 (found in the 722 units before the revision (51 uses), not the decided rendering)
+nested	one reading	1	تودرتو <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تودرتو	
+neutral term	one reading	1	ترم خنثی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترم خنثی	
+nice term (local toy syntax)	one reading	1	ترم خوش‌ساخت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترم خوش‌ساخت	
+non-atomic formula	one reading	1	فرمول غیراتمی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرمول غیراتمی	فرمول نااتمی <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+non-deterministic (turing machine)	one reading	1	نامعین <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نامعین	
+non-standard	one reading	1	نااستاندارد <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نااستاندارد	
+nonderivability	one reading	1	اشتقاق‌ناپذیری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	اشتقاق‌ناپذیری	
+nonenumerable	one reading	1	ناشمارا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	ناشمارا	
+nonmeasurable	one reading	1	اندازه‌ناپذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اندازه‌ناپذیر	
+nonmonotonic	one reading	1	غیریکنوا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	غیریکنوا	نامونوتون <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+nontrivial	one reading	1	نابدیهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نابدیهی	غیربدیهی <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+normal	one reading	1	نرمال <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نرمال	بهنجار <= S03 (found in the 722 units before the revision (38 uses), not the decided rendering) || عادی <= S03 (found in the 722 units before the revision (49 uses), not the decided rendering)
+normal form	one reading	1	صورت نرمال <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	صورت نرمال	صورت بهنجار <= S03 (found in the 722 units before the revision (15 uses), not the decided rendering)
+normalization	one reading	1	نرمال‌سازی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نرمال‌سازی	
+numeral	one reading	1	عددنما <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عددنما	عددنمای <= S03 (found in the 722 units before the revision (23 uses), not the decided rendering)
+numerical value	one reading	1	مقدار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مقدار	
+one-one reduction	one reading	1	کاهش یک‌به‌یک <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	کاهش یک‌به‌یک	
+one-place	one reading	1	یک‌موضعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	یک‌موضعی	یکانی <= S03 (found in the 722 units before the revision (18 uses), not the decided rendering)
+ontic	one reading	1	وجودشناختی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	وجودشناختی	
+ontology	one reading	1	هستی‌شناسی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	هستی‌شناسی	
+open assumption	one reading	1	فرض باز <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرض باز	
+operator	one reading	1	عملگر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	عملگر	عملگرها <= S03 (found in the 722 units before the revision (38 uses), not the decided rendering)
+oracle	one reading	1	اوراکل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اوراکل	
+order type	one reading	1	نوع ترتیبی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نوع ترتیبی	
+order-isomorphism	one reading	1	ایزومرفیسم ترتیبی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ایزومرفیسم ترتیبی	هم‌ریختی ترتیبی <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+ordered field	one reading	1	میدان مرتب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	میدان مرتب	میدان‌های مرتب <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+ordered pair	one reading	1	زوج مرتب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	زوج مرتب	زوج‌های مرتب <= S03 (found in the 722 units before the revision (22 uses), not the decided rendering)
+ordinal	one reading	1	اردینال <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اردینال	اعداد ترتیبی <= S03 (found in the 722 units before the revision (77 uses), not the decided rendering) || ترتیبی <= S03 (found in the 722 units before the revision (332 uses), not the decided rendering) || عدد ترتیبی <= S03 (found in the 722 units before the revision (133 uses), not the decided rendering)
+ordinal addition	one reading	1	جمع اردینال‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جمع اردینال‌ها	جمع ترتیبی <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering)
+ordinal arithmetic	one reading	1	حساب اردینال‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حساب اردینال‌ها	حساب ترتیبی <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering)
+ordinal exponentiation	one reading	1	توان‌رسانی اردینال‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	توان‌رسانی اردینال‌ها	توان‌رسانی ترتیبی <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+ordinal multiplication	one reading	1	ضرب اردینال‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ضرب اردینال‌ها	ضرب ترتیبی <= S03 (found in the 722 units before the revision (4 uses), not the decided rendering)
+overspill	one reading	1	سرریز <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سرریز	
+pairing function	one reading	1	تابع جفت‌سازی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تابع جفت‌سازی	تابع جفت‌سازیِ <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || توابع جفت‌سازی <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+paraconsistent	one reading	1	فراسازگار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فراسازگار	فرا‌سازگار <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+paradox	one reading	1	پارادوکس <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پارادوکس	تناقض‌نما <= S03 (found in the 722 units before the revision (29 uses), not the decided rendering)
+parallel reduction	one reading	1	کاهش موازی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	کاهش موازی	
+parthood	one reading	1	جزءبودن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جزءبودن	
+partial function	one reading	1	تابع جزئی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تابع جزئی	توابع جزئی <= S03 (found in the 722 units before the revision (20 uses), not the decided rendering)
+partial order	one reading	1	ترتیب جزئی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترتیب جزئی	
+partial recursive	one reading	1	بازگشتی جزئی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازگشتی جزئی	
+partially functional	one reading	1	نیمه‌تابعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نیمه‌تابعی	
+placeholder	one reading	1	جای‌نگهدار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جای‌نگهدار	جانگهدار <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+possible world	one reading	1	جهان ممکن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جهان ممکن	
+potent (set)	one reading	1	توانمند <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	توانمند	
+power set	one reading	1	مجموعه‌ی توان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مجموعه‌ی توان	مجموعه‌ی توانی <= S03 (found in the 722 units before the revision (22 uses), not the decided rendering)
+predecessor relation	one reading	1	رابطه‌ی پیشین <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رابطه‌ی پیشین	رابطه‌ی پیشینی <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+predicate	one reading	1	محمول <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	محمول	محمول‌ها <= S03 (found in the 722 units before the revision (52 uses), not the decided rendering)
+predicate extension	one reading	1	مصداق محمول <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مصداق محمول	
+predicative	one reading	1	حملی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حملی	
+prefix (tableau)	one reading	1	پیشوند <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پیشوند	
+prefixed formula	one reading	1	فرمول پیشونددار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرمول پیشونددار	
+prefixed signed formula	one reading	1	فرمول علامت‌دار پیشونددار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرمول علامت‌دار پیشونددار	
+preimage	one reading	1	پیش‌تصویر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پیش‌تصویر	
+prenex form	one reading	1	صورت پیشوندی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	صورت پیشوندی	
+preorder	one reading	1	پیش‌ترتیب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پیش‌ترتیب	
+primitive recursion	one reading	1	بازگشت اولیه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازگشت اولیه	
+primitive recursive	one reading	1	بازگشتی اولیه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازگشتی اولیه	
+primitive symbol	one reading	1	نماد اولیه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نماد اولیه	
+principal formula	one reading	1	فرمول اصلی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرمول اصلی	
+principle of extensionality	one reading	1	اصل گسترش <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اصل گسترش	
+principle of substitutability of identicals	one reading	1	اصل جانشین‌پذیریِ اشیای این‌همان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اصل جانشین‌پذیریِ اشیای این‌همان	اصل جانشینی همانی‌ها <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+product logic	one reading	1	منطق ضربی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق ضربی	
+product type	one reading	1	نوع ضرب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نوع ضرب	
+progress	one reading	1	پیشرفت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	پیشرفت	
+projection	one reading	1	افکنش <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	افکنش	
+proof	RECORDS DIFFER	2	برهان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main)) || اثبات <= S20 (olp2web (not used in any Persian release))	برهان	اثبات <= S03 (found in the 722 units before the revision (1194 uses), not the decided rendering) || برهان‌ها <= S03 (found in the 722 units before the revision (107 uses), not the decided rendering)
+proof by cases	one reading	1	برهان با بررسی حالت‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	برهان با بررسی حالت‌ها	
+proof by contradiction	one reading	1	برهان خلف <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	برهان خلف	
+proof by contraposition	one reading	1	برهان با عکس نقیض <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	برهان با عکس نقیض	
+proof search	one reading	1	جست‌وجوی برهان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جست‌وجوی برهان	
+proof system	one reading	1	دستگاه اثبات <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S17 (Gemini: confirmed in min/fa/content)	دستگاه اثبات	دستگاه برهان <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+proof term	one reading	1	ترم برهان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترم برهان	
+proof theory	one reading	1	نظریه‌ی برهان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نظریه‌ی برهان	
+proof-theoretic notions	one reading	1	مفاهیم نظریه‌ی برهان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مفاهیم نظریه‌ی برهان	مفاهیم برهان‌نظری <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering) || مفاهیم نظریه‌اثباتی <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+proper subformula	one reading	1	زیرفرمول سره <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	زیرفرمول سره	زیر-فرمول سره <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+proper subset	one reading	1	زیرمجموعه‌ی سره <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	زیرمجموعه‌ی سره	زیرمجموعه‌ی حقیقی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || زیرمجموعه‌ی سره‌ی <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+property (mathematical)	one reading	1	خاصیت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خاصیت	ویژگی <= S03 (found in the 722 units before the revision (261 uses), not the decided rendering)
+proposition	one reading	1	گزاره <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S06 (use (style guide section 8)); S07 (human reader: keep); S15 (locale (main)); S15 (locale (main))	گزاره	گزاره‌ها <= S03 (found in the 722 units before the revision (46 uses), not the decided rendering) || گزاره‌ی <= S03 (found in the 722 units before the revision (82 uses), not the decided rendering)
+propositional logic	one reading	1	منطق گزاره‌ای <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق گزاره‌ای	
+provable	one reading	1	اثبات‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	اثبات‌پذیر	
+prove	one reading	1	اثبات <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	اثبات	
+proving	one reading	1	اثبات <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S14 (locale token word (main))	اثبات	
+pure set	one reading	1	مجموعه‌ی محض <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مجموعه‌ی محض	
+quantificational logic	one reading	1	منطق سوری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق سوری	
+quantifier	one reading	1	سور <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سور	سورگذار <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering) || کمیت‌گذار <= S03 (found in the 722 units before the revision (58 uses), not the decided rendering)
+quantifier rank	one reading	1	رتبه‌ی سور <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رتبه‌ی سور	رتبه‌ی کمیت‌گذار <= S03 (found in the 722 units before the revision (10 uses), not the decided rendering) || مرتبه‌ی کمیت‌گذار <= S03 (found in the 722 units before the revision (10 uses), not the decided rendering)
+quantify over	one reading	1	سور بستن بر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S06 (use (style guide section 8))	سور بستن بر	کمیت‌گذاری بر <= S03 (found in the 722 units before the revision (9 uses), not the decided rendering)
+quotient	one reading	1	خارج‌قسمت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خارج‌قسمت	مجموعه‌ی خارج‌قسمتِ <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+range	one reading	1	برد <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	برد	
+rank (set)	one reading	1	رتبه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رتبه	
+rational number	one reading	1	عدد گویا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عدد گویا	
+read-write head	one reading	1	سرِ خواندن و نوشتن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سرِ خواندن و نوشتن	سر خواندن--نوشتن <= S03 (found in the 722 units before the revision (9 uses), not the decided rendering)
+real number	one reading	1	عدد حقیقی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عدد حقیقی	
+recursion	one reading	1	بازگشت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازگشت	
+recursive	one reading	1	بازگشتی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازگشتی	
+recursive definition	one reading	1	تعریف بازگشتی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعریف بازگشتی	
+recursively enumerable	one reading	1	بازگشتیِ برشمردنی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازگشتیِ برشمردنی	
+redex	one reading	1	ردکس <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ردکس	سرخ‌عبارت <= S03 (found in the 722 units before the revision (10 uses), not the decided rendering)
+reducibility candidate	one reading	1	نامزد کاهش‌پذیری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نامزد کاهش‌پذیری	نامزدهای کاهش‌پذیری <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+reduct	one reading	1	فروکاست <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فروکاست	فروکاستِ <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+reduction	one reading	1	کاهش <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	کاهش	فروکاست <= S03 (found in the 722 units before the revision (19 uses), not the decided rendering)
+reductum	one reading	1	حاصل کاهش <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حاصل کاهش	
+reflexive	one reading	1	بازتابی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازتابی	
+reflexive closure	one reading	1	بستار بازتابی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بستار بازتابی	بستار بازتابیِ <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+reflexivity	one reading	1	بازتابی‌بودن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازتابی‌بودن	بازتابی‌بودن. <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || بازتابی‌بودن: <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+regular (function)	one reading	1	منظم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منظم	
+regular proof	one reading	1	برهان منظم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	برهان منظم	
+regularity	one reading	1	قاعده‌مندی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	قاعده‌مندی	قاعده‌مندی. <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+regularity (proof)	one reading	1	منظم‌بودن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منظم‌بودن	
+relation	one reading	1	رابطه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رابطه	
+relational model	one reading	1	مدل رابطه‌ای <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S14 (locale token word (main))	مدل رابطه‌ای	
+relational semantics	one reading	1	معناشناسی رابطه‌ای <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	معناشناسی رابطه‌ای	
+relative product	one reading	1	حاصل‌ضرب نسبی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حاصل‌ضرب نسبی	
+relativization	one reading	1	نسبی‌سازی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نسبی‌سازی	
+replacement	one reading	1	جای‌گذاری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جای‌گذاری	جانشانی <= S03 (found in the 722 units before the revision (26 uses), not the decided rendering) || جایگزینی <= S03 (found in the 722 units before the revision (118 uses), not the decided rendering)
+replacement schema	one reading	1	شِمای جای‌گذاری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شِمای جای‌گذاری	طرحواره‌ی جایگزینی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+representability	one reading	1	بازنمایی‌پذیری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازنمایی‌پذیری	
+representable	one reading	1	بازنمایی‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازنمایی‌پذیر	
+restriction	one reading	1	تحدید <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تحدید	تحدیدِ <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering) || محدودیت <= S03 (found in the 722 units before the revision (26 uses), not the decided rendering)
+reverse lexicographic order	one reading	1	ترتیب واژه‌نامه‌ای معکوس <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترتیب واژه‌نامه‌ای معکوس	
+right fold	one reading	1	تاخوردگی راست <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تاخوردگی راست	
+right inverse	one reading	1	معکوس راست <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	معکوس راست	وارون راست <= S03 (found in the 722 units before the revision (6 uses), not the decided rendering) || وارون راستِ <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering) || وارون راستی <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+root	one reading	1	ریشه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ریشه	ریشه‌ی <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering)
+rule of inference	one reading	1	قاعده‌ی استنتاج <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	قاعده‌ی استنتاج	
+satisfaction	one reading	1	ارضا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ارضا	ارضای <= S03 (found in the 722 units before the revision (36 uses), not the decided rendering)
+satisfiability	one reading	1	ارضاپذیری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ارضاپذیری	ارضاشدنی‌بودن <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+satisfiable	one reading	1	ارضاپذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ارضاپذیر	ارضاشدنی <= S03 (found in the 722 units before the revision (14 uses), not the decided rendering)
+satisfies	one reading	1	ارضا می‌کند <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ارضا می‌کند	ارضای <= S03 (found in the 722 units before the revision (36 uses), not the decided rendering) || ارضا‌کننده‌ی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || برآورده می‌کند <= S03 (found in the 722 units before the revision (55 uses), not the decided rendering)
+saturated	one reading	1	اشباع‌شده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اشباع‌شده	
+schema	one reading	1	شِما <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شِما	شما <= S03 (found in the 722 units before the revision (762 uses), not the decided rendering) || طرحواره <= S03 (found in the 722 units before the revision (56 uses), not the decided rendering) || طرح‌واره <= S03 (found in the 722 units before the revision (30 uses), not the decided rendering)
+schematic	one reading	1	شِمایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شِمایی	شمایی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+scholastic	one reading	1	مدرسی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مدرسی	
+scope	one reading	1	دامنه‌ی اثر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	دامنه‌ی اثر	دامنه‌ی <= S03 (found in the 722 units before the revision (167 uses), not the decided rendering) || دامنه‌ی سور <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+second-order definable	one reading	1	تعریف‌پذیر در مرتبه‌ی دوم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعریف‌پذیر در مرتبه‌ی دوم	تعریف‌پذیر مرتبه‌ی دوم <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+second-order logic	one reading	1	منطق مرتبه‌ی دوم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق مرتبه‌ی دوم	
+selector	one reading	1	گزینشگر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	گزینشگر	
+self-reference	one reading	1	خودارجاعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خودارجاعی	
+semantic	one reading	1	معنایی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	معنایی	تابلوهای معنایی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || معناشناختی <= S03 (found in the 722 units before the revision (31 uses), not the decided rendering)
+semantic extensionality	one reading	1	مصداقی‌بودن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مصداقی‌بودن	
+semantic term value	one reading	1	ارزش ترم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ارزش ترم	مقدار ترم <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+semantics	one reading	1	معناشناسی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	معناشناسی	معناشناخت <= S03 (found in the 722 units before the revision (31 uses), not the decided rendering)
+semi-decidable	one reading	1	نیمه‌تصمیم‌پذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نیمه‌تصمیم‌پذیر	
+sentences	one reading	1	جمله‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جمله‌ها	
+separation	one reading	1	تصریح <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تصریح	تفکیک <= S03 (found in the 722 units before the revision (14 uses), not the decided rendering) || جداسازی <= S03 (found in the 722 units before the revision (41 uses), not the decided rendering)
+separation schema	one reading	1	شِمای تصریح <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شِمای تصریح	طرحواره‌ی جداسازی <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+sequence	one reading	1	دنباله <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	دنباله	دنباله‌ها <= S03 (found in the 722 units before the revision (238 uses), not the decided rendering)
+sequent	one reading	1	سکوئنت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سکوئنت	دنباله <= S03 (found in the 722 units before the revision (968 uses), not the decided rendering) || دنباله‌ها <= S03 (found in the 722 units before the revision (238 uses), not the decided rendering) || رشته <= S03 (found in the 722 units before the revision (125 uses), not the decided rendering)
+sequent calculus	one reading	1	حساب سکوئنت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حساب سکوئنت	
+serial	one reading	1	مسلسل <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مسلسل	سریال <= S03 (found in the 722 units before the revision (19 uses), not the decided rendering)
+set	one reading	1	مجموعه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مجموعه	مجموعه‌های <= S03 (found in the 722 units before the revision (383 uses), not the decided rendering) || مجموعه‌ی <= S03 (found in the 722 units before the revision (1096 uses), not the decided rendering)
+set difference	one reading	1	تفاضل مجموعه‌ای <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تفاضل مجموعه‌ای	
+set theory	one reading	1	نظریه‌ی مجموعه‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نظریه‌ی مجموعه‌ها	
+sigma-algebra	one reading	1	جبر سیگما <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جبر سیگما	
+simple recursion	one reading	1	بازگشت ساده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازگشت ساده	
+simultaneous recursion	one reading	1	بازگشت هم‌زمان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازگشت هم‌زمان	بازگشت همزمان <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+simultaneous substitution	one reading	1	جانشینی هم‌زمان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جانشینی هم‌زمان	
+single-valued relation	one reading	1	رابطه‌ی تک‌مقداری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رابطه‌ی تک‌مقداری	
+slope	one reading	1	شیب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شیب	
+sort	one reading	1	نوع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نوع	
+sound	one reading	1	صحیح <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	صحیح	درست <= S03 (found in the 722 units before the revision (348 uses), not the decided rendering)
+soundness	one reading	1	صحت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	صحت	درستی <= S03 (found in the 722 units before the revision (81 uses), not the decided rendering) || قضیه‌های صحت و تمامیت <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+specification (set axiom)	one reading	1	تصریح <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تصریح	تفکیک <= S03 (found in the 722 units before the revision (14 uses), not the decided rendering) || جداسازی <= S03 (found in the 722 units before the revision (41 uses), not the decided rendering)
+sphere model	one reading	1	مدل کره‌ای <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مدل کره‌ای	
+square (turing tape)	one reading	1	خانه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خانه	
+standard	one reading	1	استاندارد <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	استاندارد	
+standard translation	one reading	1	ترجمه‌ی استاندارد <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترجمه‌ی استاندارد	
+state (machine)	one reading	1	حالت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حالت	
+state description	one reading	1	توصیف حالت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	توصیف حالت	
+strict conditional	one reading	1	شرطی اکید <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	شرطی اکید	
+strict order	one reading	1	ترتیب اکید <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترتیب اکید	
+string	one reading	1	رشته <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رشته	
+strong induction	one reading	1	استقرای قوی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	استقرای قوی	
+strong normalization	one reading	1	نرمال‌سازی قوی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نرمال‌سازی قوی	
+strongly normalizing	one reading	1	قویاً نرمال‌شونده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	قویاً نرمال‌شونده	
+structural induction	one reading	1	استقرای ساختاری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	استقرای ساختاری	
+subderivation	one reading	1	اشتقاق فرعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اشتقاق فرعی	زیراشتقاق <= S03 (found in the 722 units before the revision (15 uses), not the decided rendering) || زیر‌اشتقاق <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+subproof	RECORDS DIFFER	2	زیربرهان <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)) || برچسب زیراثبات <= S20 (olp2web (not used in any Persian release))	زیربرهان	زیر-برهان <= S03 (found in the 722 units before the revision (49 uses), not the decided rendering) || زیرـبرهان <= S03 (found in the 722 units before the revision (10 uses), not the decided rendering)
+subset	one reading	1	زیرمجموعه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	زیرمجموعه	زیرمجموعه‌ی <= S03 (found in the 722 units before the revision (92 uses), not the decided rendering)
+substitution	one reading	1	جانشینی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S17 (Gemini: confirmed in min/fa/content)	جانشینی	جایگذاری <= S03 (found in the 722 units before the revision (10 uses), not the decided rendering) || جایگزینی <= S03 (found in the 722 units before the revision (118 uses), not the decided rendering) || جای‌گذاری <= S03 (found in the 722 units before the revision (23 uses), not the decided rendering)
+substitution instance	one reading	1	نمونه‌ی جانشینی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نمونه‌ی جانشینی	
+substructure	one reading	1	زیرساختار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	زیرساختار	
+subterm	one reading	1	زیرترم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	زیرترم	
+subtree	one reading	1	زیردرخت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	زیردرخت	زیردرختِ <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+succedent	one reading	1	تالی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تالی	
+successor	one reading	1	جانشین <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جانشین	جانشینِ <= S03 (found in the 722 units before the revision (10 uses), not the decided rendering)
+successor relation	one reading	1	رابطه‌ی جانشین <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رابطه‌ی جانشین	رابطه‌ی جانشینی <= S03 (found in the 722 units before the revision (4 uses), not the decided rendering)
+sum type	one reading	1	نوع جمع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نوع جمع	
+supernice term (local toy syntax)	one reading	1	ترم فراخوش‌ساخت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترم فراخوش‌ساخت	
+supertask	one reading	1	اَبَروظیفه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اَبَروظیفه	
+symmetric	one reading	1	متقارن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	متقارن	تقارنی <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering)
+symmetry	one reading	1	تقارن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تقارن	تقارن. <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering) || تقارن: <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+syntactic	one reading	1	نحوی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نحوی	
+syntactic identity	one reading	1	همانی نحوی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	همانی نحوی	
+syntax	one reading	1	نحو <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نحو	
+synthetic (kant)	one reading	1	ترکیبی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترکیبی	
+synthetic definition	one reading	1	تعریف ترکیبی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعریف ترکیبی	
+system of spheres	one reading	1	دستگاه کره‌ها <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	دستگاه کره‌ها	
+tape (turing machine)	one reading	1	نوار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نوار	
+tautological implication	one reading	1	استلزام مبتنی بر فرمول‌های همیشه‌درست <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	استلزام مبتنی بر فرمول‌های همیشه‌درست	استلزام همان‌گویانه <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+tautological instance	one reading	1	نمونه‌ی فرمول همیشه‌درست <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نمونه‌ی فرمول همیشه‌درست	نمونه‌ی همان‌گویی <= S03 (found in the 722 units before the revision (20 uses), not the decided rendering)
+tautologicity (property)	one reading	1	همیشه‌درست‌بودن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	همیشه‌درست‌بودن	
+tautology	one reading	1	همیشه‌درست <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	همیشه‌درست	همان‌گویی <= S03 (found in the 722 units before the revision (106 uses), not the decided rendering)
+temporal	one reading	1	زمانی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	زمانی	
+tense logic	one reading	1	منطق زمان دستوری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	منطق زمان دستوری	
+term	one reading	1	ترم <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترم	ترمِ <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering) || ترمی <= S03 (found in the 722 units before the revision (149 uses), not the decided rendering)
+ternary (function or predicate arity)	one reading	1	سه‌موضعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سه‌موضعی	
+theorem	one reading	1	قضیه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)); S06 (use (style guide section 8)); S15 (locale (main)); S15 (locale (main)); S16 (SLC textbook (main))	قضیه	اشتقاق‌پذیر از <= S03 (found in the 722 units before the revision (8 uses), not the decided rendering) || قضیه‌ها <= S03 (found in the 722 units before the revision (28 uses), not the decided rendering)
+theoretical computer science	one reading	1	علوم نظری رایانه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	علوم نظری رایانه	علوم رایانه‌ی نظری <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+theory	one reading	1	نظریه <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نظریه	نظریه‌ی <= S03 (found in the 722 units before the revision (233 uses), not the decided rendering)
+total function	one reading	1	تابع تام <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تابع تام	توابع تام <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+total order	one reading	1	ترتیب تام <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترتیب تام	
+totality (collection)	one reading	1	مجموع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	مجموع	تمامیت <= S03 (found in the 722 units before the revision (188 uses), not the decided rendering)
+transfinite	one reading	1	ترامتناهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ترامتناهی	
+transfinite recursion	one reading	1	بازگشت ترامتناهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بازگشت ترامتناهی	
+transition function	one reading	1	تابع گذار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تابع گذار	تابع گذارِ <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+transitive	RECORDS DIFFER	2	متعدی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S05 (decided 13 Nov (glossary of the revision runs)) || one of ترایایی / متعدی, chosen once for the book <= S06 (use (style guide section 8))	متعدی	
+transitive closure	one reading	1	بستار متعدی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	بستار متعدی	بستار تعدی <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering) || بستار متعدیِ <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+transitivity	one reading	1	تعدی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تعدی	متعدی. <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || متعدی: <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || متعدی‌بودن <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+tree	one reading	1	درخت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	درخت	
+trichotomy	one reading	1	سه‌شقی‌بودن <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سه‌شقی‌بودن	
+true	one reading	1	صادق <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	صادق	درست <= S03 (found in the 722 units before the revision (348 uses), not the decided rendering)
+true arithmetic	one reading	1	حساب صادق <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حساب صادق	حساب حقیقی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering) || حساب درست <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+truncated subtraction	one reading	1	تفریق بریده <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تفریق بریده	
+truth function	one reading	1	تابع صدق <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تابع صدق	توابع صدق <= S03 (found in the 722 units before the revision (23 uses), not the decided rendering)
+truth table	one reading	1	جدول صدق <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جدول صدق	جدول ارزش <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering)
+truth value	one reading	1	ارزش صدق <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ارزش صدق	
+truth-functional	one reading	1	تابع‌ارزشی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تابع‌ارزشی	تابع صدق <= S03 (found in the 722 units before the revision (7 uses), not the decided rendering) || تابعِ صدق <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+truth-functional completeness	one reading	1	تمامیت تابع‌ارزشی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تمامیت تابع‌ارزشی	تمامیت نسبت به توابع ارزش <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+two-place	one reading	1	دوموضعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	دوموضعی	دو‌موضعی <= S03 (found in the 722 units before the revision (5 uses), not the decided rendering)
+type	one reading	1	نوع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نوع	تیپ <= S03 (found in the 722 units before the revision (58 uses), not the decided rendering)
+type assignment	one reading	1	انتساب نوع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	انتساب نوع	
+type preservation	one reading	1	حفظ نوع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حفظ نوع	
+typed lambda calculus	one reading	1	حساب لامبدای نوع‌دار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	حساب لامبدای نوع‌دار	
+typing rule	one reading	1	قاعده‌ی نوع‌دهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	قاعده‌ی نوع‌دهی	
+unary (function or predicate arity)	one reading	1	یک‌موضعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	یک‌موضعی	یکانی <= S03 (found in the 722 units before the revision (18 uses), not the decided rendering)
+unary connective	one reading	1	رابط یک‌موضعی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رابط یک‌موضعی	
+unary numeral notation	one reading	1	نمادگذاری یکانی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	نمادگذاری یکانی	
+unary operator	one reading	1	عملگر یکانی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	عملگر یکانی	
+unbounded search	one reading	1	جست‌وجوی نامحدود <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جست‌وجوی نامحدود	
+uncountable	one reading	1	ناشمارا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ناشمارا	
+undecidability	one reading	1	تصمیم‌ناپذیری <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تصمیم‌ناپذیری	
+undecidable	one reading	1	تصمیم‌ناپذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تصمیم‌ناپذیر	
+uniform substitution	one reading	1	جانشینی یکنواخت <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	جانشینی یکنواخت	
+union	one reading	1	اجتماع <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اجتماع	اجتماعِ <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+unique readability	one reading	1	خوانش یکتا <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خوانش یکتا	
+universal turing machine	one reading	1	ماشین تورینگ همگانی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ماشین تورینگ همگانی	
+universal computable relation	one reading	1	رابطه‌ی محاسبه‌پذیر همگانی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رابطه‌ی محاسبه‌پذیر همگانی	رابطه‌ی محاسبه‌پذیر جهان‌شمول <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+universal formula	one reading	1	فرمول عمومی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	فرمول عمومی	فرمول کلی <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+universal frame	one reading	1	قاب کلی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	قاب کلی	
+universal partial computable function	one reading	1	تابع محاسبه‌پذیر جزئیِ همگانی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	تابع محاسبه‌پذیر جزئیِ همگانی	
+universal quantifier	one reading	1	سور عمومی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سور عمومی	سور کلی <= S03 (found in the 722 units before the revision (11 uses), not the decided rendering)
+universal relation	one reading	1	رابطه‌ی کلی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رابطه‌ی کلی	رابطه‌ی جهان‌شمول <= S03 (found in the 722 units before the revision (3 uses), not the decided rendering)
+unsatisfiable	one reading	1	ارضاناپذیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ارضاناپذیر	ارضاشدنی نیست <= S03 (found in the 722 units before the revision (2 uses), not the decided rendering)
+urelement	one reading	1	اورعنصر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اورعنصر	اورعناصر <= S03 (found in the 722 units before the revision (14 uses), not the decided rendering)
+vacuous quantification (empty bounded range)	one reading	1	سوربندی با دامنه‌ی مقیدِ تهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	سوربندی با دامنه‌ی مقیدِ تهی	سور تهی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+vacuous truth (empty bounded range)	one reading	1	صدق در حالت تهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	صدق در حالت تهی	سور تهی <= S03 (found in the 722 units before the revision (1 uses), not the decided rendering)
+vacuously	one reading	1	به طور تهی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	به طور تهی	به‌طور تهی <= S03 (found in the 722 units before the revision (7 uses), not the decided rendering)
+valid	one reading	1	معتبر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	معتبر	
+validity	one reading	1	اعتبار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	اعتبار	
+value-range (frege)	one reading	1	دامنه‌ی مقادیر <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	دامنه‌ی مقادیر	
+vertex	one reading	1	رأس <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	رأس	
+weakening	one reading	1	تضعیف <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision)); S21 (olp2web (not used in any Persian release))	تضعیف	
+weakly connected	one reading	1	ضعیفاً همبند <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ضعیفاً همبند	
+weakly dense	one reading	1	ضعیفاً چگال <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ضعیفاً چگال	
+weakly directed	one reading	1	ضعیفاً جهت‌دار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	ضعیفاً جهت‌دار	
+well-founded	one reading	1	خوش‌بنیاد <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خوش‌بنیاد	
+well-ordered	one reading	1	خوش‌ترتیب <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خوش‌ترتیب	
+well-ordering	one reading	1	خوش‌ترتیبی <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	خوش‌ترتیبی	خوش‌ترتیب <= S03 (found in the 722 units before the revision (130 uses), not the decided rendering)
+well-typed	one reading	1	درست‌نوع‌دار <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	درست‌نوع‌دار	
+x-variant	one reading	1	واریانتِ x <= S01 (current register (main)); S02 (edition register a699128f); S03 (decided (28 Nov revision))	واریانتِ x	واریانت <= S03 (found in the 722 units before the revision (18 uses), not the decided rendering)
+stages-are-key	one reading	1	مرحله‌ها بنیادی‌اند <= S01 (current register (main)); S02 (edition register a699128f); S04 (edition helper)	مرحله‌ها بنیادی‌اند	
+stages-are-ordered	one reading	1	مراحل مرتب‌اند <= S01 (current register (main)); S02 (edition register a699128f); S04 (edition helper)	مراحل مرتب‌اند	
+stages-accumulate	one reading	1	مرحله‌ها انباشته می‌شوند <= S01 (current register (main)); S02 (edition register a699128f); S04 (edition helper)	مرحله‌ها انباشته می‌شوند	
+stages-keep-going	one reading	1	مرحله‌ها ادامه می‌یابند <= S01 (current register (main)); S02 (edition register a699128f); S04 (edition helper)	مرحله‌ها ادامه می‌یابند	
+stages-hit-infinity	one reading	1	مرحله‌ها به بی‌نهایت می‌رسند <= S01 (current register (main)); S02 (edition register a699128f); S04 (edition helper)	مرحله‌ها به بی‌نهایت می‌رسند	
+limitation-of-size	one reading	1	محدودیتِ اندازه <= S01 (current register (main)); S02 (edition register a699128f); S04 (edition helper)	محدودیتِ اندازه	
+stages-are-inexhaustible	one reading	1	مرحله‌ها پایان‌ناپذیرند <= S01 (current register (main)); S02 (edition register a699128f); S04 (edition helper)	مرحله‌ها پایان‌ناپذیرند	
+stages-are-super-cofinal	one reading	1	مرحله‌ای پس از هر خانوادهٔ مرحله با شاخص‌های یک مجموعه هست <= S01 (current register (main)); S02 (edition register a699128f); S04 (edition helper)	مرحله‌ای پس از هر خانوادهٔ مرحله با شاخص‌های یک مجموعه هست	
+is atomic	orthographic variants only (ZWNJ, kashida, hamza-ezafe or hyphen)	2	$#3$ اتمی است: <= S01 (current register (main)) || $#3$ اتمی است: <= S02 (edition register a699128f); S04 (edition helper)	$#3$ اتمی است: | $#3$ اتمی است:	
+exercise.	one reading	1	مسئله. <= S01 (current register (main)); S02 (edition register a699128f); S04 (edition helper)	مسئله.	
+equation	one reading	1	معادله <= S01 (current register (main)); S02 (edition register a699128f); S04 (edition helper); S15 (locale (main)); S20 (olp2web (not used in any Persian release))	معادله	
+sequent / sequent calculus / end-sequent	one reading	1	سکوئنت / حساب سکوئنت / سکوئنت پایانی <= S05 (decided 13 Nov (glossary of the revision runs))		
+enumeration / enumerate	one reading	1	شمارش / شمردن <= S05 (decided 13 Nov (glossary of the revision runs))		
+let x be …	one reading	1	فرض کنید X … باشد <= S06 (use (style guide section 5))		
+a function f: a → b	one reading	1	تابعی مانند f یا تابعِ f <= S06 (use (style guide section 5))		
+written a ≤ b	one reading	1	و می‌نویسیم A ≤ B <= S06 (use (style guide section 5))		
+x is axiomatized by δ	one reading	1	Δ نظریه‌ی X را اصل‌موضوع‌بندی می‌کند <= S06 (use (style guide section 5))		
+closed under s	one reading	1	بسته نسبت به s <= S06 (use (style guide section 5))		
+if …, then …	one reading	1	اگر …، آنگاه … (or nothing) <= S06 (use (style guide section 5))		
+somewhat involved	one reading	1	نسبتاً پیچیده <= S06 (use (style guide section 5))		
+paradigmatic example	one reading	1	نمونه‌ی اصلی، نمونه‌ی شاخص <= S06 (use (style guide section 5))		
+one of a finite number of states	one reading	1	یکی از حالت‌هایش، که تعدادشان متناهی است <= S06 (use (style guide section 5))		
+is given support by	one reading	1	… از آن پشتیبانی می‌کند <= S06 (use (style guide section 5))		
+open question	one reading	1	مسئله‌ی باز <= S06 (use (style guide section 5))		
+enumeration / enumerate / enumerable	one reading	1	شمارش / شمردن / شمارا <= S06 (use (style guide section 8))		
+iff	one reading	1	اگر و تنها اگر <= S06 (use (style guide section 8))		
+sequent / sequent calculus	one reading	1	one term, distinct from دنباله (sequence), chosen once for the book <= S06 (use (style guide section 8))		
+proof (noun)	one reading	1	برهان <= S06 (use (style guide section 8))		
+interview	one reading	1	گفت‌وگو <= S13 (rule BIB-01)		
+podcast audio	one reading	1	پادکست صوتی <= S13 (rule BIB-02)		
+english translation in	RECORDS DIFFER	2	ترجمهٔ انگلیسی در <= S13 (rule BIB-03) || ترجمهٔ انگلیسی: <= S13 (rule BIB-22)		
+reprinted and translated in	one reading	1	بازچاپ و ترجمهٔ این اثر در <= S13 (rule BIB-04)		
+dissertation	one reading	1	رسالهٔ دکتری <= S13 (rule BIB-05)		
+motion picture	one reading	1	فیلم <= S13 (rule BIB-06)		
+collection of public domain audiobooks	one reading	1	مجموعهٔ کتاب‌های صوتیِ حوزهٔ عمومی <= S13 (rule BIB-07)		
+proceedings of the eight logic colloquium, july 1963	one reading	1	مجموعه‌مقالات هشتمین همایش منطق، ژوئیهٔ ۱۹۶۳ <= S13 (rule BIB-08)		
+video lecture	one reading	1	سخنرانی ویدئویی <= S13 (rule BIB-09)		
+audio recording	one reading	1	ضبط صوتی <= S13 (rule BIB-10)		
+video interview	one reading	1	گفت‌وگوی ویدئویی <= S13 (rule BIB-11)		
+edited by william ewald and wilfried sieg	one reading	1	به ویراستاریِ William Ewald و Wilfried Sieg <= S13 (rule BIB-12)		
+translation in	one reading	1	ترجمه در <= S13 (rule BIB-13)		
+edited and translated by j. l. austin	one reading	1	ویرایش و ترجمهٔ J. L. Austin <= S13 (rule BIB-14)		
+expository paper, author's website	one reading	1	مقالهٔ توضیحی؛ وبگاه نویسنده <= S13 (rule BIB-15)		
+web article, last updated october 2005	one reading	1	مقالهٔ وبی؛ آخرین به‌روزرسانی: اکتبر ۲۰۰۵ <= S13 (rule BIB-16)		
+john noon (vols. 1--2); thomas longman (vol. 3). first edition in three volumes: volumes 1--2 (1739), volume 3 (1740)	one reading	1	چاپ نخست در سه جلد: جلدهای ۱ و ۲ را جان نون در ۱۷۳۹ و جلد ۳ را توماس لانگمن در ۱۷۴۰ منتشر کردند <= S13 (rule BIB-18)		
+proceedings of the symposium in pure mathematics of the american mathematical society, july--august 1967	one reading	1	مجموعه‌مقالاتِ سمپوزیوم ریاضیات محضِ انجمن ریاضی آمریکا، ژوئیه تا اوت ۱۹۶۷ <= S13 (rule BIB-19)		
+corrected reprint, new york, ny: dover, 1995	one reading	1	بازچاپ اصلاح‌شده، New York, NY: Dover, 1995 <= S13 (rule BIB-20)		
+corrected reprint of	one reading	1	بازچاپ اصلاح‌شدهٔ <= S13 (rule BIB-21)		
+appendix	one reading	1	پیوست <= S15 (locale (main)); S15 (locale (main))	پیوست	
+case	one reading	1	حالت <= S15 (locale (main)); S15 (locale (main)); S20 (olp2web (not used in any Persian release))	حالت	
+chapter	one reading	1	فصل <= S15 (locale (main)); S20 (olp2web (not used in any Persian release))	فصل	
+conv	one reading	1	قرارداد <= S15 (locale (main)); S20 (olp2web (not used in any Persian release))	قرارداد	
+example	one reading	1	مثال <= S15 (locale (main)); S15 (locale (main))	مثال	
+figure	one reading	1	شکل <= S15 (locale (main)); S20 (olp2web (not used in any Persian release))	شکل	
+note	one reading	1	یادداشت <= S15 (locale (main)); S15 (locale (main)); S20 (olp2web (not used in any Persian release))	یادداشت	
+page	one reading	1	صفحه <= S15 (locale (main))	صفحه	
+part	RECORDS DIFFER	2	بخش <= S15 (locale (main)) || قسمت <= S20 (olp2web (not used in any Persian release))	بخش	
+problem	one reading	1	مسئله <= S15 (locale (main)); S15 (locale (main))	مسئله	
+remark	one reading	1	ملاحظه <= S15 (locale (main)); S15 (locale (main))	ملاحظه	
+section	one reading	1	بخش <= S15 (locale (main)); S20 (olp2web (not used in any Persian release))	بخش	
+table	one reading	1	جدول <= S15 (locale (main)); S20 (olp2web (not used in any Persian release))	جدول	
+photocredits	one reading	1	اعتبار عکس‌ها <= S15 (locale (main))	اعتبار عکس‌ها	
+history	one reading	1	ملاحظات تاریخی <= S15 (locale (main))	ملاحظات تاریخی	
+reading	one reading	1	برای مطالعهٔ بیشتر <= S15 (locale (main))	برای مطالعهٔ بیشتر	
+appendices	one reading	1	پیوست‌ها <= S15 (locale (main)); S18 (fork 1 style sheet)	پیوست‌ها	
+problems	one reading	1	مسئله‌ها <= S15 (locale (main)); S20 (olp2web (not used in any Persian release))	مسئله‌ها	
+convention	one reading	1	قرارداد <= S15 (locale (main))	قرارداد	
+olp	one reading	1	پروژهٔ منطق باز <= S15 (locale (main))	پروژهٔ منطق باز	
+olt	one reading	1	متن منطق باز <= S15 (locale (main))	متن منطق باز	
+oltlink	one reading	1	https://github.com/OpenLogicProject/OpenLogic <= S15 (locale (main))	https://github.com/OpenLogicProject/OpenLogic	
+license	one reading	1	مجوز کریتیو کامنز ـ ارجاع ۴٫۰ بین‌المللی <= S15 (locale (main))	مجوز کریتیو کامنز ـ ارجاع ۴٫۰ بین‌المللی	
+instigator	one reading	1	آغازگر <= S15 (locale (main))	آغازگر	
+editorialboard	one reading	1	هیئت تحریریه <= S15 (locale (main))	هیئت تحریریه	
+contributors	one reading	1	مشارکت‌کنندگان <= S15 (locale (main))	مشارکت‌کنندگان	
+extensionality (of sets)	one reading	1	اصل گسترش (مجموعه‌ها) <= S16 (SLC textbook (main))	اصل گسترش (مجموعه‌ها)	
+extensionality (of satisfaction)	one reading	1	اصل گسترش (ارضا) <= S16 (SLC textbook (main))	اصل گسترش (ارضا)	
+[key set]	one reading	1	مجموعه <= S16 (SLC textbook (main))	مجموعه	
+[key symmetric]	one reading	1	متقارن <= S16 (SLC textbook (main))	متقارن	
+[key cp]	one reading	1	ضرب دکارتی <= S16 (SLC textbook (main))	ضرب دکارتی	
+[key subset]	one reading	1	زیرمجموعه <= S16 (SLC textbook (main))	زیرمجموعه	
+sequence (finite)	one reading	1	دنباله (متناهی) <= S16 (SLC textbook (main))	دنباله (متناهی)	
+sequence (infinite)	one reading	1	دنباله (نامتناهی) <= S16 (SLC textbook (main))	دنباله (نامتناهی)	
+[key ps]	one reading	1	مجموعه‌ی توان <= S16 (SLC textbook (main))	مجموعه‌ی توان	
+[key union]	one reading	1	اجتماع <= S16 (SLC textbook (main))	اجتماع	
+[key intersection]	one reading	1	اشتراک <= S16 (SLC textbook (main))	اشتراک	
+[key difference]	one reading	1	تفاضل <= S16 (SLC textbook (main))	تفاضل	
+[key disjoint]	one reading	1	جدا از هم <= S16 (SLC textbook (main))	جدا از هم	
+[key composition]	one reading	1	ترکیب <= S16 (SLC textbook (main))	ترکیب	
+[key function]	one reading	1	تابع <= S16 (SLC textbook (main))	تابع	
+domain (of a function)	one reading	1	دامنه (تابع) <= S16 (SLC textbook (main))	دامنه (تابع)	
+[key range]	one reading	1	برد <= S16 (SLC textbook (main))	برد	
+[key graph]	one reading	1	نمودار (تابع) <= S16 (SLC textbook (main))	نمودار (تابع)	
+[key inverse]	one reading	1	تابع معکوس <= S16 (SLC textbook (main))	تابع معکوس	
+[key pf]	one reading	1	تابع جزئی <= S16 (SLC textbook (main))	تابع جزئی	
+[key tc]	one reading	1	بستار متعدی <= S16 (SLC textbook (main))	بستار متعدی	
+[key ir]	one reading	1	رابطه‌ی معکوس <= S16 (SLC textbook (main))	رابطه‌ی معکوس	
+[key preorder]	one reading	1	پیش‌ترتیب <= S16 (SLC textbook (main))	پیش‌ترتیب	
+[key po]	one reading	1	ترتیب جزئی <= S16 (SLC textbook (main))	ترتیب جزئی	
+[key to]	one reading	1	ترتیب تام <= S16 (SLC textbook (main))	ترتیب تام	
+[key irreflexive]	one reading	1	پادبازتابی <= S16 (SLC textbook (main))	پادبازتابی	
+[key asymmetric]	one reading	1	نامتقارن <= S16 (SLC textbook (main))	نامتقارن	
+[key so]	one reading	1	ترتیب اکید <= S16 (SLC textbook (main))	ترتیب اکید	
+[key slo]	one reading	1	ترتیب خطی اکید <= S16 (SLC textbook (main))	ترتیب خطی اکید	
+[key lo]	one reading	1	ترتیب خطی <= S16 (SLC textbook (main))	ترتیب خطی	
+[key br]	one reading	1	رابطه‌ی دودویی <= S16 (SLC textbook (main))	رابطه‌ی دودویی	
+[key reflexive]	one reading	1	بازتابی <= S16 (SLC textbook (main))	بازتابی	
+[key transitive]	one reading	1	متعدی <= S16 (SLC textbook (main))	متعدی	
+[key anti-symmetric]	one reading	1	پادمتقارن <= S16 (SLC textbook (main))	پادمتقارن	
+[key connected]	one reading	1	همبند <= S16 (SLC textbook (main))	همبند	
+[key enumeration]	one reading	1	شمارش <= S16 (SLC textbook (main))	شمارش	
+[key equinumerous]	one reading	1	هم‌توان <= S16 (SLC textbook (main))	هم‌توان	
+finitely satisfiable	one reading	1	متناهی‌وار ارضاپذیر <= S16 (SLC textbook (main))	متناهی‌وار ارضاپذیر	
+[key mcs]	one reading	1	مجموعه‌ی کامل و سازگار <= S16 (SLC textbook (main))	مجموعه‌ی کامل و سازگار	
+[key mos]	one reading	1	مدل <= S16 (SLC textbook (main))	مدل	
+[key closed]	one reading	1	بسته <= S16 (SLC textbook (main))	بسته	
+[key derivability]	one reading	1	اشتقاق‌پذیری <= S16 (SLC textbook (main))	اشتقاق‌پذیری	
+[key consistent]	one reading	1	سازگار <= S16 (SLC textbook (main))	سازگار	
+[key inconsistent]	one reading	1	ناسازگار <= S16 (SLC textbook (main))	ناسازگار	
+[key derivation]	one reading	1	اشتقاق <= S16 (SLC textbook (main))	اشتقاق	
+[key eigenvariable]	one reading	1	متغیر ویژه <= S16 (SLC textbook (main))	متغیر ویژه	
+assumption	one reading	1	فرض <= S16 (SLC textbook (main)); S20 (olp2web (not used in any Persian release))	فرض	
+[key soundness]	one reading	1	صحت <= S16 (SLC textbook (main))	صحت	
+[key sequent]	one reading	1	سکوئنت <= S16 (SLC textbook (main))	سکوئنت	
+[key sentence]	one reading	1	جمله <= S16 (SLC textbook (main))	جمله	
+[key variable assignment]	one reading	1	انتساب متغیر <= S16 (SLC textbook (main))	انتساب متغیر	
+[key $x$-variant]	one reading	1	واریانتِ~$x$ <= S16 (SLC textbook (main))	واریانتِ~$x$	
+[key valid]	one reading	1	معتبر <= S16 (SLC textbook (main))	معتبر	
+[key entailment]	one reading	1	نتیجه‌ی منطقی <= S16 (SLC textbook (main))	نتیجه‌ی منطقی	
+[key satisfiable]	one reading	1	ارضاپذیر <= S16 (SLC textbook (main))	ارضاپذیر	
+[key cs]	one reading	1	پوشیده <= S16 (SLC textbook (main))	پوشیده	
+[key free for]	one reading	1	آزاد برای جانشانی <= S16 (SLC textbook (main))	آزاد برای جانشانی	
+[key church-turing thesis]	one reading	1	تز چرچ--تورینگ <= S16 (SLC textbook (main))	تز چرچ--تورینگ	
+[key completeness]	one reading	1	تمامیت <= S16 (SLC textbook (main))	تمامیت	
+domain (of a structure)	one reading	1	دامنه (ساختار) <= S16 (SLC textbook (main))	دامنه (ساختار)	
+[key halting problem]	one reading	1	مسئله‌ی توقف <= S16 (SLC textbook (main))	مسئله‌ی توقف	
+[key bound]	one reading	1	مقید <= S16 (SLC textbook (main))	مقید	
+[key free]	one reading	1	آزاد <= S16 (SLC textbook (main))	آزاد	
+compactness theorem	one reading	1	قضیه‌ی فشردگی <= S16 (SLC textbook (main))	قضیه‌ی فشردگی	
+löwenheim-skolem theorem	one reading	1	قضیه‌ی لوونهایم--اسکولم <= S16 (SLC textbook (main))	قضیه‌ی لوونهایم--اسکولم	
+church-turing theorem	one reading	1	قضیه‌ی چرچ--تورینگ <= S16 (SLC textbook (main))	قضیه‌ی چرچ--تورینگ	
+decision problem	one reading	1	مسئله‌ی تصمیم <= S16 (SLC textbook (main))	مسئله‌ی تصمیم	
+completeness theorem	one reading	1	قضیه‌ی تمامیت <= S16 (SLC textbook (main))	قضیه‌ی تمامیت	
+extensionality (axiom)	one reading	1	اصل گسترش <= S17 (Gemini: confirmed in min/fa/content)		
+free for (substitution)	one reading	1	آزاد برای جانشانی <= S17 (Gemini: confirmed in min/fa/content)		
+graph (of a relation)	one reading	1	گراف <= S17 (Gemini: confirmed in min/fa/content)		
+graph (of a function)	one reading	1	نمودار (تابع) <= S17 (Gemini: confirmed in min/fa/content)		
+derivation system	one reading	1	دستگاه اشتقاق <= S17 (Gemini: confirmed in min/fa/content)		
+non-enumerability	one reading	1	ناشمارابودن <= S17 (Gemini: confirmed in min/fa/content)		
+diagonal argument	one reading	1	استدلال قطری <= S17 (Gemini: confirmed in min/fa/content)		
+metalogic	one reading	1	فرامنطق <= S17 (Gemini: confirmed in min/fa/content)		
+summary	one reading	1	خلاصه <= S18 (fork 1 style sheet); S20 (olp2web (not used in any Persian release))		
+fig.	one reading	1	شکل <= S18 (fork 1 style sheet)		
+enumeration (noun)	one reading	1	شمارش <= S19 (applied 30 Oct)		
+next	one reading	1	بعدی <= S20 (olp2web (not used in any Persian release))		
+previous	one reading	1	قبلی <= S20 (olp2web (not used in any Persian release))		
+inference	one reading	1	استنتاج <= S20 (olp2web (not used in any Persian release))		
+omitted-subproof	one reading	1	زیراثبات حذف‌شده <= S20 (olp2web (not used in any Persian release))		
+unlined	one reading	1	گام بدون خط <= S20 (olp2web (not used in any Persian release))		
+double-rule	one reading	1	خط دوتایی <= S20 (olp2web (not used in any Persian release))		
+dashed-rule	one reading	1	خط‌چین <= S20 (olp2web (not used in any Persian release))		
+dotted-rule	one reading	1	خط نقطه‌چین <= S20 (olp2web (not used in any Persian release))		
+from	one reading	1	از سطرهای <= S20 (olp2web (not used in any Persian release))		
+by	one reading	1	با قاعدهٔ <= S20 (olp2web (not used in any Persian release))		
+labels	one reading	1	برچسب‌ها <= S20 (olp2web (not used in any Persian release))		
+bibliography	one reading	1	کتاب‌نامه <= S20 (olp2web (not used in any Persian release))		
+glossary	one reading	1	واژه‌نامه <= S20 (olp2web (not used in any Persian release))		
+description	one reading	1	توصیف <= S20 (olp2web (not used in any Persian release))		
+spoken	one reading	1	خواندن اثبات به صورت سطرهای شماره‌دار <= S20 (olp2web (not used in any Persian release))		
+conclusion	one reading	1	نتیجه <= S20 (olp2web (not used in any Persian release))		
+closed	one reading	1	بسته <= S20 (olp2web (not used in any Persian release))		
+open	one reading	1	باز <= S20 (olp2web (not used in any Persian release))		
+discharges	one reading	1	فرض‌های دارای این برچسب‌ها را رفع می‌کند <= S20 (olp2web (not used in any Persian release))		
+empty-premise	one reading	1	مقدمهٔ تهی <= S20 (olp2web (not used in any Persian release))		
+skip	one reading	1	رفتن به متن <= S20 (olp2web (not used in any Persian release))		
+photo_credits	one reading	1	منابع عکس‌ها <= S20 (olp2web (not used in any Persian release))		
+footnotes	one reading	1	پانوشت‌ها <= S20 (olp2web (not used in any Persian release))		
+references	one reading	1	ارجاع‌ها <= S20 (olp2web (not used in any Persian release))		
+reference_context	one reading	1	گزاره‌های مورد ارجاع <= S20 (olp2web (not used in any Persian release))		
+start	one reading	1	آغاز <= S20 (olp2web (not used in any Persian release))		
+contents	one reading	1	فهرست مطالب <= S20 (olp2web (not used in any Persian release))		
+title	one reading	1	متن منطق باز <= S20 (olp2web (not used in any Persian release))		
+defn	one reading	1	تعریف <= S20 (olp2web (not used in any Persian release))		
+defish	one reading	1	تعریف <= S20 (olp2web (not used in any Persian release))		
+prob	one reading	1	مسئله <= S20 (olp2web (not used in any Persian release))		
+probd	one reading	1	مسئله <= S20 (olp2web (not used in any Persian release))		
+prop	one reading	1	گزاره <= S20 (olp2web (not used in any Persian release))		
+thm	one reading	1	قضیه <= S20 (olp2web (not used in any Persian release))		
+ex	one reading	1	مثال <= S20 (olp2web (not used in any Persian release))		
+lem	one reading	1	لم <= S20 (olp2web (not used in any Persian release))		
+cor	one reading	1	نتیجه <= S20 (olp2web (not used in any Persian release))		
+rem	one reading	1	ملاحظه <= S20 (olp2web (not used in any Persian release))		
+credit	one reading	1	تولیدشده با GPT-6 Astra در حالت ChatGPT Pro. توصیف‌ها را هوش مصنوعی تولید کرده و انسان بررسی نکرده است. <= S20 (olp2web (not used in any Persian release))		
+rights	one reading	1	Open Logic Project و همکاران نام‌برده، CC BY 4.0؛ مجوزهای تصاویر حفظ شده‌اند. <= S20 (olp2web (not used in any Persian release))		
+accessibility_summary	one reading	1	فرمول‌ها با MathML نوشته شده‌اند و اثبات‌ها صورت خواندنی شماره‌دار دارند. تولیدشده با GPT-6 Astra در حالت ChatGPT Pro. توصیف‌ها را هوش مصنوعی تولید کرده و انسان بررسی نکرده است. <= S20 (olp2web (not used in any Persian release))		
+scheme_from	one reading	1	از <= S20 (olp2web (not used in any Persian release))		
+scheme_infer	one reading	1	نتیجه می‌گیریم <= S20 (olp2web (not used in any Persian release))		
+scheme_and	one reading	1	و <= S20 (olp2web (not used in any Persian release))		
+proof_direction	one reading	1	rtl <= S20 (olp2web (not used in any Persian release))		
+checked	one reading	1	دارای علامت تیک <= S20 (olp2web (not used in any Persian release))		
+intro land	one reading	1	معرفی عطف <= S21 (olp2web (not used in any Persian release))		
+elim land	one reading	1	حذف عطف <= S21 (olp2web (not used in any Persian release))		
+leftr land	one reading	1	قاعدهٔ چپ عطف <= S21 (olp2web (not used in any Persian release))		
+rightr land	one reading	1	قاعدهٔ راست عطف <= S21 (olp2web (not used in any Persian release))		
+intro lor	one reading	1	معرفی فصل <= S21 (olp2web (not used in any Persian release))		
+elim lor	one reading	1	حذف فصل <= S21 (olp2web (not used in any Persian release))		
+leftr lor	one reading	1	قاعدهٔ چپ فصل <= S21 (olp2web (not used in any Persian release))		
+rightr lor	one reading	1	قاعدهٔ راست فصل <= S21 (olp2web (not used in any Persian release))		
+intro lnot	one reading	1	معرفی نفی <= S21 (olp2web (not used in any Persian release))		
+elim lnot	one reading	1	حذف نفی <= S21 (olp2web (not used in any Persian release))		
+leftr lnot	one reading	1	قاعدهٔ چپ نفی <= S21 (olp2web (not used in any Persian release))		
+rightr lnot	one reading	1	قاعدهٔ راست نفی <= S21 (olp2web (not used in any Persian release))		
+intro lif	one reading	1	معرفی شرطی <= S21 (olp2web (not used in any Persian release))		
+elim lif	one reading	1	حذف شرطی <= S21 (olp2web (not used in any Persian release))		
+leftr lif	one reading	1	قاعدهٔ چپ شرطی <= S21 (olp2web (not used in any Persian release))		
+rightr lif	one reading	1	قاعدهٔ راست شرطی <= S21 (olp2web (not used in any Persian release))		
+intro liff	one reading	1	معرفی دوشرطی <= S21 (olp2web (not used in any Persian release))		
+elim liff	one reading	1	حذف دوشرطی <= S21 (olp2web (not used in any Persian release))		
+leftr liff	one reading	1	قاعدهٔ چپ دوشرطی <= S21 (olp2web (not used in any Persian release))		
+rightr liff	one reading	1	قاعدهٔ راست دوشرطی <= S21 (olp2web (not used in any Persian release))		
+intro lforall	one reading	1	معرفی سور کلی <= S21 (olp2web (not used in any Persian release))		
+elim lforall	one reading	1	حذف سور کلی <= S21 (olp2web (not used in any Persian release))		
+leftr lforall	one reading	1	قاعدهٔ چپ سور کلی <= S21 (olp2web (not used in any Persian release))		
+rightr lforall	one reading	1	قاعدهٔ راست سور کلی <= S21 (olp2web (not used in any Persian release))		
+intro lexists	one reading	1	معرفی سور وجودی <= S21 (olp2web (not used in any Persian release))		
+elim lexists	one reading	1	حذف سور وجودی <= S21 (olp2web (not used in any Persian release))		
+leftr lexists	one reading	1	قاعدهٔ چپ سور وجودی <= S21 (olp2web (not used in any Persian release))		
+rightr lexists	one reading	1	قاعدهٔ راست سور وجودی <= S21 (olp2web (not used in any Persian release))		
+intro lfalse	one reading	1	معرفی کذب <= S21 (olp2web (not used in any Persian release))		
+elim lfalse	one reading	1	حذف کذب <= S21 (olp2web (not used in any Persian release))		
+leftr lfalse	one reading	1	قاعدهٔ چپ کذب <= S21 (olp2web (not used in any Persian release))		
+rightr lfalse	one reading	1	قاعدهٔ راست کذب <= S21 (olp2web (not used in any Persian release))		
+intro ltrue	one reading	1	معرفی صدق <= S21 (olp2web (not used in any Persian release))		
+elim ltrue	one reading	1	حذف صدق <= S21 (olp2web (not used in any Persian release))		
+leftr ltrue	one reading	1	قاعدهٔ چپ صدق <= S21 (olp2web (not used in any Persian release))		
+rightr ltrue	one reading	1	قاعدهٔ راست صدق <= S21 (olp2web (not used in any Persian release))		
+intro box	one reading	1	معرفی ضرورت <= S21 (olp2web (not used in any Persian release))		
+elim box	one reading	1	حذف ضرورت <= S21 (olp2web (not used in any Persian release))		
+leftr box	one reading	1	قاعدهٔ چپ ضرورت <= S21 (olp2web (not used in any Persian release))		
+rightr box	one reading	1	قاعدهٔ راست ضرورت <= S21 (olp2web (not used in any Persian release))		
+intro diamond	one reading	1	معرفی امکان <= S21 (olp2web (not used in any Persian release))		
+elim diamond	one reading	1	حذف امکان <= S21 (olp2web (not used in any Persian release))		
+leftr diamond	one reading	1	قاعدهٔ چپ امکان <= S21 (olp2web (not used in any Persian release))		
+rightr diamond	one reading	1	قاعدهٔ راست امکان <= S21 (olp2web (not used in any Persian release))		
+intro equality	one reading	1	معرفی تساوی <= S21 (olp2web (not used in any Persian release))		
+elim equality	one reading	1	حذف تساوی <= S21 (olp2web (not used in any Persian release))		
+leftr equality	one reading	1	قاعدهٔ چپ تساوی <= S21 (olp2web (not used in any Persian release))		
+rightr equality	one reading	1	قاعدهٔ راست تساوی <= S21 (olp2web (not used in any Persian release))		
+falseint	one reading	1	محال شهودگرایانه <= S21 (olp2web (not used in any Persian release))		
+falsecl	one reading	1	محال کلاسیک <= S21 (olp2web (not used in any Persian release))		
+hyp	one reading	1	فرض <= S21 (olp2web (not used in any Persian release))		
+exchange	one reading	1	تبادل <= S21 (olp2web (not used in any Persian release))		

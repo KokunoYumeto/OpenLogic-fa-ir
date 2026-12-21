@@ -1,0 +1,96 @@
+{
+  "schema": "openlogic-farsi-latin-reader-profile-v2",
+  "id": "ol-fa-reader-latin-v1",
+  "language": "fa-IR",
+  "source_script": "Perso-Arabic",
+  "target_script": "Latin",
+  "direction": "ltr",
+  "kind": "project_owned_pronunciation_resolved_accessibility_reader_transcription",
+  "standard_claim": null,
+  "pronunciation_claim": true,
+  "authority_role": "secondary_accessibility_companion",
+  "authoritative_surface": "the exact accepted fa-IR Perso-Arabic source",
+  "intended_readers": "heritage, diaspora, and other spoken-Persian readers who understand Persian but do not yet read Perso-Arabic script",
+  "status": "complete_722_unit_resolution_workbench_materialized_zero_units_accepted_no_reader_surface",
+  "authority_boundary": "The input to an accepted reader is a source-bound, lexically and morphosyntactically resolved pronunciation record. Raw unvocalized Persian spelling, a mechanical transliteration, a single unbenchmarked lexicon candidate, or an unbenchmarked model prediction is not sufficient input.",
+  "surface_separation": {
+    "native": "authoritative Perso-Arabic reader",
+    "graphemic": "mechanical audit and search projection with no pronunciation claim",
+    "workbench": "complete 722-unit occurrence inventory with pronunciation candidates and explicit unresolved states; not reader-facing and not accepted",
+    "reader": "only pronunciation-resolved accepted records rendered as a separately labelled Latin accessibility companion"
+  },
+  "design_basis": [
+    "https://unstats.un.org/unsd/ungegn/working_groups/wg5/documents/wgrr4persian.pdf",
+    "https://www.loc.gov/catdir/cpso/romanization/persian.pdf"
+  ],
+  "scope_note": "The vowel inventory and Ezafe forms are UNGEGN-derived, but exact UNGEGN conformance is not claimed because that recommendation governs Iranian geographical names, not general prose.",
+  "vowels": {
+    "short": ["a", "e", "o"],
+    "long": ["ā", "i", "u"],
+    "diphthongs": ["ey", "ow"]
+  },
+  "reader_consonant_conventions": {
+    "x": "kh",
+    "t_sh": "ch",
+    "sh": "sh",
+    "zh": "zh",
+    "d_zh": "j",
+    "ghayn_qaf_modern_merger": "gh",
+    "glottal_stop_when_pronounced": "ʼ",
+    "palatal_approximant": "y"
+  },
+  "ezafe": {
+    "after_pronounced_consonant": "-e",
+    "after_vowel_or_silent_final_he": "-ye",
+    "accepted_input": "explicit source orthography or an explicit syntactic decision record",
+    "workbench_policy": "An overt U+0650 kasra, U+0654 hamza-above Ezafe, U+06C0 heh-with-yeh-above, or final heh+ZWNJ+yeh is recorded as source-explicit evidence. No absent Ezafe is inferred."
+  },
+  "boundary_policy": {
+    "word": "space",
+    "source_zwnj_or_productive_morpheme_boundary": "hyphen",
+    "punctuation": "Latin reader punctuation with an exact source-span ledger"
+  },
+  "digit_policy": "Persian prose digits render as ASCII 0..9 in the Latin reader; formula, citation, URL, hash, identifier, and code spans follow their protected-object contract.",
+  "name_policy": "Prefer a verified self-used or authority-controlled Latin form. Otherwise render only from a verified pronunciation record and label it generated.",
+  "workbench_candidate_classes": {
+    "single_external_lexicon_candidate": "One spelling-keyed candidate is available from the frozen upstream snapshot. It remains unresolved until contextual pronunciation, homograph, morphology, and name checks pass.",
+    "multiple_external_lexicon_candidates": "The frozen upstream snapshot exposes more than one candidate; selection is prohibited without contextual evidence.",
+    "out_of_lexicon": "No pronunciation candidate is available from the frozen upstream snapshot.",
+    "explicit_ezafe_evidence": "Only the Ezafe site and suffix class are source-supported; this does not by itself accept the lexical reading of the host token."
+  },
+  "confidence_policy": {
+    "accepted": "Only a context-resolved record satisfying every required field and independent QA may be accepted.",
+    "candidate": "External lexicon evidence is categorical provenance, not a numeric probability and not reader acceptance.",
+    "unknown": "No score is invented for missing, ambiguous, or unbenchmarked evidence."
+  },
+  "required_resolution_fields": [
+    "unit_id",
+    "source_path",
+    "source_utf8_byte_span",
+    "source_text",
+    "source_sha256",
+    "tokenization",
+    "lexical_reading",
+    "unwritten_short_vowels",
+    "ezafe_sites",
+    "homograph_decisions",
+    "waw_ye_he_roles",
+    "gemination",
+    "name_authority",
+    "evidence_ids",
+    "confidence_class",
+    "unresolved_alternatives"
+  ],
+  "fail_closed_rules": [
+    "Do not generate an accepted reader token from an unresolved homograph.",
+    "Do not infer an unwritten short vowel from character substitution.",
+    "Do not infer Ezafe without explicit source orthography or a syntactic decision record.",
+    "Do not flatten alternatives into one silent guess.",
+    "Do not promote a single spelling-keyed external lexicon entry to contextual acceptance.",
+    "Do not present candidate workbench output as the Latin reader edition.",
+    "Keep the exact Perso-Arabic source and per-span decision ledger as inverse authority."
+  ],
+  "known_tooling_boundary": "A word-level G2P model or spelling-keyed dictionary without sentence context is insufficient for whole-prose acceptance; any NLP proposal must be independently benchmarked for homographs, Ezafe, morphology, names, and technical vocabulary before use.",
+  "workbench_units": 722,
+  "accepted_units": 0
+}

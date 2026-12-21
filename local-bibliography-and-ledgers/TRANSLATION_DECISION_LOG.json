@@ -1,0 +1,382 @@
+{
+  "schema": "openlogic-translation-decision-log/1",
+  "edition": "standard Farsi standalone OpenLogic",
+  "language_tag": "fa-IR",
+  "status": "PARTIAL_LIVE_LEDGER",
+  "model_provenance": {
+    "historical_lineage": [
+      "OpenAI Codex — GPT-5.6 Sol, Ultra",
+      "OpenAI Codex — GPT-6 Astra, Ultra",
+      "OpenAI Codex — GPT-6 Sol, Ultra"
+    ],
+    "current_corrective_reaudit": "OpenAI Codex — GPT-5.6 Sol, Ultra",
+    "authority_fa": "انتساب از رویدادهای خام thread_settings_applied به دست آمده است؛ برچسب خود سند یا مدل والد به‌تنهایی دلیل مدل نویسنده نیست."
+  },
+  "coverage": {
+    "scope": "Substantive terminology, source corrections, and difficult integration choices made during the standalone-reader task.",
+    "not_claimed": [
+      "This is not a sentence-by-sentence review of all 722 units.",
+      "It does not prove that the inherited translation had prior expert consultation.",
+      "Provisional technical entries are not accepted until their stated native and visual gates pass."
+    ],
+    "publication_intent": "Package beside the translation in the next nonduplicative GitHub/Zenodo version after full reader QA."
+  },
+  "source_revisions": {
+    "english": "9620cc73f9c8e0ad003c514a5d3748f29611c4c0",
+    "inherited_farsi": "95fed67628b4e9113ca7890441082b470e0a1b29",
+    "staging_manifest": {
+      "path": "<local-task-state>/openlogic-internationalization/persian-openlogic/standalone-staging/STAGED_FILE_MANIFEST.json",
+      "sha256": "97864216624a65e137332d70f6563515c3a17b304362e4267d2d589d4ded4103"
+    }
+  },
+  "entries": [
+    {
+      "id": "FAD-001",
+      "status": "superseded_by_source_integrated_successor_workflow",
+      "retrospective_label": "The original additive-overlay policy is retained as historical provenance but was superseded for the corrective successor on 2026-09-30.",
+      "source_locations": [
+        "<local-task-state>/openlogic-internationalization/persian-openlogic/standalone-staging/STAGED_FILE_MANIFEST.json",
+        "source/locale/fa-IR/content (828 inherited files; 722 source units)"
+      ],
+      "target_locations": [
+        "source/locale/fa-IR/standalone/body.tex",
+        "source/locale/fa-IR/standalone/source-corrections.tex",
+        "source/locale/fa-IR/content"
+      ],
+      "wording_or_sense": "Preserve the inherited baseline identities and public lineage, but integrate independently verified corrections into the editable localized source; retain the old errata text as an audit record and suppress redundant reader notices.",
+      "authorities_checked": [
+        "Direct task instruction to preserve completed Farsi work",
+        "Direct 2026-09-30 instruction to redo and fix the audited model interval",
+        "STAGED_FILE_MANIFEST.json, SHA-256 97864216624a65e137332d70f6563515c3a17b304362e4267d2d589d4ded4103",
+        "evidence/AUTHORIZED_SOURCE_INTEGRATIONS_20260930.json, SHA-256 5a0cea53e26fc8be6746eec9fa78b75e17e732027fad6eaf73e6ae107d9e40c6",
+        "build/verify_reader_note_suppression.py static source-integration audit"
+      ],
+      "authorities_not_checked": [
+        "No claim that every inherited sentence has been freshly reviewed by a Persian specialist."
+      ],
+      "rationale": "A preserved baseline proves provenance, while the released editable source must itself contain verified corrections. Printing an erratum beside text that remains wrong, or printing a redundant notice after corrected text, is not an adequate successor workflow.",
+      "alternatives_considered": [
+        "Retranslate all units from English",
+        "Leave corrections only in overlays or reader notes",
+        "Edit inherited files without preserving the baseline identity and change record"
+      ],
+      "uncertainty": "High for whole-corpus linguistic quality; low for the recorded baseline identities and the need to integrate verified corrections.",
+      "optional_expert_question": "Which bounded set of inherited passages should a later Persian copy editor prioritize after deterministic reader QA?"
+    },
+    {
+      "id": "FAD-002",
+      "status": "accepted_title",
+      "retrospective_label": "Backfilled from the explicit title decision in the active owner record.",
+      "source_locations": ["English work identity: Open Logic Text"],
+      "target_locations": ["source/locale/fa-IR/open-logic-standalone-fa-IR.tex"],
+      "wording_or_sense": "متن منطق باز",
+      "authorities_checked": ["Direct task title decision", "Existing Open Logic project identity"],
+      "authorities_not_checked": ["No external Persian title-style authority was consulted."],
+      "rationale": "Short, transparent, and already fixed as the reader title; it avoids exposing technical revision strings in prominent prose.",
+      "alternatives_considered": ["متنِ منطقِ باز", "منطق باز"],
+      "uncertainty": "Low; Ezafe marking is a style choice, not a mathematical ambiguity.",
+      "optional_expert_question": "Would a Persian bibliographic catalogue prefer explicit Ezafe in the displayed title while retaining the current searchable form?"
+    },
+    {
+      "id": "FAD-003",
+      "status": "accepted_positive_terminology_support",
+      "retrospective_label": "Current 2026-09-04 consultation; explicitly not evidence of historical consultation for the inherited translation.",
+      "source_locations": [
+        "sources/iranian-canon/iran-math9-teacher-1394.pdf, SHA-256 933586a17d4c80737f50692be5dcd1f39e61d7dbb66a40b309d1666ca214d658, PDF pages 21-26",
+        "evidence/iranian-canon/CONSULTATION.json, SHA-256 4f58b72916250264702eb84cc5b6f657526774c1452273ed8b19b099d0fa422e"
+      ],
+      "target_locations": ["Inherited set-theory terminology throughout source/locale/fa-IR/content"],
+      "wording_or_sense": "Positive Iranian attestations: مجموعه (set), عضو/اعضا (member/members), تهی (empty), زیرمجموعه (subset), اشتراک (intersection), اجتماع (union).",
+      "authorities_checked": ["Ministry-authored کتاب معلم ریاضی نهم دوره اول متوسطه, first edition 1394 SH, complete relevant pages visually inspected"],
+      "authorities_not_checked": ["No Dari, Tajik, Hazaragi, or Aimaq support inferred", "No blanket rejection of unattested synonyms"],
+      "rationale": "The source directly witnesses the six lemmas and distinguishes the relevant set-theoretic senses.",
+      "alternatives_considered": ["Treat dictionary similarity as sufficient", "Impute cross-variety consensus"],
+      "uncertainty": "Bounded to six school-mathematics terms; not a university-logic or whole-corpus terminology audit.",
+      "optional_expert_question": "In advanced Iranian logic prose, are any of these six lemmas normally replaced in a way that changes search aliases, rather than merely style?"
+    },
+    {
+      "id": "FAD-004",
+      "status": "accepted_source_corrections_integrated_pending_successor_build",
+      "retrospective_label": "Backfilled from source-bound corrigenda and corrected on 2026-09-30 after a fresh read found that OLP-0194 had not actually been integrated into the body.",
+      "source_locations": [
+        "OLP-0005 source/locale/fa-IR/content/sets-functions-relations/sets/basics.tex, SHA-256 129320e9eea66762b41c28c6970dbac6a87d84433aec529a18bde8ae903f849c",
+        "OLP-0194 source/locale/fa-IR/content/model-theory/models-of-arithmetic/non-standard-models.tex, SHA-256 c0450446722072ff599ab535e6889c009c0e7cec494769ea38bc28851b88342a",
+        "OLP-0267 source/locale/fa-IR/content/turing-machines/undecidability/universal-tm.tex, SHA-256 435d23d916719d528e863a9c059e493894512eb7f70e7c7582f4b24fa5f345a3"
+      ],
+      "target_locations": [
+        "source/locale/fa-IR/content/sets-functions-relations/sets/basics.tex",
+        "source/locale/fa-IR/content/model-theory/models-of-arithmetic/non-standard-models.tex",
+        "source/locale/fa-IR/content/turing-machines/undecidability/universal-tm.tex",
+        "source/locale/fa-IR/standalone-errata.tex (preserved audit record)",
+        "source/locale/fa-IR/standalone/body.tex (resolved notices suppressed)"
+      ],
+      "wording_or_sense": "Extensionality guarantees uniqueness conditional on existence; nonstandard element implies nonstandard structure (not conversely without Q); universal-TM output validation scans the entire finite encoding.",
+      "authorities_checked": [
+        "evidence/EXTENSIONALITY_CORRIGENDUM_QA.json, SHA-256 b5016ad9cfbd3626f0aaa5c65e2528166bd97e2e5787659d538019010467e657",
+        "evidence/LOGIC_CORRIGENDA_QA_V2.json, SHA-256 45f8a24169cc044b812df743181aceba04c72cc2502ed821e22764580f4812af",
+        "evidence/UNIVERSAL_TM_CORRIGENDUM_QA.json, SHA-256 5750a603fa1585b15ef2225542f7ce480681e36221a8dbd6f4fa6a8658ebe32f",
+        "evidence/AUTHORIZED_SOURCE_INTEGRATIONS_20260930.json, SHA-256 5a0cea53e26fc8be6746eec9fa78b75e17e732027fad6eaf73e6ae107d9e40c6"
+      ],
+      "authorities_not_checked": ["No external upstream issue was submitted as part of these internal corrections."],
+      "rationale": "Each correction follows a concrete countermodel or exhaustive bounded decoder regression and is now present in the editable localized source. The earlier errata remain as evidence but no longer interrupt the reader.",
+      "alternatives_considered": ["Leave false or overbroad claims unqualified", "Silently alter inherited bytes"],
+      "uncertainty": "The specific mathematical defects are high-confidence; this does not certify neighboring prose.",
+      "optional_expert_question": null
+    },
+    {
+      "id": "FAD-005",
+      "status": "accepted_qualified_clarification_integrated_pending_successor_build",
+      "retrospective_label": "Backfilled after manager qualification and integrated explicitly into the source formula on 2026-09-30; immutable earlier evidence remains historical.",
+      "source_locations": [
+        "OLP-0643 source/locale/fa-IR/content/first-order-logic/axiomatic-deduction/provability.tex, SHA-256 b06739c59c1713c8f29fd31f93a13f6ea1bce34767482a8f4a85c8cd2fcf8c5b",
+        "evidence/OLP0643_SCOPE_CLARIFICATION.json, SHA-256 b52d52c3623d9e2eed82288a28c2c766b225c0a6b0cbf10f01346c64cacb71f5"
+      ],
+      "target_locations": [
+        "source/locale/fa-IR/content/first-order-logic/axiomatic-deduction/provability.tex",
+        "source/locale/fa-IR/standalone-errata.tex (preserved audit record)",
+        "source/locale/fa-IR/standalone/body.tex (resolved notice suppressed)"
+      ],
+      "wording_or_sense": "Use explicit parentheses for the intended quantifier scope, while stating that the loaded macro prints no matrix parentheses and the source argument boundary alone does not prove a printed semantic error.",
+      "authorities_checked": ["Actual loaded lforall definition and Persian non-override", "Eight two-element semantic cases", "Manager qualification artifact"],
+      "authorities_not_checked": ["No claim about every possible convention for reading the unparenthesized print."],
+      "rationale": "Explicit parentheses in the source make the intended proof step unambiguous without overstating what the earlier source/macro evidence alone proved.",
+      "alternatives_considered": ["Call the printed formula definitely false", "Remove the clarification entirely"],
+      "uncertainty": "Low about macro output equality; interpretive scope convention remains explicitly qualified.",
+      "optional_expert_question": null
+    },
+    {
+      "id": "FAD-006",
+      "status": "implemented_static_pending_native",
+      "retrospective_label": "Current source-audit integration, not retrospective consultation.",
+      "source_locations": ["OLFUN-002, OLP-0021, functions/function-basics.tex:64-71"],
+      "target_locations": ["source/locale/fa-IR/standalone/source-corrections.tex", "source/locale/fa-IR/standalone-errata.tex"],
+      "wording_or_sense": "ریشهٔ دومِ نامنفی، یعنی ریشهٔ اصلی (nonnegative/principal square root) for a function whose domain is Nat including zero.",
+      "authorities_checked": ["OLFUN-20260904 REVIEW/FINDINGS", "Frozen important-sets definition Nat={0,1,2,...}"],
+      "authorities_not_checked": ["No Persian style guide was needed to establish the zero counterexample."],
+      "rationale": "sqrt(0)=0, so positive is false on the stated domain.",
+      "alternatives_considered": ["ریشهٔ مثبت", "Restrict the function domain to positive naturals and change the mathematics"],
+      "uncertainty": "Mathematical correction is certain; punctuation/style awaits rendered-page QA.",
+      "optional_expert_question": "Is ریشهٔ اصلی preferable to ریشهٔ نامنفی as the first term in Iranian mathematical pedagogy when both are supplied?"
+    },
+    {
+      "id": "FAD-007",
+      "status": "implemented_static_pending_native",
+      "retrospective_label": "Current source-audit integration.",
+      "source_locations": ["OLFUN-003, OLP-0021, functions/function-basics.tex:103-107"],
+      "target_locations": ["source/locale/fa-IR/standalone/source-corrections.tex", "source/locale/fa-IR/standalone-errata.tex"],
+      "wording_or_sense": "Use x consistently in the prose surrounding g(x)=x+2-1 and x+1.",
+      "authorities_checked": ["OLFUN-20260904 REVIEW/FINDINGS", "Immediate formula context"],
+      "authorities_not_checked": ["No lexical authority required; this is alpha-variable consistency."],
+      "rationale": "The inherited n is a clear prose typo and does not denote a second variable.",
+      "alternatives_considered": ["Rename all formulas to n", "Avoid naming the input in prose"],
+      "uncertainty": "None about the referent; native extraction must still prove the replacement appears once.",
+      "optional_expert_question": null
+    },
+    {
+      "id": "FAD-008",
+      "status": "implemented_static_pending_native",
+      "retrospective_label": "Current source-audit integration.",
+      "source_locations": ["OLFUN-004, OLP-0023, functions/functions-relations.tex:24-30,61-64"],
+      "target_locations": ["source/locale/fa-IR/standalone/source-corrections.tex", "source/locale/fa-IR/standalone-errata.tex"],
+      "wording_or_sense": "رابطه‌ای میان A و B که زیرمجموعه‌ای از A×B است (a relation between A and B, contained in A×B).",
+      "authorities_checked": ["OLFUN-20260904 REVIEW/FINDINGS", "OpenLogic's own relations-as-sets definition"],
+      "authorities_not_checked": ["No claim that روی is generally wrong outside this project's defined terminology."],
+      "rationale": "Within the book, relation on U means a subset of U²; relation on A×B would therefore state the wrong type.",
+      "alternatives_considered": ["رابطه‌ای روی A×B", "Only say subset of A×B and omit the relational reading"],
+      "uncertainty": "Low; native line breaking and BiDi layout remain to be checked.",
+      "optional_expert_question": "Would میانِ A و B or از A به B be the more idiomatic Iranian rendering here without implying direction beyond the ordered-pair type?"
+    },
+    {
+      "id": "FAD-009",
+      "status": "implemented_static_pending_native",
+      "retrospective_label": "Current source-audit integration.",
+      "source_locations": ["OLFUN-005, OLP-0023, functions/functions-relations.tex:78-100 and relations/operations.tex:20-32"],
+      "target_locations": ["source/locale/fa-IR/standalone/source-corrections.tex", "source/locale/fa-IR/standalone-errata.tex"],
+      "wording_or_sense": "Function restriction is domain-only; it is analogous to, but not identical with, the earlier two-coordinate relation restriction.",
+      "authorities_checked": ["OLFUN-20260904 REVIEW/FINDINGS", "Explicit function and relation definitions", "A={0}, B={1}, C={0} counterexample"],
+      "authorities_not_checked": ["No change to the correct explicit function-restriction formula."],
+      "rationale": "The source's word exactly overstates the correspondence; the two operations differ whenever the function value lies outside C.",
+      "alternatives_considered": ["Keep دقیقاً", "Replace the correct function definition with R∩C²"],
+      "uncertainty": "Mathematical distinction is certain; final Persian cadence awaits page QA.",
+      "optional_expert_question": null
+    },
+    {
+      "id": "FAD-010",
+      "status": "implemented_static_pending_native",
+      "retrospective_label": "Current source-audit integration.",
+      "source_locations": ["OLFUN-001, OLP-0024, functions/inverses.tex:62-84"],
+      "target_locations": ["source/locale/fa-IR/standalone/source-corrections.tex", "source/locale/fa-IR/standalone-errata.tex"],
+      "wording_or_sense": "The translated theorem assumes A is nonempty; the proof chooses a fixed a∈A. The note records the exact iff condition and the empty-domain counterexample.",
+      "authorities_checked": ["OLFUN-20260904 REVIEW/FINDINGS", "Direct set-theoretic counterexample: empty injection ∅→{0}"],
+      "authorities_not_checked": ["No external upstream issue was submitted."],
+      "rationale": "The original proof uses an element of A to define g outside the range; that element need not exist.",
+      "alternatives_considered": ["State the exact disjunctive theorem in the body", "Leave the theorem false and only add a footnote"],
+      "uncertainty": "The simple corrected theorem is sufficient and correct; the exact condition is disclosed adjacent to it.",
+      "optional_expert_question": null
+    },
+    {
+      "id": "FAD-011",
+      "status": "accepted_reaudited_metadata_and_localized_style_pending_successor_build_visual_qa",
+      "retrospective_label": "بازممیزی جاری به‌دست OpenAI Codex — GPT-5.6 Sol با تلاش Ultra انجام شد؛ رسیدهای قدیمی فقط سابقه‌اند و دلیل مستقل این تصمیم نیستند.",
+      "source_locations": [
+        "source/bib/open-logic.bib, SHA-256 4b4249139c74de1df579b77b29f6d8edf087450cc05f03f771e3661f5eaeb54f",
+        "evidence/BIBLIOGRAPHY_REAUDIT_20260930.json, SHA-256 3944c266d3ee3e7780bc5b1aee900d9f6a0152ea3a3caf5bb0aa1bf62784b027"
+      ],
+      "target_locations": [
+        "source/locale/fa-IR/standalone-bibliography.bib, SHA-256 7b49451c448250db38fcf3a3d1e83fe20aff808fe7fa094d9170d4e55c5c7d3b",
+        "source/bib/natbib-oup.bst, SHA-256 97e91507661c1515fe55197a1bf6ad4af3614f619bc8bf7f9813b03a7ef584bb"
+      ],
+      "wording_or_sense": "هر ۱۴۱ کلید ارجاع حفظ شد؛ هشت تصمیمِ رکوردشده دربارهٔ فراداده دوباره سنجیده شد؛ برچسب‌های سبک به فارسی درآمد و کتاب‌های دارای نویسنده و ویراستار هر دو نقش را بی‌هشدار چاپ می‌کنند.",
+      "authorities_checked": [
+        "evidence/BIBLIOGRAPHY_LOCALIZATION_STATIC_QA_20260930.json, SHA-256 7986c42b5cbb675da484383b1dd8559c61d0e68c24a93457234285952541cfb8",
+        "صفحه‌های ناشر، فهرست کتابخانه، مقاله/عنوان و منبع وبِ اولیه که در هر یک از هشت رکوردِ BIB-REAUDIT ثبت شده‌اند",
+        "نخستین ساختِ محافظت‌شدهٔ 20260930T023226641Z-c869210b190a4c469997f922491fcb41 که دقیقاً دو هشدار author+editor را آشکار کرد"
+      ],
+      "authorities_not_checked": [
+        "اسکن صفحهٔ عنوان Hume مستقیماً بررسی دیداری نشد.",
+        "Weston 2003 تأیید هویتی/دسترسی دارد، نه اثبات مستقلِ تاریخ نشر رسمی.",
+        "سبک اصلاح‌شده هنوز ساختِ کاملِ دوم و بررسی دیداری صفحه‌های کتاب‌نامه را نگذرانده است."
+      ],
+      "rationale": "حذف فیلد editor برای خاموش‌کردن هشدار، فرادادهٔ درست را نابود می‌کرد. سبک محلی همین ویراستاران را پس از عنوان چاپ می‌کند؛ پس ترکیب author+editor باید پشتیبانی شود و هشدار stock either/or در تابع book برداشته شود.",
+      "alternatives_considered": [
+        "حذف ویراستاران Austin و Ewald/Sieg؛ رد شد چون دادهٔ معتبر و نقش چاپ‌شونده را از بین می‌برد.",
+        "نادیده‌گرفتن دو هشدار BibTeX؛ با دروازهٔ ساختِ بدون هشدار ناسازگار بود.",
+        "ساختن ناشر یا مجلهٔ اثبات‌نشده، یا تغییر citekeyها؛ رد شد."
+      ],
+      "uncertainty": "تصمیم‌های فراداده موردبه‌موردند؛ درستی ایستای تغییر سبک اطمینان بالا دارد، اما صفحه‌بندی و ترتیب دوسویه تا ساخت و بازبینی تصویری باز است.",
+      "optional_expert_question": null
+    },
+    {
+      "id": "FAD-012",
+      "status": "implemented_pending_native_visual_qa",
+      "retrospective_label": "Current repair after complete bibliography-page inspection.",
+      "source_locations": ["Earlier diagnostic PDF bibliography pages 1184-1197", "Complete BBL entries"],
+      "target_locations": ["source/locale/fa-IR/open-logic-standalone-fa-IR.tex"],
+      "wording_or_sense": "Render Latin bibliography entries inside an English LTR language scope while keeping the chapter heading, contents entry, and running marks in Persian.",
+      "authorities_checked": ["Full-page visual inspection showing reversed punctuation and clipped/overprinted Latin imprints", "BBL inspection proving the missing-looking text existed in source"],
+      "authorities_not_checked": ["The new wrapper has not yet passed a native build/render."],
+      "rationale": "The defect is directional layout, not missing bibliography data.",
+      "alternatives_considered": ["Rewrite entries in Persian direction", "Manually insert directional marks entry by entry"],
+      "uncertainty": "High until the guarded runtime probe and final bibliography-page inspection pass.",
+      "optional_expert_question": null
+    },
+    {
+      "id": "FAD-013",
+      "status": "provisional_not_installed",
+      "retrospective_label": "Current technical diagnosis, included because it changes visible mathematical symbols if accepted.",
+      "source_locations": ["evidence/FORMULA_SHORTHAND_DIAGNOSIS.md"],
+      "target_locations": ["source/locale/fa-IR/standalone/runtime-fixes.tex"],
+      "wording_or_sense": "Delay Babel's saved math-active exclamation fallback with a protected relax barrier so leading !A-like formula tokens enter math mode before expansion; preserve 85 genuine exclamation controls.",
+      "authorities_checked": ["71 literal !X occurrences mapped to 18 source units", "Installed Babel definitions", "Five complete affected pages visually inspected"],
+      "authorities_not_checked": ["No native acceptance run has succeeded yet; the proposed fix is not loaded into the production body."],
+      "rationale": "The defect arises only when alignment-cell lookahead expands the active token before the math template starts.",
+      "alternatives_considered": ["Globally redefine !", "Disable all shorthands", "Post-edit the PDF"],
+      "uncertainty": "Provisional until the guarded probe proves all 71 repaired and all 85 controls preserved.",
+      "optional_expert_question": null
+    },
+    {
+      "id": "FAD-014",
+      "status": "provisional_not_installed",
+      "retrospective_label": "Current technical diagnosis, included because bad hitboxes alter reference usability and meaning.",
+      "source_locations": ["evidence/LINK_GEOMETRY_DIAGNOSIS.md", "evidence/LINK_GEOMETRY_TRACE_AUDIT.json"],
+      "target_locations": ["build/probes/link-geometry/link-geometry-intervention.tex"],
+      "wording_or_sense": "Test locally scoped native-direction boxes for reference/citation segments and an LTR raw-URL treatment, validating label-to-destination semantics rather than merely clipping rectangles.",
+      "authorities_checked": ["All 3236 annotations and glyph runs", "93 semantic body-reference faults", "Complete pages 208, 727, and 1145 visually inspected"],
+      "authorities_not_checked": ["No intervention mode has yet passed a native probe or hit-region QA."],
+      "rationale": "Some links point to adjacent numbers or cover unrelated text even when their rectangles remain on-page.",
+      "alternatives_considered": ["Clip rectangles to page bounds", "Rewrite PDF annotations after TeX", "Force all href text globally LTR"],
+      "uncertainty": "Provisional; the smallest correct source-level intervention must be selected from actual probe output.",
+      "optional_expert_question": null
+    },
+    {
+      "id": "FAD-015",
+      "status": "accepted_mathematical_corrigenda_integrated_pending_successor_build",
+      "retrospective_label": "اصلاح نخست در رخداد وصلهٔ ۱۳۴۴۹۶ به‌دست OpenAI Codex — GPT-6 Sol با تلاش Ultra نوشته شد؛ این مدخل نتیجهٔ بازبینی مستقل کنونی به‌دست OpenAI Codex — GPT-5.6 Sol با تلاش Ultra است.",
+      "source_locations": [
+        "OLP-0163 source/locale/fa-IR/content/first-order-logic/syntax-and-semantics/satisfaction.tex; baseline 21026 bytes, SHA-256 ee9b249b60c839e0c0487dc9a5b458f6591dce7208914174489477e0185104a7; current 21112 bytes, SHA-256 a24722d2dc2f2cf857622d57999083fb08c7eab8cd07b30743bbdcc8202a0d8a",
+        "<local-task-state>/openlogic-gpt6-sol-reaudit/PRIMARY_INTERVAL_MANIFEST.json, SHA-256 dee5a63a9d59dd652b16fd5f56a2a83268635011a2da332c15bb771a4463ef06"
+      ],
+      "target_locations": [
+        "source/locale/fa-IR/content/first-order-logic/syntax-and-semantics/satisfaction.tex",
+        "evidence/AUTHORIZED_SOURCE_INTEGRATIONS_20260930.json"
+      ],
+      "wording_or_sense": "در ادعای نخست جای متغیرهای رابطه از R(a,x) به R(x,a) اصلاح شد. در مثال دوم شاهد مشترکِ نادرست n=4 کنار گذاشته شد: برای m=1 شاهد n=4 و برای m=2 شاهد n=1 است.",
+      "authorities_checked": [
+        "build/verify_satisfaction_math_corrigenda.py, SHA-256 3a9bbae1b37bb441e60b7452482f6a847c27a9ef2b6d24d9fe7b247e08560951؛ بازسازی بایت‌به‌بایت پیش‌تصویر و آزمون مستقیم رابطه",
+        "evidence/AUTHORIZED_SOURCE_INTEGRATIONS_20260930.json, SHA-256 5a0cea53e26fc8be6746eec9fa78b75e17e732027fad6eaf73e6ae107d9e40c6",
+        "رویدادهای خام thread_settings_applied و وصلهٔ ۱۳۴۴۹۶ در بازهٔ [76655,143004)"
+      ],
+      "authorities_not_checked": [
+        "این اصلاح ریاضی ادعای بازبینی زبانیِ جمله‌های پیرامون یا گواهی کل فصل را ندارد."
+      ],
+      "rationale": "رابطهٔ متناهیِ خود مثال نشان می‌دهد صورت قدیم در m=2 نادرست بود و n=4 برای هر دو مقدار کار نمی‌کرد. دو جایگزینی یکتا دقیقاً فایل جاری را از پیش‌تصویر منجمد بازمی‌سازند؛ بنابراین تغییر دیگری پنهان نشده است.",
+      "alternatives_considered": [
+        "نگه‌داشتن R(a,x)؛ با جدول رابطه ناسازگار است.",
+        "نگه‌داشتن شاهد مشترک n=4؛ در حالت m=2 شکست می‌خورد.",
+        "تغییر گسترده‌تر مثال؛ لازم نبود و مرز اصلاح بایت‌به‌بایت را تضعیف می‌کرد."
+      ],
+      "uncertainty": "درستی دو اصلاح ریاضی و مرز بایتی آن‌ها اطمینان بالا دارد؛ این اطمینان احتمال کالیبره‌شده نیست و به نثر مجاور تعمیم داده نمی‌شود.",
+      "optional_expert_question": null
+    },
+    {
+      "id": "FAD-016",
+      "status": "accepted_canon_supported_natural_persian_repair_pending_successor_build",
+      "retrospective_label": "این تصمیم پس از مراجعهٔ واقعی به شاهد فارسیِ ریاضی و پیش از تثبیت اصلاح ثبت شده است؛ مدل نویسنده OpenAI Codex — GPT-5.6 Sol با تلاش Ultra بود.",
+      "source_locations": [
+        "OLP-0380 source/locale/fa-IR/content/lambda-calculus/lambda-definability/minimization.tex; baseline 3215 bytes, SHA-256 1c835f8d09c927a6b696026e38cd15ea1535e4c3571dbfd357891727702e992e; current 3228 bytes, SHA-256 6a44089f5124c9891f97fde332c905b189c186979cbecbd7e2df7f7dc14df454",
+        "نگرشی دیگر بر مفهوم محاسبه، مجلهٔ ریاضی شریف، صفحهٔ PDF 78، شاهد FA-OL-CANON-0006:P0078"
+      ],
+      "target_locations": [
+        "source/locale/fa-IR/content/lambda-calculus/lambda-definability/minimization.tex:31-32",
+        "<local-task-state>/openlogic-internationalization/persian-openlogic/minimization-infinitive-20260921/CHOICE_LEDGER.jsonl, decision FA-0380-C01"
+      ],
+      "wording_or_sense": "برای تعریف تابع h با لامبدا، از یک تابع جست‌وجو و یک ترکیبگر نقطهٔ ثابت استفاده می‌کنیم.",
+      "authorities_checked": [
+        "نگرشی دیگر بر مفهوم محاسبه، صفحهٔ PDF 78: «برای نشان دادن تناظر مذکور، از مفهومی به نام λ-تعریف‌پذیری استفاده می‌کنیم»؛ این شاهد ساختِ هدفیِ «برای + مصدر ...، از ... استفاده می‌کنیم» را تأیید می‌کند، نه عین جملهٔ ترجمه را.",
+        "CANON_CONSULTATION.json, SHA-256 a9a0aeeaf037701c514f4c9986fed042dc7095b98d660342445ac59878dbebb8؛ CHOICE_LEDGER.jsonl, SHA-256 560b87107ec459f657849265a662c4ec47ae9ea76d2392b13d658bbaa65de01c",
+        "CORRECTION_QA.json, SHA-256 f341368eb47855e65307e102319d4d1bee49fd558fa58a00058fb68e61915886؛ فایل PDF شاهد، SHA-256 7ac1834e578b33bd61f04dc59721eb942656260c538a3d24b5b54e42056a4167"
+      ],
+      "authorities_not_checked": [
+        "شاهد، ترتیب دقیق همهٔ اجزای جمله یا ترجیح همگانیِ «با لامبدا» را ثابت نمی‌کند و برای تمام اصطلاحات فصل گواهی نیست."
+      ],
+      "rationale": "گسترش واژه‌نامه‌ایِ قدیم پس از «برای» فعل صرف‌شده می‌آورد و بند هدفی را نادستوری می‌کرد. مصدر «تعریف» وابستهٔ درستِ «برای» را بازمی‌گرداند، تابع h و هر دو ابزار را حفظ می‌کند و توکن مشترک را در بافت‌های سالم دست‌نخورده می‌گذارد.",
+      "alternatives_considered": [
+        "نگه‌داشتن توکن صرف‌شده پس از «برای»؛ بند هدفی نادستوری می‌ماند.",
+        "تغییر سراسری توکن lambda define به مصدر؛ بافت‌های فعلیِ درست را خراب می‌کرد.",
+        "استفاده از «برای اینکه ...»؛ ممکن است دستوری باشد، اما بی‌دلیل فعل تازه و ساختی بلندتر وارد می‌کند."
+      ],
+      "uncertainty": "رفع نقص نحوی و حفظ معنای ابزاری اطمینان بالا دارد؛ جای دقیق «با لامبدا» همچنان انتخابی ویراستاری است، نه احتمال کالیبره‌شده.",
+      "optional_expert_question": "آیا همین ترتیبِ «برای تعریف تابع h با لامبدا، از ... استفاده می‌کنیم» در نثر دانشگاهیِ طبیعی ترجیح دارد، یا جای دیگری برای «با لامبدا» را با دلیل پیشنهاد می‌کنید؟"
+    },
+    {
+      "id": "FAD-017",
+      "status": "accepted_source_and_canon_aligned_rule_correction_pending_successor_build",
+      "retrospective_label": "صورت پیشین در مدرک تاریخیِ OpenAI Codex — GPT-6 Sol با تلاش Ultra ثبت شده بود؛ حذف دلتا و این بازبینی به‌دست OpenAI Codex — GPT-5.6 Sol با تلاش Ultra انجام شد.",
+      "source_locations": [
+        "OLP-0710 source/locale/fa-IR/content/proof-theory/sequent-calculus/rules-mG3i.tex; baseline 2657 bytes, SHA-256 3992d1f9be96920e00692b5cd6af91d4b3c5b16e468803e9b8fcbabf02229c89; current 2649 bytes, SHA-256 c5ed0b9d3de655acbae31e74d8a562613aacbcb8f63158067f62aa6531e4d343",
+        "منبع انگلیسیِ منجمد، قاعدهٔ همگانیِ راست: \\UnaryInf$ \\Gamma \\fCenter \\lforall[x][!A(x)]$"
+      ],
+      "target_locations": [
+        "source/locale/fa-IR/content/proof-theory/sequent-calculus/rules-mG3i.tex:62-65",
+        "evidence/expert-review/MG3I_FORALL_RIGHT_CHOICE_20260927.json"
+      ],
+      "wording_or_sense": "دلتا از سوی راستِ نتیجهٔ قاعدهٔ همگانیِ راست حذف شد تا جدول فارسی همان قاعدهٔ محدودِ منبع انگلیسی را نشان دهد.",
+      "authorities_checked": [
+        "evidence/expert-review/MG3I_FORALL_RIGHT_CHOICE_20260927.json, SHA-256 eec68b143cb06bdbb80300190fc0d7fb9d7e873602486b735b37c6c4807a85d2",
+        "OpenLogicProject/OpenLogic current master، فایل rules-mG3i.tex، raw SHA-256 47a378e14f141af32aa2dd70a066166b587f0c649d4bfaed5921e96789af73d4",
+        "Troelstra و Schwichtenberg، Basic Proof Theory، بخش 3.5.10، صفحات چاپی 82–83؛ de Paiva و Pereira، صفحهٔ چاپی 318",
+        "INDEPENDENT_AUDIT.json, SHA-256 cf0626e96bb2147d3222edc44d0ae0b5fda6189f8cfe553cd6154053860780d5؛ تطبیق هر 50 فرمان قاعده و پذیرش اختلافِ اعلام‌شدهٔ ویرگول"
+      ],
+      "authorities_not_checked": [
+        "حذف دلتا ثابت نمی‌کند صورت پیشین ناسازگار یا مشتق‌ناپذیر بود؛ فقط اختلاف آن با صورت قاعدهٔ منبع را برطرف می‌کند."
+      ],
+      "rationale": "نتیجهٔ دارای دلتا شاید با تضعیف راست از قاعدهٔ محدود مشتق شود، اما ترجمه نباید بی‌اعلام قاعدهٔ مشتق را جای صورت دقیق منبع بنشاند. منبع منجمد، نسخهٔ جاری پروژه و دو مرجعِ حساب دنباله‌ها هم‌سو هستند.",
+      "alternatives_considered": [
+        "نگه‌داشتن دلتا چون نتیجه با تضعیف راست قابل‌استخراج است؛ همچنان تغییر اعلام‌نشدهٔ صورت قاعده بود.",
+        "نامیدن صورت پیشین به‌عنوان خطای اثبات‌شدهٔ ناسازگار یا نامعتبر؛ شواهد چنین ادعای قوی‌تری را ثابت نمی‌کنند."
+      ],
+      "uncertainty": "هم‌خوانی منبع و صورت قاعده اطمینان بالا دارد؛ بررسی دیداری جدول در خوانندهٔ جانشین هنوز باقی است و اطمینان احتمال کالیبره‌شده نیست.",
+      "optional_expert_question": null
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "openlogic-farsi-latin-profile-v1",
+  "id": "ol-pa-graphemic-latin-v1",
+  "source_script": "Perso-Arabic",
+  "target_script": "Latin",
+  "direction": "ltr",
+  "bcp47_transform_hint": "fa-Latn-t-fa-Arab",
+  "kind": "project_owned_deterministic_graphemic_projection",
+  "standard_claim": null,
+  "pronunciation_claim": false,
+  "reader_warning": "Unwritten Persian vowels remain unwritten. This projection is a searchable Latin-script companion, not a pronunciation transcription.",
+  "design_basis": [
+    "https://www.loc.gov/catdir/cpso/romanization/persian.pdf",
+    "https://unstats.un.org/unsd/ungegn/working_groups/wg5/documents/wgrr4persian.pdf"
+  ],
+  "licensing_note": "This project profile does not reproduce or claim conformance to the paywalled normative tables of ISO 233-3:2026.",
+  "zwnj_policy": "U+200C becomes a visible hyphen in the Latin display and remains exact in the provenance sidecar.",
+  "digit_policy": "U+06F0..U+06F9 become ASCII digits only in prose; protected formulas, identifiers, citations, URLs, hashes and TeX control sequences remain byte-identical.",
+  "map": {
+    "،": ",", "؛": ";", "؟": "?",
+    "ء": "ʼ", "آ": "â", "أ": "ʼa", "ؤ": "ʼv", "ئ": "ʼy", "ا": "ā",
+    "ب": "b", "ة": "ẗ", "ت": "t", "ث": "s̱", "ج": "j", "ح": "ḥ", "خ": "x",
+    "د": "d", "ذ": "ẕ", "ر": "r", "ز": "z", "س": "s", "ش": "š", "ص": "ṣ",
+    "ض": "z̤", "ط": "ṭ", "ظ": "ẓ", "ع": "ʻ", "غ": "ġ", "ـ": "",
+    "ف": "f", "ق": "q", "ل": "l", "م": "m", "ن": "n", "ه": "h", "و": "v",
+    "ً": "aⁿ", "َ": "a", "ُ": "u", "ِ": "i", "ّ": "ʺ", "ْ": "°", "ٔ": "ʼ",
+    "پ": "p", "چ": "č", "ژ": "ž", "ک": "k", "گ": "g", "ۀ": "hʼ", "ی": "y",
+    "۰": "0", "۱": "1", "۲": "2", "۳": "3", "۴": "4", "۵": "5",
+    "۶": "6", "۷": "7", "۸": "8", "۹": "9", "‌": "-"
+  },
+  "inverse_authority": "the retained exact fa-IR source and per-span ledger, never the flattened Latin display",
+  "full_edition_state": "profile_selected_transform_and_TeX_aware_protected_span_pipeline_in_progress"
+}
