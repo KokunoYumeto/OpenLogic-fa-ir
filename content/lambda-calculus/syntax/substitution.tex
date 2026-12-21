@@ -36,9 +36,7 @@
 در~\olref{defn:substitution}\olref{defn:substitution-4}، شرط~$x \neq y$
 را می‌گذاریم، زیرا نمی‌خواهیم رخدادهای \emph{مقید} متغیر~$x$ در~$M$ را
 با~$N$ جایگزین کنیم. برای مثال، در محاسبه‌ی جانشینی
-$\Subst{\lambd[x][x]}{y}{x}$، حاصل نباید~$\lambd[x][y]$ باشد. طبق این
-تعریفِ عمداً جزئی، این جانشینی تعریف‌نشده است؛ مسئله بعدتر با تبدیل
-آلفا و تغییر نام متغیرهای مقید برطرف خواهد شد.
+$\Subst{\lambd[x][x]}{y}{x}$، حاصل نباید~$\lambd[x][y]$ باشد، بلکه صرفاً~$\lambd[x][x]$ است.
 
 هنگام جانشینی~$N$ به جای~$x$ در~$\lambd[y][P]$، همچنین شرط
 $y \notin \FV{N}$ را می‌گذاریم. برای مثال، نمی‌توان~$y$ را به جای~$x$
@@ -74,8 +72,7 @@ $x$ به آن ارجاع می‌دهد) را بازمی‌گرداند. پس ح�
   \item $M$ به صورت~$\lambd[y][P]$ است، و چون
     $\Subst{\lambd[y][P]}{N}{x}$ تعریف شده است، باید برابر با
     $\lambd[y][\Subst{P}{N}{x}]$ باشد. بنابراین~$\Subst{P}{N}{x}$ نیز
-    باید تعریف شده باشد؛ افزون بر این، $x \neq y$، $y \notin \FV{N}$
-    و~$x \notin \FV{P}$. در نتیجه:
+    باید تعریف شده باشد؛ افزون بر این، $x \neq y$ و~$x \notin \FV{Q}$. در نتیجه:
     \begin{multline*}
       \FV{\Subst{\lambd[y][P]}{N}{x}} \\
     \begin{aligned}
@@ -105,24 +102,24 @@ $x$ به آن ارجاع می‌دهد) را بازمی‌گرداند. پس ح�
   \begin{enumerate}
   \item $M$ یک متغیر است: تمرین.
   \item $M$ به صورت~$PQ$ است: چون
-    $\Subst{(PQ)}{N}{x}$ تعریف شده است، باید برابر با
+    $\Subst{(PQ)}{N}{y}$ تعریف شده است، باید برابر با
     $(\Subst{P}{N}{x})(\Subst{Q}{N}{x})$ باشد و هر دو جانشینی نیز
     تعریف شده باشند. همچنین چون~$x \in \FV{PQ}$، یا~$x \in \FV{P}$،
     یا~$x \in \FV{Q}$، یا هر دو. بقیه به عنوان تمرین واگذار می‌شود.
   \item $M$ به صورت~$\lambd[y][P]$ است. چون
     $\Subst{\lambd[y][P]}{N}{x}$ تعریف شده است، باید برابر با
     $\lambd[y][\Subst{P}{N}{x}]$ باشد، که در آن~$\Subst{P}{N}{x}$
-    تعریف شده، $x \neq y$ و~$y \notin \FV{N}$؛ همچنین چون~$x \in
-    \FV{\lambd[y][P]}$، داریم~$x \in \FV{P}$. اکنون:
+    تعریف شده، $x \neq y$ و~$y \notin \FV{N}$؛ همچنین چون~$y \in
+    \FV{\lambd[x][P]}$، داریم~$y \in \FV{P}$. اکنون:
     \begin{multline*}
       \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\
-      &= ((\FV{P}\setminus\{x\})\cup\FV{N})\setminus\{y\}
+      & = ((\FV{P} \setminus \{y\}) \cup (\FV{N} \setminus \{x\})
        && \text{بنا بر فرض استقرا} \\
-      &= (\FV{P}\setminus\{x,y\})\cup\FV{N}
-       && \text{چون }y\notin\FV{N} \\
+      & = (\FV{P} \setminus \{x, y\}) \cup \FV{N}
+       && x \notin \FV{N} \\
       & = (\FV{\lambd[y][P]} \setminus \{x\}) \cup \FV{N}
       \end{aligned}
       \end{multline*}

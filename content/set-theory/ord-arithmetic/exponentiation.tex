@@ -17,7 +17,7 @@ $\Setabs{\gamma \in \alpha}{f(\gamma) \neq 0}$ با یک عدد طبیعی
 $f(\gamma_0) < g(\gamma_0)$ برقرار باشد، که در آن
 $\gamma_0 = \text{max}\Setabs{\gamma \in \alpha}{f(\gamma) \neq
 g(\gamma)}$ برقرار است. آن‌گاه می‌توانیم $\ordexpo{\alpha}{\beta}$ را به‌صورت
-$\ordtype{\text{finfun}(\beta, \alpha), \sqsubset}$ تعریف کنیم.
+$\ordtype{\text{finfun}(\alpha, \beta), \sqsubset}$ تعریف کنیم.
 پاتر (Potter) این تعریف صریح را به کار می‌گیرد و بی‌درنگ توضیح می‌دهد:
 \begin{quote}
 	انتخاب این ترتیب صرفاً از خواست ما برای به‌دست‌آوردن تعریفی از
@@ -27,7 +27,7 @@ $\ordtype{\text{finfun}(\beta, \alpha), \sqsubset}$ تعریف کنیم.
 \end{quote}
 همین‌طور است. جمع را چنین توضیح دادیم: «یک نسخه از $\alpha$ و سپس یک نسخه
 از $\beta$»؛ و ضرب را چنین: «دنباله‌ای به طول~$\beta$ از نسخه‌های
-$\alpha$». اما درباره‌ی $\text{finfun}(\gamma,\alpha)$ هیچ بیان کوتاه
+$\alpha$». اما درباره‌ی $\text{finfun}(\alpha, \gamma)$ هیچ بیان کوتاه
 و گویایی نداریم. بنابراین، تعریف توان‌رسانی اردینال‌ها را
 \emph{صرفاً با} بازگشت ترامتناهی ارائه می‌کنیم؛ یعنی:
 
@@ -35,13 +35,9 @@ $\alpha$». اما درباره‌ی $\text{finfun}(\gamma,\alpha)$ هیچ بی�
 \begin{align*}
 	\ordexpo{\alpha}{0} &= 1\\
 	\ordexpo{\alpha}{\beta\ordplus 1} &=\ordexpo{\alpha}{\beta} \ordtimes \alpha\\
-	\ordexpo{\alpha}{\beta} &= \bigcup_{\delta < \beta}\ordexpo{\alpha}{\delta}& & \text{هرگاه $\beta$ اردینال حدی و $\alpha \neq 0$ باشد}\\
-	\ordexpo{0}{\beta} &= 0 && \text{هرگاه $\beta$ اردینال حدی باشد}
+	\ordexpo{\alpha}{\beta} &= \bigcup_{\delta < \beta}\ordexpo{\alpha}{\delta}& & \text{هرگاه $\beta$ اردینال حدی باشد}
 \end{align*}
 \end{defn}
-جداکردن پایه‌ی صفر لازم است: در توانِ صفر، حتی پایه‌ی صفر مقدار یک
-دارد، ولی برای هر توانِ ناصفر، هیچ تابعی از دامنه‌ی ناتهی به مجموعه‌ی
-تهی وجود ندارد و نوع ترتیبیِ مجموعه‌ی چنین توابعی صفر است.
 
 اگر \emph{به‌عنوان} نظریه‌پرداز مجموعه‌ها کار می‌کردیم، شاید
 می‌خواستیم برخی خاصیت‌های توان‌رسانی اردینال‌ها را بررسی کنیم. اما مطلب
@@ -56,7 +52,7 @@ $\ordexpo{2}{3} = 8 < 9 = \ordexpo{3}{2}$ برقرار است.
 \begin{prob}
 با استفاده از استقرای ترامتناهی اثبات کنید که اگر
 $\ordexpo{\alpha}{\beta} =
-\ordtype{\text{finfun}(\beta, \alpha), \sqsubset}$ را تعریف کنیم،
+\ordtype{\text{finfun}(\alpha, \beta), \sqsubset}$ را تعریف کنیم،
 معادلات بازگشتیِ
 \olref[sth][ord-arithmetic][expo]{ordexporecursion} را به دست
 می‌آوریم.

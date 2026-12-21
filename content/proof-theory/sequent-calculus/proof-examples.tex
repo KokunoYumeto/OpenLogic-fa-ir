@@ -11,7 +11,7 @@
 \olsection{نمونه‌هایی از برهان‌ها}
 
 برای ساختن برهان یک سکوئنت، معمولاً بهتر است از سکوئنت پایانی به سمت
-بالا پیش برویم: فرمولی از آن را به‌عنوان فرمول اصلی انتخاب کنیم،
+بالا پیش برویم: فرمولی از آن را به‌عنوان فرمول فعال انتخاب کنیم،
 مقدمات قاعده‌ی متناظر را بالای سکوئنت بنویسیم و این فرایند را تا رسیدن به
 اصول موضوع تکرار کنیم. برای نمونه، فرض کنید می‌خواهیم سکوئنت
 \[(!C \land !D) \lif !E \Sequent !C \lif (!D \lif !E)\]
@@ -22,14 +22,14 @@ $\RightR{\lif}$ در~\Log{G1c}،
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \Gamma \fCenter \Delta, !A \lif !B $
 \DisplayProof\]
-می‌بینیم که باید~$\Gamma = \{(!C \land !D) \lif !E\}$،
+می‌بینیم که باید~$\Gamma = \{!C \lif (!D \lif !E)\}$،
 $\Delta = \emptyset$، $!A \ident !C$ و~$!B \ident !D \lif !E$ بگیریم.
 پس آخرین استنتاجِ یک برهان می‌تواند چنین باشد:
 \[\Axiom$ !C, (!C \land !D) \lif !E \fCenter !D \lif !E$
 \RightLabel{\RightR{\lif}}
 \UnaryInf$(!C \land !D) \lif !E \fCenter !C \lif (!D \lif !E)$
 \DisplayProof\]
-اگر همین روش را با تمرکز بر~$!D \lif !E$ به‌عنوان فرمول اصلی تکرار کنیم،
+اگر همین روش را با تمرکز بر~$!D \lif !E$ به‌عنوان فرمول فعال تکرار کنیم،
 به شکل زیر می‌رسیم:
 \[\Axiom$ !D, !C, (!C \land !D) \lif !E \fCenter !E$
 \RightLabel{\RightR{\lif}}
@@ -62,7 +62,7 @@ $\LeftR{\lif}$ در~\Log{G1c} را به کار ببریم:
 \RightLabel{\RightR{\land}}
 \BinaryInf$!D, !C \fCenter !E, !C \land !D$
 \Axiom$!D, !C, !E \fCenter !E$
-\RightLabel{\LeftR{\lif}}
+\RightLabel{\RightR{\lif}}
 \BinaryInf$ !D, !C, (!C \land !D) \lif !E \fCenter !E$
 \RightLabel{\RightR{\lif}}
 \UnaryInf$!C, (!C \land !D) \lif !E \fCenter !D \lif !E$
@@ -104,7 +104,7 @@ $!A \Sequent !A$، برهان‌هایی ارائه کنیم. این کار با
 \BinaryInf$!D, !C \fCenter !E, !C \land !D$
 \Axiom$!E \fCenter !E$
 \RightLabel{\LeftR{\Weakening}}
-\UnaryInf$!C, !E \fCenter !E$
+\UnaryInf$!C, !E \fCenter !C$
 \RightLabel{\LeftR{\Weakening}}
 \UnaryInf$!D, !C, !E \fCenter !E$
 \RightLabel{\LeftR{\lif}}
@@ -124,11 +124,11 @@ $!A \Sequent !A$، برهان‌هایی ارائه کنیم. این کار با
 \Delta, !A$ هستند که در آن‌ها~$!A$ باید اتمی باشد. پس هرچند
 $!D, !C \Sequent !E, !C$ شبیه یک اصل موضوع از~\Log{G3c} است
 (~$\Gamma = \{!D\}$؛ $\Delta = \{!E\}$)، تنها هنگامی
-\emph{واقعاً} اصل موضوع است که~$!C$ اتمی باشد. اگر~$!C$، $!D$ و~$!E$ همگی
-فرمول‌های اتمی باشند، این بخش از برهان، خود برهانی کامل در~\Log{G3c} است.
+\emph{واقعاً} اصل موضوع است که~$!C$ اتمی باشد. این بخش از برهان ما
+تنها در صورتی برهانی کامل در~\Log{G3c} است که~$!C$، $!D$ و~$!E$ فرمول‌های اتمی باشند.
 
 اگرچه، به معنای دقیق، هنوز نشان نداده‌ایم که
-\[\Log{G3c} \Proves (!C \land !D) \lif !E \Sequent !C \lif (!D \lif
+\[\Log{G1c} \Proves (!C \land !D) \lif !E \fCenter !C \lif (!D \lif
 !E),\]
 در عمل همین کاری است که لازم است و می‌توانیم انجام دهیم، زیرا
 هر سکوئنت به صورت~$!A, \Gamma \Sequent \Delta, !A$ در~\Log{G3c}
@@ -139,19 +139,18 @@ $!D, !C \Sequent !E, !C$ شبیه یک اصل موضوع از~\Log{G3c} است
 \emph{عمق}~$\depth{!A}$ یک فرمول به صورت زیر تعریف می‌شود:
 \begin{enumerate}
   \item اگر~$!A$ اتمی باشد، $\depth{!A} = 0$ برقرار است.
-  \item اگر~$!A \ident \lnot !B$، $!A \ident \lforall[x][!B(x)]$ یا
-  $!A \ident \lexists[x][!B(x)]$، آنگاه
+  \item اگر~$!A \ident \lnot !B$، $!A \ident \lforall[x][A]$ یا
+  $!A \ident \lexists[x][A]$، آنگاه
   $\depth{!A} = \depth{!B} + 1$ برقرار است.
   \item اگر~$!A \ident (!B \land !C)$،
-  $!A \ident (!B \lor !C)$ یا~$!A \ident (!B \lif !C)$، آنگاه
+  $(!B \lor !C)$ یا~$(!B \lif !C)$، آنگاه
   $\depth{!A} = \max(\depth{!B},\depth{!C}) + 1$ برقرار است.
 \end{enumerate}
 \end{defn}
 
-اثبات اینکه~$\depth{!A(x)} = \depth{!A(t)}$ برای هر ترم~$t$ دشوار
-نیست. نکته‌ی مهم این است که در قواعد منطقی، عمق هر فرمول فعالی که
-با تجزیه‌ی فرمول اصلی به دست می‌آید، از عمق فرمول اصلی کمتر است.
-این مقایسه شامل تکرار خودِ فرمول اصلی در بعضی قواعد نمی‌شود. برای نمونه:
+اثبات اینکه~$\depth{A(x)} = \depth{A(t)}$ برای هر ترم~$t$ دشوار
+نیست. نکته‌ی مهم برای ما این است که در هر قاعده، عمق فرمول اصلی
+همواره بیشتر از عمق فرمول‌های فعال است. برای نمونه:
 \begin{align*}
 \depth{P(x)} = \depth{P(a)} & = 0,\\
 \depth{\lforall[x][P(x)]} & = 1,\\
@@ -170,7 +169,7 @@ $!D, !C \Sequent !E, !C$ شبیه یک اصل موضوع از~\Log{G3c} است
   اتمی است و~$!A \Sequent !A$ خود برهانی در~\Log{G1c} به صورت
   مطلوب است. اگر~$\depth{!A} > 0$، $!A$ از فرمول‌هایی با عمق کمتر
   ساخته شده است؛ برای نمونه،~$!A \ident \lnot !B$،
-  $!A \ident (!B \land !C)$ یا~$!A \ident \lforall[x][!B(x)]$ برقرار است.
+  $!A \ident (!B \land !C)$ یا~$!A \ident \lforall[x][A(x)]$ برقرار است.
   فرض استقرا می‌گوید برای هر~$!D$ با~$\depth{!D} < \depth{!A}$،
   $\Log{G1c} \Proves !D \Sequent !D$ با استفاده از اصول موضوع اتمی برقرار است.
 
@@ -215,18 +214,18 @@ $!D, !C \Sequent !E, !C$ شبیه یک اصل موضوع از~\Log{G3c} است
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !B \land !C \fCenter !C$
   \RightLabel{\RightR{\land}}
-  \BinaryInf$!B \land !C, !B \land !C \fCenter !B \land !C$
+  \BinaryInf$!B \land !C \fCenter !B \land !C$
   \RightLabel{\LeftR{\Contraction}}
-  \UnaryInf$!B \land !C \fCenter !B \land !C$
+  \UnaryInf$!B \land !C \fCenter !B$
   \DisplayProof
   \]
 
-  اکنون فرض کنید~$!A \ident \lforall[x][!B(x)]$ برقرار باشد. ثابت~$c$ را چنان
-  برگزینید که در~$\lforall[x][!B(x)]$ رخ ندهد. آنگاه
-  $\depth{!B(c)} = \depth{!B(x)} < \depth{!A}$ و بنا بر فرض استقرا،
+  اکنون فرض کنید~$!A \ident \lforall[x][B(x)]$ برقرار باشد. ثابت~$c$ را چنان
+  برگزینید که در~$\lforall[x][B(x)]$ رخ ندهد. آنگاه
+  $\depth{B(c)} = \depth{!B(x)} < \depth{!A}$ و بنا بر فرض استقرا،
   در~\Log{G1c} برهان~$\pi_1$ از اصول موضوع اتمی برای
   $!B(c) \Sequent !B(c)$ وجود دارد. آن را می‌توان چنین به برهانی
-  برای~$\lforall[x][!B(x)] \Sequent \lforall[x][!B(x)]$ گسترش داد:
+  برای~$\lforall[x][B(x)] \Sequent \lforall[x][B(x)]$ گسترش داد:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -244,7 +243,7 @@ $!D, !C \Sequent !E, !C$ شبیه یک اصل موضوع از~\Log{G3c} است
 \begin{prob}
   برهان~\olref{prop:G1c-axioms} را با انجام حالت‌های
   $!A \ident (!B \lor !C)$، $!A \ident (!B \lif !C)$ و
-  $!A \ident \lexists[x][!B(x)]$ کامل کنید.
+  $!A \ident \lexists[x][B(x)]$ کامل کنید.
 \end{prob}
 
 برای مقصود ما، در حالت~$!A \ident \lnot !B$ می‌شد از برهان زیر نیز
@@ -298,7 +297,7 @@ $\Log{G3c} \Proves !D, \Pi \Sequent \Lambda, !D$ برقرار است. حالت
 $!A \ident (!B \land !C)$ چنین است. فرض استقرا را دو بار به کار می‌بریم:
 یک بار با~$!D = !B$، $\Pi = !C, \Gamma$ و~$\Lambda = \Delta$ تا
 برهان~$\pi_1$ برای~$!B, !C, \Gamma \Sequent \Delta, !B$ بگیریم؛ و
-بار دیگر با~$!D = !C$، $\Pi = !B, \Gamma$ و~$\Lambda = \Delta$ تا
+بار دیگر با~$!D = !C$، $\Pi = !B, \Lambda$ و~$\Lambda = \Delta$ تا
 برهان~$\pi_2$ برای~$!B, !C, \Gamma \Sequent \Delta, !C$ بگیریم.
 برهان~$!B \land !C, \Gamma \Sequent \Delta, !B \land !C$ چنین است:
 \[
@@ -317,7 +316,7 @@ $!A \ident (!B \land !C)$ چنین است. فرض استقرا را دو بار 
 \DisplayProof
 \]
 
-برای~$!A \ident \lforall[x][!B(x)]$، ثابت~$c$ را چنان برگزینید که در
+برای~$!A \ident \lforall[x][!B(x)]$، ثابتی را چنان برگزینید که در
 $\lforall[x][!B(x)]$، $\Gamma$ یا~$\Delta$ رخ ندهد. فرض استقرا را برای
 $!D = !B(c)$، $\Pi = \lforall[x][!B(x)], \Gamma$ و
 $\Lambda = \Delta$ به کار ببرید. از این راه برهان~$\pi_1$ برای
@@ -339,7 +338,7 @@ $!B(c), \lforall[x][!B(x)], \Gamma \Sequent \Delta, !B(c)$ به دست
 \begin{prob}
   برهان~\olref{prop:G3c-axioms} را با انجام حالت‌های
   $!A \ident (!B \lif !C)$ و~$!A \ident
-  \lexists[x][!B(x)]$ ادامه دهید.
+  \lexists[x][B(x)]$ ادامه دهید.
 \end{prob}
 
 \end{document}

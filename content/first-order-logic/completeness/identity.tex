@@ -75,9 +75,7 @@ $t_{i-1}$، $t_{i+1}$، \dots،~$t_n$ برقرار است.
 \item اگر $\Gamma^* \Proves \eq[t][t']$ و
 $\Gamma^* \Proves
 \Atom{R}{t_1,\dots,t_{i-1},t,t_{i+1},\dots,t_n}$ برقرار باشند، آنگاه
-\begin{center}
 $\Gamma^* \Proves \Atom{R}{t_1,\dots,t_{i-1},t',t_{i+1},\dots,t_n}$
-\end{center}
 برای هر محمول~$R$ با $n$ موضع و ترم‌های بسته‌ی $t_1$، \dots،
 $t_{i-1}$، $t_{i+1}$، \dots،~$t_n$ برقرار است.
 \end{enumerate}
@@ -89,8 +87,7 @@ $t_{i-1}$، $t_{i+1}$، \dots،~$t_n$ برقرار است.
 
 \begin{defn}
 فرض کنید $\Gamma^*$ مجموعه‌ای سازگار و کامل در زبان~$\Lang L$،
-$t$ ترمی بسته، و $\approx$ همان رابطه‌ی تعریف پیشین باشد. متغیرهای ترمی
-در عبارت‌های مجموعه‌ساز زیر فقط بر ترم‌های بسته‌ی همان زبان دامنه دارند.
+$t$ ترمی بسته، و $\approx$ همان رابطه‌ی تعریف پیشین باشد.
 آنگاه تعریف می‌کنیم:
 \[
 \equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
@@ -159,15 +156,14 @@ $\Struct{\equivclass{M}{\approx}}$ خوش‌تعریف است؛ یعنی اگر 
 \end{prop}
 
 \begin{proof}
-آرگومان‌ها را یکی‌یکی عوض می‌کنیم. با استقرا بر تعداد آرگومان‌های
-عوض‌شده تا رسیدن به هر~$n$ آرگومان، حکم از \olref{prop:approx-equiv} نتیجه می‌شود.
+با استقرا بر~$n$ از \olref{prop:approx-equiv} نتیجه می‌شود.
 \end{proof}
 
 همانند مدل ترمی، پیش از اثبات لم صدق به لم زیر نیاز داریم.
 
 \begin{lem}
 \ollabel{lem:val-in-termmodel-factored} فرض کنید
-$\Struct M = \Struct M (\Gamma^*)$ برقرار باشد؛ آنگاه برای هر ترم بسته،
+$\Struct M = \Struct M (\Gamma^*)$ برقرار باشد؛ آنگاه
 $\Value{t}{\equivclass{M}{\approx}} = \equivrep{t} {\approx}$ برقرار است.
 \end{lem}
 \begin{proof}
@@ -196,7 +192,7 @@ $\Value{t}{\equivclass{M}{\approx}} = \equivrep{t} {\approx}$ برقرار اس�
 \end{proof}
 
 \begin{digress}
-توجه کنید که در این ساخت، با زبانِ بسط‌یافته و بی‌نهایت ثابتِ آن،
+توجه کنید که هرچند
 $\Struct{M(\Gamma^*)}$ همواره شمارا و نامتناهی است، اما $\Struct{\equivclass{M}{\approx}}$ ممکن است متناهی باشد،
 زیرا ممکن است فقط شمار متناهی‌ای از رده‌های
 $\equivrep{t}{\approx}$ وجود داشته باشد. چنین چیزی انتظار می‌رود، زیرا

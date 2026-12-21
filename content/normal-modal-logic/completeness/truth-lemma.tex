@@ -21,7 +21,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
 
 \begin{prop}[لم صدق]
   \ollabel{prop:truthlemma}
-  برای هر فرمولِ~$!A$ و هر جهانِ~$\Delta \in W^\Sigma$،
+  برای هر فرمولِ~$!A$،
   $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر
   $!A \in \Delta$ برقرار باشد.
 \end{prop}
@@ -94,12 +94,12 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
     \tagitem{prvBox}{\indcase{!A}{\Box !B}{%
         \iftag{probBox}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{نخست فرض کنید
           $\mSat{M^\Sigma}{\Box !B}[\Delta]$ برقرار باشد. بنا بر
-          \olref[syn][trw]{defn:mmodels}، برای هر~$\Delta' \in W^\Sigma$
+          \olref[syn][trw]{defn:mmodels}، برای هر~$\Delta'$
           که~$R^\Sigma \Delta\Delta'$ برقرار است،
           $\mSat{M^\Sigma}{!B}[\Delta']$ برقرار است. بنا بر فرض استقرا، برای هر
-          $\Delta' \in W^\Sigma$ که~$R^\Sigma \Delta\Delta'$ برقرار است،
+          $\Delta'$ که~$R^\Sigma \Delta\Delta'$ برقرار است،
           $!B \in \Delta'$ برقرار است. بنا به تعریف~$R^\Sigma$، برای هر
-          $\Delta' \in W^\Sigma$ که~$\Box^{-1} \Delta \subseteq
+          $\Delta'$ که~$\Box^{-1} \Delta \subseteq
           \Delta'$ برقرار است، $!B \in \Delta'$ برقرار است. بنا بر \olref[mod]{prop:box}،
           $\Box !B \in \Delta$ برقرار است.
 
@@ -118,15 +118,15 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
     \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{%
         \iftag{probDiamond}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{نخست فرض کنید
           $\mSat{M^\Sigma}{\Diamond !B}[\Delta]$ برقرار باشد. بنا بر
-          \olref[syn][trw]{defn:mmodels}، برای دست‌کم یک~$\Delta' \in W^\Sigma$
+          \olref[syn][trw]{defn:mmodels}، برای دست‌کم یک~$\Delta'$
           که~$R^\Sigma \Delta\Delta'$ برقرار است،
           $\mSat{M^\Sigma}{!B}[\Delta']$ برقرار است. بنا بر فرض استقرا، برای دست‌کم یک
-          $\Delta' \in W^\Sigma$ که~$R^\Sigma \Delta\Delta'$ برقرار است،
+          $\Delta'$ که~$R^\Sigma \Delta\Delta'$ برقرار است،
           $!B \in \Delta'$ برقرار است. بنا به تعریف~$R^\Sigma$،\iftag{prvBox}{
-            برای دست‌کم یک~$\Delta' \in W^\Sigma$ که
+            برای دست‌کم یک~$\Delta'$ که
             $\Box^{-1} \Delta \subseteq \Delta'$ برقرار است، $!B \in \Delta'$ برقرار است.
             بنا بر \olref[mod]{lem:box-iff-diamond}،}{} برای دست‌کم یک
-          $\Delta' \in W^\Sigma$ که~$\Diamond \Delta' \subseteq
+          $\Delta'$ که~$\Diamond \Delta' \subseteq
           \Delta$ برقرار است، $!B \in \Delta'$ برقرار است. چون~$!B \in \Delta'$
           برقرار است، $\Diamond !B \in \Diamond \Delta'$ و بنابراین~$\Diamond !B \in
           \Delta$ برقرارند.
@@ -141,7 +141,6 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
             $!B \in \Delta'$ برقرارند.}{} بنا به تعریف~$R^\Sigma$،
           $R^\Sigma \Delta\Delta'$ برقرار است؛ پس جهانی مانند~$\Delta' \in W^\Sigma$ وجود
           دارد که~$R^\Sigma \Delta\Delta'$ و~$!B \in \Delta'$ برقرارند.
-          بنا بر فرض استقرا، $\mSat{M^\Sigma}{!B}[\Delta']$ برقرار است. بنابراین،
           بنا بر \olref[syn][trw]{defn:mmodels}،
           $\mSat{M^\Sigma}{\Diamond !B}[\Delta]$ برقرار است.}}}{}
   \end{enumerate}

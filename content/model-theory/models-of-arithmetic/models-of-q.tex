@@ -82,9 +82,6 @@ $\tuple{x,y} \in \Assign{<}{K}$ می‌نویسیم. با این اختصاره�
   a & 0 & a & a \\
 \end{array}
 \]
-در جدول ضرب بالا، $n$ و $m$ اعداد طبیعی مثبت‌اند؛ حالت صفر در
-سطر و ستون جداگانه آمده است. در جدول جانشین، $n$ می‌تواند هر عدد
-طبیعی باشد.
 برای $n$، $m \in \Nat$، $n \nsless m$ اگر و تنها اگر $n<m$؛
 همچنین برای هر $x \in \Domain{K}$، $x \nsless a$.
 
@@ -107,7 +104,7 @@ $\Sat{K}{\lforall[x][\lforall[y][\eq[(x + y')][(x + y)']]]}$ اندکی
   $\prime$ توافق دارند. اکنون فرض کنید $x \in \Domain{K}$. آنگاه}
 (x \nsplus a^\nssucc) & = (x \nsplus a) = a = a^\nssucc = (x \nsplus a)^\nssucc.
 \intertext{حالت باقی‌مانده آن است که $y \in \Domain{K}$ اما $x = a$.
-  اینجا نیز باید برحسب اینکه $y=n$ استاندارد است یا $y=a$، دو حالت را
+  اینجا نیز باید برحسب اینکه $y=n$ استاندارد است یا $y=b$، دو حالت را
   جدا کنیم:}
 (a \nsplus n^\nssucc) & = (a \nsplus (n+1)) = a = a^\nssucc = (a \nsplus n)^\nssucc\\
 (a \nsplus a^\nssucc) & = (a \nsplus a) = a = a^\nssucc = (a \nsplus a)^\nssucc.
@@ -173,7 +170,7 @@ $x \nsplus y^\nssucc = x = x^\nssucc = (x \nsplus y)^\nssucc$.
 \begin{align*}
 &  a \nsplus a^\nssucc  = b = b^\nssucc = (a \nsplus a)^\nssucc\\
 &  b \nsplus b^\nssucc  = a = a^\nssucc = (b \nsplus b)^\nssucc\\
-&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus a)^\nssucc\\
+&  b \nsplus a^\nssucc  = b = b^\nssucc = (b \nsplus y)^\nssucc\\
 &  a \nsplus b^\nssucc  = a = a^\nssucc = (a \nsplus b)^\nssucc\\
 \intertext{اگر $x$ استاندارد اما $y$ نااستاندارد باشد، داریم}
 &  n \nsplus a^\nssucc  = n \nsplus a = b = b^\nssucc = (n \nsplus a)^\nssucc\\

@@ -38,29 +38,29 @@
     \item در مورد قواعد موجهاتیِ نیازمند پیشوند تازه، دست‌کم یک نتیجه‌ی
       ممکن؛
     \item در مورد قواعد موجهاتیِ نیازمند پیشوند استفاده‌شده، نتیجه‌ی
-      متناظر برای هر پیشوند مجازِ به‌کاررفته روی شاخه.
+      متناظر برای هر پیشوند به‌کاررفته روی شاخه.
   \end{enumerate}
 \end{defn}
 
 \begin{explain}
 برای نمونه، هر شاخه‌ی کامل هرگاه~$\sFmla{\True}{!B \land
-  !C}[\sigma]$ را شامل شود، $\sFmla{\True}{!B}[\sigma]$ و
+  !C}$ را شامل شود، $\sFmla{\True}{!B}[\sigma]$ و
 $\sFmla{\True}{!C}[\sigma]$ را نیز شامل می‌شود. اگر
 $\sFmla{\True}{!B \lor !C}[\sigma]$ را شامل شود، دست‌کم یکی از
-$\sFmla{\True}{!B}[\sigma]$ و~$\sFmla{\True}{!C}[\sigma]$ را شامل
-می‌شود. اگر \iftag{prvBox}{$\sFmla{\False}{\Box !B}[\sigma]$}
-{$\sFmla{\True}{\Diamond !B}[\sigma]$} را شامل شود، برای دست‌کم یک
-$n$، \iftag{prvBox}{$\sFmla{\False}{!B}[\sigma.n]$}
-{$\sFmla{\True}{!B}[\sigma.n]$} را نیز شامل می‌شود. و هرگاه
-\iftag{prvBox}{$\sFmla{\True}{\Box !B}[\sigma]$}
-{$\sFmla{\False}{\Diamond !B}[\sigma]$} را شامل شود، برای هر~$n$ که
+$\sFmla{\False}{!B}[\sigma]$ و~$\sFmla{\True}{!C}[\sigma]$ را شامل
+می‌شود. اگر \iftag{prvBox}{$\sFmla{\False}{\Box}[\sigma]$}
+{$\sFmla{\True}{\Diamond}[\sigma]$} را شامل شود، برای دست‌کم یک
+$n$، \iftag{prvBox}{$\sFmla{\False}{\Box}[\sigma.n]$}
+{$\sFmla{\True}{\Diamond}[\sigma.n]$} را نیز شامل می‌شود. و هرگاه
+\iftag{prvBox}{$\sFmla{\True}{\Box}[\sigma]$}
+{$\sFmla{\False}{\Diamond}[\sigma]$} را شامل شود، برای هر~$n$ که
 $\sigma.n$ روی شاخه استفاده‌شده است، \iftag{prvBox}
-{$\sFmla{\True}{!B}[\sigma.n]$}
-{$\sFmla{\False}{!B}[\sigma.n]$} را نیز شامل می‌شود.
+{$\sFmla{\True}{\Box}[\sigma.n]$}
+{$\sFmla{\False}{\Diamond}[\sigma.n]$} را نیز شامل می‌شود.
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
-  هر~$\Gamma$ متناهی یک تابلو دارد که هر شاخه‌ی آن بسته یا کامل است.
+  هر~$\Gamma$ متناهی یک تابلو دارد که هر شاخه‌ی آن کامل است.
 \end{prop}
 
 \begin{proof}
@@ -74,7 +74,7 @@ $\sigma.n$ روی شاخه استفاده‌شده است، \iftag{prvBox}
   شمار فرمول‌های پیشونددار و شمار پیشوندهای استفاده‌شده روی شاخه
   متناهی است، این روش سرانجام شاخه‌هایی (احتمالاً بسیار) ایجاد می‌کند
   که شاخه‌ی اصلی را گسترش می‌دهند. روش را بر هریک اعمال و تکرار کنید.
-  بنا بر این ساخت، هر شاخه‌ای که بسته نشود کامل است.
+  اما بنا بر این ساخت، هر شاخه بسته است.
 \end{proof}
 
 \begin{thm}[تمامیت]
@@ -84,17 +84,9 @@ $\sigma.n$ روی شاخه استفاده‌شده است، \iftag{prvBox}
 \end{thm}
 
 \begin{proof}
-اگر مجموعه‌ی مقدمات تهی باشد، هر مدل تک‌جهانی با ارزش‌گذاری دلخواه
-آن را ارضا می‌کند. پس در ادامه مجموعه‌ی مقدمات را ناتهی فرض می‌کنیم.
-اگر مجموعه‌ی مقدمات متناهی باشد، بنا بر گزاره تابلویی دارد که هر
-شاخه‌ی آن بسته یا کامل است. برای مجموعه‌ی نامتناهی، مقدمات را در یک
-دنباله می‌شماریم و در هر مرحله مقدمه‌ی بعدی را به همه‌ی شاخه‌های باز
-می‌افزاییم. کاربردهای لازمِ قواعد را نیز به نوبت انجام می‌دهیم، به‌طوری‌که
-هر فرمول و هر پیشوند مجاز سرانجام بررسی شود؛ شاخه‌های بسته را گسترش
-نمی‌دهیم. در هر مرحله فقط تعداد متناهی گره می‌افزاییم. اگر همه‌ی
-شاخه‌ها بسته شوند، به دلیل متناهی‌بودن انشعاب‌ها، یک تابلوی بسته‌ی
-متناهی به دست می‌آید؛ وگرنه یک شاخه‌ی باز و کامل باقی می‌ماند. چون
-مجموعه‌ی مقدمات هیچ تابلوی بسته‌ای ندارد، حالت دوم برقرار است. فرض کنید~$\Delta$ مجموعه‌ی فرمول‌های
+بنا بر گزاره، $\Gamma$ تابلویی دارد که هر شاخه‌ی آن کامل است. چون
+هیچ تابلوی بسته‌ای ندارد، تابلویی دارد که در آن دست‌کم یک شاخه باز و
+کامل است. فرض کنید~$\Delta$ مجموعه‌ی فرمول‌های
 پیشونددار روی آن شاخه و~$P(\Delta)$ مجموعه‌ی پیشوندهای به‌کاررفته در آن
 باشد.
 
@@ -145,7 +137,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$ برقرار است.
       شاخه کامل است، یا~$\sFmla{\False}{!B}[\sigma] \in \Delta$ یا
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ برقرار است. بنا بر فرض استقرا،
       یا~$\mSat/{M(\Delta)}{!B}[\sigma]$ یا
-      $\mSat/{M(\Delta)}{!C}[\sigma]$ برقرار است. پس
+      $\mSat/{M(\Delta)}{!B}[\sigma]$ برقرار است. پس
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.}}
   \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{تمرین.}{اگر
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$، آنگاه چون شاخه
@@ -159,7 +151,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$ برقرار است.
       شاخه کامل است، هم~$\sFmla{\False}{!B}[\sigma] \in \Delta$ و هم
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ برقرارند. بنا بر فرض استقرا،
       هم~$\mSat/{M(\Delta)}{!B}[\sigma]$ و هم
-      $\mSat/{M(\Delta)}{!C}[\sigma]$ برقرارند. پس
+      $\mSat/{M(\Delta)}{!B}[\sigma]$ برقرارند. پس
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.}}
   \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{تمرین.}{اگر
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$، آنگاه چون شاخه
@@ -173,7 +165,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$ برقرار است.
       شاخه کامل است، هم~$\sFmla{\True}{!B}[\sigma] \in \Delta$ و هم
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ برقرارند. بنا بر فرض استقرا،
       هم~$\mSat{M(\Delta)}{!B}[\sigma]$ و هم
-      $\mSat/{M(\Delta)}{!C}[\sigma]$ برقرارند. پس
+      $\mSat/{M(\Delta)}{!B}[\sigma]$ برقرارند. پس
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.}}
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{تمرین.}{اگر
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$، آنگاه چون شاخه
@@ -205,9 +197,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$ برقرار است.
       $\mSat/{M(\Delta)}{!B}[\sigma']$ برقرار است. بنابراین
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.}}
 \end{enumerate}
-تابع همانی روی~$P(\Delta)$ تفسیری از پیشوندهای~$P(\Delta)$ در
-$\mModel{M(\Delta)}$ است، و~$\mModel{M(\Delta)}$ نسبت به این تفسیر،
-$\Gamma$ را ارضا می‌کند.
+چون~$\Gamma \subseteq \Delta$، داریم~$\mSat{M(\Delta)}{\Gamma}$.
 \end{proof}
 
 \begin{prob}

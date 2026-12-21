@@ -98,30 +98,15 @@ $\Gamma\Sequent\Delta$ عبارت است از
 با داشتن عدد گودل~$p$ از اشتقاقی،
 $\fn{EndSeq}(p)=(p)_{(p)_0+1}$ عدد گودل سکوئنت پایانی و
 $\fn{LastRule}(p)=(p)_{(p)_0+2}$ رمز آخرین قاعده را به دست می‌دهد.
-در این بخش $\fn{Seq}(s)$ یعنی $s$ رمز معتبری برای یک دنباله است:
-یا یکی از دو رمزِ دنباله‌ی تهی، صفر و یک، است؛ یا از یک بزرگ‌تر است
-و عوامل اولش دقیقاً یک قطعه‌ی آغازینِ ناتهی از اعداد اول‌اند و همه‌ی
-توان‌های آن قطعه مثبت‌اند. این شرط با
-آزمون‌های کراندار بخش‌پذیری بازگشتی اولیه است. خاصیت~$\fn{Sequent}(s)$ را با
+خاصیت~$\fn{Sequent}(s)$ که با
 \[
-  \fn{Seq}(s) \land \len{s} = 2 \land \fn{Seq}((s)_0) \land
-  \fn{Seq}((s)_1) \land
-  \bforall{i<\len{(s)_0} + \len{(s)_1}}{\fn{Sent}(((s)_0 \concat (s)_1)_i)}
+  \len{s} = 2 \land \bforall{i<\len{(s)_0} + \len{(s)_1}}{\fn{Sent}(((s)_0 \concat (s)_1)_i)}
 \]
 تعریف می‌کنیم. این خاصیت درباره‌ی~$s$ برقرار است اگر و تنها اگر $s$ عدد گودل
 سکوئنتی متشکل از جمله‌ها باشد. بعضی موارد بسیار دشوارترند. دست‌کم
 طرحی از چگونگی انجامشان می‌دهیم. هدف، نشان‌دادن این است که رابطه‌ی
 «$\pi$ اشتقاقی از~$!A$ بر پایه‌ی~$\Gamma$ است» رابطه‌ای بازگشتی
 اولیه میان اعداد گودل~$\pi$ و~$!A$ است.
-
-همچنین $\fn{Shape}(p)$ را شرط بازگشتی اولیه‌ی زیر می‌گیریم: $p$ رمز
-معتبر دنباله‌ای باشد که مؤلفه‌ی نخستش صفر، یک یا دو است و طولش،
-به‌ترتیب، دو، چهار یا پنج است. $\fn{Node}(p)$ یعنی این شرط برای
-$p$ و هر یک از فرزندان مستقیمِ معرفی‌شده در آن برقرار باشد و
-سکوئنت پایانیِ خود گره و آن فرزندان نیز معتبر باشد. این آزمون فقط
-شکل گره و سکوئنت‌ها را بررسی می‌کند؛ درستی استنتاج‌های پایین‌تر بعداً
-با بررسی همه‌ی زیردرخت‌ها آزموده می‌شود. در تعریف همه‌ی رابطه‌های
-$\fn{FollowsBy}_R(p)$ شرط $\fn{Node}(p)$ را نیز منظور می‌کنیم.
 \end{explain}
 
 \begin{prop}\ollabel{prop:followsby}
@@ -132,21 +117,16 @@ $\fn{FollowsBy}_R(p)$ شرط $\fn{Node}(p)$ را نیز منظور می‌کنی
 \begin{proof}
   $\Gamma\Sequent\Delta$ سکوئنت آغازین است اگر یا جمله‌ای مانند
   $!A$ وجود داشته باشد که~$\Gamma\Sequent\Delta$ همان
-  $!A\Sequent !A$ باشد، یا ترم بسته‌ای مانند~$t$ وجود داشته باشد که
+  $!A\Sequent !A$ باشد، یا ترمی مانند~$t$ وجود داشته باشد که
   $\Gamma\Sequent\Delta$ همان~$\emptyset\Sequent\eq[t][t]$ باشد. بر
-  حسب اعداد گودل، دو حالت یادشده با شرط زیر بیان می‌شوند:
+  حسب اعداد گودل، $\fn{InitSeq}(s)$ برقرار است اگر و تنها اگر
   \begin{align*}
   \bexists{x < s}{} (\fn{Sent}(x) & \land
   s = \tuple{\tuple{x},\tuple{x}})
   \lor {}\\
-  \bexists{t<s}{} (\fn{ClTerm}(t) & \land
+  \bexists{t<s}{} (\fn{Term}(t) & \land
   s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}}).
   \end{align*}
-  \iftag{prvTrue}{حالت $\Sequent\ltrue$ نیز سکوئنت آغازین است و با
-  $s=\tuple{\emptyseq,\tuple{\Gn{\ltrue}}}$ تشخیص داده می‌شود. }{}%
-  \iftag{prvFalse}{حالت $\lfalse\Sequent$ نیز سکوئنت آغازین است و با
-  $s=\tuple{\tuple{\Gn{\lfalse}},\emptyseq}$ تشخیص داده می‌شود. }{}%
-  $\fn{InitSeq}(s)$ فصلِ شرط‌های همه‌ی حالت‌های آغازینِ فعال است.
 
   همچنین باید نشان دهیم به ازای هر قاعده‌ی استنتاج~$R$، رابطه‌ی
   $\fn{FollowsBy}_R(p)$ بازگشتی اولیه است؛
@@ -154,7 +134,7 @@ $\fn{FollowsBy}_R(p)$ شرط $\fn{Node}(p)$ را نیز منظور می‌کنی
   تنها اگر $p$ عدد گودل اشتقاق~$\pi$ باشد و سکوئنت پایانی~$\pi$
   با کاربرد درست~$R$ از اشتقاق‌های فرعیِ بی‌واسطه‌ی~$\pi$ نتیجه شود.
 
-  حالت ساده، قاعده‌ی~$\RightR{\land}$ است. اگر $\pi$ با استنتاج درست
+  حالت ساده، قاعده‌ی~\RightR{\land} است. اگر $\pi$ با استنتاج درست
   $\RightR{\land}$ پایان یابد، چنین شکلی دارد:
   \begin{prooftree}
     \AxiomC{}
@@ -178,7 +158,7 @@ $\fn{FollowsBy}_R(p)$ شرط $\fn{Node}(p)$ را نیز منظور می‌کنی
   $(s)_0=\Gn{\Gamma}$ و~$(s)_1=\Gn{\Delta}$ برقرارند. بنابراین
   $\fn{FollowsBy}_{\RightR{\land}}(p)$ برقرار است اگر و تنها اگر
 \begin{align*}
-& \fn{Node}(p) \land \bexists{g < p}{\bexists{d < p}{\bexists{a < p}{\bexists{b < p}{\quad}}}} \\
+& \bexists{g < p}{\bexists{d < p}{\bexists{a < p}{\bexists{b < p}{\quad}}}} \\
 & \qquad \fn{EndSequent}(p) =
   \tuple{g, d \concat
     \tuple{\Gn{(} \concat a \concat \Gn{\land} \concat b \concat \Gn{)}}} \land {} \\
@@ -197,13 +177,12 @@ $\RightR\land$ (با شماره‌ی~$10$) است».
 
 آخرین استنتاج در~$\pi$ کاربردی درست از~$\RightR\lexists$ است اگر و
 تنها اگر دنباله‌های~$\Gamma$ و~$\Delta$، فرمول~$!A$، متغیر~$x$
-و ترم بسته‌ی~$t$ وجود داشته باشند به‌گونه‌ای که سکوئنت پایانی~$\pi$ برابر
+و ترم~$t$ وجود داشته باشند به‌گونه‌ای که سکوئنت پایانی~$\pi$ برابر
 $\Gamma\Sequent\Delta,\lexists[x][!A]$ و سکوئنت پایانی~$\pi_1$
 برابر~$\Gamma\Sequent\Delta,\Subst{!A}{t}{x}$ باشد. پس بر حسب اعداد
 گودل، $\fn{FollowsBy}_{\RightR\lexists}(p)$ برقرار است اگر و تنها اگر
 \begin{align*}
-  & \fn{Node}(p) \land \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
-  & \qquad \fn{Var}(x) \land \fn{ClTerm}(t) \land {}\\
+  & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
   & \qquad \fn{EndSequent}(p) =
   \tuple{
     g,
@@ -218,14 +197,14 @@ $\Gamma\Sequent\Delta,\lexists[x][!A]$ و سکوئنت پایانی~$\pi_1$
 \end{align*}
 سپس $\fn{Correct}(p)$ را چنین تعریف می‌کنیم:
 \begin{multline*}
-  \fn{Node}(p) \land {}\\
+  \fn{Sequent}(\fn{EndSequent}(p)) \land {}\\
   [(\fn{LastRule}(p) = 1 \land
   \fn{FollowsBy}_{\LeftR\Weakening}(p)) \lor \dots \lor {}\\
   (\fn{LastRule}(p) = 20 \land \fn{FollowsBy}_{\eq}(p)) \lor {}\\
   (p)_0 = 0 \land \fn{InitSeq}(\fn{EndSequent}(p))]
 \end{multline*}
-سطر نخست شکلِ رمز گره و فرزندان مستقیمش و معتبر بودن سکوئنت‌های
-پایانیِ آن‌ها را تضمین می‌کند. سطر آخر حالتی را پوشش می‌دهد که $p$ فقط یک سکوئنت
+سطر نخست تضمین می‌کند سکوئنت پایانی~$d$ واقعاً سکوئنتی
+متشکل از جمله‌هاست. سطر آخر حالتی را پوشش می‌دهد که $p$ فقط یک سکوئنت
 آغازین است.
 \end{proof}
 
@@ -254,14 +233,10 @@ $\Gamma\Sequent\Delta,\lexists[x][!A]$ و سکوئنت پایانی~$\pi_1$
 \begin{proof}
   اشتقاق~$\pi$ درست است اگر هر استنتاج آن کاربردی درست از یک
   قاعده باشد؛ یعنی اگر هر اشتقاق فرعیِ آن با استنتاجی درست پایان
-  یابد. پس $\fn{Deriv}(p)$ برقرار است اگر و تنها اگر
+  یابد. پس $\fn{Deriv}(d)$ برقرار است اگر و تنها اگر
   \[
-  \bforall{i<\len{\fn{SubtreeSeq}(p)}}{\fn{Correct}((\fn{SubtreeSeq}(p))_i)}
+  \bforall{i<\len{\fn{SubtreeSeq}(p)}}{\fn{Correct}((\fn{SubtreeSeq}(p))_i)}.
   \]
-  برقرار باشد. این دنباله خودِ گره ریشه را نیز در بر دارد. شرط‌های
-  شکلیِ بالا تضمین می‌کنند هر گره فقط همان فرزندان ثبت‌شده در رمز را
-  دارد؛ رمز هر فرزند از رمز والد کوچک‌تر است، پس بررسی زیردرخت‌ها
-  تمام درخت متناهی را پوشش می‌دهد.
 \end{proof}
 
 
@@ -285,7 +260,7 @@ $\pi$ است؛ پس $(\fn{EndSequent}(x))_0$ رمز سمت چپ سکوئنت پ�
 $(\fn{EndSequent}(x))_1$ رمز سمت راست آن است. بنابراین می‌توانیم
 «سمت راست سکوئنت پایانی~$\pi$ برابر~$!A$ است» را با
 $\len{(\fn{EndSequent}(x))_1}=1\land
-((\fn{EndSequent}(x))_1)_0=y$ بیان کنیم. سمت چپ سکوئنت پایانی~$\pi$
+((\fn{EndSequent}(x))_1)_0=x$ بیان کنیم. سمت چپ سکوئنت پایانی~$\pi$
 البته خودبه‌خود متناهی است؛ فقط باید بیان کنیم هر جمله‌ی آن در~$\Gamma$
 است. پس می‌توانیم $\Prf[\Gamma](x,y)$ را چنین تعریف کنیم:
 \begin{align*}

@@ -22,7 +22,7 @@ $n\in\Nat$، فرض کنید $\TMstroke^n$ برای $n=0$ دنباله‌ی ته
 
 \begin{defn}[محاسبه]
 ماشین تورینگ~$M$ تابع $f\colon\Nat^k\to\Nat$ را \emph{محاسبه
-می‌کند} اگر و تنها اگر برای همه‌ی $n_1$، \dots،~$n_k\in\Nat$، $M$ روی ورودی
+می‌کند} اگر و تنها اگر $M$ روی ورودی
 \[
 \TMstroke^{n_1} \TMblank \TMstroke^{n_2} \TMblank \dots \TMblank \TMstroke^{n_k}
 \]
@@ -51,7 +51,7 @@ $\TMstroke$ با یک~$\TMblank$ جدا می‌شوند؛ پس یک روش آن 
   \node[state]         (C) [right of=B] {$q_2$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-           edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+           edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge [loop above] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (C);

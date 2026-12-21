@@ -31,10 +31,10 @@ $\cardfont{a}$ باشد، دو دنباله‌ی نامتناهی زیر را ت
 
 تعریف $\cardsucc{\cardfont{a}}$ موجه است، زیرا
 \olref[cardinals][classing]{lem:NoLargestCardinal} می‌گوید برای هر
-کاردینال $\cardfont{a}$ کاردینالی بزرگ‌تر از آن وجود دارد، و استقرای
+کاردینال $\cardfont{a}$ کاردینالی بزرگ‌تر از $\cardfont{a}$ وجود دارد، و استقرای
 ترامتناهی تضمین می‌کند که یک \emph{کوچک‌ترین} کاردینالِ بزرگ‌تر از
-$\cardfont{a}$ وجود دارد. تعریف‌های باقی‌مانده‌ی دنباله‌های $\aleph$ و
-$\beth$ نیز به‌وسیله‌ی بازگشت ترامتناهی فراهم می‌شوند.
+$\cardfont{a}$ وجود دارد. ادامه‌ی تعریف $\cardfont{a}$
+به‌وسیله‌ی بازگشت ترامتناهی فراهم می‌شود.
 
 کانتور این نمادگذاری «$\aleph$» را معرفی کرد؛ این نماد \emph{الف}،
 نخستین حرف الفبای عبری و نخستین حرف واژه‌ی عبریِ «نامتناهی»، است. پیرس (Peirce)
@@ -67,23 +67,18 @@ $\aleph_{\alpha+1}$ و $\beth_{\alpha+1}$ صریحاً به‌صورت کارد�
 \end{prop}
 
 \begin{proof}
-بر کاردینال‌های نامتناهی استقرای ترامتناهی می‌کنیم. در حالت پایه،
-اگر $\cardfont{a}=\omega$ باشد، آنگاه $\cardfont{a}=\aleph_0$ برقرار است.
-در گام استقرا فرض کنید هرگاه
-$\omega\leq\cardfont{b} < \cardfont{a}$ باشد، رابطه‌ی
-$\cardfont{b} = \aleph_{\gamma_\cardfont{b}}$ برقرار باشد. اگر برای کاردینالی چون
+بر کاردینال‌ها استقرای ترامتناهی می‌کنیم. در گام استقرا، فرض کنید اگر
+$\cardfont{b} < \cardfont{a}$ آنگاه
+$\cardfont{b} = \aleph_{\gamma_\cardfont{b}}$. اگر برای کاردینالی چون
 $\cardfont{b}$ داشته باشیم $\cardfont{a} = \cardsucc{\cardfont{b}}$،
-آنگاه این کاردینالِ پیشین نیز نامتناهی است و $\cardfont{a} =
+آنگاه $\cardfont{a} =
 \cardsucc{(\aleph_{\gamma_\cardfont{b}})}=
-\aleph_{\gamma_\cardfont{b}+1}$ برقرار است. در حالت باقی‌مانده، $\omega<\cardfont{a}$ برقرار است و این کاردینال جانشین هیچ
-کاردینالی نیست. چون کاردینال‌ها اردینال‌اند، داریم
-$\cardfont{a} = \bigcup_{\omega\leq\cardfont{b} < \cardfont{a}} \cardfont{b} =
-\bigcup_{\omega\leq\cardfont{b} < \cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$؛
+\aleph_{\gamma_\cardfont{b}+1}$ برقرار است. اگر $\cardfont{a}$ جانشین هیچ
+کاردینالی نباشد، چون کاردینال‌ها اردینال‌اند، داریم
+$\cardfont{a} = \bigcup_{\cardfont{b} < \cardfont{a}} \cardfont{b} =
+\bigcup_{\cardfont{b} < \cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$؛
 پس $\cardfont{a} = \aleph_\gamma$، که در آن
-$\gamma = \bigcup_{\omega\leq\cardfont{b} < \cardfont{a}}
-\gamma_\cardfont{b}$ برقرار است. سرانجام، از تعریف و استقرای ترامتناهی نتیجه می‌شود
-که نگاشت $\alpha\mapsto\aleph_\alpha$ اکیداً صعودی است؛ بنابراین چنین
-$\gamma$ای یکتا است.
+$\gamma = \bigcup_{\cardfont{b} < \cardfont{a}}\gamma_\cardfont{b}$ برقرار است.
 \end{proof}
 
 از آن‌جا که هر کاردینال نامتناهی یک $\aleph$ است، این پرسش پیش می‌آید:
@@ -98,7 +93,7 @@ $\aleph_\alpha = \beth_\alpha$ برقرار است.
 
 افزون‌براین، اگر GCH برقرار بود، می‌توانستیم توان‌رسانی کاردینال‌ها را
 به‌طور چشمگیری ساده کنیم. به‌ویژه، می‌توانستیم نشان دهیم که هرگاه
-$\cardfont{a}$ نامتناهی و $1 \leq \cardfont{b} < \cardfont{a}$ باشد،
+$\cardfont{b} < \cardfont{a}$ باشد،
 مقدار $\cardexpo{\cardfont{a}}{\cardfont{b}}$ میان
 $\cardfont{a}\leq \cardexpo{\cardfont{a}}{\cardfont{b}} \leq
 \cardsucc{\cardfont{a}}$ محصور است. سپس می‌توانستیم شرایط دقیقی را بیان
@@ -119,7 +114,7 @@ $\ZFC + \text{GCH}$ نیز سازگار است. ولی بعداً معلوم ش�
 \end{defish}
 
 \citet{Cohen1963} اثبات کرد که اگر $\ZFC$ سازگار باشد، آنگاه
-$\ZFC + \lnot\text{CH}$ نیز سازگار است. پس، با فرض سازگاری $\ZFC$، فرضیه‌ی پیوستار از آن
+$\ZFC + \lnot\text{CH}$ نیز سازگار است. پس فرضیه‌ی پیوستار از $\ZFC$
 مستقل است.
 
 نام «فرضیه‌ی پیوستار» از آن‌جا می‌آید که «پیوستار» نام دیگری برای خط

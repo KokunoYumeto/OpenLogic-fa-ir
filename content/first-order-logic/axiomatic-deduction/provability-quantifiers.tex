@@ -25,18 +25,14 @@ $\Gamma \Proves \lforall[x][!A(x)]$ برقرار است.
 \end{thm}
 
 \begin{proof}
-اگر نماد صدق اختصاری باشد، در این برهان آن را با استفاده از فرمولی
-همیشه‌درست تعریف می‌کنیم که ثابت ویژه در آن رخ ندهد. بنا بر یکنوایی و
-قضیه‌ی استنتاج، $\Gamma \Proves \ltrue \lif !A(c)$ برقرار است. چون $c$ در
-$\Gamma$، صورت بازشده‌ی~$\ltrue$ یا ماتریسِ سور رخ نمی‌دهد، می‌توانیم قاعده‌ی سور را به کار ببریم و نتیجه بگیریم که
-$\Gamma \Proves \ltrue \lif \lforall[x][!A(x)]$ برقرار است. همچنین بنا بر
-\olref[prp]{ax:ltrue}، $\Gamma \Proves \ltrue$ برقرار است؛ پس بنا بر \olref[ded]{prop:mp}،
+بنا بر قضیه‌ی استنتاج، $\Gamma \Proves \ltrue \lif !A(c)$ برقرار است. چون $c$ در
+$\Gamma$ یا~$\top$ رخ نمی‌دهد، نتیجه می‌گیریم که
+$\Gamma \Proves \ltrue \lif \lforall[x][!A(x)]$ برقرار است. باز هم بنا بر قضیه‌ی استنتاج،
 $\Gamma \Proves \lforall[x][!A(x)]$ برقرار است.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
-برای هر ترم بسته‌ی $t$:
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$ برقرار است.}{}
 

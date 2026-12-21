@@ -34,10 +34,8 @@ $\{\True,\False\}$ محدود شوند، دقیقاً همان تابع‌های
     \item\ollabel{prop:lif} $\tf{\lif}[\Log L](x,y) = \tf{\lif}[\LogCL](x,y)$،
     اگر~$x, y \in \{\True, \False\}$.
   \end{enumerate}
-  آنگاه برای هر ارزش‌گذاری~$\pAssign v$ در~$V$ که برای هر متغیر
-  گزاره‌ای~$p$ شرط~$\pAssign v(p) \in \{\True,\False\}$ را داشته
-  باشد، و برای هر فرمول~$!A$ که فقط از متغیرهای گزاره‌ای و همین چهار
-  رابط ساخته شده باشد، داریم
+  آنگاه برای هر ارزش‌گذاری~$\pAssign v$ در~$V$ چنان‌که
+  $\pAssign v(p) \in \{\True,\False\}$، داریم
   $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$.
 \end{prop}
 
@@ -71,11 +69,10 @@ $\{\True,\False\}$ محدود شوند، دقیقاً همان تابع‌های
 
 \begin{cor}
   اگر یک منطق چندارزشی شرایط~\olref{prop:mvl-cl} را برآورده کند،
-  $\True \in V^+$ و~$\False \notin V^+$، آنگاه در قطعه‌ی مشترکی
-  که فقط از متغیرهای گزاره‌ای و این چهار رابط ساخته می‌شود،
+  $\True \in V^+$ و~$\False \notin V^+$، آنگاه
   ${\Entails[\Log L]} \subseteq {\Entails[\LogCL]}$؛ یعنی اگر
   $\Gamma \Entails[\Log L] !B$، آنگاه~$\Gamma \Entails[\LogCL] !B$.
-  به‌ویژه، هر فرمول همیشه‌درستِ~$\Log L$ در این قطعه، در منطق کلاسیک
+  به‌ویژه، هر فرمول همیشه‌درستِ~$\Log L$، در منطق کلاسیک
   نیز همیشه‌درست است.
 \end{cor}
 
@@ -89,8 +86,8 @@ $\{\True,\False\}$ محدود شوند، دقیقاً همان تابع‌های
   بنا بر~\olref{prop:mvl-cl}، برای همه‌ی~$!A \in \Gamma$ داریم
   $\pValue v[\Log L](!A) = \True$ و نیز
   $\pValue v[\Log L](!B) = \False$. چون~$\True \in V^+$ و
-  $\False \notin V^+$، این یعنی~$\pSat{v}{\Gamma}[\Log L]$
-  و~$\pSat/{v}{!B}[\Log L]$؛ یعنی
+  $\False \notin V^+$، این یعنی~$\pAssign v \Entails[\Log L] \Gamma$
+  و~$\pAssign v \Entails/[\Log L] !B$؛ یعنی
   $\Gamma \Entails/[\Log L] !B$.
 \end{proof}
 \end{document}

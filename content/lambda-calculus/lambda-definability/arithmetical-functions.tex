@@ -6,7 +6,7 @@
 
 \begin{document}
 
-\olfileid[fa]{lam}{ldf}{arf}
+\olfileid[fa]{lam}{rep}{arf}
 \olsection{توابع حسابیِ تعریف‌پذیر با لامبدا}
 
 \begin{prop}
@@ -26,9 +26,9 @@
     یک عددنمای چرچ باشد، تابع به یک عددنمای چرچ کاهش می‌یابد. برای نمونه:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{ترم درونی~$\num{n}fx$ یک ردکس در خود دارد، زیرا
+   \intertext{ترم درونی~$\num{n}fx$ یک ردکس است، زیرا
      $\num{n}$ همان~$\lambd[fx][f^nx]$ است. پس
-     $\num{n}fx \red f^nx$ و برای کل ترم داریم:}
+     $\num{n}fx \redone f^nx$ و برای کل ترم داریم:}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))],
 \end{align*}
 یعنی~$\num{n+1}$.
@@ -69,15 +69,15 @@
   $af(bfx)$ را بازمی‌گرداند. اگر~$a$ و~$b$ عددنماهای چرچ~$\num{n}$ و
   $\num{m}$ باشند، این عبارت به~$f^{n+m}(x)$ کاهش می‌یابد، که با
   $f^{n}(f^{m}(x))$ یکسان است. با نوشتن گام‌های محاسبه:}
-  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \red
+  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
-  & \red \lambd[fx][\num{n}\, f (f^m x)] \\
-  & \red \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
+  & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
+  & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
 \intertext{بازنمایی دوم جمع، یعنی~$\fn{Add'}$، به شیوه‌ای دیگر کار
   می‌کند. اگر آن را بر دو عددنمای چرچ~$\num{n}$ و~$\num{m}$ اعمال
   کنیم،}
 \fn{Add}' \num n \,\num m
-& \red \num{n}\, \fn{Succ}\, \num{m}.
+& \redone \num{n}\, \fn{Succ}\, \num{m}.
 \intertext{اما~$\num{n} f x$ همواره به~$f^n(x)$ کاهش می‌یابد. پس}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}
@@ -138,10 +138,7 @@
   \fn{Exp} \ident \lambd[be][e b].
 \]
 آرگومان نخست~$b$ پایه و آرگومان دوم~$e$ توان است. بنا بر کدگذاری اعداد،
-به‌طور شهودی~$e b$ همان~$b^e$ است. بااین‌حال، این ترم برای توان~$0$ با
-قرارداد این فصل، که کاهشِ بتا به یک عددنمای چرچ را می‌خواهد، سازگار
-نیست. نتیجه در آن حالت تنها با اجازه دادن به تبدیل~$\eta$ با عددنمای یک هم‌ارز می‌شود؛
-ترم مبتنی بر ضرب تکراریِ بالا این مشکل را ندارد.
+به‌طور شهودی~$e b$ همان~$b^e$ است. بااین‌حال، بدون کاهش~$\eta$، این تعریف برای توان~$0$ کار نمی‌کند.
 \end{editorial}
 
 تعریف تابع پیشین و تفریق روی عددنماهای چرچ آن‌قدر که شاید گمان کنیم

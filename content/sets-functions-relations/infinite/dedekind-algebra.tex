@@ -30,16 +30,16 @@
 کنیم. پیشرفت تعیین‌کننده‌ی ددکیند این بود که شرط
 \olref{repeatedapplication} را به‌صورت مجموعه‌شناختیِ زیر بازنویسی کرد:
 \begin{enumerate}
-	\item[3$'$.] اعداد طبیعی کوچک‌ترین مجموعه‌ای هستند که صفر را در بر دارد و
+	\item[3$'$.] اعداد طبیعی کوچک‌ترین مجموعه‌ای هستند که
 	\emph{نسبت به تابع جانشین بسته} است؛ یعنی اگر $s$ را بر هر عضو
 	این مجموعه اعمال کنیم، عضو دیگری از همین مجموعه به دست می‌آوریم.
 \end{enumerate}
 اما باید این مطلب را به‌آرامی و با جزئیات بیان کنیم.
 
 \begin{defn}\ollabel{Closure}
-	برای هر تابع $f \colon A \to A$، مجموعه‌ی $X \subseteq A$ نسبت به $f$
+	برای هر تابع $f$، مجموعه‌ی $X$ نسبت به $f$
 	\emph{بسته} است {اگر و تنها اگر} $(\forall x \in X)f(x) \in X$. اکنون
-	برای هر $o \in A$ تعریف کنید:
+	برای هر $o$ تعریف کنید:
 	$$\closureofunder{f}{o} = \bigcap\Setabs{X}{o \in X\text{ و }X
 \text{ نسبت به $f$ بسته است}}$$
 \end{defn}
@@ -50,7 +50,7 @@ $\closureofunder{f}{o}$ \emph{کوچک‌ترین} مجموعه‌ی بسته ن
 $o$ را به‌عنوان عضو دارد. نتیجه‌ی بعدی این ایده‌ی شهودی را
 دقیق بیان می‌کند:
 \begin{lem}\ollabel{closureproperties}
-	برای هر تابع $f \colon A \to A$ و هر $o \in A$، موارد زیر برقرارند:
+	برای هر تابع $f$ و هر $o \in A$، موارد زیر برقرارند:
 	\begin{enumerate}
 		\item\ollabel{closurehaselem} $o \in \closureofunder{f}{o}$؛ و
 		\item\ollabel{closureclosed} $\closureofunder{f}{o}$ نسبت به $f$ بسته است؛ و

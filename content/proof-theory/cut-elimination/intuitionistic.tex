@@ -50,7 +50,7 @@
 \]
 هم رتبه‌ی برش و هم ارتفاع برش آن از رتبه و ارتفاع برش~$\pi$
 کمتر است؛ پس فرض استقرا برهانی مانند~$\pi_2'''$ در~\Log{G3c} برای
-$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$ ارائه می‌کند. اکنون فرض
+$!B, \Gamma, \Pi, \Pi \fCenter \Delta, \Lambda, \Lambda$ ارائه می‌کند. اکنون فرض
 استقرا را بر برهان زیر که به \Cut{} پایان می‌یابد اعمال کنید:
 \[
 \AxiomC{}
@@ -58,13 +58,13 @@ $!B, \Gamma, \Pi \fCenter \Delta, \Lambda$ ارائه می‌کند. اکنون 
 \Deduce$\Gamma, \Pi \fCenter \Delta, \Lambda, !B$
 \AxiomC{}
 \RightLabel{$\pi_2'''$}
-\Deduce$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$
+\Deduce$!B, \Gamma, \Pi, \Pi \fCenter \Delta, \Lambda, \Lambda$
 \RightLabel{\Cut}
-\BinaryInf$\Gamma, \Gamma, \Pi, \Pi \fCenter \Delta, \Delta, \Lambda, \Lambda$
+\BinaryInf$!B, \Gamma, \Pi \fCenter \Delta, \Lambda$
 \DisplayProof
 \]
-(رتبه‌ی برش آن $< \cutrank{\pi}$ است) تا برهانی برای
-$\Gamma, \Gamma, \Pi, \Pi \fCenter \Delta, \Delta, \Lambda, \Lambda$
+(رتبه‌ی برش آن $< \cutr{\pi}$ است) تا برهانی برای
+$\Gamma, \Gamma, \Pi, \Pi, \Pi \fCenter \Delta, \Lambda, \Lambda, \Lambda$
 به دست آید. با اعمال~\olref[seq][inv]{prop:G3c-cont-adm}،
 برهان~$\pi'$ برای $\Gamma, \Pi \fCenter \Delta, \Lambda$ را
 به دست می‌آوریم.

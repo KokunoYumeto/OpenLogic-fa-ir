@@ -32,11 +32,11 @@
 
 \begin{proof}
   \begin{enumerate}
-  \item فرض کنید~$\mSat{M}{\Gamma}[w]$ برقرار باشد. چون~$\Gamma \Entails !A$،
-    بنا بر تعریف نتیجه‌ی منطقی، $\mSat{M}{!A}[w]$ برقرار است.
-  \item فرض کنید~$\mSat{M}{\Gamma}$ برقرار باشد. آنگاه برای هر~$w \in W$،
-    $\mSat{M}{\Gamma}[w]$؛ پس بنا بر~\olref{prop:sat-entails1}، برای
-    هر~$w \in W$، $\mSat{M}{!A}[w]$ برقرار است. بنابراین~$\mSat{M}{!A}$ برقرار است.
+  \item فرض کنید~$\mSat{M}{\Gamma}$ برقرار باشد. چون~$\Gamma \Entails !A$،
+    می‌دانیم که اگر~$\mSat{M}{\Gamma}[w]$، آنگاه~$\mSat{M}{!A}[w]$ برقرار است. چون
+    برای هر~$u \in W$، $\mSat{M}{\Gamma}[u]$ برقرار است،
+    $\mSat{M}{\Gamma}[w]$ برقرار است. بنابراین~$\mSat{M}{!A}[w]$ برقرار است.
+  \item بی‌درنگ از~\olref{prop:sat-entails1} نتیجه می‌شود.
   \end{enumerate}
 \end{proof}
 

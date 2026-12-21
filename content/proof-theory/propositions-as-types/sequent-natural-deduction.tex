@@ -19,9 +19,9 @@ $\Sequent !A$.
 $\Gamma, !A_1, \dots, !A_n$، و برای~$\Gamma \cup \Delta$ می‌نویسیم
 $\Gamma, \Delta$.
 
-توجه کنید وقتی~$\Gamma \Sequent !A \land !B$ را داریم، یعنی
+توجه کنید وقتی~$\Gamma \Sequent !A \land !A$ را داریم، یعنی
 اشتقاقی با~$\Gamma$ به‌عنوان فرض‌های رفع‌نشده و
-$!A \land !B$ به‌عنوان فرمول پایانی داریم، با اعمال
+$!A \land !A$ به‌عنوان فرمول پایانی داریم، با اعمال
 $\Elim{\land}$ در پایین می‌توانیم اشتقاق با همان فرض‌های
 رفع‌نشده و~$!A$ به‌عنوان نتیجه به دست آوریم. به بیان دیگر، اگر
 $\Gamma \Sequent !A \land !B$، آنگاه~$\Gamma \Sequent !A$ برقرار است.
@@ -118,11 +118,11 @@ $!A \Sequent !A$ را داریم.
   \Axiom$!A \fCenter !A$
   \UnaryInf$!A \fCenter !A \lor (!A \lif \lfalse)$
   \Axiom$!B \fCenter !B$
-  \BinaryInf$!A, !B \fCenter \lfalse$
-  \UnaryInf$!B \fCenter !A \lif \lfalse$
-  \UnaryInf$!B \fCenter !A \lor (!A \lif \lfalse)$
-  \Axiom$!B \fCenter !B$
-  \BinaryInf$!B \fCenter \lfalse$
+  \BinaryInf$!A, !B\lif \fCenter \lfalse$
+  \UnaryInf$(!B \fCenter !A \lif \lfalse$
+  \UnaryInf$( !B \fCenter !A \lor (!A \lif \lfalse)$
+  \Axiom$(!B \fCenter !B$
+  \BinaryInf$(!B \fCenter \lfalse$
   \UnaryInf$\fCenter !B \lif \lfalse$
 \end{prooftree}
 که در آن~$!B$ کوتاه‌شده‌ی~$(!A \lor (!A \lif \lfalse))\lif \lfalse$

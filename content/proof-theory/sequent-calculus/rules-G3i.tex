@@ -39,14 +39,14 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \DisplayProof
 &
 \begin{tabular}[t]{@{}r@{}}
-\Axiom$\Gamma \fCenter !A$
+\Axiom$\Gamma \fCenter \Delta, !A$
 \RightLabel{\RightR{\lor}}
-\UnaryInf$ \Gamma \fCenter !A \lor !B$
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
 \DisplayProof
 \\[3ex]
-\Axiom$\Gamma \fCenter !B$
+\Axiom$ \Gamma \fCenter \Delta, !B$
 \RightLabel{\RightR{\lor}}
-\UnaryInf$ \Gamma \fCenter !A \lor !B$
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
 \DisplayProof\\[3ex]
 \end{tabular}
 \\[4ex]
@@ -82,12 +82,11 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \DisplayProof
 \end{tabular}
 \caption{قواعد \Log{G3i} برای منطق شهودگرایانه. در قواعد
-$\RightR{\lforall}$ و~$\LeftR{\lexists}$، ثابت~$a$ نباید در
+$\RightR{\forall}$ و~$\LeftR{\exists}$، ثابت~$a$ نباید در
 سکوئنت نتیجه رخ دهد. $\Gamma$ چندمجموعه‌ای از فرمول‌هاست و
 $\Delta$ می‌تواند تهی باشد یا یک فرمول داشته باشد. در اصول موضوع،
-فرمول~$!C$ باید اتمی باشد. دستگاه~\Log{G3m} همان~\Log{G3i}
-بدون اصول موضوع $\lfalse,\Gamma\Sequent\Delta$ است؛ همچنین در
-قاعده‌ی~\LeftR{\lnot}، تالیِ نتیجه باید تهی باشد.}
+فرمول~$!C$ باید اتمی باشد. دستگاه~\Log{G1m} همان~\Log{G1i}
+بدون اصول موضوع $\lfalse,\Gamma\Sequent\Delta$ است.}
 \ollabel{tab:G3i}
 \end{table}
 

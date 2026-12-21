@@ -107,10 +107,9 @@ $\le$، $+$ و~$\times$ در~$\Th{PA^{2\dagger}}$ تعریف‌پذیرند.
 \[
 !B(x, Y) \ident Y(x) \land \lforall[y][(Y(y) \lif Y(y'))]
 \]
-اگر~$!B(\num n, Y)$ به‌وسیله‌ی مجموعه‌ای مانند
-$Y \subseteq \Nat$ ارضا شود، آنگاه
-$\Setabs{m}{n \le m} \subseteq Y$. خود مجموعه‌ی اعداد بزرگ‌تر یا مساوی
-عدد آغازین نیز شرط تعریف‌شده را ارضا می‌کند؛ پس می‌توانیم بگیریم
+آشکار است که~$!B(\num n, Y)$ به‌وسیله‌ی مجموعه‌ای مانند
+$Y \subseteq \Nat$ ارضا می‌شود اگر و تنها اگر
+$\Setabs{m}{n \le m} \subseteq Y$؛ پس می‌توانیم بگیریم
 $!A_\le(x, y) \ident \lforall[Y][(!B(x, Y) \lif Y(y))]$.
 
 برای دیدن تعریف‌پذیری جمع، توجه کنید که~$k+l=m$ اگر و تنها اگر تابعی
@@ -118,7 +117,7 @@ $!A_\le(x, y) \ident \lforall[Y][(!B(x, Y) \lif Y(y))]$.
   و~$m = u(l)$. می‌توانیم این هم‌ارزی را برای تعریف جمع
 در~$\Th{PA^{2\dagger}}$ با فرمول زیر به کار بریم:
 \[
-!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(w')=u(w)']
+!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(x')=u(x)']
   \land u(y)=z)]
 \]
 باید روشن باشد که~$\Sat{N}{!A_+(\num k, \num l, \num m)}$ اگر و تنها

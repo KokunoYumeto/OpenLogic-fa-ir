@@ -33,9 +33,7 @@
 $(\forall A \neq \emptyset)(\exists B \in A)A \cap B = \emptyset$ برقرار است.
 \end{axiom}
 
-با قدری کوشش می‌توانیم در~$\ZFminus$ نشان دهیم خوش‌بنیادی مستلزم قاعده‌مندی
-است. بنابراین در لم و قضیه‌ی زیر، علاوه بر این نظریه، خوش‌بنیادی را نیز
-فرض می‌کنیم:
+با قدری کوشش می‌توانیم (در~$\ZFminus$) نشان دهیم خوش‌بنیادی مستلزم قاعده‌مندی است:
 \begin{defn}
 برای هر مجموعه‌ی~$A$، فرض کنید:
 \begin{align*}
@@ -46,8 +44,7 @@ $(\forall A \neq \emptyset)(\exists B \in A)A \cap B = \emptyset$ برقرار �
 $\text{trcl}(A)$ را \emph{بستار متعدیِ}~$A$ می‌نامیم.
 \end{defn}
 \noindent
-وجود دنباله‌ی بستارها از بازگشت، و وجود مجموعه‌ی مقادیر آن از جای‌گذاری
-به دست می‌آید. نام «بستار متعدی» برازنده است:
+نام «بستار متعدی» برازنده است:
 \begin{prop}\ollabel{subsetoftrcl}
 $A\subseteq\trcl{A}$ و~$\trcl{A}$ مجموعه‌ای متعدی است.
 \end{prop}
@@ -72,17 +69,12 @@ $A\subseteq V_\alpha$ برقرار است.
 	\alpha &= \supstrict\Setabs{\delta}{(\exists x \in A)
 	(x \subseteq V_\delta \land (\forall \gamma \in \delta)x \nsubseteq V_\gamma)}
 \end{align*}
-مجموعه‌ی نخست با تصریح وجود دارد. برای تشکیل مجموعه‌ی اردینال‌های داخل
-کران بالای اکید در سطر دوم، ابتدا اعضایی از مجموعه‌ی داده‌شده را که
-زیرمجموعه‌ی مرحله‌ای هستند با تصریح جدا می‌کنیم؛ هرکدام یک کوچک‌ترین
-مرحله‌ی یکتا دارند. سپس جای‌گذاری مجموعه‌ی این اردینال‌ها را فراهم
-می‌کند. پس تعریف کران حتی پیش از اثبات تهی‌بودن مجموعه‌ی نخست موجه است.
-فرض کنید~$D=\emptyset$ برقرار باشد. پس اگر~$x\in A$ باشد، کوچک‌ترین~$\delta$ را انتخاب می‌کنیم
+فرض کنید~$D=\emptyset$ برقرار باشد. پس اگر~$x\in A$ باشد، یک~$\delta$ وجود دارد
 به‌طوری‌که~$x\subseteq V_\delta$؛ و بنا بر خوش‌ترتیبی اردینال‌ها،
 $(\forall \gamma\in\delta)x\nsubseteq V_\gamma$ برقرار است. در نتیجه
 $\delta\in\alpha$ و بنا بر
 \olref[spine][Valphabasic]{Valphabasicprops}، $x\in V_\alpha$ برقرار است. پس
-$A\subseteq V_\alpha$ برقرار است، چنان‌که می‌خواستیم.
+$A \subseteq V_{\alpha}$ برقرار است، چنان‌که می‌خواستیم.
 
 بنابراین کافی است نشان دهیم~$D=\emptyset$ برقرار است. برای برهان خلف خلافش را فرض
 کنید. بنا بر خوش‌بنیادی، یک~$B\in D\subseteq A$ وجود دارد به‌طوری‌که
@@ -90,7 +82,7 @@ $D\cap B=\emptyset$ برقرار است. اگر~$x\in B$ باشد، چون~$A$ �
 $x\notin D$، نتیجه می‌شود که~$\exists\delta\ x\subseteq V_\delta$ برقرار است. اکنون
 فرض کنید
 \[
-	\beta = \supstrict\Setabs{\delta}{(\exists x \in B)(x \subseteq V_\delta \land (\forall \gamma < \delta)x \nsubseteq V_\gamma)}.
+	\beta = \supstrict\Setabs{\delta}{(\exists x \in b)(x \subseteq V_\delta \land (\forall \gamma < \delta)x \nsubseteq V_\gamma)}.
 \]
 همانند قبل، $B\subseteq V_\beta$ برقرار است؛ و این با~$B\in D$ تناقض دارد.
 \end{proof}
@@ -101,7 +93,7 @@ $x\notin D$، نتیجه می‌شود که~$\exists\delta\ x\subseteq V_\delta$
 
 \begin{proof}
 $A$ را ثابت بگیرید. بنا بر~\olref{subsetoftrcl}،
-$A\subseteq\trcl{A}$ و~$\trcl{A}$ متعدی است. پس بنا بر
+$A\subseteq\trcl{A}$، که متعدی است. پس بنا بر
 \olref{lem:TransitiveWellFounded} یک~$\alpha$ وجود دارد به‌طوری‌که
 $A\subseteq\trcl{A}\subseteq V_\alpha$ برقرار است.
 \end{proof}

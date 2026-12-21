@@ -37,7 +37,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
   \Box!A \in \Delta \text{ اگر و تنها اگر } !A \in \Delta' \text{
     برای هر~$\Delta'$ که } R^\Sigma\Delta\Delta'}{%
   \Diamond!A \in \Delta \text{ اگر و تنها اگر } !A \in \Delta' \text{
-    برای دست‌کم یک~$\Delta'$ که } R^\Sigma\Delta\Delta'}
+    برای دست‌کم یک } \Delta' \text{ که } R^\Sigma\Delta\Delta'}
 \]
 \iftag{prvBox}{جهت چپ‌به‌راست را در نظر بگیرید: می‌گوید اگر
   $\Box !A \in \Delta$، آنگاه برای هر~$!A$ و هر~$\Delta'$ با
@@ -49,7 +49,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
   راست‌به‌چپ را در نظر بگیرید: می‌گوید اگر~$!A \in \Delta'$ برقرار باشد، آنگاه
   برای هر~$!A$ و هر~$\Delta'$ با~$R^\Sigma\Delta\Delta'$، 
   $\Diamond!A \in \Delta$ برقرار است. اگر مقرر کنیم رابطه‌ی
-  $R^\Sigma\Delta\Delta'$ برقرار باشد اگر و تنها اگر برای همه‌ی~$!A \in
+  $R^\Sigma\Delta\Delta'$ برقرار باشد هرگاه برای همه‌ی~$!A \in
   \Delta'$، $\Diamond!A \in \Delta$ برقرار باشد، آنگاه شرط مورد نظر تضمین می‌شود.
   می‌توانیم شرط سمت راست «اگر و تنها اگر» را فشرده‌تر چنین بنویسیم:
   $\Setabs{\Diamond!A}{!A \in \Delta'} \subseteq \Delta$ برقرار است.}
@@ -73,8 +73,8 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
   \end{align*}
 \end{defn}
 
-به بیان دیگر، برای ساخت~$\Box\Gamma$، در ابتدای هر فرمولِ~$\Gamma$
-یک~$\Box$ می‌گذاریم؛ برای ساخت~$\Box^{-1}\Gamma$، فرمول‌هایی از~$\Gamma$
+به بیان دیگر، $\Box\Gamma$ همان~$\Gamma$ است با یک~$\Box$ در ابتدای هر فرمولِ~$\Gamma$؛
+برای ساخت~$\Box^{-1}\Gamma$، فرمول‌هایی از~$\Gamma$
 را انتخاب می‌کنیم که با~$\Box$ شروع می‌شوند و~$\Box$ آغازینشان را حذف می‌کنیم. این
 تعریف به خودی خود اهمیت چندانی ندارد، اما نمادگذاری را به‌طور چشمگیری
 ساده می‌کند.
@@ -94,13 +94,12 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
 \begin{proof}
   اگر~$\Gamma \Proves[\Sigma] !A$ برقرار باشد، آنگاه~$!B_1$، \dots، $!B_k
   \in \Gamma$ وجود دارند چنان‌که~$\Sigma \Proves !B_1 \lif
-  (!B_2 \lif \cdots (!B_k \lif !A)\cdots)$ برقرار است. چون~$\Sigma$ نرمال است،
+  (!B_2 \lif \cdots (!B_n \lif !A)\cdots)$ برقرار است. چون~$\Sigma$ نرمال است،
   بنا بر قاعده‌ی~\RK{}،
   $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots
-  (\Box!B_k \lif \Box!A)\cdots)$، و آشکارا~$\Box!B_1$، \dots،
+  (\Box!B_n \lif \Box!A)\cdots)$، و آشکارا~$\Box!B_1$، \dots،
   $\Box!B_k \in \Box\Gamma$ برقرار است. پس بنا به تعریف،
-  $\Box\Gamma \Proves[\Sigma] \Box !A$ برقرار است. اگر فهرست مقدمات تهی باشد،
-  همین نتیجه مستقیماً از قاعده‌ی ضرورت به دست می‌آید.
+  $\Box\Gamma \Proves[\Sigma] \Box !A$ برقرار است.
 \end{proof}
 
 \begin{lem}\ollabel{lem:box2}
@@ -110,7 +109,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
 
 \begin{proof}
   فرض کنید~$\Box^{-1}\Gamma \Proves[\Sigma] !A$ برقرار باشد؛ آنگاه بنا بر
-  \olref{lem:box1}، $\Box\Box^{-1}\Gamma \Proves[\Sigma] \Box!A$ برقرار است.
+  \olref{lem:box1}، $\Box\Box^{-1}\Gamma \Proves \Box!A$ برقرار است.
   اما چون~$\Box\Box^{-1}\Gamma \subseteq \Gamma$، بنا بر یکنوایی
   همچنین~$\Gamma \Proves[\Sigma] \Box!A$ برقرار است.
 \end{proof}

@@ -11,7 +11,7 @@
 \olsection{ترجمه میان برهان‌های نرمال \Log{N2i} و برهان‌های \Log{G2i}}
 
 می‌توان برهان‌های \Log{N2i} را به برهان‌های \Log{G2i} ترجمه
-کرد و برعکس. نخست، ترجمه‌ی برهان‌های بدون برش \Log{G2i}،
+کرد و برعکس. نخست، ترجمه‌ی برهان‌های بدون برش \Log{2i}،
 برهان‌های نرمال \Log{N2i} ارائه می‌کند.
 
 برای بیان نتیجه به اندکی اصطلاح نیاز داریم تا بتوانیم مقدم‌های
@@ -22,11 +22,9 @@
 یا مساوی چندگانگی~$!A$ در~$\Gamma$ باشد.
 
 \begin{cor}
-اگر برهانی بدون برش در \Log{G2i} برای
-$\Gamma \Sequent \Delta$ وجود داشته باشد، آنگاه برهان نرمالی مانند~$\delta$ در
-\Log{N2i} برای $\Gamma' \Sequent !C$ وجود دارد؛ در
-اینجا اگر $\Delta=\emptyset$ باشد $!C=\lfalse$، و اگر
-$\Delta=\{!A\}$ باشد $!C=!A$ است. مجموعه‌ی~$\Gamma'$ از
+اگر $\Log{G2i} \Proves \Gamma \Sequent \Delta$ باشد، آنگاه برهان نرمالی
+مانند~$\delta$ در \Log{N2c} برای $\Gamma' \Sequent !C$ وجود دارد، که در
+آن مجموعه‌ی~$\Gamma'$ از
 فرمول‌های برچسب‌دار با چندمجموعه‌ی~$\Gamma$ متناظر است؛ یعنی برای
 هر فرمول~$!A$، تعداد عضوهای~$\Gamma'$ به شکل $x:!A$
 کمتر یا مساوی چندگانگی~$!A$ (یعنی تعداد نسخه‌های~$!A$) در~$\Gamma$
@@ -60,22 +58,21 @@ $x:!A \Sequent !A$ در~$\delta_2$ مقدمه‌ی عمده‌ی قاعده‌ا
 برهان آغازین \Log{N2i} نرمال باشد، می‌توان از این برش‌ها پرهیز
 کرد.
 
-فهرست بیشینه‌ای چون $S_1$، \dots،~$S_n$ از رخداد‌های سکوئنت‌ها در یک
+فهرستی چون $S_1$، \dots،~$S_n$ از رخداد‌های سکوئنت‌ها در یک
 برهان~$\delta$ در~\Log{N2i} را \emph{شاخه} می‌نامیم اگر $S_1$ یک
 اصل موضوع باشد و هرگاه $S_i$ مقدمه‌ی عمده‌ی استنتاجی باشد، $S_{i+1}$ نتیجه‌ی آن
 استنتاج باشد. بنابراین یک شاخه سکوئنت‌ها را در~$\delta$ از اصول موضوع به
 سمت پایین دنبال می‌کند، اما وقتی به مقدمه‌ی فرعی یک قاعده‌ی
-حذف یا به سکوئنت پایانی برسد متوقف می‌شود. \emph{شاخه‌ی اصلی}~$\delta$ شاخه‌ای
+حذف برسد متوقف می‌شود. \emph{شاخه‌ی اصلی}~$\delta$ شاخه‌ای
 است که $S_n$ در آن سکوئنت پایانی باشد. هر برهان~$\delta$ دست‌کم
 یک شاخه‌ی اصلی دارد، زیرا هر قاعده دست‌کم یک مقدمه‌ی عمده دارد (تنها
 \Intro{\land} دو مقدمه‌ی عمده دارد).
 
 
 \begin{prop}\ollabel{prop:normal-N2i-to-G2i}
-اگر $\delta$ برهانی نرمال در~\Log{N2i} برای
-~$\Gamma \Sequent !A$ باشد، آنگاه برهانی بدون برش مانند~$\pi$ در
-\Log{G2i} برای $\Gamma' \Sequent \Delta$ وجود دارد؛ این
-برهان هیچ کاربردی از \Cut{} ندارد.
+اگر $\delta$ برهانی نرمال در~$\Log{N2c}$ یا~$\Log{N2i}$ برای
+~$\Gamma \Sequent !A$ باشد، آنگاه برهانی (بدون برش) مانند~$\pi$ در
+$\Log{G2c}$ (یا~$\Log{G2i}$) برای $\Gamma' \Sequent \Delta$ وجود دارد؛
 $\Gamma'$ چندمجموعه‌ای از فرمول‌هاست که با حذف برچسب‌های
 $\Gamma$ حاصل می‌شود، و اگر $!A$ برابر~$\lfalse$ نباشد
 $\Delta = \{!A\}$ و اگر برابر باشد $\Delta = \emptyset$ است.
@@ -95,13 +92,7 @@ $\lfalse \Sequent \ $ است.
   ~\Cut{} نیازی ندارد.
 
   \item اگر آخرین قاعده‌ی~$\delta$، یعنی~$R$، قاعده‌ای
-  حذف باشد، ابتدا به هر رخدادِ فرض بازِ کل برهان برچسبی جداگانه
-  می‌دهیم. این کار تعداد استنتاج‌ها یا نرمال‌بودن را تغییر نمی‌دهد.
-  پس از ترجمه، نسخه‌های متناظر با یک برچسبِ مشترکِ اولیه را با
-  انقباض یکی می‌کنیم. با این قرارداد، برچسبی که در آغاز شاخه‌ی
-  اصلی به کار رفته در شاخه‌های دیگر تکرار نمی‌شود و بافت‌های
-  افزوده‌شده در طول این شاخه نیز برچسب مشترک ندارند. اکنون نکات
-  زیر را در نظر می‌گیریم:
+  حذف باشد، نکات زیر را در نظر می‌گیریم:
   \begin{enumerate}
     \item یک شاخه‌ی اصلی~$\delta$ از هیچ قاعده‌ی معرفی‌ای
     نمی‌گذرد؛ وگرنه در آن شاخه‌ی اصلی قاعده‌ای معرفی یا
@@ -118,8 +109,8 @@ $\lfalse \Sequent \ $ است.
     اصلی قاعده‌ای حذف است؛ در آن صورت برهان نرمال نبود،
     زیرا می‌توانستیم یک تبدیل جایگشتی اعمال کنیم.)
     \item هیچ قاعده‌ی حذف دیگری جز \Elim{\lor} و
-    \Elim{\lexists} فرض‌ها را رفع نمی‌کند، بنابراین از بافت سمت چپِ مقدمه‌ی عمده چیزی حذف نمی‌کنند؛
-    البته ممکن است فرض‌های مقدمات فرعی را به آن بیفزایند. \Elim{\lor} و \Elim{\lexists} نیز فرض‌ها را
+    \Elim{\lexists} فرض‌ها را رفع نمی‌کند، یعنی بافت سمت چپ سکوئنت‌ها را تغییر نمی‌دهد.
+    \Elim{\lor} و \Elim{\lexists} نیز فرض‌ها را
     تنها بالای یک مقدمه‌ی فرعی رفع می‌کنند و بنابراین بافت سمت چپ را
     فقط در مقدمات فرعی خود تغییر می‌دهند. به بیان دیگر، اگر سکوئنت
     $S_i$ روی شاخه‌ی اصلی~$\delta$ بافت~$\Gamma_1$ داشته باشد، نتیجه‌ی
@@ -128,7 +119,7 @@ $\lfalse \Sequent \ $ است.
     \item در نتیجه، اگر $x: !C \Sequent !C$ بالاترین سکوئنت~$S_1$
     در شاخه‌ی اصلی باشد، آنگاه $x:!C \in \Gamma$ برقرار است.
   \end{enumerate}
-  اکنون حالت‌ها را برحسب صورت~$!C$ جدا می‌کنیم. چون هر $S_i$، به‌جز سکوئنت پایانی، در
+  اکنون حالت‌ها را برحسب صورت~$!C$ جدا می‌کنیم. چون هر $S_i$ در
   شاخه‌ی اصلی مقدمه‌ی عمده‌ی قاعده‌ای حذف است، این مطلب برای
   $x:!C \Sequent !C$ نیز صادق است.
 
@@ -164,18 +155,29 @@ $\lfalse \Sequent \ $ است.
   \DisplayProof
   \]
   تبدیل کنیم. فرض استقرا بر~$\delta_1$ اعمال می‌شود، زیرا تعداد
-  استنتاج‌های~$\delta$ یک واحد بیش از تعداد استنتاج‌های~$\delta_1$
+  استنتاج‌های~$\delta$ برابر تعداد استنتاج‌های~$\delta'$ به‌اضافه‌ی~$1$
   است.
 
   بنا بر فرض استقرا، برهانی مانند~$\pi_1$ در~\Log{G2i} برای
-  $!D, \Gamma_1' \Sequent \Delta$ وجود دارد. با اعمال
+  $x:!D, \Gamma_1 \Sequent !A$ وجود دارد. با اعمال
   \LeftR{\land}، برهان~$\pi$ را به دست می‌آوریم:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!D, \Gamma_1' \fCenter \Delta$
+  \Deduce$!D, \Gamma_1' \fCenter !A$
   \RightLabel{\LeftR{\land}}
-  \UnaryInf$!D \land !E, \Gamma_1' \fCenter \Delta$
+  \UnaryInf$!D \land !E, \Gamma_1' \fCenter !A$
+  \DisplayProof
+  \]
+  اگر $!A \ident \lfalse$ باشد، یک \RightR{\Weakening} می‌افزاییم، برای نمونه:
+  \[
+  \AxiomC{}
+  \RightLabel{$\pi_1$}
+  \Deduce$!D, \Gamma_1' \fCenter $
+  \RightLabel{\LeftR{\land}}
+  \UnaryInf$!D \land !E, \Gamma_1' \fCenter $
+  \RightLabel{\RightR{\Weakening}}
+  \UnaryInf$!D \land !E, \Gamma_1' \fCenter !A$
   \DisplayProof
   \]
 
@@ -196,36 +198,38 @@ $\lfalse \Sequent \ $ است.
   \]
   فرض استقرا بر برهان‌های $\delta_1$ و $\delta_2$ اعمال می‌شود؛
   برهان‌های~$\pi_1$ و~$\pi_2$ در~\Log{G2i} را به‌ترتیب برای
-  $!D, \Gamma_1' \Sequent \Delta$ و
-  $!E, \Gamma_2' \Sequent \Delta$ به دست می‌آوریم. با اعمال
+  $!D, \Gamma_1' \Sequent !A$ و
+  $!E, \Gamma_2' \Sequent !A$ به دست می‌آوریم. با اعمال
   $\LeftR{\lor}$، ~$\pi$ حاصل می‌شود:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!D, \Gamma_1' \fCenter \Delta$
+  \Deduce$!D, \Gamma_1' \fCenter !A$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!E, \Gamma_2' \fCenter \Delta$
+  \Deduce$!E, \Gamma_2' \fCenter !A$
   \RightLabel{\LeftR{\lor}}
-  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter \Delta$
+  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter !A$
   \DisplayProof
   \]
-  اگر \Elim{\lor} فرض‌های $y: !D$ یا $z: !E$ را رفع نکند (یعنی این
-  فرض‌ها در بافت مقدمات فرعی حاضر نباشند)، باید چند
-  \LeftR{\Weakening} بیفزاییم. برای نمونه:
+  اگر $\Elim{\lor}$ فرض‌های $y: !D$ یا $z: !E$ را رفع نکند (یعنی این
+  فرض‌ها در بافت مقدمات فرعی حاضر نباشند)، یا اگر~$!A$ برابر~$\lfalse$
+  باشد، باید چند \LeftR{\Weakening} و \RightR{\Weakening} بیفزاییم. برای نمونه:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\Gamma_1' \fCenter \Delta$
+  \Deduce$\Gamma_1' \fCenter $
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!D, \Gamma_1' \fCenter \Delta$
+  \UnaryInf$!D, \Gamma_1' \fCenter $
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$\Gamma_2' \fCenter \Delta$
+  \Deduce$\Gamma_2' \fCenter $
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!E, \Gamma_2' \fCenter \Delta$
+  \UnaryInf$!E, \Gamma_2' \fCenter $
   \RightLabel{\LeftR{\lor}}
-  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter \Delta$
+  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter $
+  \RightLabel{\RightR{\Weakening}}
+  \UnaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter !A$
   \DisplayProof
   \]
 
@@ -270,11 +274,11 @@ $\lfalse \Sequent \ $ است.
   تعداد استنتاج‌های~$\delta$ برابر است با مجموع تعداد استنتاج‌های
   $\delta_1$ و~$\delta_2$، به‌اضافه‌ی~$1$ برای استنتاج \Elim{\lif} در
   آغاز شاخه‌ی اصلی. (اگر آن استنتاج آخرین استنتاج~$R$ در~$\delta$ نیز
-  باشد، $\delta_2$ شامل صفر استنتاج است.)
+  باشد، $\delta_1$ شامل $0$ استنتاج است.)
 
-  بنا بر فرض استقرا، اگر $!D\not\ident\lfalse$ باشد برهان‌های
-  در~\Log{G2i} مانند~$\pi_1$ برای $\Gamma_1' \Sequent !D$ و~$\pi_2$ برای
-  $!E, \Gamma_2' \Sequent \Delta$ داریم. با اعمال \LeftR{\lif}،
+  بنا بر فرض استقرا، برهان‌های در~\Log{G2i} مانند~$\pi_1$ برای
+  $\Gamma_1 \Sequent !D$ و~$\pi_2$ برای $!E, \Gamma_1' \Sequent !A$
+  داریم. با اعمال \LeftR{\lif}،
   برهان~$\pi$ را به دست می‌آوریم:
   \[
   \AxiomC{}
@@ -282,14 +286,13 @@ $\lfalse \Sequent \ $ است.
   \Deduce$\Gamma_1' \fCenter !D$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!E, \Gamma_2' \fCenter \Delta$
+  \Deduce$!E, \Gamma_2' \fCenter !A$
   \RightLabel{\LeftR{\lif}}
-  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter \Delta$
+  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter !A$
   \DisplayProof
   \]
-  اگر $!D \ident \lfalse$ باشد، فرض استقرا برای~$\delta_1$ برهانی با
-  تالی تهی می‌دهد و تنها برای ساخت مقدمه‌ی نخست \LeftR{\lif} یک
-  \RightR{\Weakening} می‌افزاییم:
+  اگر $!D$ و/یا $!A \ident \lfalse$ باشد، یک یا دو
+  \RightR{\Weakening} می‌افزاییم، برای نمونه:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -298,9 +301,11 @@ $\lfalse \Sequent \ $ است.
   \UnaryInf$\Gamma_1' \fCenter !D$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!E, \Gamma_2' \fCenter \Delta$
+  \Deduce$!E, \Gamma_2' \fCenter $
+  \RightLabel{\RightR{\Weakening}}
+  \UnaryInf$!E, \Gamma_2' \fCenter !A$
   \RightLabel{\LeftR{\lif}}
-  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter \Delta$
+  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter !A$
   \DisplayProof
   \]
 
@@ -310,23 +315,15 @@ $\lfalse \Sequent \ $ است.
 \end{proof}
 
 \begin{cor}
-هر رخداد فرمول، به‌جز فرمول کذب، در یک برهان نرمال \Log{N2i}
-زیرفرمولِ یکی از فرمول‌های سکوئنت پایانی آن یا نمونه‌ی جانشینیِ
-چنین زیرفرمولی در قواعد سورهاست؛ در حالت \Log{N1i} نیز فرمول
-پایانی و فرض‌های باز را در نظر می‌گیریم.
+هر فرمولی که در یک برهان نرمال \Log{N1i} یا \Log{N2i} رخ می‌دهد،
+زیرفرمولِ فرمول پایانی یا سکوئنت پایانی است.
 \end{cor}
 
 \begin{proof}
-  بنا بر \olref{prop:normal-N2i-to-G2i}، هر برهان نرمال
-  \Log{N2i} را می‌توان به برهان بدون برش \Log{G2i} ترجمه کرد.
-  وارسی برهان نشان می‌دهد فرمول‌های غیرکذبِ برهان \Log{N2i}
-  در برهان \Log{G2i} نیز رخ می‌دهند؛ نتیجه‌ی کذب ممکن است با تالی
-  تهی نمایش داده شود. حساب \Log{G2i} بدون قاعده‌ی~\Cut{}
-  خاصیت زیرفرمول را، با احتساب نمونه‌های جانشینی در قواعد سورها، دارد. سرانجام، ترجمه‌ی
-  یک برهان نرمال \Log{N1i} به \Log{N2i} تنها فرض‌های باز را در
-  بافت سکوئنت‌ها ثبت می‌کند و نرمال‌بودن را حفظ می‌کند؛ ازاین‌رو نتیجه‌ی
-  مربوط به \Log{N1i} نیز با احتساب فرمول پایانی و فرض‌های باز به دست
-  می‌آید.
+  بنا بر \olref{prop:normal-N2i-to-G2i}، هر برهان نرمال \Log{N2i} را
+  می‌توان به یک برهان \Log{G2i} ترجمه کرد. وارسی برهان نشان می‌دهد که
+  هر فرمولی که در برهان \Log{N2i} رخ می‌دهد، در برهان \Log{G2i} نیز رخ
+  می‌دهد. \Log{G2i}، چون قاعده‌ی \Cut{} را ندارد، خاصیت زیرفرمول دارد.
 \end{proof}
 
 \end{document}

@@ -34,7 +34,7 @@ $\Bin^\omega$، نیز خواهیم داشت.
 روشی ارائه می‌کنیم که شمارشی از~$A$ را به شمارشی از~$B$ تبدیل کند.
 آسان‌ترین راه برای این کار تعریف یک نگاشت پوشا مانند
 $f\colon A \to B$ است. اگر $x_1$، $x_2$، \dots{} شمارشی از مجموعه‌ی~$A$
-باشد، آنگاه با حذف تکرارها از فهرستِ $f(x_1)$، $f(x_2)$، \dots{}، شمارشی از مجموعه‌ی~$B$ به دست می‌آید.
+باشد، آنگاه $f(x_1)$، $f(x_2)$، \dots{} شمارشی از مجموعه‌ی~$B$ خواهد بود.
 در اینجا، به دنبال یک نگاشت پوشا مانند $f\colon \Pow{\Nat}
 \to \Bin^\omega$ هستیم.
 
@@ -51,8 +51,8 @@ $f\colon A \to B$ است. اگر $x_1$، $x_2$، \dots{} شمارشی از مج�
   شمارشی از آن به‌صورت $N_{1}$، $N_{2}$، $N_{3}$، \dots{} وجود دارد.
 
   تابع $f \colon \Pow{\Nat} \to \Bin^\omega$ را چنین تعریف
-  کنید: $f(N)$ رشته‌ی $s$ است که در آن $s(n) = 1$ است اگر و تنها
-  اگر $n \in N$ باشد؛ در غیر این صورت $s(n) = 0$ است.
+  کنید: $f(N)$ رشته‌ی $s_{k}$ است که در آن $s_{k}(n) = 1$ است اگر و تنها
+  اگر $n \in N$ باشد؛ در غیر این صورت $s_k(n) = 0$ است.
 
   این تعریف به‌روشنی تابعی را مشخص می‌کند، زیرا هرگاه $N \subseteq \Nat$ باشد،
   هر $n \in \Nat$ یا عضو $N$ است یا نیست. برای نمونه،
@@ -90,20 +90,20 @@ $f\colon A \to B$ است. اگر $x_1$، $x_2$، \dots{} شمارشی از مج�
 %For instance, پوشای function $g \colon \Bin^\omega \to X$
 %does \emph{not} establish that $X$ is ناشمارا.  (Consider $g
 %\colon \Bin^\omega \to \Bin$ defined by $g(s) = s(1)$, the function
-%that maps a sequence of $0$'s and $1$'s to its second عضو.  It
-%is surjective, because some sequences have $0$ at index one and some have
-%$1$ there. But $\Bin$ is finite.)  Note also that the function $f$ must
+%that maps a sequence of $0$'s and $1$'s to its first عضو.  It
+%is surjective, because some sequences start with $0$ and some start
+%with $1$. But $\Bin$ is finite.)  Note also that the function $f$ must
 %be surjective, or otherwise the argument does not go through:
 %$f(x_1)$, $f(x_2)$, \dots{} would then not be guaranteed to include
-%all the اعضای of~$B$. For instance, $h\colon \Nat \to
+%all the اعضای of~$Y$. For instance, $h\colon \Nat \to
 %\Bin^\omega$ defined by
 %\[
-%h(n) = \underbrace{000\dots0}_{\text{$n$ $0$'s}}111\dots
+%h(n) = \underbrace{000\dots0}_{\text{$n$ $0$'s}}
 %\]
 %is a function, but $\Nat$ is شمارا.
 %\end{explain}
 
-\begin{prob}\label{sfr:siz:red-alt:prob:nat-nat}
+\begin{prob}\label{sfr:siz:red:prob:nat-nat}
   با استدلالی کاهشی نشان دهید که مجموعه‌ی~$X$، یعنی مجموعه‌ی همه‌ی تابع‌های
   $f\colon \Nat \to \Nat$، ناشمارا است. (راهنمایی: یک نگاشت
   پوشا از $X$ به~$\Bin^\omega$ ارائه کنید.)

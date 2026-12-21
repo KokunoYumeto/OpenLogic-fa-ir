@@ -13,17 +13,12 @@
 \begin{lem}\ollabel{lem:one-par}
   اگر~$M \bredone M'$، آنگاه~$M \bredpar M'$.
 \end{lem}
-\begin{proof} با استقرا بر اشتقاقِ~$M \bredone M'$ پیش می‌رویم.
-    اگر گام آخر انقباضِ ردکسِ اصلی باشد، برای متغیر~$x$ و ترم‌های
+\begin{proof} اگر~$M \bredone M'$، آنگاه برای متغیر~$x$ و ترم‌های
     $N$ و~$Q$، $M$ برابر~$(\lambd[x][N])Q$ و~$M'$ برابر
     $\Subst{N}{Q}{x}$ است. چون بنا بر~\olref[pb]{thm:refl} داریم
     $N \bredpar N$ و~$Q \bredpar Q$، از
     \olref[pb]{defn:bredpar}\olref[pb]{defn:bredpar4} بی‌درنگ
     $(\lambd[x][N])Q \bredpar \Subst{N}{Q}{x}$ به دست می‌آید.
-    در حالت‌های سازگاری، فرض استقرا را به زیرترمِ تغییرکرده اعمال می‌کنیم.
-    بند انتزاعِ تعریف کاهش موازی نتیجه را به زیر یک انتزاع منتقل می‌کند؛
-    بند کاربرد نیز، همراه با بازتابی بودن کاهش موازی برای زیرترمِ
-    بی‌تغییر، نتیجه را به هر یک از دو جایگاه کاربرد منتقل می‌کند.
 \end{proof}
 
 \begin{lem}\ollabel{lem:par-red}
@@ -46,7 +41,7 @@
     کاهش~$P \bred P'$ و سپس کاهش~$Q \bred Q'$.
   \item قاعده‌ی آخر~\olref[pb]{defn:bredpar4} است: $M$ برابر
     $(\lambd[x][N])Q$ و~$M'$ برابر~$\Subst{N'}{Q'}{x}$ است، برای
-    $x$، $N$، $N'$، $Q$ و~$Q'$ به‌طوری‌که~$N \bredpar N'$ و~$Q \bredpar Q'$.
+    $x$، $N$، $M'$، $Q$ و~$Q'$ به‌طوری‌که~$N \bredpar N'$ و~$Q \bredpar Q'$.
     بنا بر فرض استقرا، $Q \bred Q'$ و~$N \bred N'$. پس
     $(\lambd[x][N])Q \bred \Subst{N'}{Q'}{x}$، با~$N \bred N'$ و سپس
     $Q \bred Q'$ و سرانجام انقباض~$(\lambd[x][N'])Q'$ به
@@ -65,8 +60,7 @@
   $M \ident M_1 \bredone \dots \bredone M_k \ident M'$. بنا بر
   \olref{lem:one-par}، داریم
   $M \ident M_1 \bredpar \dots \bredpar M_k \ident M'$. چون~$\xred$
-  شامل~$\bredpar$ و متعدی است، $M \xred M'$. حالت کاهشِ بدون گام
-  نیز از بازتابی بودن کاهش موازی نتیجه می‌شود.
+  شامل~$\bredpar$ و متعدی است، $M \xred M'$.
 
   $\xred \subseteq \bred$: فرض کنید~$M \xred M'$؛ یعنی
   $M \ident M_1 \bredpar \dots \bredpar M_k \ident M'$. بنا بر

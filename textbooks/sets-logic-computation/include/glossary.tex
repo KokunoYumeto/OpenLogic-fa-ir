@@ -1,0 +1,494 @@
+\newglossaryentry{dtheorem}{
+  name = {قضیه‌ی استنتاج},
+  description = {نتیجه‌شدن و اثبات‌پذیری یک جمله از یک فرض را با
+    نتیجه‌شدن و اثبات‌پذیری شرطی متناظر آن مرتبط می‌کند. در صورت معنایی
+    (\olref[fol][syn][sem]{thm:sem-deduction}) بیان می‌کند که
+    $\Gamma \cup \{!A\} \Entails !B$ اگر و تنها اگر
+    $\Gamma \Entails !A \lif !B$. در صورت نظریه‌ی برهان بیان می‌کند که
+    $\Gamma \cup \{!A\} \Proves !B$ اگر و تنها اگر
+    $\Gamma \Proves !A \lif !B$}}
+
+\newglossaryentry{set-extensionality} {
+  name={اصل گسترش (مجموعه‌ها)},
+  description={مجموعه‌های $A$ و~$B$ یکسان‌اند، $A = B$، اگر و تنها اگر هر
+    عضو~$A$ عضو~$B$ نیز باشد و برعکس (\olref[sfr][set][bas]{sec} را
+    ببینید)}}
+
+\newglossaryentry{sat-extensionality}{
+  name = {اصل گسترش (ارضا)},
+  description = {ارضاشدن یا نشدن فرمول~$!A$ تنها به انتساب‌ها برای
+    نمادهای غیرمنطقی و متغیرهای آزادی بستگی دارد که واقعاً در~$!A$ رخ
+    می‌دهند}}
+
+\newglossaryentry{set} {
+  name={مجموعه},
+  description={گردایه‌ای از اشیا که مستقل از شیوه‌ی مشخص‌کردن آن، ترتیب
+    اشیا در مجموعه و تعدد آن‌ها در نظر گرفته می‌شود
+    (\olref[sfr][set][bas]{sec} را ببینید)} }
+
+\newglossaryentry{symmetric} {
+  name={متقارن},
+  description={$R$ متقارن است اگر و تنها اگر هرگاه $Rxy$ برقرار باشد،
+    $Ryx$ نیز برقرار باشد (\olref[sfr][rel][prp]{sec} را ببینید)} }
+
+\newglossaryentry{cp} {
+  name={ضرب دکارتی},
+  symbol = {\ensuremath{A \times B}},
+  description={مجموعه‌ی همه‌ی زوج‌های اعضای $A$ و $B$؛
+    $A \times B = \Setabs{\tuple{x, y}}{x \in A \text{ و } y \in B}$
+    (\olref[sfr][set][pai]{sec} را ببینید)} }
+
+\newglossaryentry{subset} {
+  name={زیرمجموعه},
+  plural={زیرمجموعه‌ها},
+  symbol = {\ensuremath{A \subseteq B}},
+  description = {مجموعه‌ای که هر عضو آن عضو مجموعه‌ی داده‌شده‌ی~$B$ نیز
+    هست (\olref[sfr][set][sub]{sec} را ببینید)} }
+
+\newglossaryentry{finsequence} {
+  name = {دنباله (متناهی)},
+  symbol = {\ensuremath{A^*}},
+  description = {رشته‌ای متناهی از اعضای~$A$؛ عضوی از $A^n$ برای عددی
+    مانند $n$ (\olref[sfr][set][imp]{sec} را ببینید)}}
+
+\newglossaryentry{infsequence} {
+  name = {دنباله (نامتناهی)},
+  symbol = {\ensuremath{A^\omega}},
+  description = {دنباله‌ای بی‌وقفه و پایان‌ناپذیر از اعضای~$A$؛ به‌طور
+    صوری، تابعی مانند $s\colon \PosInt \to A$
+    (\olref[sfr][set][imp]{sec} را ببینید)}}
+
+\newglossaryentry{ps} {
+  name={مجموعه‌ی توان},
+  symbol = {\ensuremath{\Pow{A}}},
+  description={مجموعه‌ای متشکل از همه‌ی \glspl{subset}ی یک مجموعه‌ی~$A$،
+    $\Pow{A} = \Setabs{x}{x \subseteq A}$
+    (\olref[sfr][set][sub]{sec} را ببینید)} }
+
+\newglossaryentry{union} {
+  name={اجتماع},
+  symbol = {\ensuremath{A \cup B}},
+  description={مجموعه‌ی همه‌ی اعضای $A$ و $B$ با هم:
+    $A \cup B = \Setabs{x}{x \in A \lor x\in B}$
+    (\olref[sfr][set][uni]{sec} را ببینید)} }
+
+\newglossaryentry{intersection} {
+  name={اشتراک},
+  symbol = {\ensuremath{A \cap B}},
+  description={مجموعه‌ی همه‌ی چیزهایی که عضو هر دو مجموعه‌ی $A$ و~$B$
+    هستند: $A \cap B = \Setabs{x}{x \in A \land x\in B}$
+    (\olref[sfr][set][uni]{sec} را ببینید)} }
+
+\newglossaryentry{difference} {
+  name={تفاضل},
+  symbol = {\ensuremath{A \setminus B}},
+  description={مجموعه‌ی همه‌ی اعضایی از $A$ که عضو~$B$ نیستند:
+    $A \setminus B = \Setabs{x}{x \in A \text{ و } x \notin B}$
+    (\olref[sfr][set][uni]{sec} را ببینید)} }
+
+\newglossaryentry{disjoint}{
+  name={جدا از هم},
+  description={دو مجموعه‌ای که هیچ عضو مشترکی ندارند
+    (\olref[sfr][set][uni]{sec} را ببینید)}}
+
+\newglossaryentry{composition} {
+  name={ترکیب},
+  symbol = {\ensuremath{g \circ f}},
+  description={تابعی که از «به‌هم زنجیر کردن» $f$ و $g$ به دست می‌آید؛
+    $(g \circ f)(x) = g(f(x))$ (\olref[sfr][fun][cmp]{sec} را ببینید)} }
+
+\newglossaryentry{function} {
+  name={تابع},
+  symbol = {\ensuremath{f \colon A \to B}},
+  description={نگاشتی از هر عضو یک \gls{fdomain} مانند~$A$ به عضوی از
+    هم‌دامنه‌ی~$B$ (\olref[sfr][fun][bas]{sec} را ببینید)} }
+
+\newglossaryentry{fdomain} {
+  name = {دامنه (تابع)},
+  symbol = {\ensuremath{\dom{f}}},
+  description = {مجموعه‌ی اشیایی که یک تابع (جزئی) برای آن‌ها تعریف شده
+    است (\olref[sfr][fun][bas]{sec} را ببینید)}}
+
+\newglossaryentry{range}{
+  name = {برد},
+  symbol = {\ensuremath{\ran{f}}},
+  description = {زیرمجموعه‌ای از هم‌دامنه که واقعاً خروجی~$f$ است؛
+    $\ran{f} = \Setabs{y \in B}{f(x) = y \text{ برای یک $x \in A$}}$
+    (\olref[sfr][fun][bas]{sec} را ببینید)}}
+
+\newglossaryentry{graph} {
+  name={نمودار (تابع)},
+  description={رابطه‌ی $R_f \subseteq A \times B$ که با
+    $R_f = \Setabs{\tuple{x,y}}{f(x) = y}$ تعریف می‌شود، اگر
+    $f\colon A \pto B$ باشد (\olref[sfr][fun][rel]{sec} را ببینید)} }
+
+\newglossaryentry{inverse} {
+  name={تابع معکوس},
+  description={اگر $f\colon A \to B$ یک \gls{bijection} باشد،
+    $f^{-1} \colon B \to A$ تابعی است که در آن $f^-1(y)$ برابر با همان
+    $x \in A$ یکتایی است که $f(x) = y$ باشد
+    (\olref[sfr][fun][inv]{sec} را ببینید)} }
+
+\newglossaryentry{pf} {
+  name={تابع جزئی},
+  symbol = {\ensuremath{f \colon A \pto B}},
+  description={تابع جزئی نگاشتی است که به هر عضو~$A$ حداکثر یک عضو از~$B$
+    نسبت می‌دهد. اگر $f$ عضوی از~$B$ را به $x \in A$ نسبت دهد، $f(x)$
+    تعریف‌شده است و در غیر این صورت تعریف‌نشده
+    (\olref[sfr][fun][par]{sec} را ببینید)} }
+
+\newglossaryentry{tc} {
+  name={بستار متعدی},
+  symbol = {\ensuremath{R^+}},
+  description={کوچک‌ترین رابطه‌ی \gls{transitive} شامل~$R$
+    (\olref[sfr][rel][ops]{sec} را ببینید)} }
+
+\newglossaryentry{ir} {
+  name={رابطه‌ی معکوس},
+  symbol = {\ensuremath{R^{-1}}},
+  description={رابطه‌ی $R$ «برگردانده‌شده»؛
+    $R^{-1} = \Setabs{\tuple{y, x}}{\tuple{x, y} \in R}$
+    (\olref[sfr][rel][ops]{sec} را ببینید)} }
+
+\newglossaryentry{preorder} {
+  name={پیش‌ترتیب},
+  description={رابطه‌ای \gls{reflexive} و \gls{transitive}
+    (\olref[sfr][rel][ord]{sec} را ببینید)} }
+
+\newglossaryentry{po} {
+  name={ترتیب جزئی},
+  description={رابطه‌ای \gls{reflexive}، \gls{anti-symmetric} و
+    \gls{transitive} (\olref[sfr][rel][ord]{sec} را ببینید)} }
+
+\newglossaryentry{to} {
+  name={ترتیب تام},
+  description={\gls{lo} را ببینید}}
+
+\newglossaryentry{irreflexive} {
+  name={پادبازتابی},
+  description={$R$ پادبازتابی است اگر برای هیچ $x \in A$، $Rxx$ برقرار
+    نباشد (\olref[sfr][rel][ord]{sec} را ببینید)} }
+
+\newglossaryentry{asymmetric} {
+  name={نامتقارن},
+  description={$R$ نامتقارن است اگر برای هیچ زوج $x,y\in A$ هم $Rxy$ و هم
+    $Ryx$ نداشته باشیم (\olref[sfr][rel][ord]{sec} را ببینید)} }
+
+\newglossaryentry{so} {
+  name={ترتیب اکید},
+  description={رابطه‌ای \gls{irreflexive}، \gls{asymmetric} و
+    \gls{transitive} (\olref[sfr][rel][ord]{sec} را ببینید)} }
+
+\newglossaryentry{slo} {
+  name={ترتیب خطی اکید},
+  description={یک \gls{so} همبند (\olref[sfr][rel][ord]{sec} را
+    ببینید)} }
+
+\newglossaryentry{lo} {
+  name={ترتیب خطی},
+  description={یک \gls{po} همبند (\olref[sfr][rel][ord]{sec} را
+    ببینید)} }
+
+\newglossaryentry{br} {
+  name={رابطه‌ی دودویی},
+  description={زیرمجموعه‌ای از~$A^{2}$؛ به‌جای $\tuple{x, y} \in R$
+    می‌نویسیم $Rxy$ (یا $xRy$) (\olref[sfr][rel][set]{sec} را ببینید)} }
+
+\newglossaryentry{reflexive} {
+  name={بازتابی},
+  description={$R$ بازتابی است اگر و تنها اگر برای هر $x \in A$، $Rxx$
+    برقرار باشد (\olref[sfr][rel][prp]{sec} را ببینید)} }
+
+\newglossaryentry{transitive} {
+  name={متعدی},
+  description={$R$ متعدی است اگر و تنها اگر هرگاه $Rxy$ و $Ryz$ برقرار
+    باشند، آنگاه $Rxz$ نیز برقرار باشد (\olref[sfr][rel][prp]{sec} را
+    ببینید)} }
+
+\newglossaryentry{anti-symmetric} {
+  name={پادمتقارن},
+  description={$R$ پادمتقارن است اگر و تنها اگر هرگاه هم $Rxy$ و هم $Ryx$
+    برقرار باشند، آنگاه $x=y$؛ به بیان دیگر: اگر $x\neq y$ باشد، آنگاه نه
+    $Rxy$ یا نه $Ryx$ (\olref[sfr][rel][prp]{sec} را ببینید)} }
+
+\newglossaryentry{connected} {
+  name={همبند},
+  description={$R$ همبند است اگر برای همه‌ی $x, y\in A$ با $x \neq y$، یا
+    $Rxy$ یا~$Ryx$ برقرار باشد (\olref[sfr][rel][prp]{sec} را ببینید)} }
+
+\newglossaryentry{er} {
+  name={رابطه‌ی هم‌ارزی},
+  description={رابطه‌ای بازتابی، متقارن و متعدی
+    (\olref[sfr][rel][prp]{sec} را ببینید)} }
+
+\newglossaryentry{sf} {
+  name={پوشا},
+  description={$f \colon A \to B$ پوشاست اگر و تنها اگر برد~$f$ همه‌ی~$B$
+    باشد، یعنی برای هر $y \in B$ دست‌کم یک $x \in A$ وجود داشته باشد
+    به‌طوری‌که~$f(x) = y$ (\olref[sfr][fun][kin]{sec} را ببینید)} }
+
+\newglossaryentry{if} {
+  name={یک‌به‌یک},
+  description={$f \colon A \to B$ یک‌به‌یک است اگر و تنها اگر برای هر
+    $y \in B$ حداکثر یک $x \in A$ وجود داشته باشد به‌طوری‌که~$f(x) = y$؛
+    به‌طور هم‌ارز، اگر هرگاه $x \neq x'$ باشد، آنگاه $f(x) \neq f(x')$
+    (\olref[sfr][fun][kin]{sec} را ببینید)} }
+
+\newglossaryentry{bijection} {
+  name={تناظر دوسویی},
+  description={تابعی که هم پوشا و هم یک‌به‌یک است
+    (\olref[sfr][fun][kin]{sec} را ببینید)} }
+
+\newglossaryentry{enumeration} {
+  name={شمارش},
+  description={فهرستی احتمالاً نامتناهی از همه‌ی اعضای مجموعه‌ی~$A$؛
+    به‌طور صوری، تابع پوشایی مانند $f\colon \Nat \to A$
+    (\olref[sfr][siz][enm]{sec} را ببینید)} }
+
+\newglossaryentry{equinumerous} {
+  name={هم‌توان},
+  description={$A$ و $B$ هم‌توان‌اند اگر و تنها اگر تناظر دوسویی تامی از
+    $A$ به $B$ وجود داشته باشد (\olref[sfr][siz][equ]{sec} را ببینید)} }
+
+\newglossaryentry{finitely satisfiable} {
+  name={متناهی‌وار ارضاپذیر},
+  description={$\Gamma$ متناهی‌وار ارضاپذیر است اگر و تنها اگر هر
+    $\Gamma_0 \subseteq \Gamma$ متناهی ارضاپذیر باشد
+    (\olref[fol][com][com]{sec} را ببینید)} }
+
+\newglossaryentry{mcs} {
+  name={مجموعه‌ی کامل و سازگار},
+  description={مجموعه‌ای از جمله‌ها کامل و سازگار است اگر و تنها اگر
+    سازگار باشد و برای هر جمله‌ی~$!A$ یا $!A$ یا $\lnot !A$ در مجموعه باشد
+    (\olref[fol][com][ccs]{sec} را ببینید)} }
+
+\newglossaryentry{mos} {
+  name={مدل},
+  description={ساختاری که در آن هر جمله در~$\Gamma$ صادق است، مدلی از
+    $\Gamma$ است (\olref[fol][mat][exs]{sec} را ببینید)} }
+
+\newglossaryentry{closed} {
+  name={بسته},
+  description={مجموعه‌ی جمله‌های~$\Gamma$ بسته است اگر و تنها اگر هرگاه
+    $\Gamma \Entails !A$ باشد، آنگاه $!A \in \Gamma$. مجموعه‌ی
+    $\Setabs{!A}{\Gamma \Entails !A}$ بستار~$\Gamma$ است
+    (\olref[fol][mat][int]{sec} را ببینید)} }
+
+\newglossaryentry{derivability} {
+  name={اشتقاق‌پذیری},
+  symbol = {\ensuremath{\Gamma \Proves !A}},
+  description={در حساب سکوئنت، $!A$ از~$\Gamma$ اشتقاق‌پذیر است اگر یک
+    \gls{derivation} برای یک \gls{sequent} به‌صورت $\Gamma_0 \Sequent !A$
+    وجود داشته باشد که در آن $\Gamma_0 \subseteq \Gamma$ دنباله‌ای متناهی
+    از جمله‌ها در~$\Gamma$ است (\olref[fol][seq][ptn]{sec} را ببینید). در
+    استنتاج طبیعی، $!A$ از~$\Gamma$ اشتقاق‌پذیر است اگر اشتقاقی با فرمول
+    پایانی~$!A$ وجود داشته باشد که در آن هر فرض یا رفع‌شده یا عضو~$\Gamma$
+    است (\olref[fol][ntd][ptn]{sec} را ببینید)} }
+
+\newglossaryentry{theorem} {
+  name={قضیه},
+  symbol = {\ensuremath{\Proves !A}},
+  description={در حساب سکوئنت، فرمول~$!A$ قضیه‌ای (در منطق) است اگر
+    اشتقاقی برای سکوئنت $\Sequent !A$ وجود داشته باشد
+    (\olref[fol][seq][ptn]{sec} را ببینید). در استنتاج طبیعی، فرمول~$!A$
+    قضیه است اگر اشتقاقی برای $!A$ وجود داشته باشد که همه‌ی فرض‌هایش
+    \gls{discharged} باشند (\olref[fol][ntd][ptn]{sec} را ببینید). همچنین
+    می‌گوییم $!A$ قضیه‌ای در نظریه‌ی~$\Gamma$ است اگر $\Gamma \Proves !A$
+    برقرار باشد} }
+
+\newglossaryentry{consistent} {
+  name={سازگار},
+  description={در حساب سکوئنت، مجموعه‌ی جمله‌های~$\Gamma$ سازگار است اگر و
+    تنها اگر یک \gls{derivation} برای یک \gls{sequent} به‌صورت
+    $\Gamma_0 \Sequent \quad$ با $\Gamma_0 \subseteq \Gamma$ وجود نداشته
+    باشد (\olref[fol][seq][ptn]{sec} را ببینید). در استنتاج طبیعی، $\Gamma$
+    سازگار است اگر و تنها اگر $\Gamma \Proves/ \lfalse$
+    (\olref[fol][ntd][ptn]{sec} را ببینید). اگر $\Gamma$ سازگار نباشد،
+    ناسازگار است.} }
+
+\newglossaryentry{inconsistent} {
+  name={ناسازگار},
+  description = {\gls{consistent} را ببینید}}
+
+\newglossaryentry{derivation} {
+  name={اشتقاق},
+  plural={اشتقاق‌ها},
+  description={در حساب سکوئنت، درختی از سکوئنت‌ها که در آن هر سکوئنت یا
+    سکوئنت آغازین است یا با یک قاعده‌ی استنتاج از سکوئنت‌های درست بالای
+    خود به دست می‌آید (\olref[fol][seq][rul]{sec} را ببینید). در استنتاج
+    طبیعی، درختی از فرمول‌ها که در آن هر فرمول یا فرض است یا با یک قاعده‌ی
+    استنتاج از فرمول‌های درست بالای خود به دست می‌آید
+    (\olref[fol][ntd][rul]{sec} را ببینید)} }
+
+\newglossaryentry{eigenvariable}{
+  name = {متغیر ویژه},
+  description = {در حساب سکوئنت، ثابتی ویژه در مقدمه‌ی یک استنتاج
+    $\LeftR{\lexists}$ یا $\RightR{\lforall}$ که نمی‌تواند در نتیجه رخ دهد
+    (\olref[fol][seq][rul]{sec} را ببینید). در استنتاج طبیعی، ثابتی ویژه
+    در مقدمه‌ی یک استنتاج $\Elim{\lexists}$ یا $\Intro{\lforall}$ که
+    نمی‌تواند در نتیجه یا در هیچ‌یک از فرض‌های \gls{undischarged} رخ دهد
+    (\olref[fol][ntd][rul]{sec} را ببینید)}}
+
+\newglossaryentry{discharged}{
+  name = {رفع‌شده},
+  description = {یک \gls{assumption} در یک اشتقاق می‌تواند به‌وسیله‌ی
+    قاعده‌ی استنتاجی زیر آن رفع شود (در این صورت به قاعده و فرض برچسبی
+    همسان داده می‌شود، مثلاً $[!A]^2$). اگر رفع نشود، رفع‌نشده نامیده می‌شود
+    (\olref[fol][ntd][rul]{sec} را ببینید)}}
+
+\newglossaryentry{undischarged}{
+  name = {رفع‌نشده},
+  description = {\gls{discharged} را ببینید}}
+
+\newglossaryentry{assumption}{
+  name = {فرض},
+  description = {فرمولی که در بالاترین جایگاه یک اشتقاق قرار دارد و فرمول
+    آغازین نیز نامیده می‌شود. ممکن است \gls{discharged} یا رفع‌نشده باشد
+    (\olref[fol][ntd][rul]{sec} را ببینید)}}
+
+\newglossaryentry{soundness} {
+  name={صحت},
+  description={خاصیتی برای یک دستگاه اشتقاق: دستگاه صحیح است اگر هرگاه
+    $\Gamma \Proves !A$ باشد، آنگاه $\Gamma \Entails !A$
+    (\olref[fol][seq][sou]{sec} و \olref[fol][ntd][sou]{sec} را ببینید)} }
+
+\newglossaryentry{sequent}{
+  name={سکوئنت},
+  description = {عبارتی به صورت $\Gamma \Sequent \Delta$ که در آن $\Gamma$
+    و $\Delta$ دنباله‌های متناهی از جمله‌ها هستند
+    (\olref[fol][seq][rul]{sec} را ببینید)} }
+
+
+\newglossaryentry{sentence} {
+  name={جمله},
+  plural={جمله‌ها},
+  description={فرمولی بدون متغیر \gls{free}.
+    (\olref[fol][syn][fvs]{sec} را ببینید)} }
+
+\newglossaryentry{variable assignment} {
+  name={انتساب متغیر},
+  plural={انتساب‌های متغیر},
+  description={یک \gls{function} که هر متغیر را به عضوی از~$\Domain M$
+    می‌نگارد (\olref[fol][syn][sat]{sec} را ببینید)} }
+
+\newglossaryentry{$x$-variant} {
+  name={واریانتِ~$x$},
+  sort={واریانت x},
+  description={دو مورد از \glspl{variable assignment} واریانتِ~$x$ هستند،
+    $s \sim_x s'$، اگر حداکثر در آنچه به~$x$ نسبت می‌دهند تفاوت داشته باشند
+    (\olref[fol][syn][sat]{sec} را ببینید)} }
+
+\newglossaryentry{valid} {
+  name={معتبر},
+  symbol = {\ensuremath{\Entails !A}},
+  description={جمله‌ی $!A$ \emph{معتبر} است اگر و تنها اگر برای هر
+    \gls{structure} مانند~$\Struct M$ داشته باشیم $\Sat{M}{!A}$
+    (\olref[fol][syn][sem]{sec} را ببینید)} }
+
+\newglossaryentry{entailment} {
+  name={نتیجه‌ی منطقی},
+  symbol = {\ensuremath{\Gamma \Entails !A}},
+  description={مجموعه‌ی جمله‌های~$\Gamma$ جمله‌ی~$!A$ را نتیجه می‌دهد اگر
+    و تنها اگر برای هر \gls{structure} مانند~$\Struct M$ که
+    $\Sat{M}{\Gamma}$ در آن برقرار است، $\Sat{M}{!A}$ برقرار باشد
+    (\olref[fol][syn][sem]{sec} را ببینید)} }
+
+\newglossaryentry{satisfiable} {
+  name={ارضاپذیر},
+  description={مجموعه‌ی جمله‌های~$\Gamma$ ارضاپذیر است اگر برای یک
+    \gls{structure} مانند~$\Struct M$ داشته باشیم $\Sat{M}{\Gamma}$، وگرنه
+    ارضاناپذیر است (\olref[fol][syn][sem]{sec} را ببینید)} }
+
+\newglossaryentry{cs} {
+  name={پوشیده},
+  description={یک \gls{structure} که در آن هر عضو دامنه ارزش یک ترم بسته
+    است (\olref[fol][syn][str]{sec} را ببینید)} }
+
+\newglossaryentry{subformula} {
+  name={زیرفرمول},
+  description={بخشی از یک فرمول که خود یک فرمول است
+    (\olref[fol][syn][sbf]{sec} را ببینید)} }
+
+\newglossaryentry{free for} {
+  name={آزاد برای جانشانی},
+  description={ترمی مانند~$t$ در $!A$ آزاد برای جانشانی به‌جای $x$ است اگر
+    هیچ‌یک از رخدادهای \gls{free} متغیر~$x$ در $!A$ در دامنه‌ی اثر سوری رخ
+    ندهند که متغیری در~$t$ را مقید می‌کند (\olref[fol][syn][sub]{sec} را
+    ببینید)} }
+
+\newglossaryentry{church-turing thesis} {
+  name={تز چرچ--تورینگ},
+  description={بیان می‌کند که هر چیزی که با یک روش مؤثر محاسبه‌پذیر باشد،
+    تورینگ‌محاسبه‌پذیر است (\olref[tur][mac][ctt]{sec} را ببینید)} }
+
+\newglossaryentry{completeness} {
+  name={تمامیت},
+  description={خاصیتی برای یک دستگاه اشتقاق؛ دستگاه کامل است اگر هرگاه
+    $\Gamma$ جمله‌ی $!A$ را نتیجه دهد، اشتقاقی نیز وجود داشته باشد که
+    $\Gamma \Proves !A$ را اثبات کند؛ به‌طور هم‌ارز، اگر و تنها اگر هر
+    مجموعه‌ی \gls{consistent} از جمله‌ها \gls{satisfiable} باشد
+    (\olref[fol][com][int]{sec} را ببینید)} }
+
+\newglossaryentry{formula} {
+  name={فرمول},
+  description={عبارت‌های یک زبان مرتبه‌ی اول~$\Lang L$ که رابطه‌ها یا خواص
+    را بیان می‌کنند، یا صادق یا کاذب‌اند (\olref[fol][syn][frm]{sec} را
+    ببینید)} }
+
+\newglossaryentry{structure} {
+  name={ساختار},
+  symbol = {\ensuremath{\Struct{M}}},
+  description={تفسیری از یک زبان مرتبه‌ی اول، متشکل از یک \gls{sdomain} و
+    انتساب‌هایی برای ثابت‌ها، محمول‌ها و نمادهای تابع آن زبان
+    (\olref[fol][syn][str]{sec} را ببینید)} }
+
+\newglossaryentry{sdomain} {
+  name = {دامنه (ساختار)},
+  symbol = {\ensuremath{\Domain{M}}},
+  description = {مجموعه‌ای ناتهی که یک \gls{structure} انتساب‌ها و ارزش‌های
+    متغیرها را از آن می‌گیرد (\olref[fol][syn][str]{sec} را ببینید)}}
+
+\newglossaryentry{halting problem} {
+  name={مسئله‌ی توقف},
+  description={مسئله‌ی تعیین این (برای هر $e$ و $n$) که آیا ماشین
+    تورینگ~$M_e$ برای ورودیِ~$n$ خط متوقف می‌شود یا نه
+    (\olref[tur][und][hal]{sec} را ببینید)} }
+
+\newglossaryentry{bound} {
+  name={مقید},
+  description={رخدادی از یک متغیر در دامنه‌ی اثر سوری که از همان متغیر
+    استفاده می‌کند (\olref[fol][syn][fvs]{sec} را ببینید)}
+}
+
+\newglossaryentry{free} {
+  name={آزاد},
+  description={رخدادی از یک متغیر که \gls{bound} نباشد
+    (\olref[fol][syn][fvs]{sec} را ببینید)}
+}
+
+\newglossaryentry{compactness theorem} {
+  name = {قضیه‌ی فشردگی},
+  description = {بیان می‌کند که هر مجموعه‌ی \gls{finitely satisfiable} از
+    جمله‌ها ارضاپذیر است (\olref[fol][com][com]{sec} را ببینید)}}
+
+\newglossaryentry{ls}{
+  name = {قضیه‌ی لوونهایم--اسکولم},
+  description = {بیان می‌کند که هر مجموعه‌ی ارضاپذیر از جمله‌ها مدلی شمارا
+    دارد (\olref[fol][com][dls]{sec} را ببینید)}}
+
+\newglossaryentry{Church-Turing Theorem}{
+  name = {قضیه‌ی چرچ--تورینگ},
+  description = {بیان می‌کند که هیچ ماشین تورینگی وجود ندارد که تصمیم
+    بگیرد آیا جمله‌ای داده‌شده از منطق مرتبه‌ی اول \gls{valid} است یا نه
+    (\olref[tur][und][uns]{sec} را ببینید)}}
+
+\newglossaryentry{decision problem}{
+  name = {مسئله‌ی تصمیم},
+  description = {مسئله‌ی تصمیم‌گیری درباره‌ی اینکه آیا جمله‌ای داده‌شده از
+    منطق مرتبه‌ی اول \gls{valid} است یا نه (\gls{Church-Turing
+    Theorem} را ببینید)}}
+
+\newglossaryentry{completeness-theorem}{
+  name = {قضیه‌ی تمامیت},
+  description = {بیان می‌کند که منطق مرتبه‌ی اول کامل است: هر مجموعه‌ی
+    \gls{consistent} از جمله‌ها \gls{satisfiable} است}}

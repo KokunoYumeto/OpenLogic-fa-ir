@@ -27,13 +27,13 @@ $!T(M,w)\lif !E(M,w)$) معتبر است. ساده‌ترین راه، ارائ�
 
 طبعاً استقرای ما بر تعداد گام‌هایی پیش می‌رود که $M$ تا رسیدن به
 پیکربندی توقف برمی‌دارد. در اثبات استقرایی نشان می‌دهیم برای هر
-گام~$n$ از اجرای~$M$ روی ورودی~$w$ تا نخستین پیکربندی توقف، با احتساب خود آن،
+گام~$n$ از اجرای~$M$ روی ورودی~$w$،
 $!T(M,w)\Entails !C(M,w,n)$، که در آن $!C(M,w,n)$ پیکربندی~$M$ را پس
 از اجرای~$n$ گام روی~$w$ به‌درستی توصیف می‌کند. حال اگر $M$ مثلاً پس
 از~$n$ گام روی~$w$ متوقف شود، $!C(M,w,n)$ پیکربندی توقف را توصیف
 خواهد کرد. همچنین نشان می‌دهیم هرگاه $!C(M,w,n)$ پیکربندی توقف را
 توصیف کند، $!C(M,w,n)\Entails !E(M,w)$. پس اگر $M$ روی ورودی~$w$
-متوقف شود، برای بعضی~$n$ پس از~$n$ گام در پیکربندی توقف خواهد بود.
+متوقف شود، برای بعضی~$n$، $M$ پس از~$n$ گام در پیکربندی توقف خواهد بود.
 بنابراین $!T(M,w)\Entails !C(M,w,n)$، که در آن $!C(M,w,n)$ پیکربندی
 توقف را توصیف می‌کند؛ و چون در این حالت
 $!C(M,w,n)\Entails !E(M,w)$، به
@@ -48,7 +48,7 @@ $!T(M,w)$ در آن صادق است، صادق خواهد بود. پس ساخت�
 $\Struct{M}$ توصیف می‌کنیم که $!T(M,w)$ در آن صادق است: دامنه‌ی آن
 $\Nat$ خواهد بود و تفسیر همه‌ی $\Obj Q_q$ها و~$\Obj S_\sigma$ها را
 پیکربندی‌های~$M$ هنگام اجرای روی ورودی~$w$ تعیین می‌کنند. برای نمونه،
-$\Sat{M}{\Obj Q_q(\num{m},\num{n})}$ اگر و تنها اگر $M$ پس از اجرای
+$\Sat{M}{\Obj Q_q(\num{m},\num{n})}$ اگر و تنها اگر $T$ پس از اجرای
 $n$ گام روی ورودی~$w$ در حالت~$q$ باشد و خانه‌ی~$m$ را پویش کند. اکنون
 چون بنا بر فرض $!T(M,w)\Entails !E(M,w)$، و بنا بر ساخت
 $\Sat{M}{!T(M,w)}$، داریم $\Sat{M}{!E(M,w)}$. اما
@@ -65,9 +65,8 @@ $\Sat{M}{!E(M,w)}$ اگر و تنها اگر عدد~$n\in\Domain{M}=\Nat$ وجو
 \]
 که در آن $q$ حالت~$M$ در زمان~$n$ است، $M$ در زمان~$n$ خانه‌ی~$m$ را
 پویش می‌کند، خانه‌ی~$i$ در زمان~$n$ برای $0\le i\le k$ شامل نماد
-$\sigma_i$ است، و~$k$ بزرگ‌ترِ این دو است: طول ورودی~$w$ و شماره‌ی راست‌ترین
-خانه‌ای که سر نوار تا پایان~$n$ گام دیده است، با احتساب خانه‌ی آغازین.
-بنابراین برای ورودی تهی نیز خانه‌ی نخست در این محدوده قرار دارد.
+$\sigma_i$ است، و~$k$ راست‌ترین خانه‌ی ناتهیِ نوار در زمان~$0$ است یا
+راست‌ترین خانه‌ای که سر نوار پس از~$n$ گام دیده است، هرکدام بزرگ‌تر باشد.
 \end{defn}
 
 \begin{lem}\ollabel{lem:halt-config-implies-halt}
@@ -84,49 +83,42 @@ $!C(M,w,n)\Entails !E(M,w)$.
 \item تابع گذار~$\delta(q,\sigma)$ تعریف‌نشده است.
 \end{enumerate}
 $!C(M,w,n)$ توصیف این پیکربندی است و بندهای
-$\Obj Q_q(\num{m},\num{n})$ و
-$\Obj S_\sigma(\num{m},\num{n})$ را در بر دارد. این دو بند در کنار هم
+$\Obj Q_{q}(\num{m},\num{n})$ و
+$\Obj S_{\sigma}(\num{m},\num{n})$ را در بر دارد. این دو بند در کنار هم
 $!E(M,w)$ را نتیجه می‌دهند:
 \[
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
 زیرا
-$\Obj Q_q(\num{m},\num{n})\land\Obj S_\sigma(\num{m},\num{n})
-\Entails \bigvee_{\tuple{q',\sigma'}\in X}
-(\Obj Q_{q'}(\num{m},\num{n})\land
-\Obj S_{\sigma'}(\num{m},\num{n}))$، چون
-$\tuple{q,\sigma}\in X$.
+$\Obj Q_{q'}(\num{m}, \num{n}) \land S_{\sigma'}(\num{m},
+\num{n}) \Entails \bigvee_{\tuple{q, \sigma} \in X} (\Obj Q_q(\num{m},
+\num{n}) \land \Obj S_{\sigma}(\num{m}, \num{n}))$، چون
+$\tuple{q',\sigma'} \in X$.
 \end{proof}
 
 \begin{explain}
 پس اگر $M$ برای ورودی~$w$ متوقف شود، عدد~$n$ وجود دارد که
-$!C(M,w,n)\Entails !E(M,w)$. اکنون نشان می‌دهیم برای هر زمان~$n$ که
-$M$ پیش از انجام~$n$ گام متوقف نشده باشد،
+$!C(M,w,n)\Entails !E(M,w)$. اکنون نشان می‌دهیم برای هر زمان~$n$،
 $!T(M,w)\Entails !C(M,w,n)$.
 \end{explain}
 
 \begin{lem}
 \ollabel{lem:config}
-برای هر~$n$، اگر $M$ پیش از انجام~$n$ گام متوقف نشده باشد، آنگاه
+برای هر~$n$، اگر $M$ پس از~$n$ گام متوقف نشده باشد، آنگاه
 $!T(M,w)\Entails !C(M,w,n)$.
 \end{lem}
 
 \begin{proof}
-پایه‌ی استقرا: اگر $n=0$ و ورودی تهی نباشد، اجزای عطفیِ
-$!C(M,w,0)$ همان اجزای مربوط به پیکربندی آغازین در~$!T(M,w)$ هستند.
-برای ورودی تهی، محدوده تا خانه‌ی نخست ادامه دارد. خالی‌بودن این خانه
-از اصل خالی‌بودن خانه‌های سمت راست خانه‌ی صفر و کوچک‌تر بودن صفر از
-جانشینش نتیجه می‌شود. خالی‌بودن خانه‌های سمت راست خانه‌ی نخست نیز
-با همان اصل و تعدیِ ترتیب نتیجه می‌شود. پس در هر دو حالت، توصیف
-پیکربندی آغازین از~$!T(M,w)$ نتیجه می‌شود.
+پایه‌ی استقرا: اگر $n=0$، آنگاه اجزای عطفیِ $!C(M,w,0)$ جزء عطفیِ
+$!T(M,w)$ نیز هستند و در نتیجه از آن نتیجه می‌شوند.
 
 فرض استقرا: اگر $M$ پیش از گام $n$اُم متوقف نشده باشد، آنگاه
 $!T(M,w)\Entails !C(M,w,n)$. باید نشان دهیم (مگر آنکه
 $!C(M,w,n)$ پیکربندی توقف را توصیف کند)
 $!T(M,w)\Entails !C(M,w,n+1)$.
 
-فرض کنید $n\ge 0$ و~$M$ که روی~$w$ آغاز شده است پس از~$n$ گام در
+فرض کنید $n > 0$ و~$M$ که روی~$w$ آغاز شده است پس از~$n$ گام در
 حالت~$q$ خانه‌ی~$m$ را پویش کند. چون $M$ پس از~$n$ گام متوقف نمی‌شود،
 دستوری از یکی از سه صورت زیر باید در برنامه‌ی~$M$ باشد:
 
@@ -166,8 +158,8 @@ $!T(M,w)\Entails !C(M,w,n+1)$.
 \intertext{اکنون به فرمول زیر می‌رسیم:}
 & \Obj Q_{q'}(\num{m}', \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
-& \qquad\bigwedge_{\substack{0\le i\le k\\i\ne m}}
-  \Obj S_{\sigma_i}(\num{i}, \num{n}') \land {}\\
+& \qquad\Obj S_{\sigma_0}(\num{0}, \num{n}') \land \dots \land
+  \Obj S_{\sigma_k}(\num{k}, \num{n}') \land {}\\
 & \qquad \lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
 به این ترتیب: سطر نخست با وضع مقدم مستقیماً از تالیِ شرطی پیشین به
@@ -178,7 +170,7 @@ $!C(M,w,n)$ همراه با~$!A(\num{m},\num{n})$ نتیجه می‌شود.
 اگر $m<k$، آنگاه
 $!T(M,w)\Proves\num{m}<\num{k}$
 (\olref[rep]{prop:mlessk}) و از تعدیِ~$<$ داریم
-$\lforall[x][(\num{k}<x\lif\num{m}<x)]$. اگر $m=k$، همین فرمول فقط
+$\lforall[x][(\num{k}<x\lif\num{m}<x)]$. اگر $m=k$، آنگاه $\lforall[x][(\num{k}<x\lif\num{m}<x)]$ فقط
 با منطق نتیجه می‌شود. سپس سطر آخر از جزء عطفیِ متناظر در~$!C(M,w,n)$،
 $\lforall[x][(\num{k}<x\lif\num{m}<x)]$ و~$!A(\num{m},\num{n})$
 نتیجه می‌شود. اگر $m<k$، این همان~$!C(M,w,n+1)$ است.
@@ -208,27 +200,27 @@ $\lforall[x][(\num{k}'<x\lif\Obj S_\TMblank(x,\num{n}'))]$ را به ما
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
-  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\
-& \lforall[y][((\Obj Q_q(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
+& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
-& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
+& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{جزء عطفیِ $!T(M,w)$ است. اگر $m>0$، فرض کنید $l=m-1$
   (یعنی $m=l+1$). جزء عطفیِ نخستِ جمله‌ی بالا فرمول زیر را نتیجه می‌دهد:}
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
-\num{n}') \land !A(\num{l}', \num{n}))
+\num{n}') \land !A(\num{l}, \num{n}))
 \intertext{در غیر این صورت فرض کنید $l=m=0$ و جمله‌ی زیر را که از
   جزء عطفیِ دوم نتیجه می‌شود در نظر بگیرید:}
-& ((\Obj Q_q(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
-& \qquad   (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
+& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n})))
 \intertext{هر یک از این دو جمله همراه با فرض استقرا، مانند پیش، فرمول زیر را نتیجه می‌دهد:}
 &  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
-&\qquad\bigwedge_{\substack{0\le i\le k\\i\ne m}}
-  \Obj S_{\sigma_i}(\num{i}, \num{n}') \land {} \\
+&\qquad  \Obj S_{\sigma_0}(\num{0}, \num{n}')\land \dots \land
+  \Obj S_{\sigma_k}(\num{k}, \num{n}')  \land {} \\
 & \qquad  \lforall[x][(\num{k} < x
   \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
@@ -238,7 +230,7 @@ $\num{l}\ident\num{0}$.) اما این دقیقاً $!C(M,w,n+1)$ است.
 
 \item حالت~\olref{stay} به‌عنوان تمرین واگذار می‌شود.
 \end{enumerate}
-نشان دادیم هرگاه $M$ پیش از انجام~$n$ گام متوقف نشده باشد،
+نشان دادیم برای هر~$n$،
 $!T(M,w)\Entails !C(M,w,n)$.
 \end{proof}
 
@@ -249,8 +241,7 @@ $!T(M,w)\Entails !C(M,w,n)$.
 
 \begin{prob}
 اشتقاقی از~$\Obj S_{\sigma_i}(\num{i},\num{n}')$ بر پایه‌ی
-$\Obj S_{\sigma_i}(\num{i},\num{n})$ و~$!A(\num{m},\num{n})$،
-با استفاده از اصول موضوعه‌ی رشد جانشین و تعدیِ ترتیب، ارائه کنید
+$\Obj S_{\sigma_i}(\num{i},\num{n})$ و~$!A(m,n)$ ارائه کنید
 (با فرض $i\neq m$، یعنی یا $i<m$ یا $m<i$).
 \end{prob}
 
@@ -271,8 +262,7 @@ $\lforall[x][\lforall[y][\lforall[z][ ((x < y \land y < z) \lif x <
 \end{lem}
 
 \begin{proof}
-از \olref{lem:config} می‌دانیم برای هر زمان~$n$ که $M$ پیش از انجام
-$n$ گام متوقف نشده باشد، توصیف~$!C(M,w,n)$ از پیکربندی~$M$ در
+از \olref{lem:config} می‌دانیم برای هر زمان~$n$، توصیف~$!C(M,w,n)$ از پیکربندی~$M$ در
 زمان~$n$ از~$!T(M,w)$ نتیجه می‌شود. فرض کنید $M$
 پس از~$k$ گام متوقف شود. در آن نقطه، برای بعضی~$m\in\Nat$، خانه‌ی~$m$
 را پویش می‌کند. آنگاه $!C(M,w,k)$ پیکربندی توقف~$M$ را توصیف می‌کند؛
@@ -306,25 +296,23 @@ $\Nat$ است، $\Obj 0$ را به~$0$، $\prime$ را به تابع جانشی�
 $\Obj S_\sigma$ را چنین تفسیر می‌کند:
 \begin{align*}
   \Assign{\Obj Q_q}{M} & =
-\Setabs{\tuple{m, n}}{\begin{array}{ll}\text{$M$ پس از آغاز روی~$w$ و اجرای~$n$ گام}\\ \text{در حالت $q$ است
+\Setabs{\tuple{m, n}}{\begin{array}{ll}\text{پس از آغاز روی~$w$ و اجرای~$n$ گام،}\\ \text{$M$ در حالت $q$ است
   و خانه‌ی~$m$ را پویش می‌کند}
 \end{array}} \\
 \Assign{\Obj S_\sigma}{M} & = \Setabs{\tuple{m, n}}{\begin{array}{ll}
-\text{$M$ پس از آغاز روی~$w$ و اجرای~$n$ گام،}\\ \text{در خانه‌ی~$m$
+\text{پس از آغاز روی~$w$ و اجرای~$n$ گام،}\\ \text{خانه‌ی~$m$ از $M$
   نماد~$\sigma$ را دارد}
 \end{array}}
 \end{align*}
-به بیان دیگر، ساختار~$\Struct M$ را چنان می‌سازیم که آنچه را $M$
+به بیان دیگر، ساختار~$\Struct{M}$ را چنان می‌سازیم که آنچه را $M$
 پس از آغاز روی ورودی~$w$ واقعاً گام‌به‌گام انجام می‌دهد توصیف کند.
-اگر اجرا متوقف شود، برای زمان‌های پس از توقف هیچ زوجی به تفسیر
-این محمول‌ها افزوده نمی‌شود.
 روشن است که $\Sat{M}{!T(M,w)}$. اگر
 $\Entails !T(M,w)\lif !E(M,w)$، آنگاه $\Sat{M}{!E(M,w)}$ نیز برقرار است؛ یعنی
 \[
 \Sat{M}{\lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]}.
 \]
-چون $\Domain{M}=\Nat$، باید عددهای $m,n\in\Nat$ وجود داشته باشند که برای
+چون $\Domain{M}=\Nat$، باید عددهای $m$ و~$n\in\Nat$ وجود داشته باشند که برای
 بعضی~$q$ و~$\sigma$ با $\delta(q,\sigma)$ تعریف‌نشده،
 $\Sat{M}{\Obj Q_q(\num{m},\num{n})\land
 \Obj S_\sigma(\num{m},\num{n})}$. بنا بر تعریف~$\Struct M$، یعنی

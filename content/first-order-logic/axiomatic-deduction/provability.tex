@@ -87,23 +87,18 @@ $\Gamma \cup \{!B\}\Proves \lfalse$ برقرار باشند،
 $\Gamma \Proves \lfalse$ برقرار است.
 
 \item
-یک مجموعه‌ی متناهی $\Gamma_0\subseteq\Gamma$ را چنان برگزینید که
-$\Gamma_0\cup\{!A\}\Proves\lfalse$ برقرار باشد.
+فرض کنید $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ برقرار باشد.
 
 \begin{derivation}
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & فرض \\
-2. & $\Gamma_0 \Proves !A \lif \lfalse$ & قضیه‌ی استنتاج \\
-3. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0 \\
-4. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 3 \\
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & فرض \\
+2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & قضیه‌ی استنتاج \\
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0 \\
+4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\
 \end{derivation}
 
-از $\Gamma_0\subseteq\Gamma$ نتیجه می‌شود که
-$\Gamma\Proves\lnot !A$ برقرار است.
-
 \item
-مجموعه‌های متناهی $\Gamma_0,\Gamma_1\subseteq\Gamma$ را چنان برگزینید که
-$\Gamma_0\cup\{!A\}\Proves\lfalse$ و
-$\Gamma_1\cup\{\lnot !A\}\Proves\lfalse$ برقرار باشند.
+فرض کنید $\Gamma \cup \{ !A \} \Proves \lfalse$ و
+$\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ برقرار باشند.
 
 \begin{derivation}
 1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & فرض \\
@@ -142,7 +137,7 @@ $\Gamma \Proves !B$ مشابه است.}}
 \begin{derivation}
 1. & $\Gamma_0 \Proves !A \land !B$ & فرض \\
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0 \\
-3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\
+3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
 ازاین‌رو $\Gamma \Proves !A$ برقرار است. اشتقاقی مشابه نشان می‌دهد که
@@ -153,8 +148,7 @@ $\Gamma \Proves !B$ برقرار است.}}
 
 % prop:provability-mp
 \tagitem{defIf}{}{\iftag{probIf}{تمرین.}{
-یک مجموعه‌ی متناهی $\Gamma_0\subseteq\Gamma$ را چنان برگزینید که هم
-$\Gamma_0 \Proves !A$ و هم $\Gamma_0 \Proves !A \lif !B$ برقرار باشند.
+فرض کنید هم $\Gamma_0 \Proves !A$ و هم $\Gamma_0 \Proves !A \lif !B$ برقرار باشند.
 
 \begin{derivation}
 1. & $\Gamma_0 \Proves !A$ & فرض \\
@@ -162,7 +156,7 @@ $\Gamma_0 \Proves !A$ و هم $\Gamma_0 \Proves !A \lif !B$ برقرار باش�
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2 \\
 \end{derivation}
 
-چون $\Gamma_0\subseteq\Gamma$ برقرار است، نتیجه می‌گیریم که
+چون $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$ برقرار است، نتیجه می‌گیریم که
 $\Gamma\Proves !B$ برقرار است.}}
 
 % prop:provability-lif
@@ -225,24 +219,15 @@ $\Gamma\Proves\lforall[x][!A]$ را می‌دهد.
 فرض کنید $!A_1,\ldots,!A_n$ برهانی برای $!A$ از $\Gamma$ باشد، به‌طوری
 که $!A=!A_n$ برقرار باشد. متغیری $x$ را برگزینید که در
 $!A_1,\ldots,!A_n$ ظاهر نشود، و دنباله‌ی جدید
-\[
-\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}
-\]
-را در نظر بگیرید. این دنباله برهانی برای
+$\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ را در نظر بگیرید. این دنباله برهانی برای
 $\Subst{!A}{x}{c}$ از $\Gamma$ است. در واقع، برای هر
 $i=1,\ldots,n$:
 \begin{itemize}
-\item اگر $!A_i$ یک اصل باشد، $\Subst{!A_i}{x}{c}$ نیز یک اصل است؛
+\item اگر $!A$ یک اصل باشد، $\Subst{!A_i}{x}{c}$ نیز یک اصل است؛
 \item اگر $!A_i\in\Gamma$ برقرار باشد، چون $c$ در $\Gamma$ ظاهر نمی‌شود، داریم
 $\Subst{!A_i}{x}{c}=!A_i\in\Gamma$؛
 \item اگر $!A_i$ از $!A_j$ و $!A_j\lif !A_i$ به دست آمده باشد، آنگاه
-$\Subst{!A_i}{x}{c}$ با MP از $\Subst{!A_j}{x}{c}$ و
-\[
-\Subst{(!A_j \lif !A_i)}{x}{c}
-=
-\Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}
-\]
-به دست می‌آید.
+$\Subst{!A_i}{x}{c}$ با MP از $\Subst{!A_j}{x}{c}$ و $\Subst{(!A_j \lif !A_i)}{x}{c} = \Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}$ به دست می‌آید.
 \end{itemize}
 روشن است که ثابت $c$ دیگر در دنباله‌ی جدید ظاهر نمی‌شود.
 اکنون $\Gamma'$ را مجموعه‌ی آن فرمول‌ها از $\Gamma$ بگیرید که در
@@ -268,7 +253,7 @@ $x$ برای $y$ در $\Subst{!A}{y}{c}$، آزاد برای جانشانی اس
 \end{lem}
 
 \begin{proof}
-اگر $x$ برای $y$ در $\Subst{!A}{y}{c}$، آزاد برای جانشانی نباشد، آنگاه
+اگر $x$ برای $y$ در $\Subst{!A}{y}{x}$، آزاد برای جانشانی نباشد، آنگاه
 یک رخداد آزاد $y$ در $\Subst{!A}{y}{c}$ در دامنه‌ی اثر یک سور
 $\lforall[x]$ قرار می‌گیرد. اما بنا بر فرض، $y$ در $!A$ آزاد نیست؛ پس
 همه‌ی چنین رخدادهایی از جانشینی $\Subst{}{y}{c}$ پدید آمده‌اند.
@@ -279,23 +264,13 @@ $c$ در $!A$، آزاد برای جانشانی نیست.
 \begin{lem}[تغییر متغیر مقید]
 \ollabel{lem:ChangeBdVar}
 اگر $x$ و $y$ در $!A$ آزاد نباشند و هر دو برای $c$ در $!A$،
-آزاد برای جانشانی باشند، آنگاه رابطه‌ی
-\[
-\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
-\lforall[y][\Subst{!A}{y}{c}]
-\]
-برقرار است و برهانی برای آن وجود دارد که شامل $c$ نباشد.
+آزاد برای جانشانی باشند، آنگاه رابطه‌ی $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv \lforall[y][\Subst{!A}{y}{c}]$ برقرار است و برهانی برای آن وجود دارد که شامل $c$ نباشد.
 \end{lem}
 
 \begin{proof}
 بنا بر فرض‌ها، $y$ برای $c$ در $!A$، آزاد برای جانشانی است و $x$ در
 $!A$ آزاد نیست؛ پس بنا بر \olref{lem:free-for}، $y$ برای $x$ در
-$\Subst{!A}{x}{c}$، آزاد برای جانشانی است. بنابراین فرمول
-\[
-\bigl(\lforall[x][\Subst{!A}{x}{c}]\bigr) \lif
-\bigl(\Subst{!A}{x}{c} \Subst{}{y}{x}\bigr)
-\]
-یک اصل (\textbf{Ax1}) است. چون $x$ در $!A$ آزاد نیست، داریم
+$\Subst{!A}{x}{c}$، آزاد برای جانشانی است. بنابراین فرمول $\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$ یک اصل (\textbf{Ax1}) است. چون $x$ در $!A$ آزاد نیست، داریم
 $\Subst{!A}{x}{c}\Subst{}{y}{x}=\Subst{!A}{y}{c}$؛ پس داریم
 \[
 \Proves \lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{y}{c}.
@@ -303,26 +278,7 @@ $\Subst{!A}{x}{c}\Subst{}{y}{x}=\Subst{!A}{y}{c}$؛ پس داریم
 قضیه‌ی استنتاج نتیجه می‌دهد که
 $\lforall[x][\Subst{!A}{x}{c}]\Proves\Subst{!A}{y}{c}$ برقرار است.
 چون $y$ در $!A$ آزاد نیست، در
-$\lforall[x][\Subst{!A}{x}{c}]$ نیز آزاد نیست؛ بنابراین با تعمیم داریم
-\[
-\lforall[x][\Subst{!A}{x}{c}]
-\Proves \lforall[y][\Subst{!A}{y}{c}],
-\]
-و قضیه‌ی استنتاج بار دیگر نتیجه‌ی زیر را به دست می‌دهد:
-\[
-\Proves
-\lforall[x][\Subst{!A}{x}{c}]
-\lif
-\lforall[y][\Subst{!A}{y}{c}].
-\]
-برهان
-\[
-\Proves
-\lforall[y][\Subst{!A}{y}{c}]
-\lif
-\lforall[x][\Subst{!A}{x}{c}]
-\]
-کاملاً متقارن است؛ پس نتیجه با Taut به دست می‌آید.
+$\lforall[x][\Subst{!A}{x}{c}]$ نیز آزاد نیست؛ بنابراین با تعمیم داریم $\lforall[x][\Subst{!A}{x}{c}] \Proves \lforall[y][\Subst{!A}{y}{c}]$، و قضیه‌ی استنتاج بار دیگر $\Proves \lforall[x][\Subst{!A}{x}{c}] \lif \lforall[y][\Subst{!A}{y}{c}]$ را به دست می‌دهد. برهان $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x][\Subst{!A}{x}{c}]$ کاملاً متقارن است؛ پس نتیجه با Taut به دست می‌آید.
 \end{proof}
 
 \begin{thm}[تعمیم قوی برای ثابت‌ها]
@@ -341,12 +297,7 @@ $\Gamma\Proves\lforall[y][\Subst{!A}{y}{c}]$ برقرار است.
 چون $y$ اصلاً در $!A$ ظاهر نمی‌شود، در $!A$ آزاد نیست و برای $c$ در
 $!A$ نیز آزاد برای جانشانی است. همچنین، بنا بر فرض، $x$ در $!A$ آزاد نیست
 و برای $c$ در $!A$، آزاد برای جانشانی است. پس شرایط تغییر متغیر
-مقید برقرارند و رابطه‌ی
-\[
-\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
-\lforall[y][\Subst{!A}{y}{c}].
-\]
-برقرار است. ازاین‌رو
+مقید برقرارند و رابطه‌ی $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv \lforall[y][\Subst{!A}{y}{c}]$ برقرار است. ازاین‌رو
 $\Gamma\Proves\lforall[x][\Subst{!A}{x}{c}]$ برقرار است.
 \end{proof}
 

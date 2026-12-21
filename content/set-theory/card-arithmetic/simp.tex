@@ -30,8 +30,6 @@
 \end{lem}
 
 \begin{proof}
-این ترتیب همان مقایسه‌ی واژه‌نامه‌ایِ سه مؤلفه‌ی «بزرگ‌ترین مؤلفه،
-مؤلفه‌ی نخست، مؤلفه‌ی دوم» است؛ پس پادبازتابی و متعدی است.
 آشکارا $\canonord$ بر $\alpha \times \alpha$ همبند است. فرض کنید نه
 $\tuple{\alpha_1, \alpha_2}$ در ترتیب $\canonord$ از
 $\tuple{\beta_1, \beta_2}$ کوچک‌تر باشد و نه دومی از اولی. در این صورت
@@ -84,9 +82,7 @@ $\cardeq{\card{\alpha}}{\card{\alpha} \times \card{\alpha}}$، و بنا بر
 \end{align*}
 اگر $\gamma = \max(\gamma_1, \gamma_2)$، آنگاه
 $\tuple{\gamma_1, \gamma_2} \canonord \tuple{\gamma+1, \gamma + 1}$ برقرار است.
-اگر $\gamma$ متناهی باشد، این بخش ابتدایی متناهی است و بنابراین اندازه‌ی
-آن از کاردینال نامتناهی $\alpha$ کوچک‌تر است. اگر $\gamma$ نامتناهی
-باشد، داریم:
+پس وقتی $\gamma$ نامتناهی است، داریم:
 \begin{align*}
 	\text{Seg}(\gamma_1, \gamma_2) &
 	\precsim ((\gamma \ordplus 1)\ordtimes (\gamma \ordplus 1))\\
@@ -96,10 +92,7 @@ $\tuple{\gamma_1, \gamma_2} \canonord \tuple{\gamma+1, \gamma + 1}$ برقرار
 	&\approx \gamma \text{، بنا بر فرض استقرا}\\
 	& \prec \alpha\text{، زیرا $\alpha$ یک کاردینال است.}
 \end{align*}
-در نتیجه هر بخش ابتداییِ حقیقیِ این خوش‌ترتیبی اندازه‌ای کوچک‌تر از
-$\alpha$ دارد. اگر نوع ترتیبیِ کل آن از~$\alpha$ بزرگ‌تر بود، بخش
-ابتداییِ متناظر با جایگاه~$\alpha$ دقیقاً اندازه‌ی~$\alpha$ داشت، که
-تناقض است. پس $\ordtype{\alpha\times \alpha, \canonord} \leq \alpha$ و در نتیجه
+پس $\ordtype{\alpha\times \alpha, \canonord} \leq \alpha$ و در نتیجه
 $\cardle{\alpha \times \alpha}{\alpha}$ برقرار است. از سوی دیگر، البته
 $\cardle{\alpha}{\alpha \times \alpha}$؛ بنابراین نتیجه از قضیه‌ی
 شرودر--برنشتاین به دست می‌آید.
@@ -145,7 +138,7 @@ X_\beta \to \cardfont{a}$ برگزینید.\footnote{این نگاشت‌ها چ
 یک نگاشت یک‌به‌یک $g \colon
 \bigcup_{\beta \in \cardfont{a}} X_\beta \to \cardfont{a} \times
 \cardfont{a}$ را با $g(v) = \tuple{\beta, f_\beta(v)}$ تعریف کنید، که
-در آن $v \in X_\beta$ برقرار است و برای هیچ $\gamma \in \beta$ رابطه‌ی $v \in X_\gamma$ برقرار نیست. اکنون بنا بر \olref{cardplustimesmax}،
+در آن $v \in X_\beta$ و برای هر $\gamma \in \beta$، $v \notin X_\gamma$ برقرار است. اکنون بنا بر \olref{cardplustimesmax}،
 $\bigcup_{\beta \in \cardfont{a}} X_\beta \preceq
 \cardfont{a} \times \cardfont{a} \approx \cardfont{a}$ برقرار است.
 \end{proof}

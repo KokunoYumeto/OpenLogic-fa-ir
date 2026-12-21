@@ -171,21 +171,21 @@
       \hline
       منطق & $R$ چنین است: & قواعد\\
       \hline
-      $\Log{T} = \Log{KT}$ & بازتابی & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{، }\iftag{prvDiamond}{$\Diamond$}{}،
+      $\Log{T} = \Log{KT}$ & بازتابی & $\Box$،
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}
       \\ \hline
-      $\Log{D} = \Log{KD}$ & مسلسل & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{، }\iftag{prvDiamond}{$\Diamond$}{}،
+      $\Log{D} = \Log{KD}$ & مسلسل & $\Box$،
       \iftag{prvBox}{%
         \iftag{prvDiamond}{D}{D$\Box$}}{D$\Diamond$}
       \\ \hline
-      $\Log{K4}$ & متعدی & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{، }\iftag{prvDiamond}{$\Diamond$}{}،
+      $\Log{K4}$ & متعدی & $\Box$،
       \iftag{prvBox}{4$\Box$}{}% 
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{4$\Diamond$}{}
       \\ \hline
-      $\Log{B} = \Log{KTB}$ & بازتابی، & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{، }\iftag{prvDiamond}{$\Diamond$}{}،
+      $\Log{B} = \Log{KTB}$ & بازتابی، & $\Box$،
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -194,7 +194,7 @@
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{B$\Diamond$}{}
       \\ \hline
-      $\Log{S4} = \Log{KT4}$ & بازتابی، & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{، }\iftag{prvDiamond}{$\Diamond$}{}،
+      $\Log{S4} = \Log{KT4}$ & بازتابی، & $\Box$،
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -203,7 +203,7 @@
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{4$\Diamond$}{}
       \\ \hline
-      $\Log{S5} = \Log{KT5}$ & بازتابی، & \iftag{prvBox}{$\Box$}{}\iftag{notprvBox,notprvDiamond}{}{، }\iftag{prvDiamond}{$\Diamond$}{}،
+      $\Log{S5} = \Log{KT5}$ & بازتابی، & $\Box$،
       \iftag{prvBox}{T$\Box$}{}%
       \iftag{notprvBox,notprvDiamond}{}{, }%
       \iftag{prvDiamond}{T$\Diamond$}{}\\
@@ -336,7 +336,7 @@
 \UnaryInf$\lnot\Diamond!A , \Diamond!A \fCenter$
 \RightLabel{5$\Diamond$}
 \UnaryInf$\Diamond\lnot\Diamond!A , \Diamond!A\fCenter$
-\RightLabel{\LeftR{\Exchange}}
+\RightLabel{\RightR{\Exchange}}
 \UnaryInf$\Diamond!A, \Diamond\lnot\Diamond!A\fCenter $
 
 \RightLabel{\Cut}

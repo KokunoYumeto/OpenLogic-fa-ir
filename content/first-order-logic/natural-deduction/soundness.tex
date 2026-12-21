@@ -91,8 +91,8 @@ $\Gamma \Entails !A$ برقرار است.
     \UnaryInfC{$!A$}
   \end{prooftree}
   بنا بر فرض استقرا، $!A \land !B$ از فرض‌های رفع‌نشده‌ی
-  ~$\Gamma$ در~$\delta_1$ نتیجه می‌شود. یک
-  \iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$}
+  ~$\Gamma$ در~$\delta_1$ نتیجه می‌شود. یک ساختار
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
   را در نظر بگیرید. باید نشان دهیم اگر
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ برقرار باشد، آنگاه
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ برقرار است. فرض کنید
@@ -207,7 +207,7 @@ $\Gamma \Entails !A$ برقرار است.
 \end{enumerate}
 
 اکنون استنتاج‌های ممکن با چند مقدمه را بررسی می‌کنیم:
-\Elim{\lor}، \Intro{\land}، \Elim{\lnot}، \iftag{FOL}{\Elim{\lif} و
+\Elim{\lor}، \Intro{\land}، \iftag{FOL}{\Elim{\lif} و
   \Elim{\lexists}}{و \Elim{\lif}}.
 \begin{enumerate}
 

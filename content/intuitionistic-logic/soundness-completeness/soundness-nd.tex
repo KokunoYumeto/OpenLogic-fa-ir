@@ -34,7 +34,7 @@
       رفع‌نشده‌ی~$\Delta$، نشان می‌دهند~$\Gamma \Proves !B$ و
       $\Delta \Proves !C$ برقرار است. بنا بر فرض استقرا،
       $\Gamma \Entails !B$ و~$\Delta \Entails !C$ برقرار است. باید نشان دهیم
-      $\Gamma \cup \Delta \Entails !B \land !C$، زیرا فرض‌های
+      $\Gamma \cup \Delta \Entails !A \land !B$، زیرا فرض‌های
       رفع‌نشده‌ی کل اشتقاق، $\Gamma$ به‌همراه~$\Delta$
       هستند. پس فرض کنید~$\mSat{M}{\Gamma \cup \Delta}[w]$ برقرار باشد. آنگاه
       $\mSat{M}{\Gamma}[w]$ نیز برقرار است. چون~$\Gamma \Entails !B$،
@@ -60,8 +60,7 @@
       $\Gamma \Entails !B \lor !C$ برقرار است. فرض کنید~$\mSat{M}{\Gamma}[w]$ برقرار باشد.
       چون~$\Gamma \Entails !B$، $\mSat{M}{!B}[w]$ برقرار است. اما آنگاه
       $\mSat{M}{!B \lor !C}[w]$ نیز برقرار است. به همین ترتیب، اگر مقدمه~$!C$
-      باشد، $\Gamma \Entails !C$ و در نتیجه
-      $\Gamma \Entails !B \lor !C$ برقرار است.}
+      باشد، $\Gamma \Entails !C$ برقرار است.}
     
   \item اشتقاق با~$\Elim{\lor}$ پایان می‌یابد:
     \iftag{probOr}{این حالت را به‌عنوان تمرین ثابت کنید.}{اشتقاق‌هایی که به مقدمات پایان
@@ -86,7 +85,7 @@
     $\Delta_1 \cup \{!B\} \Entails !D$، $\mSat{M}{!D}[w]$ برقرار است.
     (ب)~$\mSat{M}{!C}[w]$ برقرار است. آنگاه
     $\mSat{M}{\Delta_2 \cup \{!C\}}[w]$ برقرار است. چون
-    $\Delta_2 \cup \{!C\} \Entails !D$، $\mSat{M}{!D}[w]$ برقرار است.
+    $\Delta_2 \cup !C \Entails !D$، $\mSat{M}{!D}[w]$ برقرار است.
     پس در هر دو حالت، چنان‌که می‌خواستیم، $\mSat{M}{!D}[w]$ برقرار است.}
 
   \item اشتقاق با~$\Intro{\lif}$ پایان می‌یابد و نتیجه

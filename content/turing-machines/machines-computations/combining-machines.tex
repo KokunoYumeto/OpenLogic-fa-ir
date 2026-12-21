@@ -36,7 +36,7 @@ $M'=\tuple{Q',\Sigma',q_0',\delta'}$ را ترکیب کنیم؟ پیکربندی
     \item تابع گذار، تابع $\delta''$ زیر است:
     \[\delta''(q,\sigma) =
     \begin{cases}
-      \delta(q,\sigma) & \text{اگر $q \in Q$ و $\delta(q,\sigma)$ تعریف‌شده باشد}\\
+      \delta(q,\sigma) & \text{اگر $q \in Q$}\\
       \delta'(q,\sigma) & \text{اگر $q \in Q'$}\\
       \tuple{q_0', \sigma, \TMstay} & \text{اگر $q \in Q$ و
       $\delta(q,\sigma)$ تعریف‌نشده باشد.}
@@ -69,7 +69,7 @@ $2(m+n)$ عدد $\TMstroke$ روی نوار متوقف می‌شود. برای �
   \node[state]         (C) [right of=B] {$q_2$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge [loop above] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (C);
@@ -91,7 +91,7 @@ $2(m+n)$ عدد $\TMstroke$ روی نوار متوقف می‌شود. برای �
   \node[state]         (E) [below left of=D] {$q_4$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
@@ -121,7 +121,7 @@ $2(m+n)$ عدد $\TMstroke$ روی نوار متوقف می‌شود. برای �
   \node[state]         (6) [left of=5]  {$q_9$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
@@ -145,15 +145,8 @@ $2(m+n)$ عدد $\TMstroke$ روی نوار متوقف می‌شود. برای �
 \end{figure}
 \end{ex}
 
-اگر الفبای دو ماشین منضبط متفاوت باشد، پیش از به‌کاربردن گزاره‌ی زیر
-می‌توان الفبای هر دو را به اجتماع آن‌ها گسترش داد. برای هر نماد تازه،
-در هر حالت غیر از حالت توقف، دستوری می‌افزاییم که ماشین را وارد
-حالت تازه‌ای کند که همواره بدون حرکت و بدون تغییر نماد در خود حلقه
-می‌زند. برای حالت توقف دستوری نمی‌افزاییم. این کار رفتار ماشین‌ها را
-روی ورودی‌های عددی پیشین تغییر نمی‌دهد و منضبط‌بودن آن‌ها را حفظ می‌کند.
-
 \begin{prop}
-    اگر $M$ و~$M'$ منضبط و دارای الفبای مشترک باشند و به‌ترتیب توابع
+    اگر $M$ و~$M'$ منضبط باشند و به‌ترتیب توابع
     $f\colon\Nat^k\to\Nat$ و $f'\colon\Nat\to\Nat$ را محاسبه کنند،
     آنگاه $M\frown M'$ منضبط است و~$\comp{f}{f'}$ را محاسبه می‌کند.
 \end{prop}

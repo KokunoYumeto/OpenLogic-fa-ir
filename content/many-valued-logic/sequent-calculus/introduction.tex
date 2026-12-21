@@ -18,7 +18,7 @@
 
 اکنون به یاد آورید که سکوئنتِ
 \begin{align*}
-    !A_1, \dots, !A_m & \Sequent !B_1, \dots, !B_n
+    !A_1, \dots, !A_n & \Sequent !B_1, \dots, !B_n
 \intertext{را می‌توان به صورت~فرمول زیر تفسیر کرد:}
     (!A_1 \land \cdots \land !A_m) & \lif (!B_1 \lor \cdots \lor
 !B_n).
@@ -28,7 +28,7 @@ $\Gamma \Sequent \Delta$ را \emph{ارضا می‌کند} اگر و تنها �
 دست‌کم یک~$!A \in \Gamma$ داشته باشیم~$\pValue{v}(!A) = \False$، یا برای
 دست‌کم یک~$!A \in \Delta$ داشته باشیم~$\pValue{v}(!A) = \True$. بنا بر این
 تفسیر، سکوئنت‌های آغازین~$!A \Sequent !A$ همواره ارضا می‌شوند، زیرا یا
-$\pValue v(!A) = \True$ یا~$\pValue v(!A) = \False$.
+$\pValue v(!A) = \True$ یا~$\pValue(!A) = \False$.
 
 قواعد استنتاج رابط شرطی در~$\Log{LK}$، با حذف فرمول‌های جانبی~$\Gamma$
 و~$\Delta$، چنین‌اند:

@@ -18,9 +18,7 @@ $<$ آن‌گونه که انتظار می‌رود تفسیر می‌شوند. 
   \Assign{\Obj{0}}{N} & = 0\\
   \Assign{\prime}{N}(n) & = n + 1\\
   \Assign{+}{N}(n, m) & = n + m\\
-  \Assign{\times}{N}(n, m) & = nm\\
-  \Assign{<}{N} & =
-    \Setabs{\tuple{n,m}}{n,m\in\Nat \text{ و } n<m}
+  \Assign{\times}{N}(n, m) & = nm
 \end{align*}
 البته برای~$\Lang{L_A}$ ساختارهایی با دامنه‌هایی جز~$\Nat$ نیز
 وجود دارند. برای نمونه، می‌توانیم $\Struct{M}$ را با دامنه‌ی
@@ -29,10 +27,8 @@ $\emptyset$، $a$، $aa$، $aaa$، \dots) و تفسیرهای زیر در نظر
 \begin{align*}
   \Assign{\Obj{0}}{M} & = \emptyset\\
   \Assign{\prime}{M}(s) & = s \concat a\\
-  \Assign{+}{M}(a^n, a^m) & = a^{n + m}\\
-  \Assign{\times}{M}(a^n, a^m) & = a^{nm}\\
-  \Assign{<}{M} & =
-    \Setabs{\tuple{a^n,a^m}}{n,m\in\Nat \text{ و } n<m}
+  \Assign{+}{M}(n, m) & = a^{n + m}\\
+  \Assign{\times}{M}(n, m) & = a^{nm}
 \end{align*}
 این دو ساختار از این نظر «اساساً یکسان»اند که تنها اعضای
 دامنه‌های آن‌ها متفاوت است، نه چگونگی ارتباط اعضای
@@ -50,8 +46,8 @@ $\num{n}$ پوشش داده می‌شوند؛ یعنی
 \[
 \Domain{N} = \Setabs{\Value{\num{n}}{N}}{n \in \Nat}.
 \]
-اما در مدل‌های نااستانداردِ $\Th{Q}$ چنین نیست: اگر $\Struct{M}$
-مدلی نااستاندارد از $\Th{Q}$ باشد، دست‌کم عضوی مانند
+اما در مدل‌های نااستاندارد چنین نیست: اگر $\Struct{M}$
+نااستاندارد باشد، دست‌کم عضوی مانند
 $x \in \Domain{M}$ وجود دارد که برای همه‌ی~$n$،
 $x \neq \Value{\num{n}}{M}$.
 
@@ -68,7 +64,7 @@ $\Sat/{N}{\lnot \OCon[\Th{PA}]}$. پس $\Struct{N}$
 مدل‌های این نظریه باید نااستاندارد باشند. مدل‌های
 $\Th{PA} \cup \{\lnot \OCon[\Th{PA}]\}$ باید عضوی داشته
 باشند که به‌منزله‌ی شاهد،
-$\lexists[x][\OPrf[\Th{PA}](x, \gn{\lfalse})]$ را صادق کند؛ یعنی
+$\lexists[x][\OPrf[\Th{PA}](\gn{\lfalse})]$ را صادق کند؛ یعنی
 عضوی که این مدل آن را عدد گودل (Gödel) برای اشتقاق تناقض
 از~$\Th{PA}$ تشخیص می‌دهد. چنین
 عضوی نمی‌تواند استاندارد باشد، زیرا برای هر~$n$،

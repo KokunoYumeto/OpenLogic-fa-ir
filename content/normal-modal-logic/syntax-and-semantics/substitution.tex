@@ -10,9 +10,8 @@
 
 \olsection{جانشینی هم‌زمان}
 
-یک \emph{نمونه} از فرمول~$!A$ حاصل جانشین کردن فرمولی به جای هر یک
-از یک یا چند متغیر گزاره‌ای در~$!A$ است؛ همه‌ی رخدادهای هر متغیر را
-با همان فرمول جایگزین می‌کنیم و این جانشینی‌ها را هم‌زمان انجام می‌دهیم. بارها به
+یک \emph{نمونه} از فرمول~$!A$ حاصل جایگزین کردن همه‌ی رخدادهای یک
+متغیر گزاره‌ای در~$!A$ با فرمولی دیگر است. بارها به
 نمونه‌های فرمول اشاره خواهیم کرد، چه در بحث اعتبار و چه در بحث
 اشتقاق‌پذیری. از این رو، سودمند است این مفهوم را دقیقاً تعریف کنیم.
 
@@ -88,12 +87,12 @@
       یکسان نیست. برای نمونه، عبارت
       $\SSubst{!A}{\subst{!D_1}{p_1}, \subst{!D_2}{p_2}}$ در بالا را با
       $\Subst{(\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$ مقایسه کنید که برابر است با:}
-    & \Subst{\Diamond(p_2 \lif p_3) \lif \Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ یعنی،}\\
+    \Diamond(p_2 \lif p_3) & \Subst{\lif \Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ یعنی،}\\
     \Diamond(\lnot\Box p_1 \lif p_3) &
     \lif \Box(\Diamond(\lnot\Box p_1
     \lif p_3) \land \lnot\Box p_1)\\
     \intertext{و نیز با $\Subst{(\Subst{!A}{!D_2}{p_2})}{!D_1}{p_1}$ مقایسه کنید:}
-    & \Subst{p_1 \lif \Box(p_1 \land \lnot\Box p_1)}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ یعنی،}\\
+    p_1 & \lif \Subst{\Box(p_1 \land \lnot\Box p_1)}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ یعنی،}\\
     \Diamond(p_2 \lif p_3) &
     \lif \Box(\Diamond(p_2
     \lif p_3) \land \lnot\Box\Diamond(p_2 \lif p_3)).

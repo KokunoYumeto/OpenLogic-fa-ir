@@ -27,9 +27,9 @@ $\cardexpo{(\cardexpo{\cardfont{a}}{\cardfont{b}})}{\cardfont{c}} =
 $\beta \in \cardfont{b}$ فرض کنید $f_\cardfont{b}(\beta) = f(\beta, 0)$،
 و برای هر $\gamma \in \cardfont{c}$ فرض کنید
 $f_\cardfont{c}(\gamma) = f(\gamma, 1)$ برقرار باشد. نگاشت
-$f \mapsto \tuple{f_{\cardfont{b}}, f_{\cardfont{c}}}$ یک تناظر دوسویی
-از $\funfromto{\cardfont{b} \disjointsum \cardfont{c}}{\cardfont{a}}$ به
-$(\funfromto{\cardfont{b}}{\cardfont{a}} \times
+$f \mapsto (f_{\cardfont{b}} \times f_\cardfont{c})$ یک تناظر دوسویی
+$\funfromto{\cardfont{b} \disjointsum \cardfont{c}}{\cardfont{a}} \to
+(\funfromto{\cardfont{b}}{\cardfont{a}} \times
 \funfromto{\cardfont{c}}{\cardfont{a}})$ است.
 
 برای ادعای دوم، تابعی چون $f \colon \cardfont{c} \to
@@ -38,9 +38,9 @@ $\gamma \in \cardfont{c}$ تابعی چون
 $f(\gamma) \colon \cardfont{b} \to \cardfont{a}$ داریم. اکنون برای هر
 $\tuple{\beta, \gamma} \in \cardfont{b} \times \cardfont{c}$ تابع را چنان تعریف کنید که
 $f^*(\beta, \gamma) = (f(\gamma))(\beta)$ باشد. نگاشت $f \mapsto f^*$ یک
-تناظر دوسویی از
-$\funfromto{\cardfont{c}}{(\funfromto{\cardfont{b}}{\cardfont{a}})}$
-به $\funfromto{\cardfont{b} \times \cardfont{c}}{\cardfont{a}}$ است.
+تناظر دوسویی
+$\funfromto{\cardfont{c}}{(\funfromto{\cardfont{b}}{\cardfont{a}})}
+\to \funfromto{\cardfont{b} \cardtimes \cardfont{c}}{\cardfont{a}}$ است.
 \end{proof}
 
 آنچه \emph{می‌خواهیم}، راهی آسان برای محاسبه‌ی
@@ -74,13 +74,13 @@ $\cardexpo{\cardfont{a}}{\cardfont{b}}$ چه بگوییم. البته اگر
 $\cardfont{b}$ \emph{متناهی} باشد، می‌دانیم چه باید کرد.
 
 \begin{prop}
-اگر $\cardfont{a}$ نامتناهی و $0<n<\omega$ باشد، آنگاه
+اگر $\cardfont{a}$ نامتناهی و $n \in \omega$ باشد، آنگاه
 $\cardexpo{\cardfont{a}}{n} = \cardfont{a}$ برقرار است.
 \end{prop}
 
 \begin{proof}
 $\cardexpo{\cardfont{a}}{n} = \cardfont{a} \cardtimes \cardfont{a}
-\cardtimes \ldots \cardtimes \cardfont{a} = \cardfont{a}$، این تساوی با استقرا روی توانِ مثبت و به کمک
+\cardtimes \ldots \cardtimes \cardfont{a} = \cardfont{a}$، بنا بر
 \olref[simp]{cardplustimesmax} برقرار است.
 \end{proof}
 \noindent

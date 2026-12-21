@@ -8,16 +8,15 @@
 
 \olfileid[fa]{nml}{tab}{rul}
 
-\olsection{قواعد برای~\Log{K}}
+\olsection{قواعد برای~\Ax{K}}
 
 قواعد رابط‌های گزاره‌ای معمول همان قواعد تابلوهای علامت‌دار
 گزاره‌ای معمول‌اند، تنها با افزودن پیشوندها. در هر مورد، قاعده‌ای که بر
 فرمول علامت‌دار~$\sFmla{S}{!A}[\sigma]$ اعمال می‌شود،
 فرمول‌های تازه‌ای تولید می‌کند که آن‌ها نیز پیشوندِ~$\sigma$ را
-دارند. قاعده فقط مجاز است این فرمول‌ها را در همان پیشوند تولید کند؛
-این ادعا به پیشوند یا جهان دیگری تسری ندارد. این امر باید از نظر شهودی
+دارند. این امر باید از نظر شهودی
 روشن باشد: برای نمونه، اگر~$!A \land !B$ در (جهان موسوم به)
-$\sigma$ صادق باشد، آنگاه~$!A$ و~$!B$ در~$\sigma$ صادق‌اند. قواعد
+$\sigma$ صادق باشد، آنگاه~$!A$ و~$!B$ در~$\sigma$ صادق‌اند (و نه در هیچ جهان دیگری). قواعد
 گزاره‌ای را در~\olref{tab:prop-rules} گرد می‌آوریم.
 
 \begin{table}
@@ -163,12 +162,12 @@ $n$ مجاز است به~$\True$ یا~$\False$ بودن علامت بستگی د
       \hline}{}
     \end{tabular}
   \end{center}
-  \caption{قواعد موجهاتی برای~\Log{K}.}
+  \caption{قواعد موجهاتی برای~\Ax{K}.}
   \ollabel{tab:rules-K}
 \end{table}
 
 الزامِ استفاده‌شده‌بودن پیشوند برای
-\iftag{prvBox}{$\TRule{\True}{\Box}$}{$\TRule{\False}{\Diamond}$}
+\iftag{prvBox}{\TRule{\True}{\Box}}{\TRule{\False}{\Diamond}}
 ضروری است؛ وگرنه مورد زیر را یک تابلوی بسته به شمار می‌آوردیم:
 \iftag{notprvBox,notprvDiamond}{%
   \iftag{prvBox}{%
@@ -198,7 +197,7 @@ $n$ مجاز است به~$\True$ یا~$\False$ بودن علامت بستگی د
             [\pFmla{\False}{\lnot\formula{A}}{1.1},
               just = {\TRule{\False}{\Diamond}[4]}
               [\pFmla{\True}{\formula{A}}{1.1},
-                  just ={\TRule{\False}{\lnot}[5]}, close]
+                  just ={\TRule{\True}{\lnot}[5]}, close]
             ]
           ]
         ]
@@ -218,16 +217,16 @@ $n$ مجاز است به~$\True$ یا~$\False$ بودن علامت بستگی د
 \end{oltableau}}
 
 اما داریم~$\Box \formula{A} \Entails/ \Diamond \formula{A}$؛ پس دستگاه
-اثبات ما صحیح نمی‌بود. همچنین، با انتخاب یک متغیر گزاره‌ای به جای فرمول،
+اثبات ما صحیح نمی‌بود. همچنین،
 داریم~$\Diamond \formula{A} \Entails/
 \Box \formula{A}$؛ اما بدون الزامِ تازه‌بودن پیشوند برای
-\iftag{prvBox}{$\TRule{\False}{\Box}$}{$\TRule{\True}{\Diamond}$}،
+\iftag{prvBox}{\TRule{\False}{\Box}}{\TRule{\True}{\Diamond}}،
 مورد زیر تابلویی بسته می‌بود: \iftag{notprvBox,notprvDiamond}{%
   \iftag{prvBox}{%
   \begin{oltableau}
     [\pFmla{\True}{\lnot\Box\lnot \formula{A}}{1}, just = \TAss
       [\pFmla{\False}{\Box \formula{A}}{1}, just = \TAss
-        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\False}{\Box}[2]}
+        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\True}{\Box}[2]}
           [\pFmla{\False}{\Box\lnot\formula{A}}{1},
             just ={\TRule{\True}{\lnot}[1]}
             [\pFmla{\False}{\lnot\formula{A}}{1.1},

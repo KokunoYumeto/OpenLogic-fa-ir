@@ -23,11 +23,11 @@ $\Struct{N}$ صادق است، آنگاه~$\Th{Q} \Proves !A$
 \begin{defn}
 \ollabel{defn:bd-quant}
 یک \emph{فرمول وجودی کراندار} فرمولی به صورت
-$\lexists[x][(x < t \land !A(x))]$ است، که در آن~$t$ ترمی است که متغیر این سور در آن ظاهر نمی‌شود؛
+$\lexists[x][(x < t \land !A(x))]$ است، که در آن~$t$ هر ترمی است؛
 آن را به‌طور قراردادی به صورت~$\bexists{x < t}{!A(x)}$ می‌نویسیم.
 %
 یک \emph{فرمول عمومی کراندار} فرمولی به صورت
-$\lforall[x][(x < t \lif !A(x))]$ است، که در آن~$t$ ترمی است که متغیر این سور در آن ظاهر نمی‌شود؛
+$\lforall[x][(x < t \lif !A(x))]$ است، که در آن~$t$ هر ترمی است؛
 آن را به‌طور قراردادی به صورت~$\bforall{x < t}{!A(x)}$ می‌نویسیم.
 \end{defn}
 
@@ -113,7 +113,7 @@ $n = \Value{t_1}{N}$ و~$m = \Value{t_2}{N}$.
 فرض کنید~$!A \ident t_1 = t_2$. بنا بر
 \olref{lem:q-proves-clterm-id}،
 $\Th{Q} \Proves \eq[t_1][\num n]$ و
-$\Th{Q} \Proves \eq[t_2][\num m]$.
+$\Th{Q} \Proves \eq[t_2][\num n]$.
 اگر~$n = m$، آنگاه~$\Th{Q} \Proves \eq[\num n][\num m]$ و بنابراین
 به سبب تعدی همانی~$\Th{Q} \Proves \eq[t_1][t_2]$.
 اگر~$n \neq m$، آنگاه~$\Th{Q} \Proves \eq/[\num n][\num m]$، و
@@ -129,7 +129,7 @@ $x < y \liff \lexists[z][\eq[z' + x][y]]$ برقرار است.
 \olref{lem:q-proves-clterm-id}،
 $\Th{Q} \Proves \eq[t_1][\num n]$ و
 $\Th{Q} \Proves \eq[t_2][\num m]$، و بنا بر بخش نخست این لم،
-$\Th{Q} \Proves \eq[{\num k}' + \num n][\num m]$.
+$\Th{Q} \Proves \eq[\num n + {\num k}'][\num m]$.
 از تعدی همانی نتیجه می‌شود
 $\Th{Q} \Proves \eq[{\num k}' + t_1][t_2]$؛ پس
 $\Th{Q} \Proves \lexists[z][\eq[z' + t_1][t_2]]$.
@@ -143,12 +143,12 @@ $\eq[z' + t_1][t_2]$. چون~$\Th{Q} \Proves \eq[t_1][\num n]$ و
 $\Th{Q} \Proves \eq[t_2][\num m]$، داریم
 $\eq[z' + \num n][\num m]$.
 %
-با استقرایی بیرونی روی~$m$ و با استفاده از~$!Q_5$ و اصل یک‌به‌یک‌بودن جانشین،
+با استقرایی بیرونی روی~$m$ و با استفاده از~$!Q_5$،
 $\eq[z' + \num{n - m}][\Obj 0]$.
-اگر~$m = n$، آنگاه~$\eq[z'][\Obj 0]$، که با~$!Q_2$ تناقض دارد.
+اگر~$m = n$، آنگاه~$\eq/[z'][\Obj 0]$، که با~$!Q_3$ تناقض دارد.
 اگر~$m < n$، آنگاه
 $\eq[(z' + \num{n - m - 1})'][\Obj 0]$، که باز هم بنا بر~$!Q_5$
-به دست می‌آید و با~$!Q_2$ تناقض دارد.
+به دست می‌آید و با~$!Q_3$ تناقض دارد.
 پس~$\Th{Q} \Proves \lnot(t_1 < t_2)$.
 \end{proof}
 

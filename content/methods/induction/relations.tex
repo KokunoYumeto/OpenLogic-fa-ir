@@ -35,7 +35,7 @@ $t \sqsubseteq t$ برقرار است. می‌توانیم این رابطه ر�
 $\mathrm{a} \sqsubseteq [\mathrm{b} \circ \mathrm{a}]$ برقرار است. زیرا بند (۲)
 می‌گوید $\mathrm{a} \sqsubseteq [\mathrm{b} \circ \mathrm{a}]$ برقرار است اگر و
 تنها اگر $\mathrm{a} = [\mathrm{b} \circ \mathrm{a}]$، یا
-$\mathrm{a} \sqsubseteq \mathrm b$، یا
+$\mathrm{a} \sqsubseteq b$، یا
 $\mathrm{a} \sqsubseteq \mathrm{a}$ برقرار باشد. دو مورد نخست کاذب‌اند:
 $\mathrm{a}$ آشکارا با $[\mathrm{b} \circ \mathrm{a}]$ یکسان نیست، و
 بنا بر (۱)، $\mathrm{a} \sqsubseteq \mathrm{b}$ برقرار است اگر و تنها اگر
@@ -47,8 +47,8 @@ $\mathrm{a} = \mathrm{a}$ برقرار باشد، که صادق است.
 نکرده‌ایم: هر ترم خوش‌ساخت~$t$ یا خود یک حرف است، یا ترم‌های خوش‌ساخت
 \emph{به‌طور یکتا تعیین‌شده‌ی} $s_1$ و $s_2$ وجود دارند به‌طوری‌که
 $t = [s_1 \circ s_2]$ برقرار است. «به‌طور یکتا تعیین‌شده» اینجا یعنی اگر
-$t = [s_1 \circ s_2]$ برقرار باشد، آنگاه $t$ نمی‌تواند \emph{همچنین} برابر
-$[r_1 \circ r_2]$ باشد درحالی‌که $s_1 \neq r_1$ یا $s_2 \neq r_2$ برقرار است.
+$t = [s_1 \circ s_2]$ برقرار باشد، نمی‌تواند \emph{همچنین}
+$= [r_1 \circ r_2]$ باشد درحالی‌که $s_1 \neq r_1$ یا $s_2 \neq r_2$ برقرار است.
 اگر چنین چیزی ممکن بود، بند~(۲) می‌توانست با خودش ناسازگار شود: با
 خواندن $t_2$ به‌صورت $[s_1 \circ s_2]$ شاید به
 $t_1 \sqsubseteq t_2$ برسیم، اما با خواندن $t_2$ به‌صورت
@@ -109,12 +109,9 @@ $\mathrm{b} \circ \mathrm{a} \circ \mathrm{b}$ است؟ اگر خوانش نخس
   پس فرض کنید برای ترم‌های خوش‌ساخت $s_1$، $s_2$، $r_1$ و $r_2$، هم
   $t = [s_1 \circ s_2]$ و هم $t = [r_1 \circ r_2]$ برقرار باشند. باید نشان دهیم که
   $s_1 = r_1$ و $s_2 = r_2$ برقرارند. نخست، $s_1$ و $r_1$ باید یکسان باشند،
-  زیرا هر دو از همان جای رشته، پس از کروشه‌ی نخست، آغاز می‌شوند؛
-  پس در غیر این صورت یکی بخش ابتداییِ سره‌ی ناتهیِ دیگری است. اما
+  زیرا در غیر این صورت یکی بخش ابتداییِ سره‌ی دیگری است. اما
   بنا بر \olref[sti]{prop:initial}، وقتی $s_1$ و~$r_1$ هر دو ترم
-  خوش‌ساخت باشند این امر ناممکن است: هر ترم خوش‌ساخت تعداد برابری
-  کروشه‌ی باز و بسته دارد، درحالی‌که آن بخش ابتدایی باید کروشه‌ی
-  بازِ بیشتری داشته باشد. اگر $s_1 = r_1$ برقرار باشد، آنگاه به‌روشنی
+  خوش‌ساخت باشند این امر ناممکن است. اگر $s_1 = r_1$ برقرار باشد، آنگاه به‌روشنی
   $s_2 = r_2$ نیز برقرار است.
 \end{proof}
 
@@ -136,10 +133,10 @@ $\mathrm{b} \circ \mathrm{a} \circ \mathrm{b}$ است؟ اگر خوانش نخس
 برای نمونه،
 \begin{align*}
   f([\mathrm{a} \circ \mathrm{b}])
-    &= \max(f(\mathrm{a}),f(\mathrm{b})) + 1 \\
+    &= \max(f(\mathrm{a}),f(\mathrm{b})) + 1 = \\
     &= \max(0, 0) + 1 = 1, \text{ و}\\
   f([[\mathrm{a} \circ \mathrm{b}] \circ \mathrm{c}])
-    &= \max(f([\mathrm{a} \circ \mathrm{b}]), f(\mathrm{c})) + 1 \\
+    &= \max(f([\mathrm{a} \circ \mathrm{b}]), f(\mathrm{c})) + 1 = \\
     &= \max(1,0) + 1 = 2.
 \end{align*}
 
@@ -163,17 +160,17 @@ $\mathrm{a} \circ \mathrm{b} \circ \mathrm{c} \circ \mathrm{d}$ را
   s_1 & = \mathrm{a} \text{ و } &
   s_2 & = \mathrm{b} \circ \mathrm{c} \circ \mathrm{d},
 \intertext{یا به‌صورت $r_1 \circ r_2$ که در آن}
-  r_1 & = \mathrm{a} \circ \mathrm b \text{ و } &
+  r_1 & = \mathrm{a} \circ \mathrm{b} \text{ و } &
   r_2 &= \mathrm{c} \circ \mathrm{d}.
 \end{align*}
 با محاسبه‌ی $g$ بر پایه‌ی خوانش نخست به نتیجه‌ی زیر می‌رسیم:
 \begin{align*}
   g(s_1 \circ s_2)
-    &= \max(g(\mathrm{a}), g(\mathrm{b} \circ \mathrm{c} \circ \mathrm{d})) + 1\\
+    &= \max(g(\mathrm{a}), g(\mathrm{b} \circ \mathrm{c} \circ \mathrm{d})) + 1 =\\
     &= \max(0,2) + 1 = 3
   \intertext{درحالی‌که بر پایه‌ی خوانش دیگر داریم}
   g(r_1 \circ r_2)
-    &= \max(g(\mathrm{a} \circ \mathrm{b}), g(\mathrm{c} \circ \mathrm{d})) + 1\\
+    &= \max(g(\mathrm{a} \circ \mathrm{b}), g(\mathrm{c} \circ \mathrm{d})) + 1 =\\
     &= \max(1,1) + 1 = 2.
 \end{align*}
 اما یک تابع باید همیشه مقداری یکتا بدهد؛ پس «تعریف» ما از~$g$ اصلاً

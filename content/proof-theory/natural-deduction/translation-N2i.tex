@@ -12,10 +12,10 @@
 
 \begin{prop}\ollabel{prop:N2-to-G2}
 اگر $\Log{N2c}\ (\Log{N2i})\Proves\Gamma\Sequent !A$، آنگاه
-$\Log{G2c}\ (\Log{G2i})+\Cut\Proves\Gamma'\Sequent\Delta$، که در آن
+$\Log{G2c}\ (\Log{N2i})+\Cut\Proves\Gamma'\Sequent\Delta$، که در آن
 $\Gamma'$ چندمجموعه‌ی فرمول‌هایی است که با حذف برچسب‌ها از
-$\Gamma$ حاصل می‌شود؛ و اگر $!A\not\ident\lfalse$،
-$\Delta=\{!A\}$، و اگر $!A\ident\lfalse$، $\Delta=\emptyset$ است.
+$\Gamma$ حاصل می‌شود؛ و اگر $!A$ برابر~$\lfalse$ نباشد
+$\Delta=\{!A\}$، و اگر باشد $\Delta=\emptyset$ است.
 \end{prop}
 
 \begin{proof}
@@ -37,12 +37,10 @@ $\lfalse\Sequent\ $ است.
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  اگر $!C\not\ident\lfalse$، فرض استقرا برهانی مانند~$\pi_1$ برای
-  $!B,\Gamma'\Sequent !C$ می‌دهد و با اعمال~\RightR{\lif}، $\pi$ را
-  به دست می‌آوریم. اگر $!C\ident\lfalse$، فرض استقرا برهانی برای
-  $!B,\Gamma'\Sequent\ $ می‌دهد؛ نخست با \RightR{\Weakening}
-  ~$\lfalse$ را به تالی می‌افزاییم و سپس \RightR{\lif} را اعمال
-  می‌کنیم.
+  فرض استقرا برهانی مانند~$\pi_1$ برای
+  $!B,\Gamma'\Sequent !C$ (یا اگر $!C\ident\lfalse$ باشد، برای $!B,\Gamma'\Sequent\ $) می‌دهد
+  که از آن با اعمال~\RightR{\lif} (و در حالت $!C\ident\lfalse$ پس از اعمال \RightR{\Weakening})، $\pi$ را
+  به دست می‌آوریم.
 
   \item اگر $R$ برابر \Intro{\lif} باشد، اما $x:!B$ در بافت مقدمه
   حضور نداشته باشد، $\delta$ چنین پایان می‌یابد:
@@ -54,11 +52,9 @@ $\lfalse\Sequent\ $ است.
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  فرض استقرا برهانی مانند~$\pi_1$ برای $\Gamma'\Sequent !C$،
-  یا اگر $!C\ident\lfalse$ باشد، برای $\Gamma'\Sequent\ $ ارائه می‌کند. با
-  \LeftR{\Weakening} فرمول~$!B$ را به مقدم می‌افزاییم؛ در حالت دوم
-  سپس با \RightR{\Weakening}، $\lfalse$ را نیز به تالی می‌افزاییم؛ و
-  سرانجام \RightR{\lif} را اعمال می‌کنیم.
+  فرض استقرا برهانی مانند~$\pi_1$ برای $\Gamma'\Sequent !C$ ارائه می‌کند
+  که از آن با اعمال \LeftR{\Weakening} با~$!B$ و سپس~\RightR{\lif}،
+  $\pi$ را به دست می‌آوریم.
 
   \item اگر $R$ برابر \Elim{\lif} باشد، $\delta$ چنین پایان می‌یابد:
   \[
@@ -72,11 +68,9 @@ $\lfalse\Sequent\ $ است.
   \BinaryInf$\Gamma_1, \Gamma_2 \fCenter !A$
   \DisplayProof
   \]
-  که در آن بافت~$\Gamma$ از پیوستن $\Gamma_1$ و~$\Gamma_2$ حاصل
-  می‌شود. فرض استقرا برهان~$\pi_1$ برای
+  که در آن $\Gamma = \Gamma_1 \cup \Gamma_2$ است. فرض استقرا برهان~$\pi_1$ برای
   $\Gamma_1'\Sequent !B\lif !A$ و~$\pi_2$ برای
-  $\Gamma_2'\Sequent !B$ می‌دهد. اگر $!A$ و~$!B$ هیچ‌کدام
-  $\lfalse$ نباشند، برهان~$\pi$ را چنین به دست می‌آوریم:
+  $\Gamma_2'\Sequent !B$ می‌دهد. برهان~$\pi$ را چنین به دست می‌آوریم:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -91,21 +85,17 @@ $\lfalse\Sequent\ $ است.
   \BinaryInf$\Gamma_1', \Gamma_2' \fCenter !A$
   \DisplayProof
   \]
-  اگر $!B\ident\lfalse$، فرض استقرا بر~$\delta_2$ برهانی برای
-  $\Gamma_2'\Sequent\ $ می‌دهد؛ پیش از \LeftR{\lif} با
-  \RightR{\Weakening}، $\lfalse$ را به تالی می‌افزاییم. اگر
-  $!A\ident\lfalse$، مقدمه‌ی راست \LeftR{\lif} را اصل موضوع
-  $\lfalse\Sequent\ $ می‌گیریم؛ در نتیجه \LeftR{\lif} و سپس \Cut{}
-  تالی را تهی نگه می‌دارند. اگر هر دو همان~$\lfalse$ باشند، هر دو
-  اصلاح را هم‌زمان انجام می‌دهیم.
-
-  چندمجموعه‌ی حاصل از پیوستن $\Gamma_1'$ و~$\Gamma_2'$ ممکن است با
-  $\Gamma'$ یکسان نباشد. برای نمونه، اگر هر دو $\Gamma_1$ و
-  ~$\Gamma_2$ شامل $x:!C$ باشند، چندمجموعه‌ی پیوسته دو نسخه از~$!C$
-  دارد، اما بافت پیوسته‌ی برچسب‌دار فقط یک نسخه دارد. این تفاوت را با
+  چندمجموعه‌ی $\Gamma_1'\cup\Gamma_2'$ ممکن است با
+  $\Gamma'=(\Gamma_1\cup\Gamma_2)'$ یکسان نباشد: برای نمونه، اگر هر دو $\Gamma_1$ و
+  ~$\Gamma_2$ شامل $x:!C$ باشند، $\Gamma_1'\cup\Gamma_2'$ دو نسخه از~$!C$
+  دارد، اما $(\Gamma_1\cup\Gamma_2)'$ فقط یک نسخه دارد. این تفاوت را با
   افزودن استنتاج‌های مناسب \LeftR{\Contraction} برطرف می‌کنیم.
 
-  \item اگر $R$ برابر \FalseCl{} باشد و فرضی را رفع کند، $\delta$ چنین پایان می‌یابد:
+  در صورتی که $!A\ident\lfalse$ باشد، فرض استقرا بر~$\delta_2$ برهانی برای
+  $\Gamma_2'\Sequent\ $ می‌دهد که از آن می‌توانیم با افزودن استنتاج‌های مناسب
+  \LeftR{\Weakening} و یک \RightR{\Weakening} با~$!A$، برهان~$\pi$ را به دست آوریم.
+
+  \item اگر $R$ برابر \FalseCl{} باشد، $\delta$ چنین پایان می‌یابد:
   \[
   \AxiomC{}
   \RightLabel{$\delta_1$}
@@ -123,24 +113,16 @@ $\lfalse\Sequent\ $ است.
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma' \fCenter $
+  \Deduce$x: \lnot !A, \Gamma' \fCenter $
   \RightLabel{\Cut}
   \BinaryInf$\Gamma' \fCenter !A$
   \DisplayProof
   \]
-  اگر~$!A\ident\lfalse$ باشد، نتیجه‌ی این برهان را با اصل موضوع
-  $\lfalse\Sequent\ $ برش می‌دهیم تا تالی تهی شود. اگر
-  \FalseCl{} هیچ فرضی را رفع نکند، فرض استقرا مستقیماً برهانی برای
-  $\Gamma'\Sequent\ $ می‌دهد؛ در صورت نیاز با تضعیف راست
-  به~$!A$ می‌رسیم.
 \end{enumerate}
-حالت‌های باقی‌مانده مشابه‌اند. در~\Log{G2}، چندمجموعه‌ها را با حفظ
-چندگانگی می‌پیوندیم؛ سپس تکرارهای ناشی از برچسب‌های مشترک را با
-انقباض حذف می‌کنیم تا با حذف برچسب‌ها از اجتماعِ بافت‌های~\Log{N2}
-مطابقت یابند. فقط ترجمه‌ی \FalseCl{} به
+توجه کنید فقط ترجمه‌ی \FalseCl{} به
 برهانی مانند~$\pi$ با بیش از یک فرمول در تالی می‌انجامد. بنابراین
 ترجمه‌ی یک برهان در~\Log{N2i}، برهانی در
-$\Log{G2i}+\Cut$ است.
+\Log{G2i} است.
 \end{proof}
 
 \end{document}

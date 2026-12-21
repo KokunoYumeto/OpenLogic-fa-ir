@@ -91,8 +91,8 @@ $g(n) \neq g(m)$.
   $g(n+1) = \Value{\num{n+1}}{M}$. اما $\num{n+1}$ همان ترم
   $\num{n}'$ است، پس
   $\Value{\num{n+1}}{M} = \Value{\num{n}'}{M}$. بنا بر تعریف تابع
-  ارزش، این عبارت برابر است با
-  $\Assign{\prime}{M}(\Value{\num{n}}{M})$. چون
+  ارزش، این عبارت
+  $= \Assign{\prime}{M}(\Value{\num{n}}{M})$ است. چون
   $\Value{\num{n}}{M} = g(n)$، نتیجه می‌گیریم
   $g(\Assign{\prime}{N}(n)) = \Assign{\prime}{M}(g(n))$.
 \item {\emergencystretch=2em\relax
@@ -101,8 +101,8 @@ $g(n) \neq g(m)$.
   $g(n+m) = \Value{\num{n+m}}{M}$. اما
   $\Th{Q} \Proves \num{n+m} = (\num{n} + \num{m})$، پس
   $\Value{\num{n+m}}{M} = \Value{\num{n}+\num{m}}{M}$. بنا بر
-  تعریف تابع ارزش، این عبارت برابر است با
-  $\Assign{+}{M}(\Value{\num{n}}{M},\Value{\num{m}}{M})$. چون
+  تعریف تابع ارزش، این عبارت
+  $= \Assign{+}{M}(\Value{\num{n}}{M},\Value{\num{m}}{M})$ است. چون
   $\Value{\num{n}}{M} = g(n)$ و $\Value{\num{m}}{M} = g(m)$، داریم
   $g(\Assign{+}{N}(n, m)) = \Assign{+}{M}(g(n), g(m))$.\par}
 \item $g(\Assign{\times}{N}(n, m)) =
@@ -175,9 +175,9 @@ $\Assign{\prime}{M}$ باشند. برد~$s$ نمی‌تواند شامل~$z$ ب�
 صادق کند. تابع~$s$ باید یک‌به‌یک باشد، زیرا تابع جانشین
 $\Assign{\prime}{N}$ در~$\Struct{N}$ چنین است و یک‌به‌یک‌بودن
 $\Assign{\prime}{N}$ با جمله‌ای صادق در~$\Struct{N}$ بیان
-می‌شود. همچنین باید روی~$M \setminus \{z\}$ پوشا باشد، زیرا
+می‌شود. همچنین باید پوشا باشد، زیرا
 در غیر این صورت عضوی مانند $x \in M \setminus \{z\}$ وجود داشت که در
-برد~$s$ نبود؛ یعنی جمله‌ی
+دامنه‌ی~$s$ نبود؛ یعنی جمله‌ی
 $\lforall[x][(\eq[x][\Obj 0] \lor \lexists[y][\eq[y'][x]])]$ در
 $\Struct{M}$ کاذب می‌شد، حال‌آنکه در~$\Struct{N}$ صادق است.
 \end{explain}

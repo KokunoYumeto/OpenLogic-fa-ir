@@ -50,28 +50,25 @@ $\Gamma \cup \{\lnot !A\}$ ناسازگار باشد.
 \end{prop}
 
 \begin{proof}
-نخست فرض کنید $\Gamma \Proves !A$ برقرار باشد؛ یعنی زیرمجموعه‌ی متناهی
-$\Gamma_0 \subseteq \Gamma$ و اشتقاق~$\pi_0$ برای
-$\Gamma_0 \Sequent !A$ وجود دارند. با افزودن قاعده‌ی
+نخست فرض کنید $\Gamma \Proves !A$ برقرار باشد؛ یعنی
+اشتقاق~$\pi_0$ برای $\Gamma \Sequent !A$ وجود دارد. با افزودن قاعده‌ی
 $\LeftR{\lnot}$، اشتقاقی برای
-~$\lnot !A, \Gamma_0 \Sequent \quad$ به دست می‌آوریم؛ یعنی
+~$\lnot !A, \Gamma \Sequent \quad$ به دست می‌آوریم؛ یعنی
 $\Gamma \cup \{\lnot !A\}$ ناسازگار است.
 
-اگر $\Gamma \cup \{\lnot !A\}$ ناسازگار باشد، می‌توان زیرمجموعه‌ی متناهی
-$\Gamma_0 \subseteq \Gamma$ و اشتقاق~$\pi_1$ را چنان یافت که
-این اشتقاق برای $\lnot !A, \Gamma_0 \Sequent \quad$ باشد. عبارت زیر
-اشتقاقی برای $\Gamma_0 \Sequent !A$ است:
+اگر $\Gamma \cup \{\lnot !A\}$ ناسازگار باشد، اشتقاق~$\pi_1$ برای
+$\lnot !A, \Gamma \Sequent \quad$ وجود دارد. عبارت زیر
+اشتقاقی برای $\Gamma \Sequent !A$ است:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma_0 \fCenter$
+  \Deduce$\lnot !A, \Gamma \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma_0 \fCenter !A$
+  \BinaryInf$\Gamma \fCenter !A$
 \end{prooftree}
-پس $\Gamma \Proves !A$ برقرار است.
 \end{proof}
 
 \begin{prob}

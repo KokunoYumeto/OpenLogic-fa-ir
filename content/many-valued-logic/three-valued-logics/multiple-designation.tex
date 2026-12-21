@@ -19,7 +19,7 @@ $V^+ = \{\True, \Undef\}$ در ماتریس، منطقی به دست می‌آی
 \begin{defn}
 \emph{منطق پارادوکس}~$\LogLP$ با ماتریس زیر تعریف می‌شود:
 \begin{enumerate}
-  \item قطعه‌ی بدون ثابتِ زبان گزاره‌ای استاندارد~$\Lang L_0$ با~$\lnot$، $\land$،
+  \item زبان گزاره‌ای استاندارد~$\Lang L_0$ با~$\lnot$، $\land$،
   $\lor$ و~$\lif$.
   \item مجموعه‌ی ارزش‌های صدق~$V = \{\True, \Undef, \False\}$.
   \item $\True$ و~$\Undef$ ممتازند؛ یعنی~$V^+ = \{\True, \Undef\}$.
@@ -30,8 +30,8 @@ $V^+ = \{\True, \Undef\}$ در ماتریس، منطقی به دست می‌آی
 \begin{defn}
 \emph{منطق بی‌معنایی} هالدن (Halldén)~$\LogHal$ با ماتریس زیر تعریف می‌شود:
 \begin{enumerate}
-  \item قطعه‌ی بدون ثابتِ زبان گزاره‌ای استاندارد~$\Lang L_0$ با~$\lnot$، $\land$،
-  $\lor$، $\lif$ و رابط یک‌موضعی~$+$.
+  \item زبان گزاره‌ای استاندارد~$\Lang L_0$ با~$\lnot$، $\land$،
+  $\lor$، $\lif$ و رابط~$1$-موضعی~$+$.
   \item مجموعه‌ی ارزش‌های صدق~$V = \{\True, \Undef, \False\}$.
   \item $\True$ و~$\Undef$ ممتازند؛ یعنی~$V^+ = \{\True, \Undef\}$.
   \item تابع‌های صدق همان تابع‌های منطق ضعیف کلینی‌اند، به اضافه‌ی عملگر
@@ -49,9 +49,7 @@ $V^+ = \{\True, \Undef\}$ در ماتریس، منطقی به دست می‌آی
 \end{defn}
 
 برخلاف منطق‌های کلینی که جدول‌های صدق مشترکی با آن‌ها دارند، این منطق‌ها
-\emph{دارای} فرمول همیشه‌درست‌اند. در مقایسه با منطق کلاسیک، قطعه‌ی
-مشترکِ بدون ثابت با همان چهار رابط را در نظر می‌گیریم؛ عملگر اضافیِ
-هالدن در این مقایسه وارد نمی‌شود.
+\emph{دارای} فرمول همیشه‌درست‌اند.
 
 \begin{prop}\ollabel{prop:LP-taut-CL} فرمول‌های همیشه‌درستِ~$\LogLP$ همان
   فرمول‌های همیشه‌درستِ منطق گزاره‌ای کلاسیک‌اند.
@@ -62,14 +60,14 @@ $V^+ = \{\True, \Undef\}$ در ماتریس، منطقی به دست می‌آی
   آنگاه~$\Entails[\LogCL] !A$. برای نشان دادن جهت عکس، ثابت می‌کنیم اگر
   ارزش‌گذاری‌ای مانند
   $\pAssign v\colon \PVar \to \{\False, \True, \Undef\}$ وجود داشته
-  باشد که~$\pValue v[\LogKs](!A) = \False$، آنگاه~ارزش‌گذاری‌ای مانند
+  باشد که~$\pValue v(!A)[\LogKs] = \False$، آنگاه~ارزش‌گذاری‌ای مانند
   $\pAssign {v'}\colon \PVar \to \{\False, \True\}$ وجود دارد که
-  $\pValue {v'}[\LogCL](!A) = \False$. این ادعا نتیجه را برای~$\LogLP$
+  $\pValue {v'}(!A)[\LogCL] = \False$. این ادعا نتیجه را برای~$\LogLP$
   ثابت می‌کند، زیرا~$\LogKs$ و~$\LogLP$ تابع‌های صدق مشخصه‌ی یکسان دارند و
   $\False$ تنها ارزش صدق ناممتاز~$\LogLP$ است؛ همین تنها تفاوت~$\LogLP$
   و~$\LogKs$ است. پس اگر~$\Entails/[\LogLP] !A$، برای~ارزش‌گذاری‌ای
   مانند~$\pAssign v$ داریم
-  $\pValue v[\LogLP](!A) = \pValue v[\LogKs](!A) = \False$. بنا بر
+  $\pValue v(!A)[\LogLP] = \pValue v[\LogKs](!A) = \False$. بنا بر
   ادعایی که ثابت می‌کنیم، $\pValue{v'}[\LogCL](!A) = \False$؛ یعنی
   $\Entails/[\LogCL] !A$.
   
@@ -82,52 +80,46 @@ $V^+ = \{\True, \Undef\}$ در ماتریس، منطقی به دست می‌آی
   \end{cases}
   \]
   اکنون با استقرا بر~$!A$ نشان می‌دهیم که (الف) اگر
-  $\pValue v[\LogKs](!A) = \False$، آنگاه
-  $\pValue {v'}[\LogCL](!A) = \False$؛ و (ب) اگر
-  $\pValue v[\LogKs](!A) = \True$، آنگاه
-  $\pValue {v'}[\LogCL](!A) = \True$.
+  $\pValue v(!A)[\LogKs] = \False$، آنگاه
+  $\pValue {v'}(!A)[\LogCL] = \False$؛ و (ب) اگر
+  $\pValue v(!A)[\LogKs] = \True$، آنگاه
+  $\pValue {v'}(!A)[\LogCL] = \True$.
   \begin{enumerate}
     \item پایه‌ی استقرا: $!A \ident p$. بنا بر
-    \olref[syn][val]{defn:pValue}، اگر
-    $\pValue v[\LogKs](!A) = \False$، آنگاه
-    $\pAssign v(p) = \False$ و از تعریف~$v'$ داریم
-    $\pValue {v'}[\LogCL](!A) = \False$. همچنین اگر
-    $\pValue v[\LogKs](!A) = \True$، آنگاه
-    $\pAssign v(p) = \True$ و از تعریف~$v'$ داریم
-    $\pValue {v'}[\LogCL](!A) = \True$. پس هر دو بند (الف) و (ب)
-    برقرارند.
+    \olref[syn][val]{defn:pValue}، $\pValue v(!A)[\LogKs] = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$،
+    که هر دو بند (الف) و~(ب) را نتیجه می‌دهد.
     
     برای گام استقرا، حالت‌های زیر را در نظر می‌گیریم:
     \item $!A \ident \lnot !B$.
     \begin{enumerate}
-      \item فرض کنید~$\pValue v[\LogKs](\lnot!B) = \False$. بنا بر
+      \item فرض کنید~$\pValue v(\lnot!B)[\LogKs] = \False$. بنا بر
       تعریف~$\tf{\lnot}[\LogKs]$،
-      $\pValue v[\LogKs](!B) = \True$. بنا بر فرض استقرا، بند~(ب)،
-      $\pValue {v'}[\LogCL](!B) = \True$؛ پس
-      $\pValue {v'}[\LogCL](\lnot !B) = \False$.
-      \item فرض کنید~$\pValue v[\LogKs](\lnot!B) = \True$. بنا بر
+      $\pValue v(!B)[\LogKs] = \True$. بنا بر فرض استقرا، بند~(ب)،
+      $\pValue {v'}(!B)[\LogCL] = \True$؛ پس
+      $\pValue {v'}(\lnot !B)[\LogCL] = \False$.
+      \item فرض کنید~$\pValue v(\lnot!B)[\LogKs] = \True$. بنا بر
       تعریف~$\tf{\lnot}[\LogKs]$،
-      $\pValue v[\LogKs](!B) = \False$. بنا بر فرض استقرا، بند~(الف)،
-      $\pValue {v'}[\LogCL](!B) = \False$؛ پس
-      $\pValue {v'}[\LogCL](\lnot !B) = \True$.
+      $\pValue v(!B)[\LogKs] = \False$. بنا بر فرض استقرا، بند~(الف)،
+      $\pValue {v'}(!B)[\LogCL] = \False$؛ پس
+      $\pValue {v'}(\lnot !B)[\LogCL] = \True$.
     \end{enumerate}
 
     \item $!A \ident (!B \land !C)$.
     \begin{enumerate}
-      \item فرض کنید~$\pValue v[\LogKs](!B \land !C) = \False$. بنا بر
+      \item فرض کنید~$\pValue v(!B \land !C)[\LogKs] = \False$. بنا بر
       تعریف~$\tf{\land}[\LogKs]$، یا
-      $\pValue v[\LogKs](!B) = \False$، یا
-      $\pValue v[\LogKs](!C) = \False$. بنا بر فرض استقرا، بند~(الف)،
-      یا~$\pValue {v'}[\LogCL](!B) = \False$، یا
-      $\pValue {v'}[\LogCL](!C) = \False$؛ پس
-      $\pValue {v'}[\LogCL](!B \land !C) = \False$.
-      \item فرض کنید~$\pValue v[\LogKs](!B \land !C) = \True$. بنا بر
+      $\pValue v(!B)[\LogKs] = \False$، یا
+      $\pValue v(!B)[\LogKs] = \False$. بنا بر فرض استقرا، بند~(الف)،
+      یا~$\pValue {v'}(!B)[\LogCL] = \False$، یا
+      $\pValue {v'}(!C)[\LogCL] = \False$؛ پس
+      $\pValue {v'}(!B \land !C)[\LogCL] = \False$.
+      \item فرض کنید~$\pValue v(!B \land !C)[\LogKs] = \True$. بنا بر
       تعریف~$\tf{\land}[\LogKs]$،
-      $\pValue v[\LogKs](!B) = \True$ و
-      $\pValue v[\LogKs](!C) = \True$. بنا بر فرض استقرا، بند~(ب)،
-      $\pValue {v'}[\LogCL](!B) = \True$ و
-      $\pValue {v'}[\LogCL](!C) = \True$؛ پس
-      $\pValue {v'}[\LogCL](!B \land !C) = \True$.
+      $\pValue v(!B)[\LogKs] = \True$ و
+      $\pValue v(!B)[\LogKs] = \True$. بنا بر فرض استقرا، بند~(ب)،
+      $\pValue {v'}(!B)[\LogCL] = \True$ و
+      $\pValue {v'}(!C)[\LogCL] = \True$؛ پس
+      $\pValue {v'}(!B \land !C)[\LogCL] = \True$.
     \end{enumerate}
   \end{enumerate}
 
@@ -168,9 +160,7 @@ $\lnot !A, !A \Entails !B$ به طور کلی برقرار نیست. (این ا�
   \end{enumerate}
 \end{prob}
 
-اگر~$\Undef$ را در~$\LogLuk[3]$ ممتاز کنیم چه می‌شود؟ این تغییر نیز
-منطقی جدید می‌دهد، اما برای به دست آوردن منطق بعدی، علاوه بر این تغییر
-باید جدول رابط شرطی را نیز عوض کنیم.
+اگر~$\Undef$ را در~$\LogLuk[3]$ ممتاز کنیم چه می‌شود؟
 
 \begin{defn}
   \emph{آر مینگل سه‌ارزشی} (R-Mingle)~$\LogRM[3]$ با ماتریس زیر تعریف می‌شود:
@@ -179,18 +169,7 @@ $\lnot !A, !A \Entails !B$ به طور کلی برقرار نیست. (این ا�
     $\land$، $\lor$ و~$\lif$.
     \item مجموعه‌ی ارزش‌های صدق~$V = \{\True, \Undef, \False\}$.
     \item $\True$ و~$\Undef$ ممتازند؛ یعنی~$V^+ = \{\True, \Undef\}$.
-    \item تابع صدقِ رابط شرطی چنین است:
-    \[
-    \begin{array}{c|ccc}
-      \tf{\lif} & \True & \Undef & \False\\
-      \hline
-      \True & \True & \False & \False\\
-      \Undef & \True & \Undef & \False\\
-      \False & \True & \True & \True
-    \end{array}
-    \]
-    دیگر تابع‌های صدق همان تابع‌های منطق لوکاشیویچ، یعنی~$\LogLuk[3]$،
-    هستند و برای ثابت کذب نیز داریم~$\tf{\lfalse} = \False$.
+    \item تابع‌های صدق همان تابع‌های منطق لوکاشیویچ، یعنی~$\LogLuk[3]$، هستند.
   \end{enumerate}
 \end{defn}
 
@@ -211,7 +190,7 @@ $\lnot !A, !A \Entails !B$ به طور کلی برقرار نیست. (این ا�
 
 \begin{prop}\ollabel{prop:gl-udes}
   ماتریسی با~$V = \{\False, \Undef,\True\}$،
-  $V^+=\{\True, \Undef\}$ و تابع‌های صدق منطق سه‌ارزشی گودل، منطق کلاسیک
+  $V^+=\{\True, \Undef\}$ و تابع‌های صدق منطق~$3$-ارزشی گودل، منطق کلاسیک
   را تعریف می‌کند.
 \end{prop}
 
@@ -226,10 +205,10 @@ $\lnot !A, !A \Entails !B$ به طور کلی برقرار نیست. (این ا�
   $\Gamma \Entails/[\Log L] !B$، آنگاه~$\Gamma \Entails/[\LogCL] !B$.
   از ایده‌های~\olref[mvl][thr][mul]{prop:LP-taut-CL} استفاده کنید، با
   این تفاوت که به جای اثبات خاصیت‌های~(الف) و~(ب)، نشان دهید
-  $\pValue v[\LogGod](!A) = \False$ اگر و تنها اگر
-  $\pValue {v'}[\LogCL](!A) = \False$؛ و در نتیجه
-  $\pValue v[\LogGod](!A) \in \{\True,\Undef\}$ اگر و تنها اگر
-  $\pValue {v'}[\LogCL](!A) = \True$. توضیح دهید چرا این نتیجه گزاره
+  $\pValue v(!A)[\LogGod] = \False$ اگر و تنها اگر
+  $\pValue {v'}(!A)[\LogCL] = \False$؛ و در نتیجه
+  $\pValue v(!A)[\LogGod] \in \{\True,\Undef\}$ اگر و تنها اگر
+  $\pValue {v'}(!A)[\LogCL] = \True$. توضیح دهید چرا این نتیجه گزاره
   را ثابت می‌کند.
 \end{prob}
 

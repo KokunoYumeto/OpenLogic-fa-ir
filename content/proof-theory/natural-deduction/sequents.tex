@@ -10,7 +10,7 @@
 
 \olsection{استنتاج طبیعی با سکوئنت‌ها: \Log{N2c} و~\Log{N2i}}
 
-برهان~$\delta$ در \Log{N1c} یا \Log{N1i} نشان می‌دهد که
+برهان~$\delta$ در \Log{G1c} یا \Log{G1i} نشان می‌دهد که
 فرمول پایانی آن، یعنی~$!A$، از فرض‌های بازش به دست می‌آید. اگر
 $\Gamma$ مجموعه‌ی فرمول‌های~$!B$ باشد که $!B^x$ به‌عنوان فرض باز
 در~$\delta$ ظاهر می‌شود، می‌توانیم این را به صورت
@@ -37,11 +37,10 @@ $\delta\Proves\Gamma\Sequent !A$ بنویسیم. این نشان می‌دهد �
 \subfile{rules-N2}
 
 چون باید، همانند \Log{N1c} و \Log{N1i}، اجازه دهیم قواعد
-\Intro{\lif}، \Intro{\lnot}، \Elim{\lor}، \Elim{\lexists} و
-\FalseCl{} بتوانند
+\Intro{\lif}، \Intro{\lnot}، \Elim{\lor} و \Elim{\lexists} بتوانند
 فرضی را رفع کنند اما ملزم به آن نباشند، کاربردهای قواعد متناظر در
 \Log{N2c} و~\Log{N2i} را حتی هنگامی درست می‌دانیم که فرمول‌های
-بافتی متناظر~$!A$، $!B$، $!A(a)$ و~$\lnot !A$ در بافت مقدمه‌ی مربوط حضور نداشته
+بافتی متناظر~$!A$، $!B$ و~$!A(a)$ در بافت مقدمه‌ی مربوط حضور نداشته
 باشند.
 
 \begin{prop}
@@ -59,7 +58,7 @@ $\Gamma\Sequent !A$ وجود دارد که در آن $\Gamma$ مجموعه‌ی 
   اگر $n>0$، حالت‌ها را برحسب آخرین استنتاج~$\delta$ جدا می‌کنیم. فقط
   یک حالت را بررسی می‌کنیم و بقیه را به‌عنوان مسئله واگذار می‌کنیم.
 
-  فرض کنید آخرین استنتاج \Intro{\lif} باشد. آنگاه $\delta$ چنین پایان
+  فرض کنید آخرین استنتاج $\Intro{\lif}$ باشد. آنگاه $\delta$ چنین پایان
   می‌یابد:
   \[
   \AxiomC{$\Discharge{!B}{x}$}
@@ -113,7 +112,7 @@ $\Gamma\Sequent !A$ باشد، آنگاه در \Log{N1c} یا به‌ترتیب 
   فرض~$!A^x$ است.
 
   اگر $n>0$، حالت‌ها را برحسب آخرین استنتاج~$\delta$ جدا می‌کنیم. برای
-  نمونه، اگر آن استنتاج \Intro{\lif} باشد، $\delta$ به یکی از دو شکل
+  نمونه، اگر آن استنتاج~$\Intro{\lif}$ باشد، $\delta$ به یکی از دو شکل
   زیر پایان می‌یابد:
   \[
   \bottomAlignProof
@@ -132,14 +131,14 @@ $\Gamma\Sequent !A$ باشد، آنگاه در \Log{N1c} یا به‌ترتیب 
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  بنا بر فرض استقرا، در~\Log{N1c} یا~\Log{N1i} برهان
-  مانند~$\delta_1'$ برای~$!C$ وجود دارد. در حالت نخست $!B^x$ فرض باز
-  ~$\delta_1'$ است و در حالت دوم نیست. می‌توانیم برهان~$\delta'$
+  بنا بر فرض استقرا، در~\Log{N1c} یا~\Log{N1i} برهانی
+  برای~$!C$ وجود دارد. در حالت نخست $!B^x$ فرض باز
+  ~$\delta'$ است و در حالت دوم نیست. می‌توانیم برهان~$\delta'$
   را به‌ترتیب چنین بگیریم:
   \[
   \bottomAlignProof
   \AxiomC{$\Discharge{!B}{x}$}
-  \RightLabel{$\delta_1'$}
+  \RightLabel{$\delta_1$}
   \DeduceC{$!C$}
   \DischargeRule{\Intro{\lif}}{x}
   \UnaryInfC{$!B \lif !C$}
@@ -147,7 +146,7 @@ $\Gamma\Sequent !A$ باشد، آنگاه در \Log{N1c} یا به‌ترتیب 
   \quad\text{ یا }\quad
   \bottomAlignProof
   \AxiomC{}
-  \RightLabel{$\delta_1'$}
+  \RightLabel{$\delta_1$}
   \DeduceC{$!C$}
   \RightLabel{\Intro{\lif}}
   \UnaryInfC{$!B \lif !C$}

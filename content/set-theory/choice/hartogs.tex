@@ -11,7 +11,7 @@
 
 \begin{lem}[\emph{در $\ZF$}]\ollabel{HartogsLemma}
 برای هر مجموعه‌ی $A$، اردینالی مانند~$\alpha$ وجود دارد به‌طوری‌که
-$\cardnless{\alpha}{A}$؛ یعنی هیچ نگاشت یک‌به‌یکی از این اردینال به~$A$ وجود ندارد.
+$\cardnless{\alpha}{A}$ برقرار است.
 \end{lem}
 
 \begin{proof}
@@ -30,7 +30,7 @@ $\cardnless{\alpha}{A}$؛ یعنی هیچ نگاشت یک‌به‌یکی از �
 \]
 بنا بر \olref[ordinals][basic]{corordtransitiveord}، $\alpha$ اردینالی است، زیرا مجموعه‌ای متعدی از اردینال‌ها است. به‌راستی، اگر
 $\gamma \in \beta \in \alpha$، آن‌گاه برای یک
-$B \subseteq A$ داریم $\beta = \ordtype{B, R}$؛ سپس بنا بر
+$B \subseteq R$ داریم $\beta = \ordtype{B, R}$؛ سپس بنا بر
 \olref[ordinals][iso]{wellordinitialsegment}، برای یک $b \in B$
 داریم $\gamma = \ordtype{B_b, R_b}$، و بنابراین
 $\gamma \in \alpha$ برقرار است.
@@ -39,7 +39,7 @@ $\gamma \in \alpha$ برقرار است.
 $f \colon \alpha \to A$ وجود داشته باشد. تعریف کنید:
 \begin{align*}
 	B &= \ran{f}\\
-	R &= \Setabs{\tuple{f(\gamma), f(\delta)} \in A \times A}{\gamma \in \delta \in \alpha}.
+	R &= \Setabs{\tuple{f(\alpha), f(\beta)} \in A \times A}{\alpha \in \beta}.
 \end{align*}
 آشکار است که $\alpha = \ordtype{B, R}$ و
 $\tuple{B, R} \in C$ برقرار است. پس $\alpha \in \alpha$، که تناقض است.

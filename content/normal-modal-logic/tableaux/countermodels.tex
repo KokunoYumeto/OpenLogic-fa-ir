@@ -25,7 +25,7 @@
     و }
   \iftag{prvDiamond}{$\TRule{\True}{\Diamond}$}{}
   \iftag{notprvBox,notprvDiamond}{تولید می‌شوند و کافی است آن قاعده}{تولید
-  می‌شوند و کافی است هر یک از آن قواعد} برای هر فرمول تنها یک‌بار اعمال شود
+  می‌شوند و کافی است هر یک از آن قواعد} تنها یک‌بار اعمال شود
   (و یک پیشوند تازه تولید کند).
   \iftag{prvBox}{$\TRule{\True}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     و }
@@ -40,7 +40,7 @@
   مجموعه‌ی اصلیِ فرمول‌های پیشونددار را ارضا می‌کند. پس نه‌تنها
   اگر~$\Gamma \Entails !A$، یک تابلوی بسته وجود دارد و
   $\Gamma \Proves !A$؛ بلکه اگر تابلوی بسته را به شیوه‌ی درست
-  جست‌وجو کنیم و سرانجام تابلویی با شاخه‌ای باز و کامل به دست آوریم، هم خواهیم
+  جست‌وجو کنیم و سرانجام یک تابلوی «کامل» به دست آوریم، هم خواهیم
   دانست~$\Gamma \Entails/ !A$ و هم می‌توانیم پادمدلی بسازیم.
 \end{explain}
 
@@ -73,7 +73,7 @@
   \end{oltableau}
   البته تابلو هنوز تمام نشده است. در گام بعد تنها سطر بدون
   علامت بررسی را در نظر می‌گیریم: فرمول پیشونددار
-  $\sFmla{\True}{\Box(p \lor q)}[1]$ در سطر~$2$. ساخت تابلوی کامل
+  $\sFmla{\True}{\Box(p \lor q)}[1]$ در سطر~$2$. ساخت تابلوی بسته
   حکم می‌کند قاعده‌ی~$\TRule{\True}{\Box}$ را برای هر پیشوند
   استفاده‌شده روی شاخه، یعنی هم~$1.1$ و هم~$1.2$، اعمال کنیم:
   \begin{oltableau}
@@ -202,11 +202,11 @@
   \end{oltableau}
   البته تابلو هنوز تمام نشده است. در گام بعد تنها سطر بدون
   علامت بررسی را در نظر می‌گیریم: فرمول پیشونددار
-  $\sFmla{\False}{\Diamond(p \land q)}[1]$ در سطر~$3$. ساخت تابلوی
-  کامل حکم می‌کند قاعده‌ی~$\TRule{\False}{\Diamond}$ را برای هر پیشوند
+  $\sFmla{\True}{\Diamond(p \land q)}[1]$ در سطر~$3$. ساخت تابلوی
+  بسته حکم می‌کند قاعده‌ی~$\TRule{\True}{\Diamond}$ را برای هر پیشوند
   استفاده‌شده روی شاخه، یعنی هم~$1.1$ و هم~$1.2$، اعمال کنیم:
   \begin{oltableau}
-    [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
+    [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Diamond p \land \Diamond q}{1},
         just = {\TRule{\False}{\lif}[1]}, checked
@@ -282,7 +282,7 @@
   $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$ و انتساب
   $V(p) = \{1.1\}$ (زیرا سطر~6 شامل~$\sFmla{\True}{p}[1.1]$ است) و
   $V(q) = \{1.2\}$ (زیرا سطر~7 شامل
-  $\sFmla{\True}{q}[1.2]$ است). مدل در~\olref{fig:counter-Diamond}
+  $\sFmla{\True}{q}[1.1]$ است). مدل در~\olref{fig:counter-Diamond}
   ترسیم شده است و می‌توانید بررسی کنید پادمدلی برای
   $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$ است.
   \begin{figure}

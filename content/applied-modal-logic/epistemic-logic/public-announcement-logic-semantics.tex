@@ -111,14 +111,11 @@ $p$، آن گزاره به \emph{دانش مشترک} تبدیل می‌شود.
 شاید شگفت‌آور باشد که پاسخ منفی است. در واقع، می‌توان فرمول‌هایی
 را صادقانه اعلان کرد که پس از اعلان دیگر صادق نباشند. برای نمونه، آثار
 اعلانِ~$p \land \lnot \Knows_b p$ در~$w_1$ از
-\olref{fig:announcement-example} را در نظر بگیرید. مدل
-$\mModel M \mid p$ جهان‌های~$w_1$ و~$w_3$ را نگه می‌دارد، اما
-$\mModel M \mid (p \land \lnot \Knows_b p)$ تنها جهان~$w_1$ را نگه
-می‌دارد. در این مدل تک‌جهانی،
-$\mSat{M \mid (p \land \lnot \Knows_b p)}{\Knows_b p}[w_1]$؛ بنابراین
-$\mSat/{M \mid (p \land \lnot \Knows_b p)}{p \land \lnot \Knows_b p}[w_1]$
-و در نتیجه
-$\mSat/{M}{[p \land \lnot \Knows_b p](p \land \lnot \Knows_b p)}[w_1]$ برقرار است.
-پس این فرمول پس از اعلان خود کاذب می‌شود.
+\olref{fig:announcement-example} را در نظر بگیرید. در واقع،
+$\mModel M \mid p$ و $\mModel M \mid (p \land \lnot \Knows_b p)$
+مدل یکسانی هستند. بااین‌حال، چنان‌که پیش‌تر یادآور شدیم،
+$\mSat{M \mid p}{\Knows_b p}[w'_1]$ برقرار است. بنابراین،
+$\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot (p \land \lnot \Knows_b p)}[w'_1]$
+برقرار است؛ پس این فرمولی است که پس از اعلان شدن کاذب می‌شود.
 
 \end{document}
