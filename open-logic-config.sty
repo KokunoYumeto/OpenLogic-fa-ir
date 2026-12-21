@@ -98,6 +98,9 @@
 % نماد تعریف \coloneq در mathpazo تعریف نشده است و کتاب نظریه‌ی مجموعه‌ها (\defis) آن را به کار می‌برد
 \providecommand*{\coloneq}{\mathrel{\mathop:}=}
 
+% واژه‌ی نوشته‌شده روی پیکان آغاز در نمودارهای حالت
+\AtBeginDocument{\tikzset{initial text/.try=آغاز}}
+
 % Fitting, as in the SLC driver of this localization (21 Dec 2026): no line of a translated textbook may stick out
 % beyond the margin. The textbooks keep Richard's drivers, so the fitting is here, where LOCALIZATION.md puts redefinitions;
 % its internal names differ from the copy in the SLC and complete-text drivers, which are read later and set the same;
