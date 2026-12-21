@@ -1,0 +1,88 @@
+file	line	the English	what seems wrong	why
+IC-metadata.tex	1	% Metadata for boxes-and-diamonds	comment names boxes-and-diamonds instead of incompleteness-computability	copy-paste comment (does not print)
+IC-ce-theories.tex	68	systems have the property that it can be decided if an arrangements	article "an" disagrees with plural "arrangements"	should be "an arrangement" or "arrangements"
+IC-ce-theories.tex	114-115	determine if it is of the form $!B \land / (!B \land \dots \land !B)\dots)$,	unbalanced parentheses inside the formula: one "(" and two ")"	an opening "(" appears to be missing before the inner conjunction
+IC-ce-theories.tex	116-118	of~$!B$ it contains. Let $n$ be that number. If $!A$ is not a / conjunction of identical conjuncts, let $n=0$ and $!B \ident !A$. / Then $!A \in \Gamma$ iff $!B \ident !A_{n}$	index is off by one: the $(n+1)$-st element of $\Gamma$ has $n+1$ copies of $!A_n$, whereas setting $n$ to the count of conjuncts gives $n=1$ (or $n=2$) for 2 copies instead of $n=1$ matching $!A_1$, and a non-conjunction gets $n=0$	lines 108 and 111-113 pair $!A_n$ with $n+1$ copies; $n$ should be the number of conjuncts minus one
+IC-ce-theories.tex	118	Then $!A \in \Gamma$ iff $!B \ident !A_{n}$	sentence ends without a period before \end{proof}	punctuation
+IC-g1-halting-problem.tex	40-43	if $\cfind{e}(e) \fundefined$, then $\Th{T} \Proves/ / \lexists[z][!T(\num{e}, \num{n}, z)]$. Together, we have that / $\cfind{e}(e) \fdefined$ iff $\Th{T} \Proves \lexists[z][!T(\num{e}, / \num{n}, z)]$.	$\num{n}$ appears instead of $\num{e}$ in both formulas for the self-halting case $\cfind{e}(e)$	lines 33-36 and 47 use $!T(\num{e}, \num{e}, z)$
+IC-g1-halting-problem.tex	64	$\lnot !A$ is a theorem. This, when $\lnot !A$ shows up in the enumeration we	"This," appears to be a typo for "Thus,"	introduces the conclusion parallel to the previous sentence
+IC-g1-halting-problem.tex	71-73	\fn{Sent}(n) \lor (\Gn{\lnot} \concat f(k)) = n)]},\] ($\Gn{!A} \in / \Nat \setminus \Gn{\Th{T}}$ iff $!A$ is not a sentence at all or its / negation is a theorem of~$\Th{T}$. By	opening parenthesis before $\Gn{!A}$ is never closed	punctuation
+IC-g1-halting-problem.tex	129	We've shown that we can the sentence $G$ to be	missing main verb ("take" or "choose") after "can"	grammar
+IC-derivations.tex	10	some of these !!{derivation}s in this capter.	typo: "capter" for "chapter"	spelling (raw line 10; stripped line 9)
+IC-derivations.tex	36	!!{derivation}may use the !!{derivation} $\delta_{n,m}$ which exists by inductive	missing space between !!{derivation} and "may"	typesets as "derivationmay" (raw line 36; stripped line 35)
+IC-derivations.tex	63-64	former (recall that $A \liff B$ is short for $(A \lif B) \land (B \lif / A)$.	opening parenthesis before "recall" is never closed	punctuation (raw lines 63-64; stripped lines 62-63)
+IC-derivations.tex	113-150	$Q_5$ ... by~$Q_6$ ... (and axioms $Q_2$, $Q_5$) ... (and axioms $Q_2$, $Q_6$)	axiom subscripts for addition ($Q_5$, $Q_6$) appear shifted by one relative to the $!Q_1$--$!Q_8$ numbering in incompleteness/introduction/definitions.tex (where addition axioms are $!Q_4$, $!Q_5$ and $<$ is $!Q_8$, as used at raw line 60)	internal numbering mismatch (raw lines 113, 117, 125, 150)
+IC-derivations.tex	242	First we prove something things about~$<$. By	"something things" has an extra word ("some things" intended)	grammar (raw line 242; stripped line 241)
+IC-derivations.tex	309-311	Then, since $\Th{T} \Proves R \liff / \lnot \ORProv(\gn{!R})$, also $\Th{T} \Proves \ORProv(\gn{!R}) \lif / \lnot R$, we'd have $\Th{T} \Proves \lnot !R$	plain $R$ used twice instead of $!R$	rest of the proof uses the metavariable $!R$ (raw lines 309-311; stripped lines 308-310)
+IC-preface.tex	36	makes stronger assumptions for the / first incompleteness than actually needed.	"theorem" is omitted after "first incompleteness"	grammar
+IC-preface.tex	136	other tests just do it for axiomatic !!{derivation}s. Those are much	"tests" appears to be a typo for "texts"	compares this book with other textbooks
+IC-summary-1.tex	13	find~$!A$ (in which it is a theorem) or $\lnot !A$ (in which case it	"case" is omitted in "(in which it is a theorem)"	parallel to "(in which case it isn't)" on the same line
+IC-summary-1.tex	24-25	So Hilbert's further aim of finding ``finitary'' consistency / proof of all of mathematics cannot be realized.	missing indefinite article "a" before ``finitary''	grammar
+IC-summary-1.tex	29	not \textbf{!!{decidable}}. Note that although axomatizability and	typo: "axomatizability" for "axiomatizability"	spelling
+IC-summary-2.tex	30	can compute the $i$-the element, the length, the concatenation of two	typo: "$i$-the" for "$i$-th"	spelling
+IC-summary-2.tex	39	one~$x$. If $f$ is regular, the least $x$ such that $g(x, y) = 0$	"$f$" appears where "$g$" is intended	the previous sentence defines regularity for $g(x,y)$ and minimization is applied to $g$
+IC-summary-5.tex	12-13	improved the result by finding a different sentence~$!R_\Th{T}$ with / is neither provable nor refutable in~$\Th{T}$	"with" for "which"	typo / grammar
+IC-summary-5.tex	31-32	The \textbf{provability predicate} for $\Th{T}$ is / $\Prov[\Th{T}](y)$ is $\lexists[x][\Prf[\Th{T}](x, y)]$ then expresses	garbled syntax ("is ... is ... then") and uses $\Prov$/$\Prf$ rather than $\OProv$/$\OPrf$	extra "is" and "then"; line 30 just introduced $\OPrf[\Th{T}](x,y)$ and line 34 uses $\OProv[\Th{T}]$
+IC-summary-6.tex	16	The Kleene noremal form theorem actually applies not just to partial	typo: "noremal" for "normal"	spelling
+IC-summary-7.tex	27	elements of~$\Struct{M}$ are all $\Assign{<}{M}$ all the non-standard	missing words around $\Assign{<}{M}$ (or phrasing treating $\Assign{<}{M}$ as a verb/preposition)	grammar
+IC-summary-7.tex	36	Non-standard models of~$\Struct{PA}$ cannot be so easily specified	uses $\Struct{PA}$ (structure macro) instead of $\Th{PA}$ (theory macro)	lines 7, 19, 37, 39, 53 all use $\Th{PA}$
+IC-summary-7.tex	53	computable model of~$\Th{PA}$. This is \textbf{Tannenbaum's Theorem}.	name misspelled as "Tannenbaum" instead of "Tennenbaum"	Stanley Tennenbaum; the chapter itself writes Tennenbaum
+IC-summary-9.tex	6-7	And if $N$ is a term and $x$ a variable, then / $\lambd[x][M]$ is a term.	hypothesis names $N$ while conclusion writes $\lambd[x][M]$	variable mismatch ($M$ vs $N$)
+IC-summary-9.tex	8	An application term ($MN)$ stands for the result	opening parenthesis is outside the inline math delimiter while closing parenthesis is inside	should be $(MN)$
+IC-summary-9.tex	16-17	Successive simplification steps generate the notion of / (\textbf{$\beta$-reduction}).	the noun phrase after "the notion of" is enclosed in parentheses	punctuation / grammar
+IC-summary-9.tex	37	$\lambd$-definable, and that moreover that the $\lambd$-definable	doubled "that"	grammar
+IC-summary-9.tex	41	the converse, that every $\lambd$-computable function is partial recursive.	uses "$\lambd$-computable" where the rest of the summary uses "$\lambd$-definable"	terminology inconsistency
+IC-summary-B.tex	8-9	From the terms of a language together with its predicate / symbol, as well as the \emph{identity symbol}~$\eq$,	singular "predicate symbol" instead of plural "predicate symbols"	a language generally has predicate symbols (cf. SLC summary 6)
+IC-summary-B.tex	29-30	Function symbols are interpreted by functions and relation symbols by relation / on the domain.	singular "by relation" instead of "by relations"	grammar
+IC-summary-B.tex	41	A sentence $!A$ is \emph{entailed} by set of	missing indefinite article "a" ("by a set of")	grammar
+IC-summary-C.tex	4	The topmost formula !!a{derivation} / are \emph{assumptions}.	singular "formula" with plural "are", and missing "of" before !!a{derivation}	grammar ("The topmost formulas of !!a{derivation} are")
+IC-summary-C.tex	14	!!{derivation}leading to the premise~$!B$ may be discharged,	missing space between !!{derivation} and "leading"	typesets as "derivationleading"
+IL-metadata.tex	1	% Metadata for boxes-and-diamonds	comment names boxes-and-diamonds instead of intermediate-logic	copy-paste comment (does not print)
+IL-main.tex	1,3	% ic.tex / % driver file ic.tex to produce text	header comments name ic.tex instead of il.tex	copy-paste comments (do not print)
+IL-preface.tex	11-12	Meta-logic investigates the properties of these / language, and of the canons of correct inference	"these language" disagrees in number ("these languages" intended)	grammar
+IL-preface.tex	109-110	Your instructor / may choose to cover only one, then any reference to ``derivations''	comma splice with "then" after "may choose to cover only one"	grammar
+IL-preface.tex	114	The soundness and completeness / theorems link these two characterization.	singular "characterization" after "these two"	grammar
+IL-preface.tex	116	whenever a sentence / is a semantic consequence of some others, there it is also provable	"there" appears to be a typo for "then"	typo / grammar
+IL-preface.tex	159-160	How can we show that the axiom system we give are / \emph{consistent}, i.e., do not lead to the proof of contradictions?	singular "axiom system" disagrees with plural "are" / "do"	grammar
+IL-preface.tex	206	for reasonable / axioms systems for arithmetic using the usual language	"axioms systems" ("axiom systems" intended)	grammar
+IL-preface.tex	208	What Tarski's saw was	possessive "Tarski's" instead of "Tarski"	grammar
+IL-preface.tex	235	Closely related to the both the First and the Second Theorems is a	stray "the" before "both"	grammar
+IL-preface.tex	243	with very odd structure (see \zcref{mod:chap}.)	sentence-ending period placed inside closing parenthesis	punctuation
+IL-preface.tex	246	these results (some of the most important / theorems of  twentieth-century logic) tells us a good deal	plural subject "these results" disagrees with singular verb "tells"	grammar
+IL-preface.tex	276	\emph{mathematical apitude}.	typo: "apitude" for "aptitude"	spelling
+IL-summary-15.tex	30	such a way that we can compute the $i$-the element, the length, the	misprint: "$i$-the" for "$i$-th"	spelling
+IL-summary-15.tex	36,37	value~$0$ for at least one~$x$. If $f$ is regular, the least $x$ such / that $g(x, y) = 0$ always exists, and can be found simply by computing	"$f$" where "$g$" is meant	the preceding sentence defines regularity for $g(x, y)$, and the minimization is applied to $g$
+IL-summary-15.tex	41	and computable. The resulting set of functions are called	subject-verb agreement: "The resulting set ... are called"	"is called" agrees with singular subject "set"
+IL-summary-18.tex	12,13	improved the result by finding a different sentence~$!R_\Th{T}$ with / is neither provable nor refutable in~$\Th{T}$ as long as $\Th{T}$ is	"with" for "which"	grammar
+IL-summary-18.tex	31,32	in~$\Th{Q}$. The \textbf{provability predicate} for $\Th{T}$ is / $\Prov[\Th{T}](y)$ is $\lexists[x][\Prf[\Th{T}](x, y)]$ then expresses	garbled syntax with doubled "is" and stray "then"	likely intended "The provability predicate for $\Th{T}$, $\Prov[\Th{T}](y)$, is $\lexists[x][\Prf[\Th{T}](x, y)]$, which expresses"
+IL-summary-18.tex	38-41	The \textbf{second incompleteness theorem} establishes that the / !!{sentence}~$\OCon[\Th{T}]$ that expresses that $\Th{T}$ is / consistent, i.e., $\Th{T}$ also does not prove $\lnot / \OProv[\Th{T}](\gn{\lfalse})$.  The proof of the second incompleteness	main predicate missing ("is not provable in $\Th{T}$" omitted before "i.e.")	grammar; the first clause states no verb for the sentence $\OCon[\Th{T}]$
+IL-tarski-loeb.tex	5-7	``\emph{sentence provable in the theory}~$\Th{PA}$'' (focusing on / $\Th{PA}$ as the best theory of arithmetic we have and that of / `sentence true in $N$, the standard structure of natural numbers'.	opening parenthesis before "focusing" is never closed	punctuation
+IL-tarski-loeb.tex	27	Whatever can he said to conclude this discussion is bound to be an	misprint: "he said" for "be said"	spelling (inside quotation from Tarski 1969)
+IL-tarski-loeb.tex	28-30,32,41	formalized the­ories ... ad­equate ... re­strictions ... im­portant ... sen­tences	soft hyphen characters (U+00AD) embedded inside words of the quotation	invisible control characters likely introduced from PDF copy-paste
+IL-tarski-loeb.tex	87	The juxtaposition of Tarski's Theorem and the G\"odel results show us	subject-verb agreement: "juxtaposition ... show"	singular subject takes "shows"
+IL-tarski-loeb.tex	98	in the prove of L\"ob's Theorem we would get something quite absurd, a	"prove" for "proof"	grammar
+IL-tarski-loeb.tex	147	``$\Sat{N}{!X}$'' is the same as saying ``$\Th{TA} \Proves !X$'. Put	opening double quote `` closed by a single quote '	punctuation
+IL-tarski-loeb.tex	168,172	between ``{}'$X$' is true'' ... between / ``{}'$X$' is provable''	inner opening quote uses closing apostrophe ' instead of opening backtick `	punctuation
+IL-tarski-loeb.tex	170	Theorem ``mimics'' the Santa Claus argument when ``is true'' replaced	auxiliary "is" missing ("when ``is true'' is replaced")	grammar
+IL-tarski-loeb.tex	199,200	a sentence~$!A$ to be provable is that $\Th{T} \Proves / \mathrm{Tr}(\gn{A}) \lif A$, but \eqref{eqn:loeb-td} says that this	plain $A$ instead of formula macro $!A$	line 199 introduces the sentence as $!A$, and lines 192-195 use $!A$
+IL-tarski-loeb.tex	213	if go further into the comparison, we can see  how wide the gap is.	pronoun "we" missing ("if we go further")	grammar
+IL-tarski-loeb.tex	339	ludicrous, one we're only prepared to contemplate by reason of it's	"it's" for possessive "its"	spelling
+IL-tarski-loeb.tex	360	not like an affirmation at all, but really rather like like a	doubled word "like like"	grammar
+ST-main.tex	58	just described. This will take a while. But, by end of	missing article "the" ("by the end of")	grammar
+ST-main.tex	149	\zcref[range]{sfr:set::chap,sfr:siz::chap} then worked through through	doubled word "through through"	grammar
+ST-main.tex	274-276	\item[$\Z$] is $\Zminus$ plus Foundation. / \item[$\ZFminus$] is $\Z$ plus Replacement. / \item[$\ZF$] is $\ZFminus$ plus Foundation.	$\ZFminus$ is defined as $\Z$ (which already includes Foundation) plus Replacement, making $\ZF$ = $\ZFminus$ plus Foundation redundant	likely intended $\ZFminus$ is $\Zminus$ plus Replacement
+WI-main.tex	4	% driver file bd.tex to produce text	comment names bd.tex instead of wi.tex	comment only; nothing printed
+WI-introduction.tex	28	same basic connectives as classical logic, but different infrences	misprint: "infrences" for "inferences"	spelling
+WI-introduction.tex	29	count as valid.  In many-valued and intutionistic logic, for instance,	misprint: "intutionistic" for "intuitionistic"	spelling
+WI-introduction.tex	31,32	paraconsistent logic the inference \emph{ex contradictione quodlibet}, / $\lfalse \Entails !A$ for arbitrary~$!A$.	clause after semicolon lacks an explicit verb ("fails to hold" is only implied from line 30)	grammar/style (elliptical gapping)
+WI-introduction.tex	42	tomorrow''), and---an important case for philosopers---sentences that	misprint: "philosopers" for "philosophers"	spelling
+WI-introduction.tex	43,44	One of the / earliest non-classical logics allow truth values in addition to the	subject-verb agreement: "One ... allow"	"allows" (or "Some of the earliest ... allow")
+WI-introduction.tex	106	discuss logics of counterfactual coditionals.	misprint: "coditionals" for "conditionals"	spelling
+WI-introduction.tex	139	\emph{relevant} to the conclusion?  This leads to so-valled	misprint: "so-valled" for "so-called"	spelling
+WI-introduction.tex	144	whatsoever, e.g., something false.) All of these logic fall under the	"All of these logic" for "All of these logics"	grammar
+WI-preface.tex	14,15	\href{https://slc.openlogicproject.org}{\emph{Sets, Logic, / Computation}}, is also based on the OLP, provides this background.	two finite verbs without relative pronoun ("which is also based on the OLP")	grammar
+WI-paraconsistent-logic.tex	1	% many-valued.tex	comment names many-valued.tex instead of paraconsistent-logic.tex	comment only; nothing printed
+BD-introduction.tex	88	theory of relations that's crucial to the relational semantics, and	singular "that's" for plural antecedent "ideas and results" (unless scoped only to "the theory of relations")	grammar
+SPT-metadata.tex	1	% !TeX root = ./bd-screen.tex	TeX root comment names bd-screen.tex instead of spt-screen.tex	comment/editor directive only; nothing printed
+SPT-main.tex	52	\part*{Appendices}\addcontentsline{toc}{part}{Appendix}	plural heading "Appendices" paired with singular TOC entry "Appendix"	inconsistency between part heading and TOC entry
+SPT-preface.tex	5,6	This is an introductory textbook on proof theory. I used it as the / main text when I teach Philosophy~579.6 (Proof Theory) at the	tense mismatch: past "I used" with present "when I teach"	grammar

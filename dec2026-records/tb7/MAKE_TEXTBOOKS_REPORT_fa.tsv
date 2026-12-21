@@ -1,0 +1,17 @@
+book	file	made from
+SPT	CHANGELOG.md	Richard's file unchanged
+SPT	LICENSE.md	Richard's file unchanged
+SPT	Makefile	Makefile, -fa names
+SPT	README.md	README by the language agent
+SPT	include/introduction.tex	translation SPT-introduction.tex
+SPT	include/preface.tex	translation SPT-preface.tex
+SPT	spt-config.sty	config with CONFIG_LINES.tsv and the locale's article forms
+SPT	spt-envs.sty	Richard's file unchanged
+SPT	spt-metadata.tex	translation SPT-metadata.tex, with source link and credit
+SPT	spt-print-cover.tex	driver
+SPT	spt-print-fa.xmpdata	xmpdata for the -fa job
+SPT	spt-print.tex	driver
+SPT	spt-screen-fa.xmpdata	xmpdata for the -fa job
+SPT	spt-screen.tex	driver
+SPT	spt-screen.xmpdata	xmpdata
+SPT	spt.tex	translation SPT-main.tex, with the build lines
