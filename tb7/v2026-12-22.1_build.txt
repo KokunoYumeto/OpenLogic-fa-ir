@@ -1,0 +1,31 @@
+start a4160e66e7ec904e1f959edcfb06f009a3b61e1e 2026-12-22T10:21:31Z
+fa open-logic-complete REUSED ok=True pages=978 undef=0 sha_pg=1 cov=None
+fa slc-screen exit=0 384s ok=True pages=376 undef=0 sha_pg=5 cov=OK art=252 low=190.4
+fa slc-print exit=0 362s ok=True pages=375 undef=0 sha_pg=4 cov=None
+fa slc-print-cover exit=0 13s ok=True pages=1 undef=0 sha_pg=None cov=OK art=263 low=216.5
+fa png slc 450x720
+fa ic-screen exit=0 196s ok=True pages=279 undef=0 sha_pg=5 cov=OK art=252 low=163.1
+fa ic-print exit=0 187s ok=True pages=278 undef=0 sha_pg=4 cov=None
+fa ic-print-cover exit=0 13s ok=True pages=1 undef=0 sha_pg=None cov=OK art=263 low=172.1
+fa png ic 450x720
+fa bd-screen exit=0 292s ok=True pages=287 undef=0 sha_pg=5 cov=OK art=252 low=166.9
+fa bd-print exit=0 260s ok=True pages=286 undef=0 sha_pg=4 cov=None
+fa bd-print-cover exit=0 14s ok=True pages=1 undef=0 sha_pg=None cov=OK art=263 low=179.0
+fa png bd 450x720
+fa settheory-screen exit=0 256s ok=True pages=233 undef=0 sha_pg=5 cov=OK art=252 low=139.6
+fa settheory-print exit=0 245s ok=True pages=232 undef=0 sha_pg=4 cov=None
+fa settheory-print-cover exit=0 14s ok=True pages=1 undef=0 sha_pg=None cov=OK art=263 low=151.8
+fa png settheory 450x720
+fa il-screen exit=0 349s ok=True pages=471 undef=0 sha_pg=5 cov=OK art=252 low=141.5
+fa il-print exit=0 337s ok=True pages=470 undef=0 sha_pg=4 cov=None
+fa il-print-cover exit=0 19s ok=True pages=1 undef=0 sha_pg=None cov=OK art=263 low=141.5
+fa png il 450x720
+fa wi-screen exit=0 295s ok=True pages=316 undef=0 sha_pg=5 cov=OK art=252 low=178.8
+fa wi-print exit=0 303s ok=True pages=315 undef=0 sha_pg=4 cov=None
+fa wi-print-cover exit=0 15s ok=True pages=1 undef=0 sha_pg=None cov=OK art=263 low=194.4
+fa png wi 450x720
+fa spt-screen exit=0 258s ok=True pages=326 undef=0 sha_pg=5 cov=OK art=252 low=231.2
+fa spt-print exit=0 256s ok=True pages=325 undef=0 sha_pg=4 cov=None
+fa spt-print-cover exit=0 13s ok=True pages=1 undef=0 sha_pg=None cov=OK art=263 low=256.3
+fa png spt 450x720
+done 2026-12-22T11:30:16Z fails=0
