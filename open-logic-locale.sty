@@ -256,11 +256,11 @@
 \renewcommand*{\olremixedby}
   {بازترکیب‌شده به‌دست \OLPauthor}
 \renewcommand*{\olacknowledgements}
-  {پروژه‌ی منطق باز مایل است از حمایت سخاوتمندانه‌ی
-  \href{https://taylorinstitute.ucalgary.ca/}{مؤسسه‌ی تیلور برای
-  آموزش و یادگیری} در دانشگاه کلگری و نیز برنامه‌ی منابع آموزشی باز
+  {پروژه‌ی منطق باز مایل است از حمایت سخاوتمندانه‌ی مؤسسه‌ی تیلور برای
+  آموزش و یادگیری در دانشگاه کلگری و برنامه‌ی منابع آموزشی باز
   آلبرتا (ABOER)، که با سرمایه‌گذاری دولت آلبرتا امکان‌پذیر
-  شده است، قدردانی کند.}
+  شده است، و نیز از حمایت شورای پژوهش علوم طبیعی و مهندسی
+  کانادا (NSERC) قدردانی کند.}
 \renewcommand*{\olillustrations}
   {تصویرهای روی جلد را
   \href{http://mattleadbeater.com}{متیو لیدبیتر} تهیه کرده است و این
@@ -293,7 +293,23 @@
 
 % The right-to-left mark before the bracket keeps both brackets of a
 % citation such as Dawson (1997) at the year.
-\AtBeginDocument{\setcitestyle{open={\char"200F (}}}
+\NewDocumentCommand{\bibrtlmark}{}
+  {\ifdefstring{\languagename}{persian}{\char"200F }{}}
+\AtBeginDocument{\setcitestyle{open={\bibrtlmark(}}}
 
 % Upstream Open Logic Text revision (fallback if olprevision.tex is not in cwd)
-\ifdefined\OLPrevision\renewcommand*{\OLPrevision}{0c87d6b91 (2026-12-20)}\fi
+\ifdefined\OLPrevision\renewcommand*{\OLPrevision}{cdce7d3d1 (2026-12-22)}\fi
+
+% The imprint of the textbooks is longer here than in English, because it names
+% the models that made the translation. All of it is set in the size of the
+% licence at its foot, so that it stays on one page.
+
+\makeatletter
+\newcommand{\olp@imprint}[1]{{\fontsize{8.5pt}{11pt}\selectfont#1\par}}
+\AtBeginDocument{%
+  \@for\olp@part:=olacknowledgements,olillustrations,olcolophon,olbookrevision\do{%
+    \expandafter\let\csname olp@full@\olp@part\expandafter\endcsname
+      \csname\olp@part\endcsname
+    \expandafter\edef\csname\olp@part\endcsname{\noexpand\olp@imprint{%
+      \expandafter\noexpand\csname olp@full@\olp@part\endcsname}}}}
+\makeatother

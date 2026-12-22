@@ -16,7 +16,7 @@
 
 ## ساخت
 
-این مخزن ساختار ترجمه‌های OpenLogic را دنبال می‌کند ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): آن را به نام `locale/fa` درون مخزن OpenLogic بگیرید. به یک توزیع تازه‌ی TeX با LuaLaTeX و latexmk نیاز است. پرونده‌ی `latexmkrc` موتور LuaLaTeX را برمی‌گزیند و `-fa` را به نام PDFها می‌افزاید. قلم فارسی در `fonts/` است و قلم‌ها و تنظیمات راست‌به‌چپ در `open-logic-rtl.tex`.
+این مخزن ساختار ترجمه‌های OpenLogic را دنبال می‌کند ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): آن را به نام `locale/fa` درون مخزن OpenLogic بگیرید. به یک توزیع تازه‌ی TeX با LuaLaTeX و latexmk نیاز است. پرونده‌ی `latexmkrc` موتور LuaLaTeX را برمی‌گزیند و `-fa` را به نام PDFها می‌افزاید. قلم فارسی در `fonts/` است و قلم‌ها و تنظیمات راست‌به‌چپ در `open-logic-fonts.sty`.
 
 ```sh
 git clone https://github.com/OpenLogicProject/OpenLogic
