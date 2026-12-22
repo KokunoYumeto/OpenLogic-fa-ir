@@ -278,24 +278,23 @@
   دریافت رایگان از:\\[.5ex]
   \url{\OLPsourcelink}}
 
-% The words of the bibliography, see `open-logic-locale.sty` in the main
-% directory. The list of works is in English, from left to right; these
-% words are for the citations in the text.
-
-\setlocalecaption{persian}{biband}{\bibtextword{و}{and}}
-\setlocalecaption{persian}{bibetal}{\bibtextword{و دیگران}{et~al.}}
-\setlocalecaption{persian}{bibnodate}{بی‌تا}
-
-\newif\ifbiblist
-\DeclareRobustCommand*{\bibtextword}[2]{\ifbiblist#2\else#1\fi}
-\AddToHook{env/thebibliography/begin}{\biblisttrue
-  \def\bibwordlang{\ifx\protect\relax english\else\ollanguage\fi}}
+% The words of the bibliography, for biblatex (it has no file for this
+% language: British English is the base)
+\DeclareLanguageMapping{persian}{british}
+% The list of works is in English, from left to right; these words are
+% for the citations in the text.
+\DefineBibliographyStrings{persian}{%
+  bibliography = {کتاب‌نامه},
+  and = {و},
+  andothers = {و دیگران},
+  nodate = {بی‌تا},
+  page = {ص},
+  pages = {ص},
+  chapter = {فصل},}
 
 % The right-to-left mark before the bracket keeps both brackets of a
 % citation such as Dawson (1997) at the year.
-\NewDocumentCommand{\bibrtlmark}{}
-  {\ifdefstring{\languagename}{persian}{\char"200F }{}}
-\AtBeginDocument{\setcitestyle{open={\bibrtlmark(}}}
+\DeclareDelimFormat[textcite]{nameyeardelim}{\addspace\ifdefstring{\languagename}{persian}{\char"200F }{}}
 
 % Upstream Open Logic Text revision (fallback if olprevision.tex is not in cwd)
 \ifdefined\OLPrevision\renewcommand*{\OLPrevision}{cdce7d3d1 (2026-12-22)}\fi
