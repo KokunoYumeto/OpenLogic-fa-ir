@@ -15,7 +15,7 @@ _[Intermediate Logic](https://builds.openlogicproject.org/textbooks/intermediate
 این ترجمه کار هوش مصنوعی است و هیچ انسانی آن را بازبینی نکرده است. متن‌های
 ویژه‌ی این کتاب و نیز خلاصه‌ی فصل‌های برگرفته از «مجموعه‌ها، منطق، محاسبه»
 (فصل‌های ۱ تا ۱۲) و «ناتمامیت و محاسبه‌پذیری» (فصل‌های ۱۴، ۱۶، ۱۷ و ۱۹)
-را Gemini 4 Neon (Google) at extra high effort ترجمه کرده است؛ فصل‌ها همان
+را Gemini 4 Neon (Google, effort extra high) ترجمه کرده است؛ فصل‌ها همان
 فصل‌های [ترجمه‌ی فارسی متن منطق
 باز](https://github.com/KokunoYumeto/OpenLogic-fa-ir/blob/main/README.md)
 (مجموعه‌ی KokunoYumeto) هستند و نام مدل‌هایی که آن‌ها را ترجمه کرده‌اند در

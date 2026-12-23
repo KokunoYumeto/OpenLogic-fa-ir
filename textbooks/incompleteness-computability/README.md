@@ -15,7 +15,7 @@ _[Incompleteness and Computability](https://ic.openlogicproject.org/)_، کتا�
 - [جلد (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/ic-print-cover-fa.pdf)
 
 این ترجمه کار هوش مصنوعی است و هیچ انسانی آن را بازبینی نکرده است. متن‌های
-ویژه‌ی این کتاب را Gemini 4 Neon (Google) at extra high effort ترجمه کرده
+ویژه‌ی این کتاب را Gemini 4 Neon (Google, effort extra high) ترجمه کرده
 است؛ فصل‌ها همان فصل‌های [ترجمه‌ی فارسی متن منطق
 باز](https://github.com/KokunoYumeto/OpenLogic-fa-ir/blob/main/README.md)
 (مجموعه‌ی KokunoYumeto) هستند و نام مدل‌هایی که آن‌ها را ترجمه کرده‌اند در

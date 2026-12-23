@@ -1,704 +1,694 @@
-english	translation
-height	ارتفاع
-hp	hp
-depth	عمق
-language	زبان
-formula	فرمول
-subformula	زیر‌فرمول
-sentence	جمله
-variable	متغیر
-propositional variable	متغیر گزاره‌ای
-constant symbol	ثابت
-predicate symbol	محمول
-function symbol	تابع
-logical operator	عملگر
-main operator	عملگر اصلی
-free for	آزاد برای جانشانی
-identity predicate	همانی
-conditional	شرطی
-biconditional	دوشرطی
-falsity	کذب
-truth	صدق
-structure	ساختار
-valuation	ارزش‌گذاری
-domain	دامنه
-value	ارزش
-derivation	اشتقاق
-derive	اشتقاق
-derivable	اشتقاق‌پذیر
-derivability	اشتقاق‌پذیری
-non-derivability	اشتقاق‌ناپذیری
-derivation	برهان
-derive	اثبات
-deriving	اثبات
-derivable	اثبات‌پذیر
-introduction	معرفی
-elimination	حذف
-tableau	تابلو
-signed formula	فرمول علامت‌دار
-complete	کامل
-axiomatizable	اصل‌موضوعی‌پذیر
-axiomatized	اصل‌بندی‌شده
-axiomatizability	اصل‌موضوعی‌پذیری
-represents	بازنمایی می‌کند
-discharge	رفع
-discharged	رفع‌شده
-undischarged	رفع‌نشده
-enumerable	شمارا
-non-enumerable	ناشمارا
-denumerable	شمارای نامتناهی
-element	عضو
-injective	یک‌به‌یک
-injection	نگاشت یک‌به‌یک
-surjective	پوشا
-surjection	نگاشت پوشا
-bijective	دوسویی
-bijection	تناظر دوسویی
-decidable	تصمیم‌پذیر
-computably enumerable	محاسبه‌پذیرِ برشمردنی
-c.e.\@	م.ب.
-parameter	پارامتر
-$\lambd$-define	با لامبدا تعریف می‌کند
-$\lambd$-defined	تعریف‌شده با لامبدا
-$\lambd$-definable	تعریف‌پذیر با لامبدا
-Basic Law V	قانون اساسی پنجم
-Cartesian product	ضرب دکارتی
-Cauchy sequence	دنباله‌ی کوشی
-Church–Rosser property	خاصیت چرچ--راسر
-Church–Turing thesis	تز چرچ–تورینگ
-De Bruijn index	نمایه‌ی دوبروین
-Dedekind cut	برش ددکیند
-Fraenkel (mathematician)	فرانکل
-Leibniz' Law	قانون لایبنیتس
-Level Theory	نظریه‌ی ترازها
-Polish notation	نمادگذاری لهستانی
-Péter (Rózsa)	پتر
-R-Mingle	آر مینگل
-Turing computable	تورینگ‌محاسبه‌پذیر
-Turing machine	ماشین تورینگ
-Turing reducibility	کاهش‌پذیری تورینگ
-a priori	پیشینی
-abelian group	گروه آبلی
-absolute value	قدر مطلق
-abstract logic	منطق انتزاعی
-abstraction	انتزاع
-access function	تابع دسترسی
-accessibility relation	رابطه‌ی دسترسی
-accumulator	انباشتگر
-active formula	فرمول فعال
-additive inverse	معکوس جمعی
-admissibility	پذیرفتنی‌بودن
-admissible	پذیرفتنی
-agglomeration	تجمیع
-alethic	صدقی
-analysis (mathematics)	آنالیز
-analytic (philosophical)	تحلیلی
-antecedent	مقدم
-antecedent strengthening	تقویت مقدم
-antisymmetric	پادمتقارن
-application (lambda term)	کاربرد
-argument (function)	آرگومان
-arithmetical hierarchy	سلسله‌مراتب حسابی
-arithmetization	حسابی‌سازی
-arity	تعداد موضع
-assignment	انتساب
-associative	شرکت‌پذیر
-asymmetric	نامتقارن
-atomic	اتمی
-automorphism	خودریختی
-axiom	اصل موضوع
-axiom of choice	اصل انتخاب
-axiom of infinity (Principia)	اصل نامتناهی‌بودن
-axiom of infinity (set theory)	اصل وجود مجموعه‌ی نامتناهی
-axiom of reducibility	اصل کاهش‌پذیری
-axiom schema	شِمای اصل موضوع
-axiomatic	اصل‌موضوعی
-axiomatization	اصل‌بندی
-axiomatize	اصل‌بندی کردن
-back-and-forth	پس‌وپیش
-base case	حالت پایه
-beta reduction	کاهش بتا
-binary (function or predicate arity)	دوموضعی
-binary connective	رابط دوموضعی
-binary operation (algebra)	عمل دوتایی
-binary operator	عملگر دودویی
-binary relation	رابطه‌ی دودویی
-bisimilar	دوشبیه
-bisimulation	دوشبیه‌سازی
-block (order)	بلوک
-bound variable	متغیر مقید
-bounded recursion	بازگشت کراندار
-bracketless term (local toy syntax)	ترم بی‌کروشه
-branch	شاخه
-c.e.	م.ب.
-calculus (analysis)	حساب دیفرانسیل و انتگرال
-canonical	کانونی
-canonical model	مدل کانونی
-cardinal	کاردینال
-cardinal addition	جمع کاردینال‌ها
-cardinal arithmetic	حساب کاردینال‌ها
-cardinal exponentiation	توان‌رسانی کاردینال‌ها
-cardinal multiplication	ضرب کاردینال‌ها
-cardinality	اندازه
-categorical	مقوله‌ای
-categoricity	مقوله‌ای‌بودن
-ceiling	سقف
-centered	مرکزدار
-characteristic formula	فرمول شاخص
-characteristic function	تابع مشخصه
-choice function	تابع انتخاب
-choice set	مجموعه‌ی انتخاب
-class (set theory)	رده
-closed assumption	فرض بسته
-closed term	ترم بسته
-closed under	بسته نسبت به
-closure	بستار
-coarsest filtration	درشت‌ترین تصفیه
-code	رمز
-coding	رمزگذاری
-codomain	هم‌دامنه
-cofinal	هم‌پایان
-cofinality	هم‌پایانی
-cofinite	هم‌متناهی
-colorC	قرمز
-colorD	سبز
-colorE	آبی
-commutative	جابجایی
-compactness	فشردگی
-complement	متمم
-complete development (lambda calculus)	بسط کامل
-completeness	تمامیت
-complex number	عدد مختلط
-composition	ترکیب
-comprehension	ادراک
-computability	محاسبه‌پذیری
-computable	محاسبه‌پذیر
-concatenation	الحاق
-configuration	پیکربندی
-confluence	همگرایی
-confluent	همگرا
-conjunct	جزء عطفی
-conjunction	عطف
-connected	همبند
-connective	رابط
-consequent	تالی
-consistency	سازگاری
-consistent	سازگار
-constant	ثابت
-constant function	تابع ثابت
-constructor	سازنده
-context	بافت
-context-sharing cut	برش با بافت مشترک
-contingent (propositional)	ممکن
-continuity	پیوستگی
-continuous	پیوسته
-contraction	انقباض
-contractum	حاصل انقباض
-contradiction	تناقض
-contraposition	عکس نقیض
-converse well-founded	معکوساً خوش‌بنیاد
-corollary	نتیجه
-correspondence theory	نظریه‌ی تناظر
-countable	شمارا
-countable additivity	جمع‌پذیری شمارا
-countable choice	انتخاب شمارا
-counterexample	مثال نقض
-counterfactual	خلاف واقع
-countermodel	پادمدل
-course-of-values recursion	بازگشت بر مقادیر
-covered structure	ساختار پوشیده
-cumulative-iterative conception	تصور انباشتی و تکراری
-currying	کری‌سازی
-cut	برش
-cut elimination	حذف برش
-cut formula	فرمول برش
-cut rank	رتبه‌ی برش
-decidability	تصمیم‌پذیری
-decoding	رمزگشایی
-deduction	استنتاج
-deduction theorem	قضیه‌ی استنتاج
-deductively closed	بسته نسبت به استنتاج
-default logic	منطق پیش‌فرض
-defeasible	ابطال‌پذیر
-definability	تعریف‌پذیری
-definable	تعریف‌پذیر
-definiendum	تعریف‌شونده
-definiens	تعریف‌کننده
-definition	تعریف
-dense	چگال
-deontic	تکلیفی
-derivative	مشتق
-derived rule	قاعده‌ی مشتق
-designated value	ارزش ممتاز
-destructor	ویرانگر
-determinateness	تعین
-determination (modal model)	تعیین‌گری
-diamond property	خاصیت لوزی
-difference quotient	خارج‌قسمت تفاضلی
-differentiable	مشتق‌پذیر
-differentiation	مشتق‌گیری
-directed	جهت‌دار
-directed graph	گراف جهت‌دار
-discharge label	برچسب رفع
-disjoint	جدا از هم
-disjoint sum	جمع مجزا
-disjunct	جزء فصلی
-disjunction	فصل
-distributive	توزیع‌پذیر
-dynamic logic	منطق پویا
-edge	یال
-effective procedure	روش مؤثر
-eigenvariable	متغیر ویژه
-elementary	مقدماتی
-elementary equivalence	هم‌ارزی مقدماتی
-elementary substructure	زیرساختار مقدماتی
-embedding	نشاندن
-empty set	مجموعه‌ی تهی
-empty type	نوع تهی
-end-sequent	سکوئنت پایانی
-endpoint (order)	نقطه‌ی انتهایی
-entailment	نتیجه‌ی منطقی
-entails	نتیجه می‌دهد
-enumerate	شمردن
-enumeration	شمارش
-epistemic	معرفتی
-equinumerous	هم‌توان
-equivalence class	رده‌ی هم‌ارزی
-equivalence relation	رابطه‌ی هم‌ارزی
-euclidean	اقلیدسی
-evaluation (truth value)	ارزش‌یابی
-exchange (structural rule)	تبادل
-excluded middle	طرد شق ثالث
-exercise	مسئله
-existential formula	فرمول وجودی
-existential quantifier	سور وجودی
-expansion	بسط
-expressive	بیانگر
-extension (of a concept)	مصداق یک مفهوم
-extension (structure)	گسترش
-extensional	مصداقی
-extensionality	گسترش
-extrinsic justification	توجیه بیرونی
-false	کاذب
-filtration	تصفیه
-finest filtration	ریزترین تصفیه
-finitary (Hilbert methods)	متناهی‌گرایانه
-finite	متناهی
-finite model property	خاصیت مدل متناهی
-finitism	متناهی‌گرایی
-first-order definable	تعریف‌پذیر در مرتبه‌ی اول
-first-order logic	منطق مرتبه‌ی اول
-fixed point	نقطه‌ی ثابت
-fixpoint	نقطه‌ی ثابت
-floor	کف
-formation rules	قواعد تشکیل
-formation sequence	دنباله‌ی تشکیل
-formula-building function	تابع فرمول‌ساز
-foundation	خوش‌بنیادی
-frame	قاب
-free group	گروه آزاد
-free variable	متغیر آزاد
-full (second-order semantics)	تام
-full model	مدل تام
-full semantics	معناشناسی تام
-function	تابع
-function value	مقدار
-functional (relation)	تابعی
-functional (single-valued relation)	تک‌مقداری
-fusion (mereology)	هم‌جوشی
-future contingent	ممکنِ آینده
-fuzzy	فازی
-general recursion (set theory)	بازگشت عمومی
-general recursive	بازگشتی عمومی
-gradient (of a line)	شیب
-graph	گراف
-graph of a function	نمودار تابع
-greatest common divisor	بزرگ‌ترین مقسوم‌علیه مشترک
-halting problem	مسئله‌ی توقف
-height-preserving admissible	پذیرفتنی با حفظ ارتفاع
-hereditarily finite sets	مجموعه‌های موروثاً متناهی
-hereditary property	خاصیت وراثتی
-homomorphism	همریختی
-hypersequent	فراسکوئنت
-identity	همانی
-if and only if	اگر و تنها اگر
-image	تصویر
-immediate subformula	زیرفرمول بلافصل
-implication	استلزام
-impredicative	ناحملی
-incompleteness	ناتمامیت
-inconsistency	ناسازگاری
-inconsistent	ناسازگار
-index	نمایه
-index set	مجموعه‌ی نمایه‌ها
-induction	استقرا
-induction basis	پایه‌ی استقرا
-induction hypothesis	فرض استقرا
-induction schema	شِمای استقرا
-induction step	گام استقرا
-inductive set	مجموعه‌ی استقرایی
-inductively defined set	مجموعه‌ی تعریف‌شده به‌طور استقرایی
-infinite	نامتناهی
-infinite-valued logic	منطق بی‌نهایت‌ارزشی
-infinitesimal	بی‌نهایت‌کوچک
-initial segment	بخش ابتدایی
-initial sequent	سکوئنت آغازین
-integer	عدد صحیح
-intension	مفهوم
-intensional	مفهومی
-interpolant	درون‌یاب
-interpolation	درون‌یابی
-interpretation	تفسیر
-intersection	اشتراک
-intrinsic justification	توجیه درونی
-intuitionism	شهودگرایی
-intuitionistic	شهودگرایانه
-intuitionistic logic	منطق شهودگرایانه
-invalid	نامعتبر
-inverse	معکوس
-inversion (rule)	وارون‌سازی
-invertibility	وارون‌پذیری
-invertible (rule)	وارون‌پذیر
-irrational number	عدد گنگ
-irreflexive	پادبازتابی
-isomorphic	ایزومرف
-isomorphism	ایزومرفیسم
-iterator	تکرارگر
-lambda abstraction	انتزاع لامبدایی
-lambda calculus	حساب لامبدا
-lambda definability	تعریف‌پذیری با لامبدا
-lambda definable	تعریف‌پذیر با لامبدا
-lambda define	با لامبدا تعریف می‌کند
-lambda defined	تعریف‌شده با لامبدا
-least element	عضو ابتدا
-left inverse	معکوس چپ
-lemma	لم
-let X be	فرض کنید X … باشد
-level (set theory)	تراز
-limit (analysis)	حد
-limit ordinal	اردینال حدی
-limitation of size	محدودیت اندازه
-linear order	ترتیب خطی
-local determination	تعیین موضعی
-logical separation	جداسازی منطقی
-logically inseparable	جدایی‌ناپذیر
-logicism	منطق‌گرایی
-major premise	مقدمه‌ی عمده
-many-one reduction	کاهش چندبه‌یک
-many-sorted	چندنوعی
-many-valued logic	منطق چندارزشی
-material conditional	شرطی مادی
-matrix	ماتریس
-maximally consistent	بیشینه‌سازگار
-measurable	اندازه‌پذیر
-mereological sum	مجموع جزءشناختی
-mereology	جزءشناسی
-metatheory	فرانظریه
-midsequent	سکوئنت میانی
-minimal element	عضو مینیمال
-minimal formation sequence	دنباله‌ی تشکیل کمینه
-minimization	کمینه‌سازی
-minor premise	مقدمه‌ی فرعی
-modal	موجهاتی
-modal logic	منطق موجهات
-modal-free	فاقد وجه
-modality	وجه
-modally closed	بسته نسبت به عملگرهای موجهاتی
-model	مدل
-model theory	نظریه‌ی مدل
-modus ponens	وضع مقدم
-modus tollens	رفع تالی
-monadic	یکانی
-monotonic	یکنوا
-monotonicity	یکنوایی
-multiplicative inverse	معکوس ضربی
-multiset	چندمجموعه
-naive comprehension schema	شِمای ادراک ساده‌انگارانه
-naive set theory	نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها
-natural deduction	استنتاج طبیعی
-natural number	عدد طبیعی
-necessitation	ضرورت‌بخشی
-negation	نقیض
-nested	تودرتو
-neutral term	ترم خنثی
-nice term (local toy syntax)	ترم خوش‌ساخت
-non-atomic formula	فرمول غیراتمی
-non-deterministic (Turing machine)	نامعین
-non-standard	نااستاندارد
-nonderivability	اشتقاق‌ناپذیری
-nonenumerable	ناشمارا
-nonmeasurable	اندازه‌ناپذیر
-nonmonotonic	غیریکنوا
-nontrivial	نابدیهی
-normal	نرمال
-normal form	صورت نرمال
-normalization	نرمال‌سازی
-numeral	عددنما
-numerical value	مقدار
-one-one reduction	کاهش یک‌به‌یک
-one-place	یک‌موضعی
-ontic	وجودشناختی
-ontology	هستی‌شناسی
-open assumption	فرض باز
-operator	عملگر
-oracle	اوراکل
-order type	نوع ترتیبی
-order-isomorphism	ایزومرفیسم ترتیبی
-ordered field	میدان مرتب
-ordered pair	زوج مرتب
-ordinal	اردینال
-ordinal addition	جمع اردینال‌ها
-ordinal arithmetic	حساب اردینال‌ها
-ordinal exponentiation	توان‌رسانی اردینال‌ها
-ordinal multiplication	ضرب اردینال‌ها
-overspill	سرریز
-pairing function	تابع جفت‌سازی
-paraconsistent	فراسازگار
-paradox	پارادوکس
-parallel reduction	کاهش موازی
-parthood	جزءبودن
-partial function	تابع جزئی
-partial order	ترتیب جزئی
-partial recursive	بازگشتی جزئی
-partially functional	نیمه‌تابعی
-placeholder	جای‌نگهدار
-possible world	جهان ممکن
-potent (set)	توانمند
-power set	مجموعه‌ی توان
-predecessor relation	رابطه‌ی پیشین
-predicate	محمول
-predicate extension	مصداق محمول
-predicative	حملی
-prefix (tableau)	پیشوند
-prefixed formula	فرمول پیشونددار
-prefixed signed formula	فرمول علامت‌دار پیشونددار
-preimage	پیش‌تصویر
-prenex form	صورت پیشوندی
-preorder	پیش‌ترتیب
-primitive recursion	بازگشت اولیه
-primitive recursive	بازگشتی اولیه
-primitive symbol	نماد اولیه
-principal formula	فرمول اصلی
-principle of extensionality	اصل گسترش
-principle of substitutability of identicals	اصل جانشین‌پذیریِ اشیای این‌همان
-product logic	منطق ضربی
-product type	نوع ضرب
-progress	پیشرفت
-projection	افکنش
-proof	برهان
-proof by cases	برهان با بررسی حالت‌ها
-proof by contradiction	برهان خلف
-proof by contraposition	برهان با عکس نقیض
-proof search	جست‌وجوی برهان
-proof system	دستگاه اثبات
-proof term	ترم برهان
-proof theory	نظریه‌ی برهان
-proof-theoretic notions	مفاهیم نظریه‌ی برهان
-proper subformula	زیرفرمول سره
-proper subset	زیرمجموعه‌ی سره
-property (mathematical)	خاصیت
-proposition	گزاره
-propositional logic	منطق گزاره‌ای
-provable	اثبات‌پذیر
-prove	اثبات
-proving	اثبات
-pure set	مجموعه‌ی محض
-quantificational logic	منطق سوری
-quantifier	سور
-quantifier rank	رتبه‌ی سور
-quantify over	سور بستن بر
-quotient	خارج‌قسمت
-range	برد
-rank (set)	رتبه
-rational number	عدد گویا
-read-write head	سرِ خواندن و نوشتن
-real number	عدد حقیقی
-recursion	بازگشت
-recursive	بازگشتی
-recursive definition	تعریف بازگشتی
-recursively enumerable	بازگشتیِ برشمردنی
-redex	ردکس
-reducibility candidate	نامزد کاهش‌پذیری
-reduct	فروکاست
-reduction	کاهش
-reductum	حاصل کاهش
-reflexive	بازتابی
-reflexive closure	بستار بازتابی
-reflexivity	بازتابی‌بودن
-regular (function)	منظم
-regular proof	برهان منظم
-regularity	قاعده‌مندی
-regularity (proof)	منظم‌بودن
-relation	رابطه
-relational model	مدل رابطه‌ای
-relational semantics	معناشناسی رابطه‌ای
-relative product	حاصل‌ضرب نسبی
-relativization	نسبی‌سازی
-replacement	جای‌گذاری
-replacement schema	شِمای جای‌گذاری
-representability	بازنمایی‌پذیری
-representable	بازنمایی‌پذیر
-restriction	تحدید
-reverse lexicographic order	ترتیب واژه‌نامه‌ای معکوس
-right fold	تاخوردگی راست
-right inverse	معکوس راست
-root	ریشه
-rule of inference	قاعده‌ی استنتاج
-satisfaction	ارضا
-satisfiability	ارضاپذیری
-satisfiable	ارضاپذیر
-satisfies	ارضا می‌کند
-saturated	اشباع‌شده
-schema	شِما
-schematic	شِمایی
-scholastic	مدرسی
-scope	دامنه‌ی اثر
-second-order definable	تعریف‌پذیر در مرتبه‌ی دوم
-second-order logic	منطق مرتبه‌ی دوم
-selector	گزینشگر
-self-reference	خودارجاعی
-semantic	معنایی
-semantic extensionality	مصداقی‌بودن
-semantic term value	ارزش ترم
-semantics	معناشناسی
-semi-decidable	نیمه‌تصمیم‌پذیر
-sentences	جمله‌ها
-separation	تصریح
-separation schema	شِمای تصریح
-sequence	دنباله
-sequent	سکوئنت
-sequent calculus	حساب سکوئنت
-serial	مسلسل
-set	مجموعه
-set difference	تفاضل مجموعه‌ای
-set theory	نظریه‌ی مجموعه‌ها
-sigma-algebra	جبر سیگما
-simple recursion	بازگشت ساده
-simultaneous recursion	بازگشت هم‌زمان
-simultaneous substitution	جانشینی هم‌زمان
-single-valued relation	رابطه‌ی تک‌مقداری
-slope	شیب
-sort	نوع
-sound	صحیح
-soundness	صحت
-specification (set axiom)	تصریح
-sphere model	مدل کره‌ای
-square (Turing tape)	خانه
-standard	استاندارد
-standard translation	ترجمه‌ی استاندارد
-state (machine)	حالت
-state description	توصیف حالت
-strict conditional	شرطی اکید
-strict order	ترتیب اکید
-string	رشته
-strong induction	استقرای قوی
-strong normalization	نرمال‌سازی قوی
-strongly normalizing	قویاً نرمال‌شونده
-structural induction	استقرای ساختاری
-subderivation	اشتقاق فرعی
-subformula	زیرفرمول
-subproof	زیربرهان
-subset	زیرمجموعه
-substitution	جانشینی
-substitution instance	نمونه‌ی جانشینی
-substructure	زیرساختار
-subterm	زیرترم
-subtree	زیردرخت
-succedent	تالی
-successor	جانشین
-successor relation	رابطه‌ی جانشین
-sum type	نوع جمع
-supernice term (local toy syntax)	ترم فراخوش‌ساخت
-supertask	اَبَروظیفه
-symmetric	متقارن
-symmetry	تقارن
-syntactic	نحوی
-syntactic identity	همانی نحوی
-syntax	نحو
-synthetic (Kant)	ترکیبی
-synthetic definition	تعریف ترکیبی
-system of spheres	دستگاه کره‌ها
-tape (Turing machine)	نوار
-tautological implication	استلزام مبتنی بر فرمول‌های همیشه‌درست
-tautological instance	نمونه‌ی فرمول همیشه‌درست
-tautologicity (property)	همیشه‌درست‌بودن
-tautology	همیشه‌درست
-temporal	زمانی
-tense logic	منطق زمان دستوری
-term	ترم
-ternary (function or predicate arity)	سه‌موضعی
-theorem	قضیه
-theoretical computer science	علوم نظری رایانه
-theory	نظریه
-total function	تابع تام
-total order	ترتیب تام
-totality (collection)	مجموع
-transfinite	ترامتناهی
-transfinite recursion	بازگشت ترامتناهی
-transition function	تابع گذار
-transitive	متعدی
-transitive closure	بستار متعدی
-transitivity	تعدی
-tree	درخت
-trichotomy	سه‌شقی‌بودن
-true	صادق
-true arithmetic	حساب صادق
-truncated subtraction	تفریق بریده
-truth function	تابع صدق
-truth table	جدول صدق
-truth value	ارزش صدق
-truth-functional	تابع‌ارزشی
-truth-functional completeness	تمامیت تابع‌ارزشی
-two-place	دوموضعی
-type	نوع
-type assignment	انتساب نوع
-type preservation	حفظ نوع
-typed lambda calculus	حساب لامبدای نوع‌دار
-typing rule	قاعده‌ی نوع‌دهی
-unary (function or predicate arity)	یک‌موضعی
-unary connective	رابط یک‌موضعی
-unary numeral notation	نمادگذاری یکانی
-unary operator	عملگر یکانی
-unbounded search	جست‌وجوی نامحدود
-uncountable	ناشمارا
-undecidability	تصمیم‌ناپذیری
-undecidable	تصمیم‌ناپذیر
-uniform substitution	جانشینی یکنواخت
-union	اجتماع
-unique readability	خوانش یکتا
-universal Turing machine	ماشین تورینگ همگانی
-universal computable relation	رابطه‌ی محاسبه‌پذیر همگانی
-universal formula	فرمول عمومی
-universal frame	قاب کلی
-universal partial computable function	تابع محاسبه‌پذیر جزئیِ همگانی
-universal quantifier	سور عمومی
-universal relation	رابطه‌ی کلی
-unsatisfiable	ارضاناپذیر
-urelement	اورعنصر
-vacuous quantification (empty bounded range)	سوربندی با دامنه‌ی مقیدِ تهی
-vacuous truth (empty bounded range)	صدق در حالت تهی
-vacuously	به طور تهی
-valid	معتبر
-validity	اعتبار
-value-range (Frege)	دامنه‌ی مقادیر
-vertex	رأس
-weakening	تضعیف
-weakly connected	ضعیفاً همبند
-weakly dense	ضعیفاً چگال
-weakly directed	ضعیفاً جهت‌دار
-well-founded	خوش‌بنیاد
-well-ordered	خوش‌ترتیب
-well-ordering	خوش‌ترتیبی
-well-typed	درست‌نوع‌دار
-x-variant	واریانتِ x
-Stages-are-key	مرحله‌ها بنیادی‌اند
-Stages-are-ordered	مراحل مرتب‌اند
-Stages-accumulate	مرحله‌ها انباشته می‌شوند
-Stages-keep-going	مرحله‌ها ادامه می‌یابند
-Stages-hit-infinity	مرحله‌ها به بی‌نهایت می‌رسند
-Limitation-of-size	محدودیتِ اندازه
-Stages-are-inexhaustible	مرحله‌ها پایان‌ناپذیرند
-Stages-are-super-cofinal	مرحله‌ای پس از هر خانواده‌ی مرحله با شاخص‌های یک مجموعه هست
-is atomic	$#3$ اتمی است:
-exercise.	مسئله.
-equation	معادله
+english	translation	source
+height	ارتفاع	
+depth	عمق	
+language	زبان	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+formula	فرمول	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+subformula	زیر‌فرمول	
+sentence	جمله	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+variable	متغیر	ویکی‌پدیای فارسی (عنوان مقاله)
+propositional variable	متغیر گزاره‌ای	
+constant symbol	ثابت	
+predicate symbol	محمول	ویکی‌پدیای فارسی (عنوان مقاله)
+function symbol	تابع	
+logical operator	عملگر	
+main operator	عملگر اصلی	
+free for	آزاد برای جانشانی	
+identity predicate	همانی	
+conditional	شرطی	
+biconditional	دوشرطی	
+falsity	کذب	
+truth	صدق	
+structure	ساختار	
+valuation	ارزش‌گذاری	
+domain	دامنه	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+value	ارزش	
+derivation	اشتقاق	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+derive	اشتقاق	
+derivable	اشتقاق‌پذیر	
+derivability	اشتقاق‌پذیری	
+non-derivability	اشتقاق‌ناپذیری	
+derivation	برهان	
+derive	اثبات	
+deriving	اثبات	
+derivable	اثبات‌پذیر	
+introduction	معرفی	
+elimination	حذف	
+tableau	تابلو	
+signed formula	فرمول علامت‌دار	
+complete	کامل	
+axiomatizable	اصل‌موضوعی‌پذیر	
+axiomatized	اصل‌بندی‌شده	
+axiomatizability	اصل‌موضوعی‌پذیری	
+represents	بازنمایی می‌کند	
+discharge	رفع	
+discharged	رفع‌شده	
+undischarged	رفع‌نشده	
+enumerable	شمارا	
+non-enumerable	ناشمارا	
+denumerable	شمارای نامتناهی	
+element	عضو	
+injective	یک‌به‌یک	
+injection	نگاشت یک‌به‌یک	
+surjective	پوشا	
+surjection	نگاشت پوشا	
+bijective	دوسویی	
+bijection	تناظر دوسویی	
+decidable	تصمیم‌پذیر	
+computably enumerable	محاسبه‌پذیرِ برشمردنی	
+parameter	پارامتر	ویکی‌پدیای فارسی (عنوان مقاله)
+$\lambd$-define	با لامبدا تعریف می‌کند	
+$\lambd$-defined	تعریف‌شده با لامبدا	
+$\lambd$-definable	تعریف‌پذیر با لامبدا	
+Basic Law V	قانون اساسی پنجم	
+Cartesian product	ضرب دکارتی	ویکی‌پدیای فارسی (عنوان مقاله)
+Cauchy sequence	دنباله‌ی کوشی	ویکی‌پدیای فارسی (عنوان مقاله)
+Church–Rosser property	خاصیت چرچ--راسر	
+Church–Turing thesis	تز چرچ–تورینگ	
+De Bruijn index	نمایه‌ی دوبروین	
+Dedekind cut	برش ددکیند	ویکی‌پدیای فارسی (عنوان مقاله)
+Leibniz' Law	قانون لایبنیتس	
+Level Theory	نظریه‌ی ترازها	
+Polish notation	نمادگذاری لهستانی	
+R-Mingle	آر مینگل	
+Turing computable	تورینگ‌محاسبه‌پذیر	
+Turing machine	ماشین تورینگ	ویکی‌پدیای فارسی (عنوان مقاله)
+Turing reducibility	کاهش‌پذیری تورینگ	ویکی‌پدیای فارسی (عنوان مقاله)
+a priori	پیشینی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (فلسفه)
+abelian group	گروه آبلی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+absolute value	قدر مطلق	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+abstract logic	منطق انتزاعی	
+abstraction	انتزاع	ویکی‌پدیای فارسی (عنوان مقاله)
+access function	تابع دسترسی	
+accessibility relation	رابطه‌ی دسترسی	
+accumulator	انباشتگر	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (رایانه و فنّاوری اطلاعات)
+active formula	فرمول فعال	
+additive inverse	معکوس جمعی	
+admissibility	پذیرفتنی‌بودن	
+admissible	پذیرفتنی	
+agglomeration	تجمیع	
+alethic	صدقی	
+analysis (mathematics)	آنالیز	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+analytic (philosophical)	تحلیلی	ویکی‌پدیای فارسی (عنوان مقاله)
+antecedent	مقدم	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+antecedent strengthening	تقویت مقدم	
+antisymmetric	پادمتقارن	
+application (lambda term)	کاربرد	
+argument (function)	آرگومان	
+arithmetical hierarchy	سلسله‌مراتب حسابی	
+arithmetization	حسابی‌سازی	
+arity	تعداد موضع	
+assignment	انتساب	
+associative	شرکت‌پذیر	
+asymmetric	نامتقارن	
+atomic	اتمی	
+automorphism	خودریختی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+axiom	اصل موضوع	ویکی‌پدیای فارسی (عنوان مقاله)
+axiom of choice	اصل انتخاب	
+axiom of infinity (Principia)	اصل نامتناهی‌بودن	
+axiom of infinity (set theory)	اصل وجود مجموعه‌ی نامتناهی	
+axiom of reducibility	اصل کاهش‌پذیری	
+axiom schema	شِمای اصل موضوع	
+axiomatic	اصل‌موضوعی	
+axiomatization	اصل‌بندی	
+axiomatize	اصل‌بندی کردن	
+back-and-forth	پس‌وپیش	
+base case	حالت پایه	
+beta reduction	کاهش بتا	
+binary (function or predicate arity)	دوموضعی	
+binary connective	رابط دوموضعی	
+binary operation (algebra)	عمل دوتایی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+binary operator	عملگر دودویی	
+binary relation	رابطه‌ی دودویی	
+bisimilar	دوشبیه	
+bisimulation	دوشبیه‌سازی	
+block (order)	بلوک	
+bound variable	متغیر مقید	
+bounded recursion	بازگشت کراندار	
+branch	شاخه	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (رایانه و فنّاوری اطلاعات)
+c.e.	م.ب.	
+calculus (analysis)	حساب دیفرانسیل و انتگرال	
+canonical	کانونی	
+canonical model	مدل کانونی	
+cardinal	کاردینال	ویکی‌پدیای فارسی (عنوان مقاله)
+cardinal addition	جمع کاردینال‌ها	
+cardinal arithmetic	حساب کاردینال‌ها	
+cardinal exponentiation	توان‌رسانی کاردینال‌ها	
+cardinal multiplication	ضرب کاردینال‌ها	
+cardinality	اندازه	
+categorical	مقوله‌ای	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+categoricity	مقوله‌ای‌بودن	
+ceiling	سقف	ویکی‌پدیای فارسی (عنوان مقاله)
+centered	مرکزدار	
+characteristic formula	فرمول شاخص	
+characteristic function	تابع مشخصه	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+choice function	تابع انتخاب	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+choice set	مجموعه‌ی انتخاب	
+class (set theory)	رده	
+closed assumption	فرض بسته	
+closed term	ترم بسته	
+closed under	بسته نسبت به	
+closure	بستار	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+coarsest filtration	درشت‌ترین تصفیه	
+code	رمز	
+coding	رمزگذاری	
+codomain	هم‌دامنه	
+cofinal	هم‌پایان	
+cofinality	هم‌پایانی	
+cofinite	هم‌متناهی	
+commutative	جابجایی	
+compactness	فشردگی	
+complement	متمم	ویکی‌پدیای فارسی (عنوان مقاله)
+complete development (lambda calculus)	بسط کامل	
+completeness	تمامیت	
+complex number	عدد مختلط	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+composition	ترکیب	
+comprehension	ادراک	
+computability	محاسبه‌پذیری	ویکی‌پدیای فارسی (عنوان مقاله)
+computable	محاسبه‌پذیر	
+concatenation	الحاق	ویکی‌پدیای فارسی (عنوان مقاله)
+configuration	پیکربندی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (رایانه و فنّاوری اطلاعات)
+confluence	همگرایی	
+confluent	همگرا	
+conjunct	جزء عطفی	
+conjunction	عطف	
+connected	همبند	
+connective	رابط	
+consequent	تالی	ویکی‌پدیای فارسی (عنوان مقاله)
+consistency	سازگاری	ویکی‌پدیای فارسی (عنوان مقاله)
+consistent	سازگار	
+constant	ثابت	ویکی‌پدیای فارسی (عنوان مقاله)
+constant function	تابع ثابت	ویکی‌پدیای فارسی (عنوان مقاله)
+constructor	سازنده	
+context	بافت	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+context-sharing cut	برش با بافت مشترک	
+contingent (propositional)	ممکن	
+continuity	پیوستگی	ویکی‌پدیای فارسی (عنوان مقاله)
+continuous	پیوسته	
+contraction	انقباض	
+contractum	حاصل انقباض	
+contradiction	تناقض	ویکی‌پدیای فارسی (عنوان مقاله)
+contraposition	عکس نقیض	ویکی‌پدیای فارسی (عنوان مقاله)
+converse well-founded	معکوساً خوش‌بنیاد	
+corollary	نتیجه	ویکی‌پدیای فارسی (عنوان مقاله)
+correspondence theory	نظریه‌ی تناظر	
+countable	شمارا	
+countable additivity	جمع‌پذیری شمارا	
+countable choice	انتخاب شمارا	
+counterexample	مثال نقض	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+counterfactual	خلاف واقع	
+countermodel	پادمدل	
+course-of-values recursion	بازگشت بر مقادیر	
+covered structure	ساختار پوشیده	
+cumulative-iterative conception	تصور انباشتی و تکراری	
+currying	کری‌سازی	
+cut	برش	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (رایانه و فنّاوری اطلاعات)
+cut elimination	حذف برش	
+cut formula	فرمول برش	
+cut rank	رتبه‌ی برش	
+decidability	تصمیم‌پذیری	
+decoding	رمزگشایی	
+deduction	استنتاج	
+deduction theorem	قضیه‌ی استنتاج	ویکی‌پدیای فارسی (عنوان مقاله)
+deductively closed	بسته نسبت به استنتاج	
+default logic	منطق پیش‌فرض	
+defeasible	ابطال‌پذیر	
+definability	تعریف‌پذیری	
+definable	تعریف‌پذیر	
+definiendum	تعریف‌شونده	
+definiens	تعریف‌کننده	
+definition	تعریف	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+dense	چگال	
+deontic	تکلیفی	
+derivative	مشتق	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+derived rule	قاعده‌ی مشتق	
+designated value	ارزش ممتاز	
+destructor	ویرانگر	
+determinateness	تعین	
+determination (modal model)	تعیین‌گری	
+diamond property	خاصیت لوزی	
+difference quotient	خارج‌قسمت تفاضلی	
+differentiable	مشتق‌پذیر	
+differentiation	مشتق‌گیری	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+directed	جهت‌دار	
+directed graph	گراف جهت‌دار	ویکی‌پدیای فارسی (عنوان مقاله)
+discharge label	برچسب رفع	
+disjoint	جدا از هم	
+disjoint sum	جمع مجزا	
+disjunct	جزء فصلی	
+disjunction	فصل	
+distributive	توزیع‌پذیر	
+dynamic logic	منطق پویا	
+edge	یال	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+effective procedure	روش مؤثر	
+eigenvariable	متغیر ویژه	
+elementary	مقدماتی	
+elementary equivalence	هم‌ارزی مقدماتی	
+elementary substructure	زیرساختار مقدماتی	
+embedding	نشاندن	ویکی‌پدیای فارسی (عنوان مقاله)
+empty set	مجموعه‌ی تهی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+empty type	نوع تهی	
+end-sequent	سکوئنت پایانی	
+endpoint (order)	نقطه‌ی انتهایی	
+entailment	نتیجه‌ی منطقی	
+entails	نتیجه می‌دهد	
+enumerate	شمردن	
+enumeration	شمارش	
+epistemic	معرفتی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (فلسفه)
+equinumerous	هم‌توان	
+equivalence class	رده‌ی هم‌ارزی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+equivalence relation	رابطه‌ی هم‌ارزی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+euclidean	اقلیدسی	ویکی‌پدیای فارسی (عنوان مقاله)
+evaluation (truth value)	ارزش‌یابی	
+exchange (structural rule)	تبادل	
+excluded middle	طرد شق ثالث	
+exercise	مسئله	
+existential formula	فرمول وجودی	
+existential quantifier	سور وجودی	ویکی‌پدیای فارسی (عنوان مقاله)
+expansion	بسط	
+expressive	بیانگر	
+extension (of a concept)	مصداق یک مفهوم	
+extension (structure)	گسترش	
+extensional	مصداقی	
+extensionality	گسترش	
+extrinsic justification	توجیه بیرونی	
+false	کاذب	
+filtration	تصفیه	
+finest filtration	ریزترین تصفیه	
+finitary (Hilbert methods)	متناهی‌گرایانه	
+finite	متناهی	
+finite model property	خاصیت مدل متناهی	
+finitism	متناهی‌گرایی	
+first-order definable	تعریف‌پذیر در مرتبه‌ی اول	
+first-order logic	منطق مرتبه‌ی اول	ویکی‌پدیای فارسی (عنوان مقاله)
+fixed point	نقطه‌ی ثابت	ویکی‌پدیای فارسی (عنوان مقاله)
+fixpoint	نقطه‌ی ثابت	ویکی‌پدیای فارسی (عنوان مقاله)
+floor	کف	
+formation rules	قواعد تشکیل	
+formation sequence	دنباله‌ی تشکیل	
+formula-building function	تابع فرمول‌ساز	
+foundation	خوش‌بنیادی	
+frame	قاب	
+free group	گروه آزاد	
+free variable	متغیر آزاد	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+full (second-order semantics)	تام	
+full model	مدل تام	
+full semantics	معناشناسی تام	
+function	تابع	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+function value	مقدار	
+functional (relation)	تابعی	ویکی‌پدیای فارسی (عنوان مقاله)
+functional (single-valued relation)	تک‌مقداری	
+fusion (mereology)	هم‌جوشی	
+future contingent	ممکنِ آینده	
+fuzzy	فازی	
+general recursion (set theory)	بازگشت عمومی	
+general recursive	بازگشتی عمومی	
+gradient (of a line)	شیب	
+graph	گراف	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+graph of a function	نمودار تابع	ویکی‌پدیای فارسی (عنوان مقاله)
+greatest common divisor	بزرگ‌ترین مقسوم‌علیه مشترک	
+halting problem	مسئله‌ی توقف	ویکی‌پدیای فارسی (عنوان مقاله)
+height-preserving admissible	پذیرفتنی با حفظ ارتفاع	
+hereditarily finite sets	مجموعه‌های موروثاً متناهی	
+hereditary property	خاصیت وراثتی	
+homomorphism	همریختی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+hypersequent	فراسکوئنت	
+identity	همانی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+if and only if	اگر و تنها اگر	ویکی‌پدیای فارسی (عنوان مقاله)
+image	تصویر	ویکی‌پدیای فارسی (عنوان مقاله)
+immediate subformula	زیرفرمول بلافصل	
+implication	استلزام	
+impredicative	ناحملی	
+incompleteness	ناتمامیت	
+inconsistency	ناسازگاری	
+inconsistent	ناسازگار	
+index	نمایه	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+index set	مجموعه‌ی نمایه‌ها	
+induction	استقرا	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+induction basis	پایه‌ی استقرا	
+induction hypothesis	فرض استقرا	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+induction schema	شِمای استقرا	
+induction step	گام استقرا	
+inductive set	مجموعه‌ی استقرایی	
+inductively defined set	مجموعه‌ی تعریف‌شده به‌طور استقرایی	
+infinite	نامتناهی	
+infinite-valued logic	منطق بی‌نهایت‌ارزشی	
+infinitesimal	بی‌نهایت‌کوچک	ویکی‌پدیای فارسی (عنوان مقاله)
+initial segment	بخش ابتدایی	
+initial sequent	سکوئنت آغازین	
+integer	عدد صحیح	ویکی‌پدیای فارسی (عنوان مقاله)
+intension	مفهوم	ویکی‌پدیای فارسی (عنوان مقاله)
+intensional	مفهومی	
+interpolant	درون‌یاب	
+interpolation	درون‌یابی	ویکی‌پدیای فارسی (عنوان مقاله)
+interpretation	تفسیر	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (رایانه و فنّاوری اطلاعات)
+intersection	اشتراک	
+intrinsic justification	توجیه درونی	
+intuitionism	شهودگرایی	
+intuitionistic	شهودگرایانه	
+intuitionistic logic	منطق شهودگرایانه	
+invalid	نامعتبر	
+inverse	معکوس	
+inversion (rule)	وارون‌سازی	
+invertibility	وارون‌پذیری	
+invertible (rule)	وارون‌پذیر	
+irrational number	عدد گنگ	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+irreflexive	پادبازتابی	
+isomorphic	یکریخت	
+isomorphism	یکریختی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+iterator	تکرارگر	
+lambda abstraction	انتزاع لامبدایی	
+lambda calculus	حساب لامبدا	ویکی‌پدیای فارسی (عنوان مقاله)
+lambda definability	تعریف‌پذیری با لامبدا	
+lambda definable	تعریف‌پذیر با لامبدا	
+lambda define	با لامبدا تعریف می‌کند	
+lambda defined	تعریف‌شده با لامبدا	
+least element	عضو ابتدا	
+left inverse	معکوس چپ	
+lemma	لم	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+level (set theory)	تراز	
+limit (analysis)	حد	ویکی‌پدیای فارسی (عنوان مقاله)
+limit ordinal	اردینال حدی	
+limitation of size	محدودیت اندازه	
+linear order	ترتیب خطی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+local determination	تعیین موضعی	
+logical separation	جداسازی منطقی	
+logically inseparable	جدایی‌ناپذیر	
+logicism	منطق‌گرایی	ویکی‌پدیای فارسی (عنوان مقاله)
+major premise	مقدمه‌ی عمده	
+many-one reduction	کاهش چندبه‌یک	
+many-sorted	چندنوعی	
+many-valued logic	منطق چندارزشی	
+material conditional	شرطی مادی	ویکی‌پدیای فارسی (عنوان مقاله)
+matrix	ماتریس	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+maximally consistent	بیشینه‌سازگار	
+measurable	اندازه‌پذیر	
+mereological sum	مجموع جزءشناختی	
+mereology	جزءشناسی	ویکی‌پدیای فارسی (عنوان مقاله)
+metatheory	فرانظریه	ویکی‌پدیای فارسی (عنوان مقاله)
+midsequent	سکوئنت میانی	
+minimal element	عضو مینیمال	
+minimal formation sequence	دنباله‌ی تشکیل کمینه	
+minimization	کمینه‌سازی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (رایانه و فنّاوری اطلاعات)
+minor premise	مقدمه‌ی فرعی	
+modal	موجهاتی	
+modal logic	منطق موجهات	ویکی‌پدیای فارسی (عنوان مقاله)
+modal-free	فاقد وجه	
+modality	وجه	
+modally closed	بسته نسبت به عملگرهای موجهاتی	
+model	مدل	ویکی‌پدیای فارسی (عنوان مقاله)
+model theory	نظریه‌ی مدل	ویکی‌پدیای فارسی (عنوان مقاله)
+modus ponens	وضع مقدم	ویکی‌پدیای فارسی (عنوان مقاله)
+modus tollens	رفع تالی	
+monadic	یکانی	
+monotonic	یکنوا	
+monotonicity	یکنوایی	
+multiplicative inverse	معکوس ضربی	
+multiset	چندمجموعه	ویکی‌پدیای فارسی (عنوان مقاله)
+naive comprehension schema	شِمای ادراک ساده‌انگارانه	
+naive set theory	نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها	
+natural deduction	استنتاج طبیعی	ویکی‌پدیای فارسی (عنوان مقاله)
+natural number	عدد طبیعی	ویکی‌پدیای فارسی (عنوان مقاله)
+necessitation	ضرورت‌بخشی	
+negation	نقیض	ویکی‌پدیای فارسی (عنوان مقاله)
+nested	تودرتو	
+neutral term	ترم خنثی	
+non-atomic formula	فرمول غیراتمی	
+non-deterministic (Turing machine)	نامعین	
+non-standard	نااستاندارد	
+nonderivability	اشتقاق‌ناپذیری	
+nonenumerable	ناشمارا	
+nonmeasurable	اندازه‌ناپذیر	
+nonmonotonic	غیریکنوا	
+nontrivial	نابدیهی	
+normal	نرمال	
+normal form	صورت نرمال	ویکی‌پدیای فارسی (عنوان مقاله)
+normalization	نرمال‌سازی	ویکی‌پدیای فارسی (عنوان مقاله)
+numeral	عددنما	
+numerical value	مقدار	
+one-one reduction	کاهش یک‌به‌یک	
+one-place	یک‌موضعی	
+ontic	وجودشناختی	
+ontology	هستی‌شناسی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (فلسفه)
+open assumption	فرض باز	
+operator	عملگر	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+oracle	اوراکل	
+order type	نوع ترتیبی	
+order-isomorphism	یکریختی ترتیبی	
+ordered field	میدان مرتب	ویکی‌پدیای فارسی (عنوان مقاله)
+ordered pair	زوج مرتب	ویکی‌پدیای فارسی (عنوان مقاله)
+ordinal	اردینال	
+ordinal addition	جمع اردینال‌ها	
+ordinal arithmetic	حساب اردینال‌ها	
+ordinal exponentiation	توان‌رسانی اردینال‌ها	
+ordinal multiplication	ضرب اردینال‌ها	
+overspill	سرریز	
+pairing function	تابع جفت‌سازی	
+paraconsistent	فراسازگار	
+paradox	پارادوکس	ویکی‌پدیای فارسی (عنوان مقاله)
+parallel reduction	کاهش موازی	
+parthood	جزءبودن	
+partial function	تابع جزئی	ویکی‌پدیای فارسی (عنوان مقاله)
+partial order	ترتیب جزئی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+partial recursive	بازگشتی جزئی	
+partially functional	نیمه‌تابعی	
+placeholder	جای‌نگهدار	
+possible world	جهان ممکن	ویکی‌پدیای فارسی (عنوان مقاله)
+potent (set)	توانمند	
+power set	مجموعه‌ی توان	
+predecessor relation	رابطه‌ی پیشین	
+predicate	محمول	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+predicate extension	مصداق محمول	
+predicative	حملی	
+prefix (tableau)	پیشوند	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+prefixed formula	فرمول پیشونددار	
+prefixed signed formula	فرمول علامت‌دار پیشونددار	
+preimage	پیش‌تصویر	
+prenex form	صورت پیشوندی	
+preorder	پیش‌ترتیب	
+primitive recursion	بازگشت اولیه	
+primitive recursive	بازگشتی اولیه	
+primitive symbol	نماد اولیه	
+principal formula	فرمول اصلی	
+principle of extensionality	اصل گسترش	
+principle of substitutability of identicals	اصل جانشین‌پذیریِ اشیای این‌همان	
+product logic	منطق ضربی	
+product type	نوع ضرب	
+progress	پیشرفت	ویکی‌پدیای فارسی (عنوان مقاله)
+projection	افکنش	
+proof	برهان	ویکی‌پدیای فارسی (عنوان مقاله)
+proof by cases	برهان با بررسی حالت‌ها	
+proof by contradiction	برهان خلف	
+proof by contraposition	برهان با عکس نقیض	
+proof search	جست‌وجوی برهان	
+proof system	دستگاه اثبات	
+proof term	ترم برهان	
+proof theory	نظریه‌ی برهان	ویکی‌پدیای فارسی (عنوان مقاله)
+proof-theoretic notions	مفاهیم نظریه‌ی برهان	
+proper subformula	زیرفرمول سره	
+proper subset	زیرمجموعه‌ی سره	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+property (mathematical)	خاصیت	
+proposition	گزاره	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+propositional logic	منطق گزاره‌ای	
+provable	اثبات‌پذیر	
+prove	اثبات	
+proving	اثبات	
+pure set	مجموعه‌ی محض	
+quantificational logic	منطق سوری	
+quantifier	سور	
+quantifier rank	رتبه‌ی سور	
+quantify over	سور بستن بر	
+quotient	خارج‌قسمت	ویکی‌پدیای فارسی (عنوان مقاله)
+range	برد	
+rank (set)	رتبه	
+rational number	عدد گویا	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+read-write head	سرِ خواندن و نوشتن	
+real number	عدد حقیقی	
+recursion	بازگشت	
+recursive	بازگشتی	
+recursive definition	تعریف بازگشتی	
+recursively enumerable	بازگشتیِ برشمردنی	
+redex	ردکس	
+reducibility candidate	نامزد کاهش‌پذیری	
+reduct	فروکاست	
+reduction	کاهش	
+reductum	حاصل کاهش	
+reflexive	بازتابی	
+reflexive closure	بستار بازتابی	
+reflexivity	بازتابی‌بودن	
+regular (function)	منظم	
+regular proof	برهان منظم	
+regularity	قاعده‌مندی	
+regularity (proof)	منظم‌بودن	
+relation	رابطه	
+relational model	مدل رابطه‌ای	
+relational semantics	معناشناسی رابطه‌ای	
+relative product	حاصل‌ضرب نسبی	
+relativization	نسبی‌سازی	
+replacement	جای‌گذاری	
+replacement schema	شِمای جای‌گذاری	
+representability	بازنمایی‌پذیری	
+representable	بازنمایی‌پذیر	
+restriction	تحدید	
+reverse lexicographic order	ترتیب واژه‌نامه‌ای معکوس	
+right fold	تاخوردگی راست	
+right inverse	معکوس راست	
+root	ریشه	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+rule of inference	قاعده‌ی استنتاج	
+satisfaction	ارضا	
+satisfiability	ارضاپذیری	
+satisfiable	ارضاپذیر	
+satisfies	ارضا می‌کند	
+saturated	اشباع‌شده	
+schema	شِما	
+schematic	شِمایی	
+scholastic	مدرسی	
+scope	دامنه‌ی اثر	
+second-order definable	تعریف‌پذیر در مرتبه‌ی دوم	
+second-order logic	منطق مرتبه‌ی دوم	
+selector	گزینشگر	
+self-reference	خودارجاعی	
+semantic	معنایی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+semantic extensionality	مصداقی‌بودن	
+semantic term value	ارزش ترم	
+semantics	معناشناسی	
+semi-decidable	نیمه‌تصمیم‌پذیر	
+sentences	جمله‌ها	
+separation	تصریح	
+separation schema	شِمای تصریح	
+sequence	دنباله	ویکی‌پدیای فارسی (عنوان مقاله)
+sequent	سکوئنت	
+sequent calculus	حساب سکوئنت	
+serial	مسلسل	
+set	مجموعه	ویکی‌پدیای فارسی (عنوان مقاله)
+set difference	تفاضل مجموعه‌ای	
+set theory	نظریه‌ی مجموعه‌ها	ویکی‌پدیای فارسی (عنوان مقاله)
+sigma-algebra	جبر سیگما	
+simple recursion	بازگشت ساده	
+simultaneous recursion	بازگشت هم‌زمان	
+simultaneous substitution	جانشینی هم‌زمان	
+single-valued relation	رابطه‌ی تک‌مقداری	
+slope	شیب	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (ریاضی)
+sort	نوع	
+sound	صحیح	
+soundness	صحت	
+specification (set axiom)	تصریح	
+sphere model	مدل کره‌ای	
+square (Turing tape)	خانه	
+standard	استاندارد	
+standard translation	ترجمه‌ی استاندارد	
+state (machine)	حالت	
+state description	توصیف حالت	
+strict conditional	شرطی اکید	
+strict order	ترتیب اکید	
+string	رشته	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (رایانه و فنّاوری اطلاعات)
+strong induction	استقرای قوی	
+strong normalization	نرمال‌سازی قوی	
+strongly normalizing	قویاً نرمال‌شونده	
+structural induction	استقرای ساختاری	
+subderivation	اشتقاق فرعی	
+subformula	زیرفرمول	
+subproof	زیربرهان	
+subset	زیرمجموعه	
+substitution	جانشینی	
+substitution instance	نمونه‌ی جانشینی	
+substructure	زیرساختار	
+subterm	زیرترم	
+subtree	زیردرخت	
+succedent	تالی	
+successor	جانشین	
+successor relation	رابطه‌ی جانشین	
+sum type	نوع جمع	
+supernice term (local toy syntax)	ترم فراخوش‌ساخت	
+supertask	اَبَروظیفه	
+symmetric	متقارن	
+symmetry	تقارن	
+syntactic	نحوی	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+syntactic identity	همانی نحوی	
+syntax	نحو	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+synthetic (Kant)	ترکیبی	
+synthetic definition	تعریف ترکیبی	
+system of spheres	دستگاه کره‌ها	
+tape (Turing machine)	نوار	
+tautological implication	استلزام مبتنی بر فرمول‌های همیشه‌درست	
+tautological instance	نمونه‌ی فرمول همیشه‌درست	
+tautologicity (property)	همیشه‌درست‌بودن	
+tautology	همیشه‌درست	
+temporal	زمانی	
+tense logic	منطق زمان دستوری	
+term	ترم	
+ternary (function or predicate arity)	سه‌موضعی	
+theorem	قضیه	
+theoretical computer science	علوم نظری رایانه	
+theory	نظریه	
+total function	تابع تام	
+total order	ترتیب تام	
+totality (collection)	مجموع	
+transfinite	ترامتناهی	
+transfinite recursion	بازگشت ترامتناهی	
+transition function	تابع گذار	
+transitive	متعدی	
+transitive closure	بستار متعدی	
+transitivity	تعدی	
+tree	درخت	ویکی‌پدیای فارسی (عنوان مقاله)
+trichotomy	سه‌شقی‌بودن	
+true	صادق	
+true arithmetic	حساب صادق	
+truncated subtraction	تفریق بریده	
+truth function	تابع صدق	
+truth table	جدول صدق	
+truth value	ارزش صدق	
+truth-functional	تابع‌ارزشی	
+truth-functional completeness	تمامیت تابع‌ارزشی	
+two-place	دوموضعی	
+type	نوع	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
+type assignment	انتساب نوع	
+type preservation	حفظ نوع	
+typed lambda calculus	حساب لامبدای نوع‌دار	
+typing rule	قاعده‌ی نوع‌دهی	
+unary (function or predicate arity)	یک‌موضعی	
+unary connective	رابط یک‌موضعی	
+unary numeral notation	نمادگذاری یکانی	
+unary operator	عملگر یکانی	
+unbounded search	جست‌وجوی نامحدود	
+uncountable	ناشمارا	
+undecidability	تصمیم‌ناپذیری	
+undecidable	تصمیم‌ناپذیر	
+uniform substitution	جانشینی یکنواخت	
+union	اجتماع	ویکی‌پدیای فارسی (عنوان مقاله)
+unique readability	خوانش یکتا	
+universal Turing machine	ماشین تورینگ همگانی	
+universal computable relation	رابطه‌ی محاسبه‌پذیر همگانی	
+universal formula	فرمول عمومی	
+universal frame	قاب کلی	
+universal partial computable function	تابع محاسبه‌پذیر جزئیِ همگانی	
+universal quantifier	سور عمومی	
+universal relation	رابطه‌ی کلی	
+unsatisfiable	ارضاناپذیر	
+urelement	اورعنصر	
+vacuous quantification (empty bounded range)	سوربندی با دامنه‌ی مقیدِ تهی	
+vacuous truth (empty bounded range)	صدق در حالت تهی	
+vacuously	به طور تهی	
+valid	معتبر	
+validity	اعتبار	ویکی‌پدیای فارسی (عنوان مقاله)
+value-range (Frege)	دامنه‌ی مقادیر	
+vertex	رأس	
+weakening	تضعیف	
+weakly connected	ضعیفاً همبند	
+weakly dense	ضعیفاً چگال	
+weakly directed	ضعیفاً جهت‌دار	
+well-founded	خوش‌بنیاد	
+well-ordered	خوش‌ترتیب	
+well-ordering	خوش‌ترتیبی	
+well-typed	درست‌نوع‌دار	
+x-variant	واریانتِ x	
+Stages-are-key	مرحله‌ها بنیادی‌اند	
+Stages-are-ordered	مراحل مرتب‌اند	
+Stages-accumulate	مرحله‌ها انباشته می‌شوند	
+Stages-keep-going	مرحله‌ها ادامه می‌یابند	
+Stages-hit-infinity	مرحله‌ها به بی‌نهایت می‌رسند	
+Limitation-of-size	محدودیتِ اندازه	
+Stages-are-inexhaustible	مرحله‌ها پایان‌ناپذیرند	
+Stages-are-super-cofinal	مرحله‌ای پس از هر خانواده‌ی مرحله با شاخص‌های یک مجموعه هست	
+is atomic	$#3$ اتمی است:	
+exercise.	مسئله.	
+equation	معادله	ویکی‌پدیای فارسی (عنوان مقاله)

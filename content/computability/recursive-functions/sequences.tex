@@ -60,7 +60,7 @@ $\tuple{}(a_0, \dots, a_k) = \tuple{a_0, \dots, a_k}$ یک‌به‌یک باش�
   \len{s} =
   \begin{cases}
     0 & \text{اگر $s = 0$ یا $s = 1$} \\
-    1 + \bmin{i < s}{R(i, s)} & \text{در غیر این صورت}.
+    1 + \bmin{i < s}{R(i, s)} & \text{در غیر این صورت.}
   \end{cases}
   \]
   در اینجا می‌توانیم از کمینه‌سازی کراندار استفاده کنیم، زیرا وقتی
@@ -79,7 +79,7 @@ $\tuple{}(a_0, \dots, a_k) = \tuple{a_0, \dots, a_k}$ یک‌به‌یک باش�
   \fn{append}(s,a) =
   \begin{cases}
     2^{a+1} & \text{اگر $s = 0$ یا $s = 1$} \\
-    s \cdot p_{\len{s}}^{a+1} & \text{در غیر این صورت}.
+    s \cdot p_{\len{s}}^{a+1} & \text{در غیر این صورت.}
   \end{cases}
   \]
 \end{proof}
@@ -98,7 +98,7 @@ $p_i^{a+1} \mid s$ اما $p_i^{a+2} \nmid s$. پس:
   \fn{element}(s,i) =
   \begin{cases}
     0 & \mbox{اگر $i \geq \len{s}$} \\
-    \bmin{a < s}{(p_i^{a+2} \nmid s)} & \text{در غیر این صورت}.
+    \bmin{a < s}{(p_i^{a+2} \nmid s)} & \text{در غیر این صورت.}
   \end{cases}
   \]
 \end{proof}

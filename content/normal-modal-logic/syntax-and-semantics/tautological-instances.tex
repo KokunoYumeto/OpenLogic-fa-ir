@@ -56,19 +56,19 @@
       \Leftrightarrow {} & \mSat{M}{\SSubst{p_i}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
       &\qquad \text{زیرا~$\SSubst{p_i}{\subst{!D_1}{p_1}, \dots,
-          \subst{!D_n}{p_n}} \ident !D_i$}.
+          \subst{!D_n}{p_n}} \ident !D_i$.}
       \end{align*}}
   \tagitem{prvNot}{\indcase{!A}{\lnot !B}{%
       \begin{align*}
         \pSat{v}{\lnot !B} \Leftrightarrow {} & \pSat/{v}{!B}\\
-        &\qquad \text{بنا بر تعریف~$\pSat{v}{}$};\\
+        &\qquad \text{بنا بر تعریف~$\pSat{v}{}$؛}\\
         \Leftrightarrow {} & \mSat/{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
         &\qquad \text{بنا بر فرض استقرا}\\
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{بنا بر تعریف~$\pSat{v}{}$}.
+        &\qquad \text{بنا بر تعریف~$\pSat{v}{}$.}
       \end{align*}}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
       \begin{align*}
@@ -84,13 +84,13 @@
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \land !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{بنا بر تعریف~$\mSat{M}{}[w]$}.
+        &\qquad \text{بنا بر تعریف~$\mSat{M}{}[w]$.}
       \end{align*}}}{}
   \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{%
       \begin{align*}
         \pSat{v}{!B \lor !C} \Leftrightarrow{} &
         \pSat{v}{!B} \text{ یا } \pSat{v}{!C}\\
-        &\qquad \text{بنا بر تعریف~$\pSat{v}{}$};\\
+        &\qquad \text{بنا بر تعریف~$\pSat{v}{}$؛}\\
         \Leftrightarrow{} & \mSat{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
             \subst{!D_n}{p_n}}}[w] \text{ یا }\\
         & \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
@@ -99,7 +99,7 @@
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \lor !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{بنا بر تعریف~$\mSat{M}{}[w]$}.
+        &\qquad \text{بنا بر تعریف~$\mSat{M}{}[w]$.}
       \end{align*}}}{}
   \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{%
       \begin{align*}
@@ -115,17 +115,17 @@
         \Leftrightarrow{} &
         \mSat{M}{\SSubst{(!B \lif !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{بنا بر تعریف~$\mSat{M}{}[w]$}.
+        &\qquad \text{بنا بر تعریف~$\mSat{M}{}[w]$.}
       \end{align*}}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
         \pSat{v}{!B \lif !C} \Leftrightarrow {} &
-        \text{یا } \pSat{v}{!B} \text{ و } \pSat{v}{!C}\\
-        & \text{یا } \pSat/{v}{!B} \text{ و } \pSat/{v}{!C}\\
+        \text{یا $\pSat{v}{!B}$ و $\pSat{v}{!C}$}\\
+        & \text{یا $\pSat/{v}{!B}$ و $\pSat/{v}{!C}$}\\
         &\qquad \text{بنا بر تعریف~$\pSat{v}{}$}\\
         \Leftrightarrow {} &
-        \text{یا } \mSat{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
-            \subst{!D_n}{p_n}}}[w] \text{ و }\\
+        \text{یا $\mSat{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
+ \subst{!D_n}{p_n}}}[w]$ و}\\
         & \qquad \mSat{M}{\SSubst{!C}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\ 
         &  \text{ یا } \mSat/{M}{\SSubst{!B}{\subst{!D_1}{p_1}, \dots,
@@ -136,7 +136,7 @@
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{(!B \liff !C)}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{بنا بر تعریف~$\mSat{M}{}[w]$}.
+        &\qquad \text{بنا بر تعریف~$\mSat{M}{}[w]$.}
       \end{align*}}}{}
   \end{enumerate}
   \end{proof}

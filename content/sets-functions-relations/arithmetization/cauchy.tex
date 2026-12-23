@@ -55,8 +55,8 @@
 برای نمونه، این تابع را در نظر بگیرید:
 \[
 	f(n) =\begin{cases}
-			1 & \text{اگر }n\text{ فرد باشد}\\
-			0 &\text{اگر }n\text{ زوج باشد}
+			1 & \text{اگر $n$ فرد باشد}\\
+			0 &\text{اگر $n$ زوج باشد}
 		\end{cases}
 \]
 نگرانی اصلی این است که دنباله‌ی $0,1,0,1,0,1,0,\ldots$ ظاهراً به هیچ
@@ -106,7 +106,7 @@ $1.414$، $1.4142$، $1.41421$\ldots{} حد دارد: اگر بخواهید $\sq
 تابع‌هایی از نوع $\Nat \to \Rat$ باشند، تعریف می‌کنیم $(f-g)(n) = f(n) - g(n)$. اکنون
 تعریف می‌کنیم:
 \[
-	f \Realequiv g \text{ اگر و تنها اگر $(f-g)$ به $0$ میل کند}.
+	f \Realequiv g \text{ اگر و تنها اگر $(f-g)$ به $0$ میل کند.}
 \]
 باید بررسی کنیم که $\Realequiv$ رابطه‌ای هم‌ارزی است؛ و چنین است. سپس اگر
 بخواهیم می‌توانیم اعداد حقیقی را رده‌های هم‌ارزیِ همه‌ی دنباله‌های کوشیِ
@@ -187,12 +187,12 @@ $q_\Real$ و $p_\Real$ (با احتساب دو سر) قرار دارد.
 \begin{align*}
 	f(n+1) &=
 	\begin{cases}
-		a_n &\text{اگر }(\forall h \in S)\equivrep{h}{} \leq (a_n)_\Real\\
+		a_n &\text{اگر $(\forall h \in S)\equivrep{h}{} \leq (a_n)_\Real$}\\
 		f(n)&\text{در غیر این صورت}
 	\end{cases}\\
 	g(n+1) &=
 	\begin{cases}
-		a_n &\text{اگر }(\exists h \in S)\equivrep{h}{} \geq (a_n)_\Real\\
+		a_n &\text{اگر $(\exists h \in S)\equivrep{h}{} \geq (a_n)_\Real$}\\
 	 	g(n) &\text{در غیر این صورت}
 	\end{cases}
 \end{align*}
