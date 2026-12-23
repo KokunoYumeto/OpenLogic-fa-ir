@@ -12,12 +12,12 @@
 
 \begin{explain}
 هنگامی که مدلی~$\mModel{M^\Sigma}$ می‌سازیم که مجموعه‌ی جهان‌هایش از
-مجموعه‌های کاملِ~$\Sigma$-سازگار~$\Delta$ در یک منطق موجهاتی نرمال
+مجموعه‌های کاملِ~$\Sigma$-سازگار~$\Delta$ در یک منطق موجهات نرمال
 $\Sigma$ تشکیل می‌شود، باید رابطه‌ی دسترسی~$R^\Sigma$ میان چنین
 «جهان‌هایی» را نیز تعریف کنیم. می‌خواهیم رابطه‌ی دسترسی (و
 ارزش‌گذاری~$V^\Sigma$) چنان تعریف شوند که
 $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار باشد اگر و تنها اگر~$!A \in \Delta$
-برقرار باشد. چگونه باید این کار را انجام دهیم؟
+برقرار باشد. این کار را چگونه بکنیم؟
 
 پس از تعریف رابطه‌ی دسترسی، تعریف صدق در یک جهان تضمین می‌کند که
 \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$ برقرار است اگر و تنها اگر برای
@@ -43,23 +43,23 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
   $\Box !A \in \Delta$، آنگاه برای هر~$!A$ و هر~$\Delta'$ با
   $R^\Sigma\Delta\Delta'$، $!A \in \Delta'$ برقرار است. اگر مقرر کنیم
   $R^\Sigma\Delta\Delta'$ برقرار باشد اگر و تنها اگر برای همه‌ی~$\Box!A \in
-  \Delta$، $!A \in \Delta'$ برقرار باشد، آنگاه شرط مورد نظر تضمین می‌شود. می‌توانیم
-  شرط سمت راست «اگر و تنها اگر» را فشرده‌تر چنین بنویسیم:
-  $\Setabs{!A}{\Box!A \in \Delta} \subseteq \Delta'$ برقرار است.}{جهت
+  \Delta$، $!A \in \Delta'$ برقرار باشد، آنگاه همین‌طور خواهد بود. می‌توانیم
+  شرطِ پس از «اگر و تنها اگر» را فشرده‌تر چنین بنویسیم:
+  $\Setabs{!A}{\Box!A \in \Delta} \subseteq \Delta'$.}{جهت
   راست‌به‌چپ را در نظر بگیرید: می‌گوید اگر~$!A \in \Delta'$ برقرار باشد، آنگاه
   برای هر~$!A$ و هر~$\Delta'$ با~$R^\Sigma\Delta\Delta'$، 
   $\Diamond!A \in \Delta$ برقرار است. اگر مقرر کنیم رابطه‌ی
   $R^\Sigma\Delta\Delta'$ برقرار باشد هرگاه برای همه‌ی~$!A \in
-  \Delta'$، $\Diamond!A \in \Delta$ برقرار باشد، آنگاه شرط مورد نظر تضمین می‌شود.
-  می‌توانیم شرط سمت راست «اگر و تنها اگر» را فشرده‌تر چنین بنویسیم:
-  $\Setabs{\Diamond!A}{!A \in \Delta'} \subseteq \Delta$ برقرار است.}
+  \Delta'$، $\Diamond!A \in \Delta$ برقرار باشد، آنگاه همین‌طور خواهد بود.
+  می‌توانیم شرطِ پس از «اگر و تنها اگر» را فشرده‌تر چنین بنویسیم:
+  $\Setabs{\Diamond!A}{!A \in \Delta'} \subseteq \Delta$.}
 
 پس پرسش این است: آیا این تعریف~$R^\Sigma$ واقعاً تضمین می‌کند که
 \iftag{prvBox}{$\Box !A \in \Delta$ برقرار است اگر و تنها اگر
   $\mSat{M^\Sigma}{\Box !A}[\Delta]$ برقرار است؟ \iftag{prvDiamond}{آیا همچنین
     تضمین می‌کند که }{}}{}\iftag{prvDiamond}{$\Diamond !A \in \Delta$ برقرار است
   اگر و تنها اگر~$\mSat{M^\Sigma}{\Diamond !A}[\Delta]$ برقرار است؟}{} چند
-نتیجه‌ی بعدی این امر را ثابت خواهند کرد.
+نتیجه‌ی بعدی همین را نشان می‌دهند.
 \end{explain}
 
 \begin{defn}
@@ -93,7 +93,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
 
 \begin{proof}
   اگر~$\Gamma \Proves[\Sigma] !A$ برقرار باشد، آنگاه~$!B_1$، \dots، $!B_k
-  \in \Gamma$ وجود دارند چنان‌که~$\Sigma \Proves !B_1 \lif
+  \in \Gamma$ وجود دارند که~$\Sigma \Proves !B_1 \lif
   (!B_2 \lif \cdots (!B_n \lif !A)\cdots)$ برقرار است. چون~$\Sigma$ نرمال است،
   بنا بر قاعده‌ی~\RK{}،
   $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots
@@ -131,14 +131,14 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
   \Box^{-1}\Gamma \subseteq \Delta$، پس~$!A \in \Delta$ برقرار است.
 
   برای جهت «اگر»، عکس نقیض را اثبات می‌کنیم: فرض کنید~$\Box!A
-  \notin \Gamma$ برقرار باشد. چون~$\Gamma$ کاملِ~$\Sigma$-سازگار است و نسبت به
+  \notin \Gamma$ برقرار باشد. چون~$\Gamma$ کاملِ~$\Sigma$-سازگار است، نسبت به
   استنتاج بسته است و بنابراین~$\Gamma \Proves/[\Sigma] \Box !A$ برقرار است.
   بنا بر \olref{lem:box2}، $\Box^{-1}\Gamma \Proves/[\Sigma] !A$ برقرار است.
   بنا بر
   \olref[prf][con]{prop:consistencyfacts}\olref[prf][con]{prop:consistencyfacts-b}،
   $\Box^{-1}\Gamma \cup \{ \lnot!A \}$ نسبت به~$\Sigma$ سازگار است.
   بنا بر لم لیندنباوم، مجموعه‌ای کامل و $\Sigma$-سازگار مانند~$\Delta$ وجود
-  دارد چنان‌که~$\Box^{-1}\Gamma \cup \{ \lnot!A \} \subseteq
+  دارد که~$\Box^{-1}\Gamma \cup \{ \lnot!A \} \subseteq
   \Delta$ برقرار است. بنا بر سازگاری، $!A \notin \Delta$ برقرار است.
 \end{proof}
 }{%
@@ -152,24 +152,24 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
 \end{prop}
 
 \begin{proof}
-  فرض کنید~$\Gamma$ کاملِ~$\Sigma$-سازگار باشد. جهت راست‌به‌چپ آسان
+  فرض کنید~$\Gamma$ کاملِ~$\Sigma$-سازگار باشد. جهت «اگر» آسان
   است: فرض کنید~$\Delta$ کاملِ~$\Sigma$-سازگار باشد،
   $\Diamond\Delta \subseteq \Gamma$ و~$!A \in \Delta$ برقرار باشند. آنگاه
   $\Diamond!A \in \Diamond\Delta \subseteq \Gamma$؛ یعنی
   $\Diamond!A \in \Gamma$ برقرار است.
 
-  برای جهت چپ‌به‌راست، فرض کنید~$\Diamond !A \in \Gamma$ برقرار باشد. باید نشان
+  برای جهت «تنها اگر»، فرض کنید~$\Diamond !A \in \Gamma$ برقرار باشد. باید نشان
   دهیم مجموعه‌ای کامل و $\Sigma$-سازگار مانند~$\Delta$ وجود دارد که
   $!A \in \Delta$ و~$\Diamond\Delta \subseteq \Gamma$ برقرار باشند. چون
   $\Diamond !A \in \Gamma$ و~$\Gamma$ نسبت به~$\Sigma$ سازگار است،
   $\Box\lnot !A \notin \Gamma$ برقرار است. چون~$\Gamma$ کاملِ~$\Sigma$-سازگار
-  است و نسبت به استنتاج بسته است، پس~$\Gamma \Proves/[\Sigma]
+  است، نسبت به استنتاج بسته است؛ پس~$\Gamma \Proves/[\Sigma]
   \Box\lnot !A$ برقرار است. بنا بر \olref{lem:box2}،
   $\Box^{-1}\Gamma \Proves/[\Sigma] \lnot !A$ برقرار است. بنا بر
   \olref[prf][con]{prop:consistencyfacts}\olref[prf][con]{prop:consistencyfacts-b}،
   $\Box^{-1}\Gamma \cup \{ !A \}$ نسبت به~$\Sigma$ سازگار است. بنا
   بر لم لیندنباوم، مجموعه‌ای کامل و $\Sigma$-سازگار مانند~$\Delta$ وجود دارد
-  چنان‌که~$\Box^{-1}\Gamma \cup \{ !A \} \subseteq \Delta$ برقرار است. آشکارا
+  که~$\Box^{-1}\Gamma \cup \{ !A \} \subseteq \Delta$ برقرار است. آشکارا
   $!A \in \Delta$ برقرار است. برای دیدن اینکه~$\Diamond\Delta \subseteq
   \Gamma$، خلاف آن را فرض کنید: برای یک~$!B \in \Delta$،
   $\Diamond !B \notin \Gamma$ برقرار است. آنگاه چون~$\Gamma$ کاملِ
@@ -197,9 +197,9 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
 
   جهت «اگر»: فرض کنید~$\Diamond\Delta \subseteq \Gamma$ برقرار باشد. به روش عکس
   نقیض استدلال می‌کنیم: فرض کنید~$!A \notin \Delta$ تا نشان دهیم
-  $\Box!A \notin \Gamma$ برقرار باشد. اگر~$!A \notin \Delta$ برقرار باشد، آنگاه بنا بر
+  $\Box!A \notin \Gamma$ برقرار است. اگر~$!A \notin \Delta$ برقرار باشد، آنگاه بنا بر
   بیشینگی~$\lnot!A \in \Delta$ و بنابراین بنا بر فرض
-  $\Diamond\lnot!A \in \Gamma$ برقرار است. اما در هر منطق موجهاتی نرمال،
+  $\Diamond\lnot!A \in \Gamma$ برقرار است. اما در هر منطق موجهات نرمال،
   $\Diamond\lnot!A$ با~$\lnot\Box !A$ هم‌ارز است؛ و اگر دومی عضو
   $\Gamma$ باشد، بنا بر سازگاری~$\Box!A \notin\Gamma$، چنان‌که لازم
   بود.
@@ -242,7 +242,7 @@ $!A \in \Delta$ برقرار است.
 \begin{prob}
   نشان دهید اگر~$\Gamma$ کاملِ~$\Sigma$-سازگار باشد، آنگاه
   \iftag{prvBox}{$\Diamond !A \in \Gamma$ برقرار است اگر و تنها اگر مجموعه‌ی
-    کامل و $\Sigma$-سازگار مانند~$\Delta$ وجود داشته باشد چنان‌که
+    کامل و $\Sigma$-سازگار مانند~$\Delta$ وجود داشته باشد که
     $\Box^{-1}\Gamma \subseteq \Delta$ و~$!A \in \Delta$ برقرار باشند.}{$\Box
     !A \in \Gamma$ برقرار است اگر و تنها اگر برای هر مجموعه‌ی کاملِ
     $\Sigma$-سازگار~$\Delta$ که~$\Box^{-1} \Gamma \subseteq \Delta$،

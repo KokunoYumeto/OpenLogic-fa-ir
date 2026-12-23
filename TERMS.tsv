@@ -9,7 +9,7 @@ variable	متغیر	ویکی‌پدیای فارسی (عنوان مقاله)
 propositional variable	متغیر گزاره‌ای	
 constant symbol	ثابت	
 predicate symbol	محمول	ویکی‌پدیای فارسی (عنوان مقاله)
-function symbol	تابع	
+function symbol	نماد تابع	
 logical operator	عملگر	
 main operator	عملگر اصلی	
 free for	آزاد برای جانشانی	
@@ -178,6 +178,9 @@ consistency	سازگاری	ویکی‌پدیای فارسی (عنوان مقال
 consistent	سازگار	
 constant	ثابت	ویکی‌پدیای فارسی (عنوان مقاله)
 constant function	تابع ثابت	ویکی‌پدیای فارسی (عنوان مقاله)
+constructive	سازنده	
+constructivism	ساخت‌گرایی	
+constructivist	ساخت‌گرا	
 constructor	سازنده	
 context	بافت	واژه‌های مصوب فرهنگستان زبان و ادب فارسی (زبان‌شناسی)
 context-sharing cut	برش با بافت مشترک	
@@ -261,7 +264,7 @@ euclidean	اقلیدسی	ویکی‌پدیای فارسی (عنوان مقاله
 evaluation (truth value)	ارزش‌یابی	
 exchange (structural rule)	تبادل	
 excluded middle	طرد شق ثالث	
-exercise	مسئله	
+exercise	تمرین	
 existential formula	فرمول وجودی	
 existential quantifier	سور وجودی	ویکی‌پدیای فارسی (عنوان مقاله)
 expansion	بسط	
@@ -493,7 +496,7 @@ provable	اثبات‌پذیر
 prove	اثبات	
 proving	اثبات	
 pure set	مجموعه‌ی محض	
-quantificational logic	منطق سوری	
+quantificational logic	منطق سورها	
 quantifier	سور	
 quantifier rank	رتبه‌ی سور	
 quantify over	سور بستن بر	
@@ -690,5 +693,5 @@ Limitation-of-size	محدودیتِ اندازه
 Stages-are-inexhaustible	مرحله‌ها پایان‌ناپذیرند	
 Stages-are-super-cofinal	مرحله‌ای پس از هر خانواده‌ی مرحله با شاخص‌های یک مجموعه هست	
 is atomic	$#3$ اتمی است:	
-exercise.	مسئله.	
+exercise.	تمرین.	
 equation	معادله	ویکی‌پدیای فارسی (عنوان مقاله)

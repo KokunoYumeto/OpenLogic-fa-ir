@@ -11,7 +11,7 @@
 \begin{defn}
 برای هر اردینال~$\alpha$، \emph{جانشین} آن
 $\ordsucc{\alpha}=\alpha\cup\{\alpha\}$ است. می‌گوییم~$\alpha$ یک اردینال \emph{جانشین} است اگر برای یک اردینال~$\beta$،
-$\ordsucc{\beta}=\alpha$ برقرار است. می‌گوییم~$\alpha$ یک اردینال \emph{حدی}
+$\ordsucc{\beta}=\alpha$ برقرار باشد. می‌گوییم~$\alpha$ یک اردینال \emph{حدی}
 است اگر و تنها اگر نه~$\alpha$ تهی باشد و نه اردینال جانشین.
 \end{defn}
 \noindent
@@ -22,8 +22,8 @@ $\ordsucc{\beta}=\alpha$ برقرار است. می‌گوییم~$\alpha$ یک ا
 \begin{enumerate}
 	\item $\alpha \in \ordsucc{\alpha}$؛
 	\item $\ordsucc{\alpha}$ یک اردینال است؛
-	\item هیچ اردینال~$\beta$ وجود ندارد به‌طوری‌که
-	$\alpha \in \beta \in \ordsucc{\alpha}$ برقرار است.
+	\item هیچ اردینالی مانند~$\beta$ وجود ندارد به‌طوری‌که
+	$\alpha \in \beta \in \ordsucc{\alpha}$ برقرار باشد.
 	\end{enumerate}
 \end{prop}
 
@@ -43,8 +43,8 @@ $\beta\in\alpha$ یا~$\beta=\alpha$، برخلاف~\olref[basic]{ordordered}.
 	\item $\phi(\emptyset)$؛ و
 	\item برای هر اردینال~$\alpha$، اگر~$\phi(\alpha)$، آنگاه
 	$\phi(\ordsucc{\alpha})$؛ و
-	\item اگر~$\alpha$ اردینال حدی و
-	$(\forall \beta \in \alpha)\phi(\beta)$ باشد، آنگاه~$\phi(\alpha)$ برقرار باشد.
+	\item اگر~$\alpha$ اردینال حدی باشد و
+	$(\forall \beta \in \alpha)\phi(\beta)$ برقرار باشد، آنگاه~$\phi(\alpha)$.
 \end{enumerate}
 آنگاه~$\forall \alpha \phi(\alpha)$ برقرار است.
 \end{thm}
@@ -53,14 +53,14 @@ $\beta\in\alpha$ یا~$\beta=\alpha$، برخلاف~\olref[basic]{ordordered}.
 عکس نقیض را اثبات می‌کنیم. پس فرض کنید اردینالی وجود دارد که
 $\lnot\phi$ را ارضا می‌کند؛ و فرض کنید~$\gamma$ کمترین چنین اردینالی باشد. آنگاه یا
 $\gamma = \emptyset$، یا~$\gamma = \ordsucc{\alpha}$ برای یک~$\alpha$
-چنان‌که~$\phi(\alpha)$؛ یا~$\gamma$ اردینال حدی است و~$(\forall \beta \in \gamma)\phi(\beta)$.
+که~$\phi(\alpha)$؛ یا~$\gamma$ اردینال حدی است و~$(\forall \beta \in \gamma)\phi(\beta)$.
 \end{proof}
 \noindent
 آخرین نمادگذاری زیر بعداً سودمند خواهد بود:
 
 \begin{defn}\ollabel{defsupstrict}
-اگر~$X$ مجموعه‌ای از اردینال‌ها باشد، آنگاه
-$\supstrict(X)=\bigcup_{\alpha \in X}\ordsucc{\alpha}$ برقرار است.
+اگر~$X$ مجموعه‌ای از اردینال‌ها باشد، قرار می‌دهیم
+$\supstrict(X)=\bigcup_{\alpha \in X}\ordsucc{\alpha}$.
 \end{defn}
 \noindent
 در اینجا «lsub» مخفف «کمترین کران بالای اکید» است.\footnote{برخی کتاب‌ها
@@ -77,7 +77,7 @@ $\ordsucc{\alpha}$ است، درحالی‌که کمترین کران بالای
 \end{prop}
 
 \begin{proof}
-فرض کنید~$Y=\Setabs{\ordsucc{\alpha}}{\alpha \in X}$، به‌طوری‌که
+قرار دهید~$Y=\Setabs{\ordsucc{\alpha}}{\alpha \in X}$، به‌طوری‌که
 $\supstrict(X)=\bigcup Y$ برقرار باشد. چون اردینال‌ها متعدی‌اند و هر عضو یک اردینال خود اردینال است، $\supstrict(X)$ مجموعه‌ای متعدی از اردینال‌ها است و بنابراین بنا بر~\olref[basic]{corordtransitiveord} یک اردینال است.
 
 اگر~$\alpha\in X$، آنگاه~$\ordsucc{\alpha}\in Y$، پس

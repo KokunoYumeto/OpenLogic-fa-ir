@@ -145,7 +145,7 @@ $(s)_0$، \dots، $(s)_{k-1}$.
 $p_{k-1}$ است و هر کدام در تجزیه‌ی اول~$s$ حداکثر به توان~$x+1$ رسیده است. به بیان دیگر،
 اگر تعریف کنیم
 \[
-\fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)}.
+\fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)},
 \]
 آنگاه کد عددی دنباله‌ی~$s$ که در بالا وصف شد حداکثر
 $\fn{sequenceBound}(x,k)$ است.
@@ -176,7 +176,7 @@ $\fn{sequenceBound}(x,k)$ است.
 نشان دهید تابعی بازگشتی اولیه مانند~$\fn{tail}(s)$ با خاصیت زیر وجود
 دارد:
 \begin{align*}
-  \fn{tail}(\emptyseq) & = 0 \text{ و}\\
+  \fn{tail}(\emptyseq) & = 0 \text{ و }\\
   \fn{tail}(\tuple{s_0, \dots, s_{k}}) & = \tuple{s_1, \dots, s_{k}}.
 \end{align*}
 \end{prob}

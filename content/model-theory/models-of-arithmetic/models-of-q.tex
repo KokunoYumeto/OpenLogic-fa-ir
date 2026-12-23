@@ -18,8 +18,8 @@ $\Th{Q} \Proves/ \lforall[x][\lforall[y][\eq[(x +
       y)][(y+x)]]]$. ارضاکردن نظریه‌های ضعیف‌تر آسان‌تر است: مدل‌های
 بیشتری دارند. برای نمونه، $\Th{Q}$ مدل‌هایی دارد که
 $\lforall[x][\lforall[y][\eq[(x + y)][(y+x)]]]$ را کاذب می‌کنند، اما
-این مدل‌ها نمی‌توانند مدل~$\Th{TA}$ یا مدل~$\Th{PA}$
-نیز باشند. مدل‌های~$\Th{Q}$ همچنین نسبتاً ساده‌اند: می‌توانیم آن‌ها را
+این‌ها نمی‌توانند مدل~$\Th{TA}$ هم باشند، و البته مدل~$\Th{PA}$
+هم نه. مدل‌های~$\Th{Q}$ همچنین نسبتاً ساده‌اند: می‌توانیم آن‌ها را
 به‌صراحت مشخص کنیم.
 \end{explain}
 
@@ -82,18 +82,18 @@ $\tuple{x,y} \in \Assign{<}{K}$ می‌نویسیم. با این اختصاره�
   a & 0 & a & a \\
 \end{array}
 \]
-برای $n$، $m \in \Nat$، $n \nsless m$ اگر و تنها اگر $n<m$؛
-همچنین برای هر $x \in \Domain{K}$، $x \nsless a$.
+برای $n$، $m \in \Nat$ داریم $n \nsless m$ اگر و تنها اگر $n<m$؛
+همچنین برای هر $x \in \Domain{K}$ داریم $x \nsless a$.
 
 چون $\nssucc$ یک‌به‌یک است،
 $\Sat{K}{\lforall[x][\lforall[y][(\eq[x'][y'] \lif \eq[x][y])]]}$.
 چون~$0$ در~$\Struct{K}$ جانشین هیچ عضوی نسبت به~$\nssucc$ نیست،
-$\Sat{K}{\lforall[x][\eq/[\Obj 0][x']]}$. چون برای هر $n>0$،
-$n = (n-1)^\nssucc$ و $a = a^\nssucc$،
+$\Sat{K}{\lforall[x][\eq/[\Obj 0][x']]}$. چون برای هر $n>0$ داریم
+$n = (n-1)^\nssucc$، و نیز $a = a^\nssucc$، پس
 $\Sat{K}{\lforall[x][(\eq[x][\Obj 0] \lor
 \lexists[y][\eq[x][y']])]}$.
 
-چون $n \nsplus 0 = n+0 = n$ و بنا بر تعریف~$\nsplus$،
+چون $n \nsplus 0 = n+0 = n$ و بنا بر تعریف~$\nsplus$ نیز
 $a\nsplus 0 = a$، داریم
 $\Sat{K}{\lforall[x][\eq[(x + \Obj 0)][x]]}$. نشان‌دادن
 $\Sat{K}{\lforall[x][\lforall[y][\eq[(x + y')][(x + y)']]]}$ اندکی
@@ -159,7 +159,7 @@ $\Assign{\prime}{L} = \nssucc$ و $\Assign{+}{L} = \nsplus$ که در
 \]
 چون $\nssucc$ یک‌به‌یک است، $0$ در برد آن نیست و هر
 $x \in \Domain{L}$ جز~$0$ در برد آن است، اصول موضوع $!Q_1$--$!Q_3$
-در~$\Struct{L}$ صادق‌اند. برای هر~$x$، $x \nsplus 0 = x$؛ پس
+در~$\Struct{L}$ صادق‌اند. برای هر~$x$ داریم $x \nsplus 0 = x$؛ پس
 $!Q_4$ نیز صادق است. برای~$!Q_5$، عبارت‌های
 $x \nsplus y^\nssucc$ و $(x \nsplus y)^\nssucc$ را در نظر بگیرید.
 اگر $x$ و~$y$ هر دو استاندارد باشند، این دو برابرند، زیرا در این صورت
@@ -184,7 +184,7 @@ $\Sat/{L}{\lforall[x][\lforall[y][\eq[(x+y)][(y+x)]]]}$.
 \begin{prob}
 $\Struct{L}$ از
 \olref[mod][mar][mdq]{ex:model-L-of-Q} را با افزودن~$\nstimes$ و
-$\nsless$ برای تفسیر~$\times$ و~$<$ بسط دهید. نشان دهید ساختارتان اصول
+$\nsless$ برای تفسیر~$\times$ و~$<$ بسط دهید. نشان دهید ساختارتان اصول موضوع
 باقی‌مانده‌ی~$\Th{Q}$ را ارضا می‌کند:
 \begin{align*}
 & \lforall[x][\eq[(x \times \Obj 0)][\Obj 0]] \tag{$!Q_6$}\\ &
@@ -201,12 +201,12 @@ $a^\nssucc = a$ و $b^\nssucc = b$. آیا مدلی از~$\Th{Q}$ وجود دا�
 \end{prob}
 
 \begin{explain}
-مدل‌هایی از~$\Th{Q}$ ساخته‌ایم که در آن‌ها اعضای نااستاندارد
-«پس از» اعضای استاندارد جای دارند. در واقع، اصول همین اندازه را ایجاب
+به‌صراحت مدل‌هایی از~$\Th{Q}$ ساخته‌ایم که در آن‌ها اعضای نااستاندارد
+«فراتر از» اعضای استاندارد جای دارند. در واقع، اصول موضوع همین اندازه را ایجاب
 می‌کنند. عضوی نااستاندارد مانند~$x$ نمی‌تواند
 ${} \nsless 0$ باشد، زیرا
 $\Th{Q} \Proves \lforall[x][\lnot x<0]$ (ببینید
-\olref[inc][req][min]{lem:less-zero}). همچنین برای هر~$n$،
+\olref[inc][req][min]{lem:less-zero}). همچنین برای هر~$n$ داریم
 $\Th{Q} \Proves \lforall[x][(x < \num{n}' \lif
 (\eq[x][\num{0}] \lor \eq[x][\num{1}] \lor \dots \lor
 \eq[x][\num{n}]))]$ (\olref[inc][req][min]{lem:less-nsucc})؛ پس

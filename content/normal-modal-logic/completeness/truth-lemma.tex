@@ -45,7 +45,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
       تنها اگر~$p \in \Delta$ برقرار باشد.}
 
     \tagitem{prvNot}{\indcase{!A}{\lnot !B}{%
-        \iftag{probNot}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{\lnot !B}[\Delta]$
+        \iftag{probNot}{تمرین.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{\lnot !B}[\Delta]$
           اگر و تنها اگر~$\mSat/{M^\Sigma}{!B}[\Delta]$
           (\olref[syn][trw]{defn:mmodels})، اگر و تنها اگر~$!B \notin
           \Delta$ (بنا بر فرض استقرا)، اگر و تنها اگر~$\lnot !B \in
@@ -53,7 +53,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lnot}).}}}{}
 
     \tagitem{prvAnd}{\indcase{!A}{!B \land !C}{%
-        \iftag{probAnd}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{!B \land
+        \iftag{probAnd}{تمرین.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{!B \land
             !C}[\Delta]$ اگر و تنها اگر~$\mSat{M^\Sigma}{!B}[\Delta]$
           و~$\mSat{M^\Sigma}{!C}[\Delta]$ (بنا بر
           \olref[syn][trw]{defn:mmodels})، اگر و تنها اگر~$!B \in
@@ -62,7 +62,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-land}).}}}{}
 
     \tagitem{prvOr}{\indcase{!A}{!B \lor !C}{%
-        \iftag{probOr}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{!B \lor
+        \iftag{probOr}{تمرین.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{!B \lor
             !C}[\Delta]$ اگر و تنها اگر~$\mSat{M^\Sigma}{!B}[\Delta]$
           یا~$\mSat{M^\Sigma}{!C}[\Delta]$ (بنا بر
           \olref[syn][trw]{defn:mmodels})، اگر و تنها اگر~$!B \in
@@ -71,7 +71,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lor}).}}}{}
 
     \tagitem{prvIf}{\indcase{!A}{!B \lif !C}{%
-        \iftag{probIf}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{!B \lif
+        \iftag{probIf}{تمرین.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{!B \lif
             !C}[\Delta]$ اگر و تنها اگر~$\mSat/{M^\Sigma}{!B}[\Delta]$
           یا~$\mSat{M^\Sigma}{!C}[\Delta]$ (بنا بر
           \olref[syn][trw]{defn:mmodels})، اگر و تنها اگر~$!B \notin
@@ -80,7 +80,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lif}).}}}{}
 
     \tagitem{prvIff}{\indcase{!A}{!B \liff !C}{%
-        \iftag{probIff}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{!B \liff
+        \iftag{probIff}{تمرین.}{هم‌ارزی‌های زیر برقرارند: $\mSat{M^\Sigma}{!B \liff
             !C}[\Delta]$ اگر و تنها اگر یا~$\mSat{M^\Sigma}{!B}[\Delta]$
           و~$\mSat{M^\Sigma}{!C}[\Delta]$، یا
           $\mSat/{M^\Sigma}{!B}[\Delta]$ و
@@ -92,7 +92,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-liff}).}}}{}
 
     \tagitem{prvBox}{\indcase{!A}{\Box !B}{%
-        \iftag{probBox}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{نخست فرض کنید
+        \iftag{probBox}{تمرین.}{نخست فرض کنید
           $\mSat{M^\Sigma}{\Box !B}[\Delta]$ برقرار باشد. بنا بر
           \olref[syn][trw]{defn:mmodels}، برای هر~$\Delta'$
           که~$R^\Sigma \Delta\Delta'$ برقرار است،
@@ -116,7 +116,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
             !B}[\Delta]$ برقرار است.}}}{}
 
     \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{%
-        \iftag{probDiamond}{اثبات این حالت را به عنوان تمرین واگذار می‌کنیم.}{نخست فرض کنید
+        \iftag{probDiamond}{تمرین.}{نخست فرض کنید
           $\mSat{M^\Sigma}{\Diamond !B}[\Delta]$ برقرار باشد. بنا بر
           \olref[syn][trw]{defn:mmodels}، برای دست‌کم یک~$\Delta'$
           که~$R^\Sigma \Delta\Delta'$ برقرار است،
@@ -133,7 +133,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
 
           اکنون فرض کنید~$\Diamond !B \in \Delta$ برقرار باشد. بنا بر
           \olref[mod]{prop:diamond}، مجموعه‌ای کامل و $\Sigma$-سازگار مانند
-          $\Delta' \in W^\Sigma$ وجود دارد چنان‌که
+          $\Delta' \in W^\Sigma$ وجود دارد که
           $\Diamond \Delta' \subseteq \Delta$ و~$!B \in
           \Delta'$ برقرار باشند.\iftag{prvBox}{ بنا بر
             \olref[mod]{lem:box-iff-diamond}، برای همین~$\Delta' \in W^\Sigma$،

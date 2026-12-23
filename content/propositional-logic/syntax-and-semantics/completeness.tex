@@ -13,8 +13,8 @@
 \begin{defn}
 \ollabel{def:MaxCon}
 مجموعه‌ی~$\Gamma$ از~فرمول‌ها را \emph{بیشینه‌سازگار} می‌نامیم اگر
-سازگار باشد و هرگاه~$\Delta$ مجموعه‌ای سازگار و
-$\Gamma\subseteq\Delta$ برقرار باشد، آنگاه~$\Gamma=\Delta$ برقرار است.
+سازگار باشد و هرگاه~$\Delta$ مجموعه‌ای سازگار باشد که
+$\Gamma\subseteq\Delta$، آنگاه~$\Gamma=\Delta$.
 \end{defn}
 
 \begin{lem}[لم صدق]
@@ -33,7 +33,7 @@ $\Gamma\subseteq\Delta$ برقرار باشد، آنگاه~$\Gamma=\Delta$ بر�
 \begin{proof}
 \begin{enumerate}
 \item فرض کنید~$!A\in\Gamma$ برقرار باشد. اگر~$\lnot !A\in\Gamma$ نیز برقرار باشد، آنگاه
-  $\Gamma$ ناسازگار است؛ و اگر نه~$!A$ و نه~$\lnot !A$ در~$\Gamma$ نباشد، آنگاه بنا بر
+  $\Gamma$ ناسازگار است؛ و اگر نه~$!A$ در~$\Gamma$ باشد و نه~$\lnot !A$، آنگاه بنا بر
   \olref[pl][axd][prv]{prop:provability-exhaustive} یکی از~$\Gamma\cup\{!A\}$ و
   $\Gamma\cup\{\lnot !A\}$ سازگار است، که به معنای بیشینه‌نبودن~$\Gamma$ است. جهت دیگر به همین ترتیب اثبات می‌شود.
 \item اگر~$!A\in\Gamma$ برقرار باشد، آشکار است که~$\Gamma\Proves !A$ برقرار است. از سوی
@@ -44,7 +44,7 @@ $\Gamma\subseteq\Delta$ برقرار باشد، آنگاه~$\Gamma=\Delta$ بر�
 \end{enumerate}
 \end{proof}
 
-جهت چپ‌به‌راستِ~\olref{lem:truth}\olref{lem:truth-2} نشان می‌دهد که
+جهت «تنها اگرِ»~\olref{lem:truth}\olref{lem:truth-2} نشان می‌دهد که
 $\Gamma$ \emph{بسته نسبت به استنتاج} است؛ یعنی برای هر~$!A$، اگر~$\Gamma\Proves !A$ برقرار باشد، آنگاه
 $!A\in\Gamma$ برقرار است.
 
@@ -80,7 +80,7 @@ $\Gamma_0$، $\Gamma_1$،~\dots، را به‌صورت زیر به‌طور با
 \item برای هر~$n$، مجموعه‌ی~$\Gamma_n$ سازگار است (با استقرا بر~$n$ و
   استفاده از~\olref[pl][axd][prv]{prop:provability-exhaustive})؛
 \item $\Gamma^*$ سازگار است؛
-\item $\Gamma^*$ در میان مجموعه‌های سازگار بیشینه است.
+\item $\Gamma^*$ بیشینه است.
 \end{enumerate}
 سپس ارزش‌گذاری~$v$ را با این شرط تعریف می‌کنیم: $v(p_i)=\True$ برقرار باشد اگر و تنها اگر
 $p_i\in\Gamma^*$ برقرار باشد. با استقرا بر~$!A$ نشان می‌دهیم که برای

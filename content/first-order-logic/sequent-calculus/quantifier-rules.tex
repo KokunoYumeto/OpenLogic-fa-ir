@@ -65,12 +65,10 @@
 \end{prooftree}
 توجه کنید که $t$ ممکن است از پیش در~$!A$ رخ دهد؛ برای نمونه، ممکن است
 $!A$ همان~$\Atom{\Obj P}{t,x}$ باشد. پس استنتاج
-$\Gamma \Sequent \Delta, \lexists[x][\Atom{\Obj P}{t,x}]$ از
-~$\Gamma \Sequent \Delta, \Atom{\Obj P}{t,t}$ کاربرد درستی از
+$\Gamma \Sequent \Delta, \lexists[x][\Atom{\Obj P}{t,x}]$ از~$\Gamma \Sequent \Delta, \Atom{\Obj P}{t,t}$ کاربرد درستی از
 ~\RightR{\lexists} است؛ می‌توان یک یا چند رخداد~$t$ در مقدمه را، و
 نه لزوماً همه‌ی آن‌ها را، با متغیر مقید~$x$ «جایگزین» کرد.
-بااین‌حال، شرط‌های متغیر ویژه در \RightR{\lforall} و
-~\LeftR{\lexists} ایجاب می‌کنند که ثابت~$a$ در~$!A$ رخ ندهد.
+بااین‌حال، شرط‌های متغیر ویژه در \RightR{\lforall} و~\LeftR{\lexists} ایجاب می‌کنند که ثابت~$a$ در~$!A$ رخ ندهد.
 پس نمی‌توان $\Gamma \Sequent \Delta, \lforall[x][\Atom{\Obj P}{a,x}]$
 را به‌درستی از $\Gamma \Sequent \Delta, \Atom{\Obj P}{a,a}$ با استفاده
 از~$\RightR{\lforall}$ استنتاج کرد.
@@ -97,7 +95,7 @@ $\Gamma \Sequent \Delta, \lexists[x][\Atom{\Obj P}{t,x}]$ از
   \RightLabel{\LeftR{\lexists}}
   \UnaryInf$\lexists[x][!A(x)] \fCenter \lforall[x][!A(x)]$
 \end{prooftree}
-اما $\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$ در حالت کلی معتبر نیست.
+اما $\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$ معتبر نیست.
 \end{explain}
 
 \end{document}

@@ -47,8 +47,7 @@ $\Gamma \Proves !A$ برقرار است اگر و تنها اگر $\Gamma \cup \
 \end{prop}
 
 \begin{proof}
-نخست فرض کنید $\Gamma \Proves !A$ برقرار باشد؛ یعنی اشتقاقی مانند~$\delta_0$ برای
-~$!A$ از فرض‌های رفع‌نشده در~$\Gamma$ وجود دارد. اشتقاقی
+نخست فرض کنید $\Gamma \Proves !A$ برقرار باشد؛ یعنی اشتقاقی مانند~$\delta_0$ برای~$!A$ از فرض‌های رفع‌نشده در~$\Gamma$ وجود دارد. اشتقاقی
 برای $\lfalse$ از $\Gamma \cup \{\lnot !A\}$ را به صورت زیر به دست
 می‌آوریم:
 \begin{prooftree}
@@ -60,7 +59,7 @@ $\Gamma \Proves !A$ برقرار است اگر و تنها اگر $\Gamma \cup \
   \BinaryInfC{$\lfalse$}
 \end{prooftree}
 
-اکنون فرض کنید $\Gamma \cup \{\lnot !A\}$ ناسازگار است و
+اکنون فرض کنید $\Gamma \cup \{\lnot !A\}$ ناسازگار باشد و
 $\delta_1$~اشتقاق متناظر برای~$\lfalse$ از فرض‌های
 رفع‌نشده در~$\Gamma \cup \{\lnot !A\}$ باشد.
 اشتقاقی برای~$!A$ را تنها از~$\Gamma$ و با استفاده از~$\FalseCl$
@@ -97,8 +96,7 @@ $\Gamma \cup \{!A\}$ ناسازگار باشد.
     \RightLabel{\Elim{\lnot}}
     \BinaryInfC{$\lfalse$}
   \end{prooftree}
-  چون $\lnot !A \in \Gamma$ است، همه‌ی فرض‌های رفع‌نشده در
-  ~$\Gamma$ هستند؛ بنابراین این اشتقاق $\Gamma \Proves \lfalse$ را
+  چون $\lnot !A \in \Gamma$ است، همه‌ی فرض‌های رفع‌نشده در~$\Gamma$ هستند؛ بنابراین این اشتقاق $\Gamma \Proves \lfalse$ را
   نشان می‌دهد.
 \end{proof}
 

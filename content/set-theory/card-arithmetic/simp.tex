@@ -30,7 +30,7 @@
 \end{lem}
 
 \begin{proof}
-آشکارا $\canonord$ بر $\alpha \times \alpha$ همبند است. فرض کنید نه
+آشکارا $\canonord$ بر $\alpha \times \alpha$ همبند است. زیرا فرض کنید نه
 $\tuple{\alpha_1, \alpha_2}$ در ترتیب $\canonord$ از
 $\tuple{\beta_1, \beta_2}$ کوچک‌تر باشد و نه دومی از اولی. در این صورت
 $\max(\alpha_1, \alpha_2) = \max(\beta_1, \beta_2)$ و
@@ -53,9 +53,9 @@ $\cardeq{\alpha \times \alpha}{\beta \times \beta}$ برقرار است.
 \end{prop}
 
 \begin{proof}
-یک تناظر دوسویی مانند~$f \colon \alpha \to \beta$ برگزینید. این تابع
+کافی است بگذاریم~$f \colon \alpha \to \beta$
 نگاشت~$\tuple{\gamma_1, \gamma_2} \mapsto
-\tuple{f(\gamma_1), f(\gamma_2)}$ را القا می‌کند که خود یک تناظر دوسویی است.
+\tuple{f(\gamma_1), f(\gamma_2)}$ را القا کند.
 \end{proof}
 \noindent
 اکنون همه‌ی این مطالب را در برهان لمی اساسی به کار می‌گیریم:
@@ -80,7 +80,7 @@ $\cardeq{\card{\alpha}}{\card{\alpha} \times \card{\alpha}}$، و بنا بر
 \begin{align*}
 	\text{Seg}(\gamma_1, \gamma_2) &= \Setabs{\tuple{\delta_1, \delta_2} \in \alpha \times \alpha}{\tuple{\delta_1, \delta_2} \canonord \tuple{\gamma_1, \gamma_2}}
 \end{align*}
-اگر $\gamma = \max(\gamma_1, \gamma_2)$، آنگاه
+با قراردادن $\gamma = \max(\gamma_1, \gamma_2)$، توجه کنید که
 $\tuple{\gamma_1, \gamma_2} \canonord \tuple{\gamma+1, \gamma + 1}$ برقرار است.
 پس وقتی $\gamma$ نامتناهی است، داریم:
 \begin{align*}
@@ -133,8 +133,8 @@ $\card{\bigcup_{\beta \in \cardfont{a}} X_\beta} \leq \cardfont{a}$ برقرار
 
 \begin{proof}
 برای هر $\beta \in \cardfont{a}$، یک نگاشت یک‌به‌یک $f_\beta \colon
-X_\beta \to \cardfont{a}$ برگزینید.\footnote{این نگاشت‌ها چگونه
-«برگزیده» می‌شوند؟ رجوع کنید به \olref[sth][choice][countablechoice]{sec}.}
+X_\beta \to \cardfont{a}$ را ثابت بگیرید.\footnote{این نگاشت‌ها چگونه
+«ثابت گرفته» می‌شوند؟ رجوع کنید به \olref[sth][choice][countablechoice]{sec}.}
 یک نگاشت یک‌به‌یک $g \colon
 \bigcup_{\beta \in \cardfont{a}} X_\beta \to \cardfont{a} \times
 \cardfont{a}$ را با $g(v) = \tuple{\beta, f_\beta(v)}$ تعریف کنید، که

@@ -15,7 +15,7 @@
 \begin{explain}
 دستگاه اشتقاق، مانند استنتاج طبیعی، \emph{صحیح} است اگر
 نتواند چیزهایی را که در واقع نتیجه نمی‌شوند اشتقاق کند. بنابراین،
-صحت نوعی تضمین برای درستی عملکرد دستگاه‌های اشتقاق است.
+صحت نوعی خاصیت ایمنیِ تضمین‌شده برای دستگاه‌های اشتقاق است.
 بسته به اینکه کدام خاصیتِ مربوط به نظریه‌ی برهان محل بحث باشد، برای نمونه می‌خواهیم
 بدانیم که
 \begin{enumerate}
@@ -26,7 +26,7 @@
 \end{enumerate}
 این‌ها خواص مهم دستگاه اشتقاق هستند. اگر هر یک از آن‌ها برقرار
 نباشد، دستگاه اشتقاق معیوب است، زیرا بیش از اندازه اشتقاق
-می‌کند. ازاین‌رو، اثبات صحت دستگاه اشتقاق اهمیتی اساسی دارد.
+می‌کند. ازاین‌رو، اثبات صحت دستگاه اشتقاق بیشترین اهمیت را دارد.
 \end{explain}
 
 \begin{thm}[صحت]
@@ -90,8 +90,7 @@ $\Gamma \Entails !A$ برقرار است.
     \RightLabel{\Elim{\land}}
     \UnaryInfC{$!A$}
   \end{prooftree}
-  بنا بر فرض استقرا، $!A \land !B$ از فرض‌های رفع‌نشده‌ی
-  ~$\Gamma$ در~$\delta_1$ نتیجه می‌شود. یک ساختار
+  بنا بر فرض استقرا، $!A \land !B$ از فرض‌های رفع‌نشده‌ی~$\Gamma$ در~$\delta_1$ نتیجه می‌شود. یک ساختار
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
   را در نظر بگیرید. باید نشان دهیم اگر
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ برقرار باشد، آنگاه
@@ -114,8 +113,7 @@ $\Gamma \Entails !A$ برقرار است.
     \RightLabel{\Intro{\lor}}
     \UnaryInfC{$!A \lor !B$}
   \end{prooftree}
-  بنا بر فرض استقرا، $!A$ از فرض‌های رفع‌نشده‌ی~$\Gamma$ در
-  ~$\delta_1$ نتیجه می‌شود. یک
+  بنا بر فرض استقرا، $!A$ از فرض‌های رفع‌نشده‌ی~$\Gamma$ در~$\delta_1$ نتیجه می‌شود. یک
   \iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$}
   را در نظر بگیرید. باید نشان دهیم اگر
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ برقرار باشد، آنگاه
@@ -160,14 +158,13 @@ $\Gamma \Entails !A$ برقرار است.
     \UnaryInfC{$!A$}
   \end{prooftree}
   بنا بر فرض استقرا، $\Gamma \Entails \lfalse$ برقرار است. باید نشان دهیم
-  $\Gamma \Entails !A$ برقرار است. خلاف آن را فرض کنید؛ آنگاه برای یک
-  ~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ داریم
+  $\Gamma \Entails !A$ برقرار است. خلاف آن را فرض کنید؛ آنگاه برای یک~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ داریم
     $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ و
     $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$. اما همواره
     $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$ برقرار است؛ پس
     $\Gamma \Entails/ \lfalse$ برقرار خواهد بود، که با فرض استقرا تناقض دارد.
 
-\item آخرین استنتاج \FalseCl{} است. این حالت را به‌عنوان تمرین اثبات کنید.
+\item آخرین استنتاج \FalseCl{} است: تمرین.
 
 \iftag{FOL}{
 \item آخرین استنتاج \Intro{\lforall} است: در این صورت $\delta$ صورت
@@ -179,30 +176,27 @@ $\Gamma \Entails !A$ برقرار است.
     \RightLabel{\Intro{\lforall}}
     \UnaryInfC{$\lforall[x][!A(x)]$}
   \end{prooftree}
-  بنا بر فرض استقرا، مقدمه‌ی $!A(a)$ نتیجه‌ی منطقیِ فرض‌های رفع‌نشده‌ی
-  ~$\Gamma$ است. ساختاری مانند $\Struct{M}$ را در نظر بگیرید که
+  بنا بر فرض استقرا، مقدمه‌ی $!A(a)$ نتیجه‌ی منطقیِ فرض‌های رفع‌نشده‌ی~$\Gamma$ است. ساختاری مانند $\Struct{M}$ را در نظر بگیرید که
   $\Sat{M}{\Gamma}$ برقرار باشد. باید نشان دهیم $\Sat{M}{\lforall[x][!A(x)]}$ برقرار است.
   چون $\lforall[x][!A(x)]$ یک جمله است، باید نشان دهیم برای هر
   انتساب متغیری~$s$، رابطه‌ی $\Sat{M}{!A(x)}[s]$ برقرار است
   (\olref[syn][ass]{prop:sat-quant}). چون $\Gamma$ سراسر از جمله‌ها
   تشکیل می‌شود، بنا بر \olref[syn][sat]{defn:satisfaction}، برای همه‌ی $!B \in \Gamma$،
   رابطه‌ی $\Sat{M}{!B}[s]$ برقرار است. فرض کنید $\Struct{M'}$
-  مانند $\Struct{M}$ باشد، جز آنکه $\Assign{a}{M'} = s(x)$ برقرار باشد. چون $a$ در
-  ~$\Gamma$ رخ نمی‌دهد، بنا بر \olref[syn][ext]{cor:extensionality-sent}،
+  مانند $\Struct{M}$ باشد، جز آنکه $\Assign{a}{M'} = s(x)$ برقرار باشد. چون $a$ در~$\Gamma$ رخ نمی‌دهد، بنا بر \olref[syn][ext]{cor:extensionality-sent}،
   رابطه‌ی $\Sat{M'}{\Gamma}$ برقرار است. چون
   $\Gamma \Entails !A(a)$ برقرار است، داریم $\Sat{M'}{!A(a)}$. چون
   $!A(a)$ یک جمله است، بنا بر \olref[syn][ass]{prop:sentence-sat-true}،
   رابطه‌ی $\Sat{M'}{!A(a)}[s]$ برقرار است.
   بنا بر \olref[syn][ext]{prop:ext-formulas}، رابطه‌ی $\Sat{M'}{!A(x)}[s]$
   برقرار است اگر و تنها اگر $\Sat{M'}{!A(a)}$ برقرار باشد (به یاد آورید $!A(a)$ همان
-  $\Subst{!A(x)}{a}{x}$ است). پس $\Sat{M'}{!A(x)}[s]$ برقرار است. چون $a$ در
-  ~$!A(x)$ رخ نمی‌دهد، بنا بر \olref[syn][ext]{prop:extensionality}،
+  $\Subst{!A(x)}{a}{x}$ است). پس $\Sat{M'}{!A(x)}[s]$ برقرار است. چون $a$ در~$!A(x)$ رخ نمی‌دهد، بنا بر \olref[syn][ext]{prop:extensionality}،
   رابطه‌ی $\Sat{M}{!A(x)}[s]$ برقرار است. اما $s$ انتساب متغیری دلخواه بود، پس
   $\Sat{M}{\lforall[x][!A(x)]}$ برقرار است.
 
-\item آخرین استنتاج \Intro{\lexists} است. این حالت را به‌عنوان تمرین اثبات کنید.
+\item آخرین استنتاج \Intro{\lexists} است: تمرین.
 
-\item آخرین استنتاج \Elim{\forall} است. این حالت را به‌عنوان تمرین اثبات کنید.
+\item آخرین استنتاج \Elim{\forall} است: تمرین.
 }{}
 \end{enumerate}
 
@@ -223,8 +217,7 @@ $\Gamma \Entails !A$ برقرار است.
     \RightLabel{\Intro{\land}}
     \BinaryInfC{$!A \land !B$}
   \end{prooftree}
-  بنا بر فرض استقرا، $!A$ از فرض‌های رفع‌نشده‌ی~$\Gamma_1$ در
-  ~$\delta_1$ و $!B$ از فرض‌های رفع‌نشده‌ی~$\Gamma_2$ در
+  بنا بر فرض استقرا، $!A$ از فرض‌های رفع‌نشده‌ی~$\Gamma_1$ در~$\delta_1$ و $!B$ از فرض‌های رفع‌نشده‌ی~$\Gamma_2$ در
   ~$\delta_2$ نتیجه می‌شود. فرض‌های رفع‌نشده در~$\delta$ همان
   $\Gamma_1 \cup \Gamma_2$ هستند، پس باید نشان دهیم
   $\Gamma_1 \cup \Gamma_2 \Entails !A \land !B$ برقرار است. یک
@@ -236,10 +229,9 @@ $\Gamma \Entails !A$ برقرار است.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$، زیرا $\Gamma_2 \Entails !B$ برقرار است.
   در نتیجه، $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ برقرار است.
 
-\item آخرین استنتاج \Elim{\lor} است. این حالت را به‌عنوان تمرین اثبات کنید.
+\item آخرین استنتاج \Elim{\lor} است: تمرین.
 
-\item آخرین استنتاج \Elim{\lif} است. $!B$ از مقدمات $!A \lif !B$ و
-  ~$!A$ استنتاج می‌شود. اشتقاق~$\delta$ چنین است:
+\item آخرین استنتاج \Elim{\lif} است. $!B$ از مقدمات $!A \lif !B$ و~$!A$ استنتاج می‌شود. اشتقاق~$\delta$ چنین است:
   \begin{prooftree}
     \AxiomC{$\Gamma_1$}
     \RightLabel{$\delta_1$}
@@ -250,8 +242,7 @@ $\Gamma \Entails !A$ برقرار است.
     \RightLabel{\Elim{\lif}}
     \BinaryInfC{$!B$}
   \end{prooftree}
-  بنا بر فرض استقرا، $!A \lif !B$ از فرض‌های رفع‌نشده‌ی
-  ~$\Gamma_1$ در~$\delta_1$ نتیجه می‌شود و $!A$ از فرض‌های
+  بنا بر فرض استقرا، $!A \lif !B$ از فرض‌های رفع‌نشده‌ی~$\Gamma_1$ در~$\delta_1$ نتیجه می‌شود و $!A$ از فرض‌های
   رفع‌نشده‌ی~$\Gamma_2$ در~$\delta_2$ نتیجه می‌شود. یک
   \iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$}
   را در نظر بگیرید. باید نشان دهیم اگر
@@ -264,12 +255,11 @@ $\Gamma \Entails !A$ برقرار است.
   این بدان معناست که $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ برقرار است (زیرا اگر
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$ برقرار باشد، چون
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ برقرار است، خواهیم داشت
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$، که با
-  ~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$ تناقض دارد).
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$، که با~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$ تناقض دارد).
 
-\item آخرین استنتاج \Elim{\lnot} است. این حالت را به‌عنوان تمرین اثبات کنید.
+\item آخرین استنتاج \Elim{\lnot} است: تمرین.
 
-\tagitem{FOL}{آخرین استنتاج \Elim{\lexists} است. این حالت را به‌عنوان تمرین اثبات کنید.}{}
+\tagitem{FOL}{آخرین استنتاج \Elim{\lexists} است: تمرین.}{}
 \end{enumerate}
 \end{proof}
 

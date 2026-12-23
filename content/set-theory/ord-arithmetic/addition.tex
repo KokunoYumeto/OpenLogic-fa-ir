@@ -29,7 +29,7 @@ $A \disjointsum B = (A\times \{0\}) \cup (B \times \{1\})$ تعریف می‌ش�
 اکنون ترتیبی را روی زوج‌های اردینال‌ها تعریف می‌کنیم:
 
 \begin{defn}
-برای هر چهار اردینال $\alpha_1, \alpha_2, \beta_1, \beta_2$، می‌گوییم:
+برای اردینال‌های دلخواه $\alpha_1, \alpha_2, \beta_1, \beta_2$، می‌گوییم:
 \begin{align*}
 	\tuple{\alpha_1, \alpha_2} \rlexless \tuple{\beta_1, \beta_2}\text{ اگر و تنها اگر }&
 	\text{یا $\alpha_2 \in \beta_2$}\\
@@ -44,12 +44,12 @@ $A \disjointsum B = (A\times \{0\}) \cup (B \times \{1\})$ تعریف می‌ش�
 می‌گوییم:
 
 \begin{defn}\ollabel{defordplus}
-برای هر دو اردینال $\alpha$ و $\beta$، جمع آن‌ها با رابطه‌ی
+برای اردینال‌های دلخواه $\alpha$ و $\beta$، جمع آن‌ها با رابطه‌ی
 $\alpha \ordplus \beta =
 \ordtype{\alpha \disjointsum \beta, \rlexless}$ تعریف می‌شود.
 \end{defn}
 \noindent
-توجه کنید که در اینجا اندکی از نمادگذاری سوءاستفاده کرده‌ایم؛ به‌دقت
+توجه کنید که در اینجا اندکی از نمادگذاری سوءاستفاده کرده‌ایم؛ به بیان دقیق،
 باید به‌جای «$\rlexless$» می‌نوشتیم
 «$\Setabs{\tuple{x,y}\in(\alpha\disjointsum\beta)^2}{x \rlexless y}$».
 بااین‌حال، برای اختصار در ادامه نیز همین سوءاستفاده‌ی نمادی را پی
@@ -60,17 +60,17 @@ $\alpha \ordplus \beta =
 که تعریف ما خوش‌صورت است:
 
 \begin{lem}\ollabel{ordsumlessiswo}
-$\tuple{\alpha \disjointsum \beta, \rlexless}$ برای هر دو اردینال
+$\tuple{\alpha \disjointsum \beta, \rlexless}$ برای اردینال‌های دلخواه
 $\alpha$ و $\beta$ یک خوش‌ترتیبی است.
 \end{lem}
 
 \begin{proof}
 آشکار است که $\rlexless$ روی $\alpha \disjointsum \beta$ همبند است.
 برای نشان‌دادن خوش‌بنیادیِ آن، زیرمجموعه‌ی ناتهیِ
-$X \subseteq \alpha \disjointsum \beta$ را ثابت بگیرید. فرض کنید $Y$
-زیرمجموعه‌ای از $X$ باشد که مؤلفه‌ی دومِ اعضایش تا جای ممکن کوچک است؛
+$X \subseteq \alpha \disjointsum \beta$ را ثابت بگیرید. $Y$ را
+زیرمجموعه‌ای از $X$ بگیرید که مؤلفه‌ی دومِ اعضایش تا جای ممکن کوچک است؛
 یعنی
-$Y = \Setabs{\tuple{\gamma, i} \in X}{(\forall \tuple{\delta, j} \in X)i \leq j}$ برقرار باشد.
+$Y = \Setabs{\tuple{\gamma, i} \in X}{(\forall \tuple{\delta, j} \in X)i \leq j}$.
 اکنون عضوی از $Y$ را برگزینید که کوچک‌ترین مؤلفه‌ی نخست را دارد.
 \end{proof}
 \noindent
@@ -95,7 +95,7 @@ $f(\alpha) = \tuple{0, 1}$ داده می‌شود.
 پیروی می‌کند:
 
 \begin{lem}\ollabel{ordadditionrecursion}
-برای هر دو اردینال $\alpha, \beta$ داریم:
+برای اردینال‌های دلخواه $\alpha, \beta$ داریم:
 \begin{align*}
 	\alpha\ordplus 0 &= \alpha\\
 	\alpha \ordplus  (\beta\ordplus 1) &= (\alpha \ordplus  \beta) \ordplus  1\\
@@ -195,8 +195,8 @@ $(\alpha \ordplus \beta) \ordplus \delta =
 اثبات کنید.
 \end{prob}
 
-از این جهات، جمع اردینال‌ها باید بسیار آشنا به نظر برسد. اما یک تفاوت
-بنیادی میان جمع اردینال‌ها و جمع اعداد طبیعی وجود دارد.
+از این جهات، جمع اردینال‌ها باید بسیار آشنا به نظر برسد. اما جمع اردینال‌ها از یک جهت
+اساسی مانند جمع اعداد طبیعی \emph{نیست}.
 
 \begin{prop}\ollabel{ordsumnotcommute}
 جمع اردینال‌ها {جابجایی‌پذیر نیست}؛

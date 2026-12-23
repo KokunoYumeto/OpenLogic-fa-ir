@@ -28,7 +28,7 @@
     \iftag{prvTrue}{\pValue{v}(\ltrue) & = \True; \\}{}
     \pValue{v}(\Obj p_n) & = \pAssign{v}(\Obj p_n); \\
     \iftag{prvNot}{\pValue{v}(\lnot !A) & = \begin{cases}
-        \True & \text{اگر } \pValue{v}(!A) = \False;\\
+        \True & \text{ اگر } \pValue{v}(!A) = \False;\\
         \False & \text{در غیر این صورت.}
       \end{cases} \\ }{}
     \iftag{prvAnd}{\pValue{v}(!A \land !B) & = \begin{cases}

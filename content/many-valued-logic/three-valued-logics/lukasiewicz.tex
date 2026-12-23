@@ -113,14 +113,14 @@ $\tf{\lif}(\Undef, \Undef) = \True$.
 $\land$ و~$\lor$ باشد، اگر به همه‌ی~متغیرهای گزاره‌ای آن
 $\Undef$ نسبت داده شود، ارزش صدق~$\Undef$ می‌گیرد. پس برای نمونه،
 فرمول‌های همیشه‌درستِ کلاسیک~$p \lor \lnot p$ و~$\lnot(p \land \lnot p)$ در
-$\LogLuk[3]$ همیشه‌درست نیستند، زیرا هرگاه~$\pAssign v(p) = \Undef$،
+$\LogLuk[3]$ همیشه‌درست نیستند، زیرا هرگاه~$\pAssign v(p) = \Undef$، داریم
 $\pValue{v}(!A) = \Undef$.
 
 در ارزش‌گذاری‌هایی که $\pAssign v(p) = \True$ یا~$\False$ است،
 $\pValue v(!A)$ با ارزش صدق کلاسیک آن یکسان خواهد بود.
 
 \begin{prop}
-  اگر برای همه‌ی~$p$های موجود در~$!A$،
+  اگر برای همه‌ی~$p$های موجود در~$!A$ داشته باشیم
   $\pAssign v(p) \in \{\True, \False\}$، آنگاه
   $\pValue v(!A)[\LogLuk[3]] = \pValue v(!A)[\LogCL]$.
 \end{prop}
@@ -135,6 +135,8 @@ $\pValue v(!A)$ با ارزش صدق کلاسیک آن یکسان خواهد ب�
 نمونه~$\lnot p \lif (p \lif q)$. درست مانند منطق کلاسیک، می‌توانیم این
 امر را با جدول صدق وارسی کنیم:
 \begin{center}
+% the formula is spread over the columns, so this table runs from left to right
+\begin{otherlanguage*}{english}
 \begin{tabular}{cc|cccccc}
   $p$ & $q$ & $\lnot$ & $p$ & $\lif$ & $\smash{(}p$ & $\lif$ & $q\smash{)}$ \\ \hline
   \True & \True & \False & \True & \True & \True & \True & \True \\
@@ -147,6 +149,7 @@ $\pValue v(!A)$ با ارزش صدق کلاسیک آن یکسان خواهد ب�
   \False & \Undef & \True & \False & \True & \False & \True & \Undef \\
   \False & \False & \True & \False & \True & \False & \True & \False \\  
 \end{tabular}
+\end{otherlanguage*}
 \end{center}
 
 \begin{prob}
@@ -171,8 +174,7 @@ $\pValue v(!A)$ با ارزش صدق کلاسیک آن یکسان خواهد ب�
   \end{enumerate}
 \end{prob}
 
-شاید ازاین‌رو گمان شود که هرچند همه‌ی فرمول‌های همیشه‌درستِ کلاسیک در
-$\LogLuk[3]$ همیشه‌درست نیستند، باید دست‌کم در هر~ارزش‌گذاری یکی از
+شاید ازاین‌رو گمان شود که هرچند برخی از فرمول‌های همیشه‌درستِ کلاسیک در $\LogLuk[3]$ همیشه‌درست نیستند، باید دست‌کم در هر~ارزش‌گذاری یکی از
 دو ارزش~$\True$ یا~$\Undef$ را بگیرند. چنین نیست. مثال نقض عبارت زیر
 است:
 \[

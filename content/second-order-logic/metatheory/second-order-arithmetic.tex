@@ -41,8 +41,8 @@ $\Assign{\prime}{M}(x)$ را نیز در بر گیرد (یعنی «بسته نس
 
 اصل استقرا تضمین می‌کند هر ساختاری که آن را ارضا می‌کند تنها
 اعضایی از~$\Domain{M}$ را در بر گیرد که اصول وجودشان را ایجاب
-می‌کنند؛ یعنی ارزش‌های~$\num{n}$ برای~$n \in \Nat$. مدل~$\Th{PA^2}$
-هیچ عدد نااستانداردی ندارد.
+می‌کنند؛ یعنی ارزش‌های~$\num{n}$ برای~$n \in \Nat$. هیچ مدلی از~$\Th{PA^2}$
+عدد نااستانداردی در بر ندارد.
 
 \begin{thm}
 \ollabel{thm:sol-pa-standard}
@@ -51,7 +51,7 @@ $\Domain{M} = \Setabs{\Value{\num{n}}{M}}{n \in \Nat}$.
 \end{thm}
 
 \begin{proof}
-فرض کنید~$N = \Setabs{\Value{\num{n}}{M}}{n \in \Nat}$ و فرض کنید
+قرار می‌دهیم~$N = \Setabs{\Value{\num{n}}{M}}{n \in \Nat}$ و فرض می‌کنیم
 $\Sat{M}{\Th{PA^2}}$. آشکار است که برای هر~$n \in \Nat$،
 $\Value{\num{n}}{M} \in \Domain{M}$؛ پس~$N \subseteq \Domain{M}$.
 
@@ -83,8 +83,8 @@ $\Domain{M} \subseteq N$.
 \end{cor}
 
 \begin{proof}
-بنا بر~\olref{thm:sol-pa-standard}، دامنه‌ی هر مدل~$\Th{PA^2}$ با
-ارزش‌هایی به شکل~$\Value{\num{n}}{M}$ پوشانده می‌شود. هر چنین مدلی، مدل~$\Th{Q}$ نیز هست.
+بنا بر~\olref{thm:sol-pa-standard}، دامنه‌ی هر مدل~$\Th{PA^2}$ تنها از
+ارزش‌هایی به شکل~$\Value{\num{n}}{M}$ تشکیل می‌شود. هر چنین مدلی، مدل~$\Th{Q}$ نیز هست.
 بنا بر~\olref[mod][mar][stm]{prop:thq-standard}، هر چنین مدلی استاندارد
 است؛ یعنی با~$\Struct{N}$ یکریخت است.
 \end{proof}
@@ -92,7 +92,7 @@ $\Domain{M} \subseteq N$.
 در بالا~$\Th{PA^2}$ را نظریه‌ای تعریف کردیم که هشت اصل حسابی نخست و
 اصل استقرای مرتبه‌ی دوم را در بر دارد. در واقع، به دلیل توان بیانی منطق
 مرتبه‌ی دوم، تنها \emph{دو اصل نخست} حسابی به‌همراه استقرا برای حساب
-پئانوی مرتبه‌ی دوم کافی‌اند.
+پئانوی مرتبه‌ی دوم لازم‌اند.
 
 \begin{prop}\ollabel{prop:sol-pa-definable}
 فرض کنید~$\Th{PA^{2\dagger}}$ نظریه‌ی مرتبه‌ی دومی باشد که دو اصل حسابی
@@ -107,9 +107,10 @@ $\le$، $+$ و~$\times$ در~$\Th{PA^{2\dagger}}$ تعریف‌پذیرند.
 \[
 !B(x, Y) \ident Y(x) \land \lforall[y][(Y(y) \lif Y(y'))]
 \]
-آشکار است که~$!B(\num n, Y)$ به‌وسیله‌ی مجموعه‌ای مانند
-$Y \subseteq \Nat$ ارضا می‌شود اگر و تنها اگر
-$\Setabs{m}{n \le m} \subseteq Y$؛ پس می‌توانیم بگیریم
+اگر~$!B(\num n, Y)$ به‌وسیله‌ی مجموعه‌ای مانند
+$Y \subseteq \Nat$ ارضا شود، آنگاه
+$\Setabs{m}{n \le m} \subseteq Y$. این بخش انتهایی خود نیز
+$!B(\num n, Y)$ را ارضا می‌کند؛ پس می‌توانیم بگیریم
 $!A_\le(x, y) \ident \lforall[Y][(!B(x, Y) \lif Y(y))]$.
 
 برای دیدن تعریف‌پذیری جمع، توجه کنید که~$k+l=m$ اگر و تنها اگر تابعی
@@ -117,7 +118,7 @@ $!A_\le(x, y) \ident \lforall[Y][(!B(x, Y) \lif Y(y))]$.
   و~$m = u(l)$. می‌توانیم این هم‌ارزی را برای تعریف جمع
 در~$\Th{PA^{2\dagger}}$ با فرمول زیر به کار بریم:
 \[
-!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(x')=u(x)']
+!A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(w')=u(w)']
   \land u(y)=z)]
 \]
 باید روشن باشد که~$\Sat{N}{!A_+(\num k, \num l, \num m)}$ اگر و تنها

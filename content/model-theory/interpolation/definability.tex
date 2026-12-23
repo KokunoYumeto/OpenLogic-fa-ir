@@ -29,10 +29,10 @@
 
 \begin{defn}
 فرض کنید $\Lang{L}$ زبانی باشد که محمول~$P$ را در بر
-ندارد. مجموعه‌ی~$\Sigma(P)$ از جمله‌های~$\Lang{L} \cup \{P\}$،
-$P$ را \emph{صریحاً تعریف می‌کند} اگر و تنها اگر
+ندارد. مجموعه‌ی~$\Sigma(P)$ از جمله‌های~$\Lang{L} \cup \{P\}$
+محمول $P$ را \emph{صریحاً تعریف می‌کند} اگر و تنها اگر
 فرمولی مانند~$!C(x_1, \dots, x_n)$ از~$\Lang{L}$ وجود داشته باشد
-چنان‌که
+که
 \[
 \Sigma(P) \Entails \lforall[x_1][\dots
   \lforall[x_n][(\Atom{P}{x_1,\dots, x_n} \liff !C(x_1, \dots,
@@ -43,7 +43,7 @@ $P$ را \emph{صریحاً تعریف می‌کند} اگر و تنها اگر
 \begin{defn}
 فرض کنید $\Lang{L}$ زبانی باشد که محمول‌های~$P$ و~$P'$
 را در بر ندارد. مجموعه‌ی~$\Sigma(P)$ از جمله‌های
-$\Lang{L} \cup \{P\}$، $P$ را \emph{به‌طور ضمنی تعریف می‌کند}
+$\Lang{L} \cup \{P\}$ محمول $P$ را \emph{به‌طور ضمنی تعریف می‌کند}
 اگر و تنها اگر
 \[
 \Sigma(P) \cup \Sigma(P') \Entails \lforall[x_1][\dots
@@ -59,23 +59,23 @@ $R, R' \subseteq \Domain{M}^n$، اگر هم
 $\Expan{M}{R} \Entails \Sigma(P)$ و هم
 $\Expan{M}{R'} \Entails \Sigma(P')$، آنگاه $R=R'$؛ که در آن
 $\Expan{M}{R}$ همان ساختار~$\Struct{M'}$ برای بسط~$\Lang{L}$
-به~$\Lang{L} \cup \{P\}$ است چنان‌که $\Assign{P}{M'} = R$، و به همین
+به~$\Lang{L} \cup \{P\}$ است که در آن $\Assign{P}{M'} = R$، و به همین
 ترتیب برای $\Expan{M}{R'}$.
 
 \begin{thm}[قضیه‌ی تعریف‌پذیری بث] مجموعه‌ی~$\Sigma(P)$ از
-  فرمول‌های زبان $\Lang{L} \cup\{P\}$، $P$ را به‌طور ضمنی تعریف می‌کند
-  اگر و تنها اگر $\Sigma(P)$، $P$ را به‌طور صریح تعریف کند.
+  فرمول‌های زبان $\Lang{L} \cup\{P\}$ محمول $P$ را به‌طور ضمنی تعریف می‌کند
+  اگر و تنها اگر $\Sigma(P)$ محمول $P$ را به‌طور صریح تعریف کند.
 \end{thm}
 
 \begin{proof}
-اگر $\Sigma(P)$، $P$ را به‌طور صریح تعریف کند، آنگاه هر دو گزاره‌ی
+اگر $\Sigma(P)$ محمول $P$ را به‌طور صریح تعریف کند، آنگاه هر دو گزاره‌ی
 \begin{align*}
   \Sigma(P) & \Entails & \lforall[x_1][\dots \lforall[x_n]
     [(\Atom{P}{x_1,\dots, x_n} \liff !C(x_1,\dots,x_n))]]\\
   \Sigma(P') & \Entails & \lforall[x_1][\dots \lforall[x_n]
     [(\Atom{P'}{x_1,\dots, x_n} \liff !C(x_1,\dots,x_n))]]
 \end{align*}
-برقرارند و نتیجه به دست می‌آید. برای عکس، فرض کنید $\Sigma(P)$، $P$
+برقرارند و نتیجه به دست می‌آید. برای عکس، فرض کنید $\Sigma(P)$ محمول $P$
 را به‌طور ضمنی تعریف می‌کند. نخست ثابت‌های~$c_1$، \dots،~$c_n$
 را به~$\Lang{L}$ می‌افزاییم. آنگاه
 \[
@@ -84,7 +84,7 @@ $\Expan{M}{R}$ همان ساختار~$\Struct{M'}$ برای بسط~$\Lang{L}$
 \]
 بنا بر فشردگی، مجموعه‌های متناهی
 $\Delta_0 \subseteq \Sigma(P)$ و $\Delta_1 \subseteq \Sigma(P')$
-وجود دارند چنان‌که
+وجود دارند که
 \[
 \Delta_0 \cup \Delta_1 \Entails
 \Atom{P}{c_1, \dots, c_n} \to \Atom{P'}{c_1, \dots, c_n}.
@@ -101,14 +101,14 @@ P'c_1\dots c_n$. می‌توانیم این عبارت را چنان بازآر�
 !D(P') \to \Atom{P'}{c_1, \dots, c_n}.
 \]
 بنا بر قضیه‌ی درون‌یابی کریگ، جمله‌ای مانند~$!C(c_1,\dots, c_n)$ که
-شامل~$P$ یا~$P'$ نیست وجود دارد چنان‌که:
+شامل~$P$ یا~$P'$ نیست وجود دارد به‌گونه‌ای که:
 \begin{align*}
   !D(P) \land \Atom{P}{c_1, \dots, c_n} & \Entails !C(c_1,\dots, c_n); \\
   !C(c_1,\dots, c_n) & \Entails !D(P') \to \Atom{P'}{c_1, \dots, c_n}.
 \end{align*}
-از استلزام نخست داریم
+از نخستین رابطه‌ی نتیجه‌ی منطقی داریم
 $!D(P) \Entails \Atom{P}{c_1,\dots, c_n} \lif !C(c_1,\dots, c_n)$.
-و از استلزام دوم، چون برای یک مدل زبان $\Lang{L} \cup \{P\}$ داریم
+و از دومین رابطه، چون برای یک مدل زبان $\Lang{L} \cup \{P\}$ داریم
 $\Expan{M}{R} \Entails !A(P)$ اگر و تنها اگر برای مدل متناظر زبان
 $\Lang{L} \cup \{P'\}$ داشته باشیم $\Expan{M}{R} \models !A(P')$، داریم
 $!C(c_1,\dots, c_n) \Entails !D(P) \lif \Atom{P}{c_1,\dots, c_n}$؛

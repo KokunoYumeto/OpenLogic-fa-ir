@@ -49,7 +49,7 @@
   \end{enumerate}
 \end{defn}
 
-توجه کنید که چون~$R$ بازتابی و تعدی است و~$\sigma.{*}$ بر~$\sigma$،
+توجه کنید که چون~$R$ بازتابی و متعدی است و~$\sigma.{*}$ بر~$\sigma$،
 $\sigma.n_1$، $\sigma.n_1.n_2$، \dots{} دلالت دارد،
 $Rf(\sigma)f(\sigma.{*})$ نیز برقرار است.
 
@@ -60,8 +60,8 @@ $Rf(\sigma)f(\sigma.{*})$ نیز برقرار است.
   $\Gamma$ را ارضا می‌کند، یعنی~$\mSat{M}{\Gamma}[f]$، هرگاه
   $\mModel{M}$ هر فرمول پیشونددار در~$\Gamma$ را نسبت به~$f$
   ارضا کند. $\Gamma$ \emph{ارضاپذیر} است اگر و تنها اگر مدل
-  $\mModel{M}$ و تفسیری~$f$ از~$P(\Gamma)$ وجود داشته باشند چنان‌که
-  $\mSat{M}{\Gamma}[f]$ برقرار است.
+  $\mModel{M}$ و تفسیری~$f$ از~$P(\Gamma)$ وجود داشته باشند که
+  $\mSat{M}{\Gamma}[f]$ برقرار باشد.
 \end{defn}
 
 \begin{prop}
@@ -121,24 +121,24 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ همان فرمول علامت‌داری ب�
   $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$ گسترش می‌یابد. آنگاه
   شاخه‌ی امتدادیافته فرمول‌های علامت‌دار
   $\Gamma \cup \{\sFmla{\False}{!B}[\sigma.{*}]\}$ را دربردارد. فرض
-  کنید~$\mSat{M}{\Gamma}[f]$ برقرار است. به‌ویژه،
-  $\mSat{M}{\lnot !B}[f(\sigma)]$ برقرار است. پس برای هر~$w$ چنان‌که
+  کنید~$\mSat{M}{\Gamma}[f]$ برقرار باشد. به‌ویژه،
+  $\mSat{M}{\lnot !B}[f(\sigma)]$ برقرار است. پس برای هر~$w$ که
   $Rf(\sigma)w$، $\mSat/{M}{!B}[w]$؛ و این شامل
   $f(\sigma.{*})$ نیز می‌شود. بنابراین~$\mModel{M}$ نسبت به~$f$،
   $\sFmla{\False}{!B}[\sigma.{*}]$ را ارضا می‌کند.
 \item شاخه با اعمال~$\TRule{\False}{\lnot}$ بر
-  $\sFmla{\False}{\lnot !B}[\sigma] \in \Gamma$ گسترش می‌یابد: این حالت را به‌عنوان تمرین ثابت کنید.
+  $\sFmla{\False}{\lnot !B}[\sigma] \in \Gamma$ گسترش می‌یابد: تمرین.
 \item شاخه با اعمال~$\TRule{\True}{\land}$ بر
   $\sFmla{\True}{!B \land !C}[\sigma] \in \Gamma$ گسترش می‌یابد و دو
   فرمول علامت‌دار تازه روی شاخه پدید می‌آیند:
-  $\sFmla{\True}{!B}[\sigma]$ و~$\sFmla{\True}{!C}[\sigma]$ برقرار است. فرض کنید
+  $\sFmla{\True}{!B}[\sigma]$ و~$\sFmla{\True}{!C}[\sigma]$. فرض کنید
   $\mSat{M}{\Gamma}[f]$؛ به‌ویژه
   $\mSat{M}{!B \land !C}[f(\sigma)]$ برقرار باشد. آنگاه
   $\mSat{M}{!B}[f(\sigma)]$ و~$\mSat{M}{!C}[f(\sigma)]$ برقرار است. یعنی
   $\mModel{M}$ نسبت به~$f$، هم~$\sFmla{\True}{!B}[\sigma]$ و هم
   $\sFmla{\True}{!C}[\sigma]$ را ارضا می‌کند.
 \item شاخه با اعمال~$\TRule{\False}{\lor}$ بر
-  $\sFmla{\False}{!B \lor !C} \in \Gamma$ گسترش می‌یابد: این حالت را به‌عنوان تمرین ثابت کنید.
+  $\sFmla{\False}{!B \lor !C} \in \Gamma$ گسترش می‌یابد: تمرین.
 \item شاخه با اعمال~$\TRule{\False}{\lif}$ بر
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$ گسترش می‌یابد. این
   کار دو فرمول علامت‌دار تازه روی شاخه پدید می‌آورد:
@@ -147,13 +147,13 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ همان فرمول علامت‌داری ب�
   $\sigma.n \notin P(\Gamma)$.
   
   چون~$\Gamma$ ارضاپذیر است، مدل~$\mModel{M}$ و تفسیر~$f$ از
-  $P(\Gamma)$ وجود دارند چنان‌که~$\mSat{M}{\Gamma}[f]$؛ به‌ویژه
+  $P(\Gamma)$ وجود دارند که~$\mSat{M}{\Gamma}[f]$؛ به‌ویژه
   $\mSat/{M}{!B \lif !C}[f(\sigma)]$ برقرار است. باید نشان دهیم
   $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$ ارضاپذیر است. برای این کار تفسیری از
   $P(\Gamma) \cup \{\sigma.n\}$ چنین تعریف می‌کنیم:
   
   چون~$\mSat/{M}{!B \lif !C}[f(\sigma)]$، جهانی مانند~$w \in W$ وجود دارد
-  چنان‌که~$Rf(\sigma)w$، $\mSat{M}{!B}[w]$ و
+  که~$Rf(\sigma)w$، $\mSat{M}{!B}[w]$ و
   $\mSat/{M}{!C}[w]$ برقرار است. فرض کنید~$f'$ مانند~$f$ باشد، جز آنکه
   $f'(\sigma.n) = w$ برقرار باشد. چون~$f'(\sigma) = f(\sigma)$ و
   $Rf(\sigma)w$، $Rf'(\sigma)f'(\sigma.n)$ برقرار است، بنابراین~$f'$ تفسیری از
@@ -178,9 +178,9 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ همان فرمول علامت‌داری ب�
   فرمول~$\sFmla{\False}{!C}[\sigma]$ را ارضا می‌کند؛ یعنی شاخه‌ی راست
   ارضاپذیر است.
 \item شاخه با اعمال~$\TRule{\True}{\lor}$ بر
-    $\sFmla{\True}{!B \lor !C}[\sigma] \in \Gamma$ گسترش می‌یابد: این حالت را به‌عنوان تمرین ثابت کنید.
+    $\sFmla{\True}{!B \lor !C}[\sigma] \in \Gamma$ گسترش می‌یابد: تمرین.
 \item شاخه با اعمال~$\TRule{\True}{\lif}$ بر
-    $\sFmla{\True}{!B \lif !C}[\sigma] \in \Gamma$ گسترش می‌یابد: این حالت را به‌عنوان تمرین ثابت کنید.
+    $\sFmla{\True}{!B \lif !C}[\sigma] \in \Gamma$ گسترش می‌یابد: تمرین.
 \end{enumerate}
 \end{proof}
 

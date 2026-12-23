@@ -18,7 +18,7 @@
 سازگار در جهانی از یک مدل، یعنی در «مدل کانونی»، صادق است.
 
 \begin{defn}
-  مجموعه‌ی~$\Gamma$ را نسبت به دستگاه~$\Sigma$ \emph{سازگار}، یا به اختصار
+  مجموعه‌ی~$\Gamma$ را نسبت به دستگاه~$\Sigma$ \emph{سازگار}، یا چنان‌که خواهیم گفت
   $\Sigma$-سازگار، می‌نامیم اگر و تنها اگر
   $\Gamma \Proves/[\Sigma] \lfalse$ برقرار باشد.
 \end{defn}
@@ -32,7 +32,7 @@
   فرض کنید~$\Gamma$ مجموعه‌ای از فرمول‌ها باشد. آنگاه حکم‌های زیر برقرارند:
   \begin{enumerate}
   \item $\Gamma$، $\Sigma$-سازگار است اگر و تنها اگر فرمولی
-    مانند~$!A$ وجود داشته باشد چنان‌که~$\Gamma \Proves/[\Sigma] !A$ برقرار باشد.
+    مانند~$!A$ وجود داشته باشد که~$\Gamma \Proves/[\Sigma] !A$ برقرار باشد.
   \item \ollabel{prop:consistencyfacts-b}%
     $\Gamma \Proves[\Sigma] !A$ برقرار است اگر و تنها اگر
     $\Gamma \cup \{\lnot!A\}$، $\Sigma$-سازگار نباشد.
@@ -47,8 +47,7 @@
   این حکم‌ها به‌آسانی از منطق گزاره‌ای کلاسیک نتیجه می‌شوند. استدلال
   مربوط به~\olref{prop:consistencyfacts-c} را ارائه می‌کنیم. عکس نقیض
   این بند را ثابت می‌کنیم. فرض کنید نه~$\Gamma \cup \{!A\}$ و نه
-  $\Gamma \cup \{\lnot!A\}$، $\Sigma$-سازگار باشند. بنا بر تعریف
-  سازگاری، و مطابق با~\olref{prop:consistencyfacts-b}، هم
+  $\Gamma \cup \{\lnot!A\}$، $\Sigma$-سازگار باشند. آنگاه بنا بر~\olref{prop:consistencyfacts-b}، هم
   $\Gamma, !A \Proves[\Sigma] \lfalse$ و هم
   $\Gamma, \lnot !A \Proves[\Sigma] \lfalse$ برقرارند. بنا بر قضیه‌ی استنتاج،
   $\Gamma \Proves[\Sigma] !A \to \lfalse$ و

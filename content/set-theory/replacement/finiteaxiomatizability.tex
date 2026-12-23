@@ -8,14 +8,14 @@
 \begin{thm}\ollabel{zfnotfinitely}
 	$\ZF$ به‌طور متناهی اصل‌موضوعی‌پذیر نیست. به‌طور کلی‌تر: اگر $\Th{T}$ متناهی باشد و $\Th{T} \Proves \ZF$، آن‌گاه $\Th{T}$ ناسازگار است.
 
-	(در اینجا به‌طور ضمنی خود را به جمله‌های مرتبه‌اولی محدود می‌کنیم که تنها نماد اولیه‌ی غیرمنطقی‌شان $\in$ است، و $\Th{T} \Proves \ZF$ را برای بیان این می‌نویسیم که به‌ازای هر $\phi \in \ZF$، رابطه‌ی $\Th{T} \Proves \phi$ برقرار است.)
+	(در اینجا به‌طور ضمنی خود را به جمله‌های مرتبه‌ی اولی محدود می‌کنیم که تنها نماد اولیه‌ی غیرمنطقی‌شان $\in$ است، و $\Th{T} \Proves \ZF$ را برای بیان این می‌نویسیم که به‌ازای هر $\phi \in \ZF$، رابطه‌ی $\Th{T} \Proves \phi$ برقرار است.)
 \end{thm}
 \begin{proof}
 	نظریه‌ی متناهی~$\Th{T}$ را ثابت بگیرید که $\Th{T} \Proves \ZF$ برقرار است. پس $\Th{T}$ بازتاب، یعنی \olref[sth][replacement][ref]{reflectionschema}، را اثبات می‌کند. چون $\Th{T}$ متناهی است، می‌توانیم آن را به‌صورت عطفی یگانه، $\theta$، بازنویسی کنیم. با بازتاباندن این فرمول، $\Th{T} \Proves \exists \beta(\theta \liff \theta^{V_\beta})$ برقرار است. چون بدیهی است که $\Th{T} \Proves \theta$، نتیجه می‌گیریم که $\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$ برقرار است.
 
 	اکنون $\psi(X)$ را اختصارِ عبارت زیر بگیرید:
 	\[
-		\theta^X \land X\text{ متعدی است} \land (\forall Y \in X)(Y\text{ متعدی است}\lif \lnot \theta^{Y})
+		\theta^X \land X\text{ متعدی است } \land (\forall Y \in X)(Y\text{ متعدی است }\lif \lnot \theta^{Y})
 	\]
 	تقریباً یعنی $X$ مدلی متعدی از $\theta$ و از این حیث نسبت به~$\in$ مینیمال است. اکنون با یادآوریِ $\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$، بنا بر واقعیت‌های پایه درباره‌ی رتبه‌ها درون $\ZF$ و بنابراین درون $\Th{T}$، داریم:
 	\begin{equation}
@@ -27,9 +27,9 @@
 	\intertext{با استفاده از این و بار دیگر \eqref{Mpsi}:}
 		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \psi(N))^M)
 	\intertext{پس به‌ویژه:}
-		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)((N\text{ متعدی است})^N \land (\theta^N)^M))
+		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)((N\text{ متعدی است })^N \land (\theta^N)^M))
 	\intertext{پس با استدلال مقدماتی درباره‌ی تعدی:}
-		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)(N\text{ متعدی است} \land \theta^N))
+		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)(N\text{ متعدی است } \land \theta^N))
 	\end{align*}
 	و بنابراین $\Th{T}$ ناسازگار است.\footnote{این «استدلال مقدماتی» مستلزم اثبات برخی «واقعیت‌های مطلقیت» برای مجموعه‌های متعدی است.}
 \end{proof}
@@ -40,14 +40,14 @@
 	فرض کنید $\Th{T}$ با شمار متناهی‌ای اصل موضوع تازه، $\Z$ را گسترش دهد. اگر $\Th{T} \Proves \ZF$، آن‌گاه $\Th{T}$ ناسازگار است. (در اینجا همان محدودیت‌های ضمنیِ \olref{zfnotfinitely} را به کار می‌بریم.)
 \end{prop}
 \begin{proof}
-	$\theta$ را عطفِ همه‌ی اصول موضوعِ $\Th{T}$ به‌جز نمونه‌های (بی‌نهایتِ) تصریح بگیرید. اگر $\psi$ را از $\theta$ مانند \olref{zfnotfinitely} تعریف کنیم، می‌توانیم نشان دهیم که $\Th{T} \Proves \exists M \psi(M)$ برقرار است.
+	$\theta$ را عطفِ همه‌ی اصول موضوعِ $\Th{T}$ \emph{به‌جز} نمونه‌های (بی‌نهایتِ) تصریح بگیرید. اگر $\psi$ را از $\theta$ مانند \olref{zfnotfinitely} تعریف کنیم، می‌توانیم نشان دهیم که $\Th{T} \Proves \exists M \psi(M)$ برقرار است.
 
 	مانند \olref{zfnotfinitely} می‌توانیم این شِما را برقرار کنیم: هرگاه $\Th{T} \Proves \sigma$، $\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$ برقرار است. سپس برهان را دقیقاً مانند \olref{zfnotfinitely} به پایان می‌رسانیم.
 
-	بااین‌حال، برقراری این شِما اندکی بیش از \olref{zfnotfinitely} کار می‌طلبد. آخر، نمونه‌های تصریح در $\Th{T}$ هستند، اما از اجزای عطفیِ $\theta$ نیستند. بااین‌حال، می‌توانیم با اثباتِ $\Th{T} \Proves \forall X(X\text{ متعدی است}\lif \sigma^X)$ برای هر نمونه‌ی تصریحِ $\sigma$ بر این مانع غلبه کنیم. برهان را به خواننده واگذار می‌کنیم.
+	بااین‌حال، برقراری این شِما اندکی بیش از \olref{zfnotfinitely} کار می‌طلبد. آخر، نمونه‌های تصریح در $\Th{T}$ هستند، اما از اجزای عطفیِ $\theta$ نیستند. بااین‌حال، می‌توانیم با اثباتِ $\Th{T} \Proves \forall X(X\text{ متعدی است }\lif \sigma^X)$ برای هر نمونه‌ی تصریحِ $\sigma$ بر این مانع غلبه کنیم. برهان را به خواننده واگذار می‌کنیم.
 \end{proof}
 \begin{prob}
-	نشان دهید برای هر نمونه‌ی تصریحِ $\sigma$، $\Z \Proves \forall X(X\text{ متعدی است}\lif \sigma^X)$ برقرار است. (این شِما را در \olref[sth][replacement][finiteaxiomatizability]{finiteextensionofZ} به کار بردیم.)
+	نشان دهید برای هر نمونه‌ی تصریحِ $\sigma$، $\Z \Proves \forall X(X\text{ متعدی است }\lif \sigma^X)$ برقرار است. (این شِما را در \olref[sth][replacement][finiteaxiomatizability]{finiteextensionofZ} به کار بردیم.)
 \end{prob}
 \begin{prob}
 	نشان دهید برای هر $\phi \in \Z$، $\ZF \Proves \phi^{V_{\omega+\omega}}$ برقرار است.

@@ -7,7 +7,7 @@
 
 در این بخش، بازتاب را در $\ZF$ اثبات می‌کنیم. همچنین نشان می‌دهیم بازتاب به چه معنایی با جای‌گذاری هم‌ارز است. سپس پیامد
 جالبی از همه‌ی این نتایج درباره‌ی قدرت بازتاب و جای‌گذاری به دست
-می‌آوریم. \emph{هشدار: این بخش به‌آسانی پیشرفته‌ترین بخش ریاضیِ این
+می‌آوریم. \emph{هشدار: این بخش به‌مراتب پیشرفته‌ترین بخش ریاضیِ این
 کتاب درسی است.}
 
 با لمی آغاز می‌کنیم که برای اختصار از شیوه‌ی نمادیِ
@@ -28,7 +28,7 @@ $1 \leq i \leq k$ شرطی زیر برقرار است:
 
 \begin{proof}
 ترم~$\mu$ را چنین تعریف می‌کنیم: مقدار
-$\mu(\overline{a}_1, \ldots, \overline{a}_k)$ نخستین مرحله‌ی $V$ است
+$\mu(\overline{a}_1, \ldots, \overline{a}_k)$ نخستین مرحله، یعنی مرحله‌ای مانند $V$، است
 که برای $1 \leq i \leq k$ همه‌ی شرطی‌های زیر را ارضا می‌کند:
 \[
 \exists x\phi_i(\overline{a}_i, x) \rightarrow (\exists x \in V) \phi_i(\overline{a}_i, x)
@@ -114,11 +114,11 @@ $(\forall \overline{x} \in S)(\phi \liff \phi^S)$ برقرار است.
 \end{defish}
 
 برای اثبات جای‌گذاری با این اصل، نخست از
-\citet[first part of Theorem 2]{Levy1960} پیروی می‌کنیم و نشان
+\citet[بخش نخست قضیه‌ی 2]{Levy1960} پیروی می‌کنیم و نشان
 می‌دهیم که می‌توان دو فرمول را هم‌زمان «بازتاباند»:
 
 \begin{lem}[در $\Z + \text{بازتابِ ضعیف}$.]\ollabel{lem:reflect}
-برای هر دو فرمول $\psi, \chi$، مجموعه‌ای متعدی مانند $S$ هست
+برای هر دو فرمول دلخواه $\psi, \chi$، مجموعه‌ای متعدی مانند $S$ هست
 به‌طوری‌که $0$ و $1$ (و هر پارامترِ آن فرمول‌ها) از
 عضوهای $S$ هستند و
 $(\forall \overline{x} \in S)((\psi \liff \psi^S) \land (\chi
@@ -138,20 +138,20 @@ $(z = 0 \land \psi) \lor (z = 1 \land \chi)$ بگیرید.
 این دو فرمول باشد،
 $\xi(z) \liff \xi^S(z)$ برقرار است.}
 
-بنا بر بازتاب ضعیف، مجموعه‌ی مناسب $S$ را داریم به‌طوری‌که:
+بنا بر بازتاب ضعیف، مجموعه‌ی مناسبی مانند $S$ داریم به‌طوری‌که:
 \begin{align*}
 	(\forall z, \overline{x} \in S)(&\phi \liff \phi^S)\\
-	\text{یعنی }(\forall z, \overline{x} \in S)(&((z = 0 \land \psi) \lor (z = 1 \land \chi)) \liff {}\\
+	\text{ یعنی }(\forall z, \overline{x} \in S)(&((z = 0 \land \psi) \lor (z = 1 \land \chi)) \liff {}\\
 	&\phantom{(}((z = 0 \land \psi) \lor (z = 1 \land \chi))^S)\\
-	\text{یعنی }(\forall z, \overline{x} \in S)(&((z = 0 \land \psi) \lor (z = 1 \land \chi))\liff {}\\
+	\text{ یعنی }(\forall z, \overline{x} \in S)(&((z = 0 \land \psi) \lor (z = 1 \land \chi))\liff {}\\
 	&\phantom{(}((z = 0 \land \psi^S) \lor (z = 1 \land \chi^S)))\\
-	\text{یعنی }(\forall \overline{x} \in S)(&(\psi \liff \psi^S) \land (\chi \liff \chi^S))
+	\text{ یعنی }(\forall \overline{x} \in S)(&(\psi \liff \psi^S) \land (\chi \liff \chi^S))
 \end{align*}
 ادعای دوم مستلزم ادعای سوم است، زیرا «$z = 0$» و «$z=1$» برای
 $S$ مطلق‌اند؛ ادعای چهارم نیز از $0 \neq 1$ نتیجه می‌شود.
 \end{proof}\noindent
 اکنون تنها با پیروی و ساده‌سازیِ
-\citet[Theorem 6]{Levy1960} می‌توانیم جای‌گذاری را به دست آوریم:
+\citet[قضیه‌ی 6]{Levy1960} می‌توانیم جای‌گذاری را به دست آوریم:
 
 \begin{thm}[در $\Z$ + بازتاب ضعیف]\label{thm:replacement}
 برای هر فرمول $\phi(v,w)$ و هر $A$، اگر
@@ -164,7 +164,7 @@ $\Setabs{y}{(\exists x \in A)\phi(x,y)}$ وجود دارد.
 $(\forall x \in A)\lexists![y][\phi(x,y)]$ برقرار باشد، و فرمول‌های زیر را
 تعریف کنید:
 \begin{align*}
-	\psi &\text{ فرمول } (\phi(x, z) \land A = A)\text{ است}\\
+	\psi &\text{ فرمول } (\phi(x, z) \land A = A)\text{ است }\\
 	\chi &\text{ فرمول } \lexists[y][\phi(x, y)]\text{ است}
 \end{align*}
 با استفاده از \olref{lem:reflect}، چون $A$ پارامتری از $\psi$ است،

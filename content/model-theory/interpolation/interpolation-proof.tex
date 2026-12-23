@@ -14,13 +14,13 @@
 \ollabel{thm:interpol}
 اگر $\Entails !A \lif !B$، آنگاه جمله‌ای مانند~$!C$ وجود دارد که
 $\Entails !A \lif !C$ و $\Entails !C \lif !B$، و هر ثابت،
-تابع و محمول (جز~$\eq$) در~$!C$ هم در~$!A$ و هم
+نماد تابع و محمول (جز~$\eq$) در~$!C$ هم در~$!A$ و هم
 در~$!B$ رخ می‌دهد. جمله‌ی~$!C$ \emph{درون‌یاب}~$!A$ و~$!B$
 نامیده می‌شود.
 \end{thm}
 
 \begin{proof}
-برای اثبات قضیه‌ی کریگ (Craig)، فرض کنید $\Lang{L}_1$ زبان~$!A$ و $\Lang{L}_2$ زبان~$!B$ باشد.
+فرض کنید $\Lang{L}_1$ زبان~$!A$ و $\Lang{L}_2$ زبان~$!B$ باشد.
 فرض کنید $\Lang{L}_0 = \Lang{L}_1 \cap \Lang{L}_2$. برای هر
 $i \in \{0, 1, 2 \}$، فرض کنید $\Lang{L}'_i$ با افزودن بی‌نهایت
 ثابت تازه‌ی $\Obj c_0, \Obj c_1, \Obj c_2, \dots$ به
@@ -41,7 +41,7 @@ $!A_0$، $!A_1$، $!A_2$، \dots{} همه‌ی جمله‌های~$\Lang{L}_1$، 
 $!B_0$، $!B_1$، $!B_2$، \dots{} همه‌ی جمله‌های~$\Lang{L}_2$ را
 بشمارند. دو دنباله‌ی صعودی از مجموعه‌های جمله‌ها، یعنی
 $(\Gamma_n, \Delta_n)$ را برای $n \ge 0$ چنین تعریف می‌کنیم.
-$\Gamma_0 = \{ !A\}$ و $\Delta_0 = \{\lnot !B \}$ را قرار دهید. با
+قرار می‌دهیم $\Gamma_0 = \{ !A\}$ و $\Delta_0 = \{\lnot !B \}$. با
 فرض اینکه $(\Gamma_n, \Delta_n)$ از پیش تعریف شده‌اند،
 $\Gamma_{n+1}$ و~$\Delta_{n+1}$ را چنین تعریف کنید:
 \begin{enumerate}
@@ -111,7 +111,7 @@ $\lexists[x][\eq/[x][x]]$ یا $\lforall[x][\eq[x][x]]$ از دیگری جدا
 
 اکنون نشان می‌دهیم $\Gamma^*$ در~$\Lang{L}'_1$ بیشینه‌سازگار است و
 به همین ترتیب $\Delta^*$ در~$\Lang{L}'_2$. برای اولی، فرض کنید برای
-یک $n \ge 0$، $!A_n \notin \Gamma^*$ و
+یک $n \ge 0$ داشته باشیم $!A_n \notin \Gamma^*$ و
 $\lnot !A_n \notin \Gamma^*$. اگر $!A_n \notin \Gamma^*$، آنگاه
 $\Gamma_n \cup \{!A_n \}$ از~$\Delta_n$ جدایی‌پذیر است، و ازاین‌رو
 جمله‌ای مانند $!C \in \Lang{L}'_0$ وجود دارد که هر دو گزاره‌ی زیر برقرارند:
@@ -126,8 +126,8 @@ $\Gamma_n \cup \{!A_n \}$ از~$\Delta_n$ جدایی‌پذیر است، و از
   \Delta^* & \Entails \lnot !C'.
 \end{align*}
 بنا بر منطق گزاره‌ای، $\Gamma^* \Entails !C \lor !C'$ و
-$\Delta^* \Entails \lnot (!C \lor !C')$؛ پس $!C \lor !C'$،
-$\Gamma^*$ و~$\Delta^*$ را جدا می‌کند. استدلالی مشابه اثبات می‌کند
+$\Delta^* \Entails \lnot (!C \lor !C')$؛ پس $!C \lor !C'$
+مجموعه‌های $\Gamma^*$ و~$\Delta^*$ را جدا می‌کند. استدلالی مشابه اثبات می‌کند
 $\Delta^*$ بیشینه است.
 
 سرانجام، نشان می‌دهیم $\Gamma^* \cap \Delta^*$ در~$\Lang{L}'_0$
@@ -138,10 +138,10 @@ $\Gamma^*$ در $\Lang{L'_1} \supseteq \Lang{L'_0}$ بیشینه است، و ب�
 $\Lang{L'_2} \supseteq \Lang{L'_0}$ بیشینه است. نتیجه می‌شود یا
 $!S \in \Gamma^*$ یا $\lnot !S \in \Gamma^*$؛ و یا
 $!S \in \Delta^*$ یا $\lnot !S \in \Delta^*$. اگر
-$!S \in \Gamma^*$ و $\lnot !S \in \Delta^*$، آنگاه $!S$،
-$\Gamma^*$ و~$\Delta^*$ را جدا می‌کند؛ و اگر
+$!S \in \Gamma^*$ و $\lnot !S \in \Delta^*$، آنگاه $!S$
+مجموعه‌های $\Gamma^*$ و~$\Delta^*$ را جدا می‌کرد؛ و اگر
 $\lnot !S \in \Gamma^*$ و $!S \in \Delta^*$، آنگاه $\Gamma^*$ و~$\Delta^*$
-با~$\lnot !S$ جدا می‌شوند. بنابراین یا $!S \in \Gamma^* \cap \Delta^*$ یا
+با~$\lnot !S$ جدا می‌شدند. بنابراین یا $!S \in \Gamma^* \cap \Delta^*$ یا
 $\lnot !S \in \Gamma^* \cap \Delta^*$، و
 $\Gamma^* \cap \Delta^*$ بیشینه است.
 
@@ -152,7 +152,7 @@ $\Gamma^* \cap \Delta^*$ بیشینه است.
 $\Delta^*$ مدلی مانند $\Struct{M}'_2$ دارد که دامنه‌ی آن،
 $\Domain{M'_2}$، با تفسیرهای $\Assign{c}{M'_2}$ ثابت‌ها داده می‌شود.
 
-فرض کنید $\Struct{M_1}$ با حذف تفسیرهای ثابت‌ها، تابع‌ها و
+فرض کنید $\Struct{M_1}$ با حذف تفسیرهای ثابت‌ها، نمادهای تابع و
 محمول‌ها در $\Lang{L'_1} \setminus \Lang{L'_0}$ از
 $\Struct{M'_1}$ به دست آید، و برای $\Struct{M_2}$ نیز به همین ترتیب.
 آنگاه نگاشت $h \colon M_1 \to M_2$ که با
@@ -183,7 +183,7 @@ $\Lang{L_1} \cup \Lang{L_2}$ چنین تعریف می‌کنیم:
   \Assign{P}{M'_1}$.
 \item اگر محمول~$P$ در~$\Lang{L}_0$ باشد، آنگاه
   $\Assign{P}{M} = \Assign{P}{M'_2} = h(\Assign{P}{M'_1})$.
-\item تابع‌های~$\Lang{L}_1 \cup \Lang{L}_2$، از جمله
+\item نمادهای تابع~$\Lang{L}_1 \cup \Lang{L}_2$، از جمله
   ثابت‌ها، به‌طور مشابه بررسی می‌شوند.
 \end{enumerate}
 
@@ -192,7 +192,7 @@ $\Lang{L_1} \cup \Lang{L_2}$ چنین تعریف می‌کنیم:
 فرمول‌های~$\Lang{L'_2}$ با~$\Struct{M'_2}$ توافق دارد. به‌ویژه،
 $\Struct{M} \Entails \Gamma^* \cup \Delta^*$، و ازاین‌رو $\Struct{M} \Entails !A$ و
 $\Struct{M} \Entails \lnot!B$؛ پس $\not\Entails !A \lif !B$. این برهان قضیه‌ی
-درون‌یابی کریگ را به پایان می‌رساند.
+درون‌یابی کریگ (Craig) را به پایان می‌رساند.
 \end{proof}
 
 \end{document}

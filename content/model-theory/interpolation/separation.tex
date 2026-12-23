@@ -12,8 +12,8 @@
 
 پیش از آنکه برهان قضیه‌ی درون‌یابی را پیش ببریم، به اندکی زمینه‌سازی
 نیاز داریم. درون‌یابِ $!A$ و~$!B$ جمله‌ای مانند~$!C$ است که
-$!A \Entails !C$ و $!C \Entails !B$. با عکس نقیض، گزاره‌ی دوم اگر و
-تنها اگر $\lnot !B \Entails \lnot !C$ برقرار باشد، درست است. گفته می‌شود
+$!A \Entails !C$ و $!C \Entails !B$. با عکس نقیض، گزاره‌ی دوم درست است اگر و
+تنها اگر $\lnot !B \Entails \lnot !C$ برقرار باشد. گفته می‌شود
 جمله‌ی~$!C$ با این خاصیت، $!A$ و~$\lnot !B$ را
 \emph{جدا می‌کند}. پس یافتن درون‌یاب برای $!A$ و~$!B$ به یافتن
 جمله‌ای فروکاسته می‌شود که $!A$ و~$\lnot !B$ را جدا کند.
@@ -41,13 +41,13 @@ $\Delta \Entails \lnot !C$. اگر چنین جمله‌ای وجود نداشت�
     \path node at (3.4,0.4) {\Large $\lnot \formula{C}$};
     \draw (2.5,0) .. controls (2.5,1.5) and (3.5,1.5) .. (3.5,3);
   \end{tikzpicture}
-  \caption{$!C$، $\Gamma$ و~$\Delta$ را جدا می‌کند}
+  \caption{$!C$ مجموعه‌های $\Gamma$ و~$\Delta$ را جدا می‌کند}
   \ollabel{fig:sep}
 \end{figure}
 
 
 \begin{lem}\ollabel{lem:sep1}
-فرض کنید $\Lang{L}_0$ زبانی شامل هر ثابت، تابع و
+فرض کنید $\Lang{L}_0$ زبانی شامل هر ثابت، نماد تابع و
 محمول (جز~$\doteq$) باشد که در \emph{هر دو مجموعه‌ی} $\Gamma$ و
 $\Delta$ رخ می‌دهد، و $\Lang{L}'_0$ با افزودن بی‌نهایت
 ثابت تازه‌ی $\Obj c_n$ برای $n \ge 0$ به دست آمده باشد. در
@@ -58,11 +58,11 @@ $\Delta$ رخ می‌دهد، و $\Lang{L}'_0$ با افزودن بی‌نهای
 \begin{proof}
 برهانی غیرمستقیم می‌آوریم: برای رسیدن به تناقض فرض کنید $\Gamma$ و
 $\Delta$ در~$\Lang{L}'_0$ جدا شده‌اند. آنگاه برای یک
-$!C \in \Lang{L}_0$، $\Gamma \Entails \Subst{!C}{c}{x}$ و
+$!C \in \Lang{L}_0$ داریم $\Gamma \Entails \Subst{!C}{c}{x}$ و
 $\Delta \Entails \lnot \Subst{!C}{c}{x}$ (که در آن $c$ یک
 ثابت تازه است---حالتی که $!C$ شامل بیش از یک چنین ثابت تازه‌ای
 باشد مشابه است). بنا بر فشردگی، زیرمجموعه‌های \emph{متناهی}
-$\Gamma_0$ از~$\Gamma$ و $\Delta_0$ از~$\Delta$ وجود دارند چنان‌که
+$\Gamma_0$ از~$\Gamma$ و $\Delta_0$ از~$\Delta$ وجود دارند که
 $\Gamma_0 \Entails \Subst{!C}{c}{x}$ و
 $\Delta_0 \Entails \lnot \Subst{!C}{c}{x}$. فرض کنید $!G$ عطف همه‌ی
 فرمول‌های موجود در~$\Gamma_0$ و $!H$ عطف همه‌ی فرمول‌های موجود در~$\Delta_0$
@@ -78,7 +78,7 @@ $\Delta_0 \Entails \lnot \Subst{!C}{c}{x}$. فرض کنید $!G$ عطف همه�
   \Gamma &\Entails \lforall[x][!C], &
   \Delta & \Entails \lnot \lforall[x][!C],
 \end{align*}
-پس $\lforall[x][!C]$، $\Gamma$ و~$\Delta$ را در~$\Lang{L}_0$ جدا
+پس $\lforall[x][!C]$ مجموعه‌های $\Gamma$ و~$\Delta$ را در~$\Lang{L}_0$ جدا
 می‌کند.
 \end{proof}
 
@@ -91,16 +91,16 @@ $\Gamma \cup \{ \lexists[x][!S], \Subst{!S}{c}{x} \}$ و~$\Delta$
 \end{lem}
 
 \begin{proof}
-برای رسیدن به تناقض فرض کنید $!C$،
+برای رسیدن به تناقض فرض کنید $!C$ مجموعه‌های
 $\Gamma \cup \{\lexists[x][!S], \Subst{!S}{c}{x}\}$ و~$\Delta$ را
 جدا می‌کند، درحالی‌که $\Gamma \cup \{\lexists[x][!S] \}$ و~$\Delta$
 جدایی‌ناپذیرند. دو حالت را از هم متمایز می‌کنیم:
 \begin{enumerate}
 \item $c$ در~$!C$ رخ نمی‌دهد: در این حالت
   $\Gamma \cup \{\lexists[x][!S], \lnot!C \}$ ارضاپذیر است (وگرنه
-  $!C$، $\Gamma \cup \{\lexists[x][!S] \}$ و~$\Delta$ را جدا
-  می‌کند). با افزودن $\Subst{!S}{c}{x}$ نیز ارضاپذیر می‌ماند، پس در
-  نهایت $!C$،
+  $!C$ مجموعه‌های $\Gamma \cup \{\lexists[x][!S] \}$ و~$\Delta$ را جدا
+  می‌کند). با افزودن $\Subst{!S}{c}{x}$ نیز ارضاپذیر می‌ماند، پس با این
+  همه $!C$ مجموعه‌های
   $\Gamma \cup \{ \lexists[x][!S], \Subst{!S}{c}{x} \}$ و~$\Delta$
   را جدا نمی‌کند.
 \item $c$ در~$!C$ رخ می‌دهد، به‌طوری‌که $!C$ به صورت

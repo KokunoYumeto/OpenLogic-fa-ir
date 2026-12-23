@@ -18,7 +18,7 @@ $\cardeq{n}{m}$ برقرار باشد.
 \end{prop}
 
 \begin{proof}
-جهت \emph{چپ به راست} بدیهی است. برای اثبات جهت \emph{راست به چپ}،
+جهت \emph{«تنها اگر»} بدیهی است. برای اثبات جهت \emph{«اگر»}،
 فرض کنید با وجود~$n\neq m$، $\cardeq{n}{m}$ برقرار باشد. بنا بر سه‌شقی‌بودن، یا
 $n\in m$ یا~$m\in n$؛ بدون کاستن از کلیت فرض کنید~$n\in m$ برقرار باشد. آنگاه
 $n\subsetneq m$ و یک~تناظر دوسویی به‌صورت~$f\colon m\to n$ وجود
@@ -31,7 +31,7 @@ $n\subsetneq m$ و یک~تناظر دوسویی به‌صورت~$f\colon m\to n$
 \end{cor}
 
 \begin{proof}
-این نتیجه بی‌درنگ از گزاره‌ی پیشین به دست می‌آید.
+بی‌درنگ نتیجه می‌شود.
 \end{proof}
 \noindent
 همچنین نتیجه می‌شود چند برداشت معقول از معنای «متناهی» یا «نامتناهی»
@@ -52,7 +52,7 @@ $n\subsetneq m$ و یک~تناظر دوسویی به‌صورت~$f\colon m\to n$
 \olref{naturalsarecardinals} به دست می‌آید.
 \end{proof}
 
-این نتیجه تعریف \emph{صوریِ} مفاهیمی را مجاز می‌سازد که در
+این نتیجه \emph{تعریفِ} زیر را از مفاهیمی مجاز می‌سازد که در
 \olref[sfr][][]{part} نسبتاً غیرصوری به کار بردیم:
 
 \begin{defn}\ollabel{defnfinite}
@@ -76,7 +76,7 @@ $\omega$ کوچک‌ترین کاردینال نامتناهی است.
 
 \begin{proof}
 $\omega$ یک کاردینال است، زیرا $\omega$ نامتناهیِ ددکیندی است؛ و اگر برای یک
-$n\in\omega$، $\cardeq{\omega}{n}$، آنگاه~$n$ نیز نامتناهیِ ددکیندی
+$n\in\omega$، $\cardeq{\omega}{n}$ برقرار می‌بود، آنگاه~$n$ نیز نامتناهیِ ددکیندی
 می‌بود، برخلاف~\olref[z][infinity-again]{naturalnumbersarentinfinite}.
 اکنون بنا بر تعریف، $\omega$ کوچک‌ترین کاردینال نامتناهی است.
 \end{proof}
@@ -107,11 +107,9 @@ $A$~ناشمارا است اگر و تنها اگر~$\omega<\card{A}$ برقرا
 
 \begin{proof}
 بنا بر سه‌شقی‌بودن، دو ادعا هم‌ارزند؛ پس کافی است اثبات کنیم~$A$
-شمارا است اگر و تنها اگر~$\card{A}\leq\omega$ برقرار باشد. برای جهت
-\emph{راست به چپ}: اگر~$\card{A}\leq\omega$، آنگاه بنا بر
+شمارا است اگر و تنها اگر~$\card{A}\leq\omega$ برقرار باشد. برای جهت \emph{«اگر»}: اگر~$\card{A}\leq\omega$، آنگاه بنا بر
 \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} و
-\olref{omegaisacardinal}، $\cardle{A}{\omega}$ برقرار است. برای جهت
-\emph{چپ به راست}: فرض کنید~$A$~شمارا باشد؛ آنگاه بنا بر
+\olref{omegaisacardinal}، $\cardle{A}{\omega}$ برقرار است. برای جهت \emph{«تنها اگر»}: فرض کنید~$A$~شمارا باشد؛ آنگاه بنا بر
 \olref[sfr][siz][enm-alt]{defn:enumerable} سه حالت ممکن وجود دارد:
 \begin{enumerate}
 	\item اگر~$A=\emptyset$، آنگاه بنا بر~\olref{naturalsarecardinals}
@@ -176,7 +174,7 @@ $\cardfont{a}<\card{\Pow{\cardfont{a}}}$ برقرار است.
 
 \begin{proof}
 برای برهان خلف فرض کنید
-$C=\Setabs{\cardfont{a}}{\cardfont{a}\text{ یک کاردینال است}}$ برقرار باشد.
+$C=\Setabs{\cardfont{a}}{\cardfont{a}\text{ یک کاردینال است }}$ برقرار باشد.
 اکنون بنا بر~\olref{unioncardinalscardinal}، $\bigcup C$ یک کاردینال
 است؛ پس بنا بر~\olref{lem:NoLargestCardinal} کاردینالی مانند
 $\cardfont{b}>\bigcup C$ وجود دارد. بنا بر تعریف، $\cardfont{b}\in C$؛

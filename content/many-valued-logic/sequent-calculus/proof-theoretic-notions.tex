@@ -22,7 +22,7 @@
 
 \begin{defn}[قضیه‌ها]
 جمله‌ی~$!A$ یک \emph{قضیه} است اگر اشتقاقی در
-$\Log{LK}$ از سکوئنتِ $\quad \Sequent !A$ وجود داشته باشد. اگر $!A$
+$\Log{LK}$ برای سکوئنتِ $\quad \Sequent !A$ وجود داشته باشد. اگر $!A$
 قضیه باشد $\Proves !A$، و اگر نباشد $\Proves/ !A$ می‌نویسیم.
 \end{defn}
 
@@ -31,12 +31,11 @@ $\Log{LK}$ از سکوئنتِ $\quad \Sequent !A$ وجود داشته باشد.
 جمله‌هاست، یعنی $\Gamma \Proves !A$، اگر و تنها
 اگر زیرمجموعه‌ی متناهی~$\Gamma_0 \subseteq \Gamma$ و دنباله‌ای
 $\Gamma_0'$ از جمله‌های~$\Gamma_0$ وجود داشته باشند به طوری که
-$\Log{LK}$، $\Gamma_0' \Sequent !A$ را اشتقاق کند. اگر $!A$ از
+$\Log{LK}$ سکوئنتِ $\Gamma_0' \Sequent !A$ را اشتقاق کند. اگر $!A$ از
 $\Gamma$ اشتقاق‌پذیر نباشد، $\Gamma \Proves/ !A$ می‌نویسیم.
 \end{defn}
 
-به سبب قواعد انقباض، تضعیف و تبادل، ترتیب و تعداد جمله‌ها در
-~$\Gamma_0'$ اهمیتی ندارد: اگر سکوئنتِ
+به سبب قواعد انقباض، تضعیف و تبادل، ترتیب و تعداد جمله‌ها در~$\Gamma_0'$ اهمیتی ندارد: اگر سکوئنتِ
 $\Gamma_0' \Sequent !A$ اشتقاق‌پذیر باشد، آنگاه برای هر
 $\Gamma_0''$ که همان جمله‌های~$\Gamma_0'$ را در بر دارد،
 $\Gamma_0'' \Sequent !A$ نیز چنین است. برای نمونه، اگر
@@ -63,9 +62,9 @@ $\Gamma_0'' = \tuple{!C, !C, !B}$ دنباله‌هایی‌اند که فقط
 \begin{defn}[سازگاری]
 مجموعه‌ی $\Gamma$ از جمله‌ها \emph{ناسازگار} است اگر و تنها اگر
 زیرمجموعه‌ای متناهی مانند~$\Gamma_0 \subseteq \Gamma$ وجود داشته باشد
-به طوری که $\Log{LK}$، $\Gamma_0 \Sequent \quad$ را اشتقاق کند.
+به طوری که $\Log{LK}$ سکوئنتِ $\Gamma_0 \Sequent \quad$ را اشتقاق کند.
 اگر $\Gamma$ ناسازگار نباشد، یعنی اگر برای هر
-$\Gamma_0 \subseteq \Gamma$ متناهی، $\Log{LK}$،
+$\Gamma_0 \subseteq \Gamma$ متناهی، $\Log{LK}$ سکوئنتِ
 $\Gamma_0 \Sequent \quad$ را اشتقاق نکند، می‌گوییم
 \emph{سازگار} است.
 \end{defn}
@@ -91,7 +90,7 @@ $\Delta \Proves !A$.
 $\Gamma_0 \subseteq \Gamma$ وجود دارد که
 $\Gamma_0 \Sequent !A$، اشتقاق‌پذیر است. چون
 $\Gamma \subseteq \Delta$، $\Gamma_0$ زیرمجموعه‌ی متناهی~$\Delta$ نیز
-هست. پس اشتقاق از $\Gamma_0 \Sequent !A$ همچنین نشان می‌دهد
+هست. پس اشتقاق مربوط به $\Gamma_0 \Sequent !A$ همچنین نشان می‌دهد
 $\Delta \Proves !A$.
 \end{proof}
 
@@ -103,10 +102,10 @@ $\Gamma \cup \Delta \Proves !B$.
 
 \begin{proof}
 اگر $\Gamma \Proves !A$، آنگاه زیرمجموعه‌ی متناهی
-$\Gamma_0 \subseteq \Gamma$ و اشتقاق~$\pi_0$ از
+$\Gamma_0 \subseteq \Gamma$ و اشتقاق~$\pi_0$ برای
 $\Gamma_0 \Sequent !A$ وجود دارند. اگر
 $\{!A\} \cup \Delta \Proves !B$، آنگاه برای زیرمجموعه‌ی متناهی
-$\Delta_0 \subseteq \Delta$، اشتقاق~$\pi_1$ از
+$\Delta_0 \subseteq \Delta$، اشتقاق~$\pi_1$ برای
 $!A, \Delta_0 \Sequent !B$ وجود دارد. اشتقاق زیر را در نظر
 بگیرید:
 \begin{prooftree}
@@ -123,19 +122,19 @@ $!A, \Delta_0 \Sequent !B$ وجود دارد. اشتقاق زیر را در نظ
 می‌دهد $\Gamma \cup \Delta \Proves !B$.
 \end{proof}
 
-به ویژه، اگر $\Gamma \Proves !A$ و
+توجه کنید که این به ویژه بدان معناست که اگر $\Gamma \Proves !A$ و
 $!A \Proves !B$، آنگاه $\Gamma \Proves !B$. همچنین نتیجه می‌شود اگر
 $!A_1,\dots,!A_n \Proves !B$ و برای هر~$i$،
 $\Gamma \Proves !A_i$، آنگاه $\Gamma \Proves !B$.
 
 \begin{prop}
 \ollabel{prop:incons}
-$\Gamma$ ناسازگار است اگر و تنها اگر برای هر جمله‌ی~$!A$،
+$\Gamma$ ناسازگار است اگر و تنها اگر برای هر جمله‌ی~$!A$ داشته باشیم
 $\Gamma \Proves {!A}$.
 \end{prop}
 
 \begin{proof}
-اثبات را به عنوان تمرین واگذار می‌کنیم.
+تمرین.
 \end{proof}
 
 \begin{prob}
@@ -159,8 +158,7 @@ $\Gamma \Proves {!A}$.
       $\Gamma_0 \subseteq \Gamma$ وجود دارد که سکوئنتِ
       $\Gamma_0 \Sequent !A$ دارای اشتقاق است. در نتیجه
       $\Gamma_0 \Proves !A$.
-    \item اگر $\Gamma$ ناسازگار باشد، زیرمجموعه‌ای متناهی مانند
-      ~$\Gamma_0 \subseteq \Gamma$ وجود دارد که $\Log{LK}$،
+    \item اگر $\Gamma$ ناسازگار باشد، زیرمجموعه‌ای متناهی مانند~$\Gamma_0 \subseteq \Gamma$ وجود دارد که $\Log{LK}$ سکوئنتِ
       $\Gamma_0 \Sequent \quad$ را اشتقاق می‌کند. اما آنگاه
       $\Gamma_0$ زیرمجموعه‌ای متناهی و ناسازگار از~$\Gamma$ است.
   \end{enumerate}
