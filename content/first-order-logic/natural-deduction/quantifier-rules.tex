@@ -54,10 +54,9 @@ $\lexists[x][!A(x)]$، در نتیجه‌ی~$!C$، یا در هیچ فرضِ
 (جز فرض‌های $!A(a)$). $a$ را \emph{متغیر ویژه‌ی} استنتاج
 \Elim{\lexists} می‌نامیم.
 
-این شرط که متغیر ویژه نه در مقدمات رخ دهد و نه در هیچ فرضِ رفع‌نشده
-در اشتقاق‌های منتهی به مقدمات برای استنتاج \Intro{\lforall} یا \Elim{\lexists}،
-\emph{شرط متغیر ویژه} نامیده می‌شود.
 
+این محدودیت‌ها بر~$a$ در استنتاج‌های \Intro{\lforall} و \Elim{\lexists}،
+\emph{شرط متغیر ویژه} نامیده می‌شوند.
 \begin{explain}
 قراردادمان را به یاد آورید که هرگاه $!A$~فرمولی باشد که
 متغیر~$x$ در آن آزاد است، این امر را با نوشتن~$!A(x)$ نشان
@@ -92,7 +91,7 @@ $\lforall[x][\Atom{\Obj P}{a,x}]$ را از $\Atom{\Obj P}{a,a}$ با
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 اما $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$ برقرار است.

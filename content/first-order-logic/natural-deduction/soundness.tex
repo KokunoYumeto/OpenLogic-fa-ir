@@ -90,9 +90,7 @@ $\Gamma \Entails !A$ برقرار است.
     \RightLabel{\Elim{\land}}
     \UnaryInfC{$!A$}
   \end{prooftree}
-  بنا بر فرض استقرا، $!A \land !B$ از فرض‌های رفع‌نشده‌ی~$\Gamma$ در~$\delta_1$ نتیجه می‌شود. یک ساختار
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}
-  را در نظر بگیرید. باید نشان دهیم اگر
+  بنا بر فرض استقرا، $!A \land !B$ از فرض‌های رفع‌نشده‌ی~$\Gamma$ در~$\delta_1$ نتیجه می‌شود. یک \iftag{FOL}{ساختار~$\Struct{M}$}{ارزش‌گذاری~$\pAssign{v}$} را در نظر بگیرید. باید نشان دهیم اگر
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ برقرار باشد، آنگاه
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ برقرار است. فرض کنید
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ برقرار باشد. بنا بر فرض استقرا
@@ -181,7 +179,7 @@ $\Gamma \Entails !A$ برقرار است.
   چون $\lforall[x][!A(x)]$ یک جمله است، باید نشان دهیم برای هر
   انتساب متغیری~$s$، رابطه‌ی $\Sat{M}{!A(x)}[s]$ برقرار است
   (\olref[syn][ass]{prop:sat-quant}). چون $\Gamma$ سراسر از جمله‌ها
-  تشکیل می‌شود، بنا بر \olref[syn][sat]{defn:satisfaction}، برای همه‌ی $!B \in \Gamma$،
+  تشکیل می‌شود، بنا بر \olref[syn][ass]{defn:sat} و \olref[syn][ass]{defn:satisfaction}، برای همه‌ی $!B \in \Gamma$،
   رابطه‌ی $\Sat{M}{!B}[s]$ برقرار است. فرض کنید $\Struct{M'}$
   مانند $\Struct{M}$ باشد، جز آنکه $\Assign{a}{M'} = s(x)$ برقرار باشد. چون $a$ در~$\Gamma$ رخ نمی‌دهد، بنا بر \olref[syn][ext]{cor:extensionality-sent}،
   رابطه‌ی $\Sat{M'}{\Gamma}$ برقرار است. چون
@@ -201,7 +199,7 @@ $\Gamma \Entails !A$ برقرار است.
 \end{enumerate}
 
 اکنون استنتاج‌های ممکن با چند مقدمه را بررسی می‌کنیم:
-\Elim{\lor}، \Intro{\land}، \iftag{FOL}{\Elim{\lif} و
+\Elim{\lor}، \Intro{\land}، \Elim{\lnot}، \iftag{FOL}{\Elim{\lif} و
   \Elim{\lexists}}{و \Elim{\lif}}.
 \begin{enumerate}
 
