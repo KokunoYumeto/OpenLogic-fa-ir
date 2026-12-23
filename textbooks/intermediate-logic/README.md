@@ -10,6 +10,7 @@ _[Intermediate Logic](https://builds.openlogicproject.org/textbooks/intermediate
 
 - [نسخه‌ی نمایشگر (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/il-screen-fa.pdf)
 - [نسخه‌ی چاپی (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/il-print-fa.pdf)
+- [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/il-fa.epub)
 - [جلد (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/il-print-cover-fa.pdf)
 
 این ترجمه کار هوش مصنوعی است و هیچ انسانی آن را بازبینی نکرده است. متن‌های

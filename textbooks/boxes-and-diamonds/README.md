@@ -11,6 +11,7 @@ _[Boxes and Diamonds](https://bd.openlogicproject.org/)_، کتاب درسی م�
 
 - [نسخه‌ی نمایشگر (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/bd-screen-fa.pdf)
 - [نسخه‌ی چاپی (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/bd-print-fa.pdf)
+- [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/bd-fa.epub)
 - [جلد (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/bd-print-cover-fa.pdf)
 
 این ترجمه کار هوش مصنوعی است و هیچ انسانی آن را بازبینی نکرده است. متن‌های

@@ -12,6 +12,7 @@ _[Incompleteness and Computability](https://ic.openlogicproject.org/)_، کتا�
 
 - [نسخه‌ی نمایشگر (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/ic-screen-fa.pdf)
 - [نسخه‌ی چاپی (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/ic-print-fa.pdf)
+- [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/ic-fa.epub)
 - [جلد (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/ic-print-cover-fa.pdf)
 
 این ترجمه کار هوش مصنوعی است و هیچ انسانی آن را بازبینی نکرده است. متن‌های

@@ -12,6 +12,7 @@ _[Sets, Logic, Computation](https://slc.openlogicproject.org/)_، کتاب در�
 
 - [نسخه‌ی نمایشگر (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/slc-screen-fa.pdf)
 - [نسخه‌ی چاپی (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/slc-print-fa.pdf)
+- [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/slc-fa.epub)
 - [جلد (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/slc-print-cover-fa.pdf)
 
 این ترجمه کار هوش مصنوعی است و هیچ انسانی آن را بازبینی نکرده است. پیشگفتار،

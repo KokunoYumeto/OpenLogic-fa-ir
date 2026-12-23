@@ -10,6 +10,7 @@ _[What If?](https://builds.openlogicproject.org/textbooks/what-if/)_، کتاب
 
 - [نسخه‌ی نمایشگر (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/wi-screen-fa.pdf)
 - [نسخه‌ی چاپی (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/wi-print-fa.pdf)
+- [EPUB](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/wi-fa.epub)
 - [جلد (PDF)](https://github.com/KokunoYumeto/OpenLogic-fa-ir/releases/latest/download/wi-print-cover-fa.pdf)
 
 این ترجمه کار هوش مصنوعی است و هیچ انسانی آن را بازبینی نکرده است. متن‌های
