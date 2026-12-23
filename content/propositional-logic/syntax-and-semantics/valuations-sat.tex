@@ -28,32 +28,32 @@
     \iftag{prvTrue}{\pValue{v}(\ltrue) & = \True; \\}{}
     \pValue{v}(\Obj p_n) & = \pAssign{v}(\Obj p_n); \\
     \iftag{prvNot}{\pValue{v}(\lnot !A) & = \begin{cases}
-        \True & \text{ اگر } \pValue{v}(!A) = \False;\\
+        \True & \text{اگر $\pValue{v}(!A) = \False$؛}\\
         \False & \text{در غیر این صورت.}
       \end{cases} \\ }{}
     \iftag{prvAnd}{\pValue{v}(!A \land !B) & = \begin{cases}
         \True &
         \text{اگر $\pValue{v}(!A) = \True$ و $\pValue{v}(!B) = \True$؛}\\
         \False &
-        \text{اگر $\pValue{v}(!A) = \False$ یا $\pValue{v}(!B) = \False$}.
+        \text{اگر $\pValue{v}(!A) = \False$ یا $\pValue{v}(!B) = \False$.}
       \end{cases}\\}{}
     \iftag{prvOr}{\pValue{v}(!A \lor !B) & = \begin{cases}
         \True &
         \text{اگر $\pValue{v}(!A) = \True$ یا $\pValue{v}(!B) = \True$؛}\\
         \False &
-        \text{اگر $\pValue{v}(!A) = \False$ و $\pValue{v}(!B) = \False$}.
+        \text{اگر $\pValue{v}(!A) = \False$ و $\pValue{v}(!B) = \False$.}
       \end{cases}\\}{}
     \iftag{prvIf}{\pValue{v}(!A \lif !B) & = \begin{cases}
         \True &
         \text{اگر $\pValue{v}(!A) = \False$ یا $\pValue{v}(!B) = \True$؛}\\
         \False &
-        \text{اگر $\pValue{v}(!A) = \True$ و $\pValue{v}(!B) = \False$}.
+        \text{اگر $\pValue{v}(!A) = \True$ و $\pValue{v}(!B) = \False$.}
       \end{cases}\\}{}
     \iftag{prvIff}{\pValue{v}(!A \liff !B) & = \begin{cases}
         \True &
         \text{اگر $\pValue{v}(!A) = \pValue{v}(!B)$؛}\\
         \False &
-        \text{اگر $\pValue{v}(!A) \neq \pValue{v}(!B)$}.
+        \text{اگر $\pValue{v}(!A) \neq \pValue{v}(!B)$.}
       \end{cases}}{}
 \end{align*}
 \end{defn}

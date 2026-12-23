@@ -317,15 +317,15 @@
 \newcommand*{\olrel}[3]{\iffieldundef{#1}{}{#2\thefield{#1}#3}}
 \makeatother
 \DeclareFieldFormat{relatedstring:translationas}{}
-\newbibmacro*{related:translationas}[1]{\entrydata{#1}{\foreignlanguage{persian}{ترجمهٔ فارسی: %
+\newbibmacro*{related:translationas}[1]{\entrydata{#1}{\foreignlanguage{persian}{ترجمه‌ی فارسی: %
   \printnames[olrelated]{author}، %
   \ifboolexpr{test {\iffieldundef{booktitle}} and test {\iffieldundef{journaltitle}}}
     {\emph{\thefield{title}}}
     {«\thefield{title}»}%
   \iffieldundef{booktitle}{}{، در \emph{\thefield{booktitle}}}%
-  \ifnameundef{translator}{}{، ترجمهٔ \printnames[olrelated]{translator}}%
+  \ifnameundef{translator}{}{، ترجمه‌ی \printnames[olrelated]{translator}}%
   \iffieldundef{journaltitle}{}{، \emph{\thefield{journaltitle}}}%
-  \olrel{volume}{، دورهٔ }{}\olrel{number}{، شمارهٔ }{}%
+  \olrel{volume}{، دوره‌ی }{}\olrel{number}{، شماره‌ی }{}%
   \iflistundef{publisher}{}{، \iflistundef{location}{}{\printlist[olrelated]{location}: }\printlist[olrelated]{publisher}}%
   \olrel{year}{، }{}\olrel{pages}{، ص }{}\olrel{note}{ (}{)}.}\nopunct}}
 
