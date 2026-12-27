@@ -49,7 +49,7 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
   «اگر» را در نظر بگیرید: می‌گوید اگر~$!A \in \Delta'$ برقرار باشد، آنگاه
   برای هر~$!A$ و هر~$\Delta'$ با~$R^\Sigma\Delta\Delta'$، 
   $\Diamond!A \in \Delta$ برقرار است. اگر مقرر کنیم رابطه‌ی
-  $R^\Sigma\Delta\Delta'$ برقرار باشد هرگاه برای همه‌ی~$!A \in
+  $R^\Sigma\Delta\Delta'$ برقرار باشد اگر و تنها اگر برای همه‌ی~$!A \in
   \Delta'$، $\Diamond!A \in \Delta$ برقرار باشد، آنگاه همین‌طور خواهد بود.
   می‌توانیم شرطِ پس از «اگر و تنها اگر» را فشرده‌تر چنین بنویسیم:
   $\Setabs{\Diamond!A}{!A \in \Delta'} \subseteq \Delta$.}
@@ -93,11 +93,11 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ برقرار است اگر و تنها اگر~$!A 
 
 \begin{proof}
   اگر~$\Gamma \Proves[\Sigma] !A$ برقرار باشد، آنگاه~$!B_1$، \dots، $!B_k
-  \in \Gamma$ وجود دارند که~$\Sigma \Proves !B_1 \lif
-  (!B_2 \lif \cdots (!B_n \lif !A)\cdots)$ برقرار است. چون~$\Sigma$ نرمال است،
+  \in \Gamma$ وجود دارند که~$\Sigma \Proves !B_1 \lif (!B_2 \lif \cdots
+  (!B_k \lif !A)\cdots)$ برقرار است. چون~$\Sigma$ نرمال است،
   بنا بر قاعده‌ی~\RK{}،
-  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots
-  (\Box!B_n \lif \Box!A)\cdots)$، و آشکارا~$\Box!B_1$، \dots،
+  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_k \lif
+  \Box!A)\cdots)$، و آشکارا~$\Box!B_1$، \dots،
   $\Box!B_k \in \Box\Gamma$ برقرار است. پس بنا به تعریف،
   $\Box\Gamma \Proves[\Sigma] \Box !A$ برقرار است.
 \end{proof}

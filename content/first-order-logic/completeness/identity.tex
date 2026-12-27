@@ -88,11 +88,12 @@ $t_{i-1}$، $t_{i+1}$، \dots،~$t_n$ برقرار است.
 \begin{defn}
 فرض کنید $\Gamma^*$ مجموعه‌ای سازگار و کامل در زبان~$\Lang L$،
 $t$ ترمی بسته، و $\approx$ همان رابطه‌ی تعریف پیشین باشد.
+فرض کنید $T_0$ مجموعه‌ی ترم‌های بسته‌ی~$\Lang L$ باشد.
 آنگاه تعریف می‌کنیم:
 \[
-\equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in T_0, t \approx t'}
 \]
-و $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$.
+و $\equivclass{T_0}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in T_0}$.
 \end{defn}
 
 \begin{defn}
@@ -101,7 +102,7 @@ $t$ ترمی بسته، و $\approx$ همان رابطه‌ی تعریف پیش�
 \olref[mod]{defn:termmodel} باشد. آنگاه
 $\Struct{\equivclass{M}{\approx}}$ ساختار زیر است:
 \begin{enumerate}
-\item $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$.
+\item $\Domain{\equivclass{M}{\approx}} = \equivclass{T_0}{\approx}$.
 \item $\Assign{c}{\equivclass{M}{\approx}} = \equivrep{c}{\approx}$.
 \item $\Assign{f}{\equivclass{M}{\approx}}(\equivrep{t_1}{\approx}, \dots,
   \equivrep{t_n}{\approx}) = \equivrep{\Atom{f}{t_1,\dots, t_n}}{\approx}$.
@@ -115,7 +116,7 @@ $\Struct{\equivclass{M}{\approx}}$ ساختار زیر است:
 \begin{explain}
 توجه کنید که $\Assign{f}{\equivclass{M}{\approx}}$ و
 $\Assign{R}{\equivclass{M}{\approx}}$ را برای اعضای
-$\equivclass{\Trm[L]}{\approx}$ با اشاره به آن‌ها در قالب
+$\equivclass{T_0}{\approx}$ با اشاره به آن‌ها در قالب
 $\equivrep{t}{\approx}$ تعریف کرده‌ایم؛ یعنی به کمک
 \emph{نماینده‌ها}ی~$t \in \equivrep{t}{\approx}$. باید اطمینان یابیم
 که این تعریف‌ها به انتخاب این نماینده‌ها وابسته نیستند؛ یعنی اگر

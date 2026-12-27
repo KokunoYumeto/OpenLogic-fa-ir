@@ -32,7 +32,7 @@
   روی ورودی~$w$ متوقف شود، می‌توانیم مدل متناهی~$\Struct M'$ را به
   همان شیوه بسازیم. فرض کنید $M$ پس از آغاز با ورودی~$w$ بعد از~$k$
   گام متوقف شود. دامنه‌ی~$\Domain{M'}$ را مجموعه‌ی
-  $\{0,\dots,n\}$ بگیرید، که در آن $n$ بزرگ‌ترِ~$k$ و طول~$w$ است،
+  $\{0,\dots,n\}$ بگیرید، که در آن $n$ برابر است با بزرگ‌ترِ~$k$ و طول~$w$، به‌علاوه‌ی~$1$،
   و قرار دهید
   \[
     \Assign{\prime}{M'}(x) =
@@ -66,9 +66,10 @@
 
   \begin{prob}
     فرض کنید $M$ ماشین تورینگی با تنها حالت~$q_0$ و تنها دستور
-    $\delta(q_0,\TMblank)=\tuple{q,\TMblank,\TMstay}$ باشد. قرار دهید
+    $\delta(q_0,\TMblank) = \tuple{q_0,\TMblank,\TMstay}$ باشد. قرار دهید
     $\Domain{M''}=\{0,1,2\}$،
-    $\Assign{\prime}{M''}(0)=\Assign{\prime}{M'}(1)=1$ و
+    $\Assign{\prime}{M''}(0) =
+    \Assign{\prime}{M''}(1) = 1$ و
     $\Assign{\prime}{M''}(2)=2$، و
     $\Assign{<}{M''}=\{\tuple{0,1},\tuple{1,1},\tuple{2,2}\}$.
     $\Assign{\Obj Q_{q_0}}{M''}$،
@@ -116,7 +117,7 @@ $w=\sigma_{i_1}\dots\sigma_{i_k}$ توصیف می‌کنند:
 & \lforall[x][\lforall[y][
     ((\Obj Q_{q_i}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad   (\Obj Q_{q_j}(x, y') \land \Obj S_{\sigma'}(x', y') \land
-!A(x, y))) \land {}\\
+!A(x', y) \land !B(y'))) \land {}\\
 & \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0},
@@ -179,14 +180,14 @@ $!T'(M,w)$ را عطف همه‌ی جمله‌های بالا برای ماشی�
     \end{cases} \\
     \tuple{x,y} \in \Assign{<}{M'} &\text{ اگر و تنها اگر $x < y$ یا $x = y = n$،}
   \end{align*}
-  که در آن $n=\max(k,\len{w})$ و~$k$ کوچک‌ترین عددی است که $M$ پس
+  که در آن $n = \max(k,\len{w}) + 1$ و~$k$ کوچک‌ترین عددی است که $M$ پس
   از آغاز با ورودی~$w$ بعد از~$k$ گام متوقف شده باشد. بررسیِ برقرار بودنِ
   $\Sat{M'}{!T'(M,w)\land !E(M,w)}$ را به‌عنوان تمرین واگذار می‌کنیم.
 \end{proof}
 
 \begin{prob}
   برهان \olref[tur][und][tra]{lem:halts-sat} را با اثبات
-  $\Sat{M'}{!T(M,w)\land E(M,w)}$ کامل کنید.
+  $\Sat{M'}{!T'(M,w) \land !E(M,w)}$ کامل کنید.
 \end{prob}
 
 \begin{lem}\ollabel{lem:sat-halts}
@@ -198,13 +199,14 @@ $!T'(M,w)$ را عطف همه‌ی جمله‌های بالا برای ماشی�
   عکس نقیض را نشان می‌دهیم. فرض کنید $M$ پس از آغاز روی~$w$ متوقف
   نشود. اگر $!T'(M,w)\land !E(M,w)$ اصلاً مدلی نداشته باشد، کار تمام
   است. پس فرض کنید $\Struct{M}$ مدلی از
-  $!T(M,w)\land !E(M,w)$ باشد. باید نشان دهیم متناهی نیست.
+  $!T'(M,w) \land !E(M, w)$ باشد. باید نشان دهیم متناهی نیست.
 
   درست مانند \olref[ver]{lem:config} می‌توانیم ثابت کنیم اگر $M$ پس
   از آغاز با ورودی~$w$ پس از~$n$ گام متوقف نشده باشد، آنگاه
-  $!T'(M,w)\Entails !C(M,w,n)\land !B(\num{n})$ برقرار است. چون $M$ پس از آغاز
+  $!T'(M,w)\Entails !C(M,w,n)$ برقرار است، و اگر~$n > 0$ باشد،
+  $!T'(M,w)\Entails !B(\num{n})$ نیز برقرار است. چون $M$ پس از آغاز
   با ورودی~$w$ متوقف نمی‌شود، داریم
-  $!T'(M,w)\Entails !C(M,w,n)\land !B(\num{n})$ برای هر~$n\in\Nat$. توجه کنید بنا بر \olref[rep]{prop:mlessk}، برای هر~$k<n$،
+  $!T'(M,w)\Entails !C(M,w,n)\land !B(\num{n})$ برای هر~$n > 0$. توجه کنید بنا بر \olref[rep]{prop:mlessk}، برای هر~$k<n$،
   $!T'(M,w)\Entails\num{k}<\num{n}$. همچنین
   $!B(\num{n})\Entails\num{k}<\num{n}\lif
   \eq/[\num{k}][\num{n}]$. پس برای هر~$k<n$،
@@ -217,7 +219,7 @@ $!T'(M,w)$ را عطف همه‌ی جمله‌های بالا برای ماشی�
 \begin{prob}
   برهان \olref[tur][und][tra]{lem:sat-halts} را با اثبات این مطلب
   کامل کنید که اگر $M$ پس از آغاز با ورودی~$w$ بعد از~$n$ گام متوقف
-  نشده باشد، آنگاه $!T'(M,w)\Entails !B(\num{n})$.
+  نشده باشد و $n > 0$ باشد، آنگاه $!T'(M,w)\Entails !B(\num{n})$.
 \end{prob}
 
 \begin{thm}[قضیه‌ی تراختنبروت]

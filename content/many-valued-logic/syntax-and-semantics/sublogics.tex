@@ -34,8 +34,9 @@ $\{\True,\False\}$ محدود شوند، دقیقاً همان تابع‌های
     \item\ollabel{prop:lif} $\tf{\lif}[\Log L](x,y) = \tf{\lif}[\LogCL](x,y)$،
     اگر~$x, y \in \{\True, \False\}$.
   \end{enumerate}
-  آنگاه برای هر ارزش‌گذاری~$\pAssign v$ در~$V$ که
-  $\pAssign v(p) \in \{\True,\False\}$، داریم
+  آنگاه برای هر ارزش‌گذاری~$\pAssign v$ در~$V$ که به ازای هر متغیر
+  گزاره‌ای~$p$، $\pAssign v(p) \in \{\True,\False\}$ برقرار باشد، و برای هر
+  فرمول~$!A$ که تنها با این رابط‌ها از متغیرهای گزاره‌ای ساخته شده باشد، داریم
   $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$.
 \end{prop}
 
@@ -86,8 +87,8 @@ $\{\True,\False\}$ محدود شوند، دقیقاً همان تابع‌های
   بنا بر~\olref{prop:mvl-cl}، برای همه‌ی~$!A \in \Gamma$ داریم
   $\pValue v[\Log L](!A) = \True$ و نیز
   $\pValue v[\Log L](!B) = \False$. چون~$\True \in V^+$ و
-  $\False \notin V^+$، این یعنی~$\pAssign v \Entails[\Log L] \Gamma$
-  و~$\pAssign v \Entails/[\Log L] !B$؛ یعنی
+  $\False \notin V^+$، این یعنی~$\pSat{v}{\Gamma}[\Log L]$
+  و~$\pSat/{v}{!B}[\Log L]$؛ یعنی
   $\Gamma \Entails/[\Log L] !B$.
 \end{proof}
 \end{document}

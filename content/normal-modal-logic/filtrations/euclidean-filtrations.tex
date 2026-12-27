@@ -13,13 +13,13 @@
 رویکرد~\olref[acc]{sec} در مورد مدل‌های اقلیدسی، یا مدل‌هایی که هم
 مسلسل و هم اقلیدسی‌اند، کار نمی‌کند. مدل بالای
 \olref{fig:ser-eucl} را در نظر بگیرید که هم اقلیدسی و هم مسلسل است.
-فرض کنید~$\Gamma = \{p, \Box p \}$ باشد. هنگام گرفتن تصفیه‌ای نسبت به
+فرض کنید~\iftag{prvBox}{$\Gamma = \{p, \Box p \}$}{$\Gamma = \{p, \lnot p, \Diamond\lnot p, \Box p\}$} باشد. هنگام گرفتن تصفیه‌ای نسبت به
 $\Gamma$، داریم~$[w_1] = [w_3]$، زیرا~$w_1$ و~$w_3$ تنها جهان‌هایی
 هستند که درباره‌ی~$\Gamma$ توافق دارند. هر تصفیه‌ای همچنین پیکان‌های به‌ارث‌رسیده
 از~$\mModel{M}$ را خواهد داشت، چنان‌که در~\olref{fig:ser-eucl2}
 نمایانده شده است. آن مدل اقلیدسی نیست. افزون بر این، نمی‌توانیم با افزودن
 پیکان‌هایی به آن مدل، اقلیدسی‌اش کنیم. ناچار می‌شدیم میان~$[w_2]$ و
-$[w_4]$ پیکان‌های دوسویه بیفزاییم، و سپس میان~$w_2$ و~$w_5$ نیز
+$[w_4]$ پیکان‌های دوسویه بیفزاییم، و سپس میان~$[w_2]$ و~$[w_5]$ نیز
 چنین کنیم. اما بناست~$\Box p$ در~$w_2$ صادق باشد، حال آنکه~$p$ در
 $w_5$ کاذب است.
 
@@ -63,25 +63,26 @@ $w_5$ کاذب است.
     \node[world] (w1)
           [label={left: \mFalse{p}},
             label={right:$[w_1]=[w_3]$},
-            label={below: $\mSat{{}}{\Box p}$}] {$[w_1]$}; 
+            label={below: $\mSat{{}}{\Box p}$}] {$[w_1]$};
     \node[world] (w2)
          [label={right: \mTrue{p}},
            label = {below: $\mSat{{}}{\Box p}$},
-           right=of w1, yshift=1.5cm] {$[w_2]$}; 
+           right=of w1, yshift=1.5cm] {$[w_2]$};
+    \draw[reflexive above] (w2) to (w2);
     \draw[->] (w1) to (w2);
     \node[world] (w4)
          [label={right:\mTrue{p}},
            label={below: $\mSat/{{}}{\Box p}$},
            right=of w1,yshift=-1.5cm] {$[w_4]$};
     \draw[->] (w1) to (w4);
-    \draw[reflexive above] (w4) to (w4);     
+    \draw[reflexive above] (w4) to (w4);
     \node[world] (w5)
          [label={right: \mFalse{p}},
              label=below:$\mSat/{{}}{\Box p}$,
-             right=of w4] {$[w_5]$}; 
+             right=of w4] {$[w_5]$};
     \draw[->, bend left] (w4) to (w5);
     \draw[->, bend left] (w5) to (w4);
-    \draw[reflexive above] (w5) to (w5);     
+    \draw[reflexive above] (w5) to (w5);
   \end{tikzpicture}
   \caption{تصفیه‌ی مدلِ~\olref{fig:ser-eucl}.}
   \ollabel{fig:ser-eucl2}

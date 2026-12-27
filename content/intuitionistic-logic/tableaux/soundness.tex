@@ -28,7 +28,7 @@
   برای مجموعه‌ای ارضاپذیر از فرمول‌های پیشونددار باید دست‌کم یک
   شاخه‌ی باز داشته باشد.
 
-  برای به‌کاربستن این راهبرد در حالت موجهاتی، باید تعریف
+  برای به‌کاربستن این راهبرد در حالت شهودگرایانه، باید تعریف
   «ارضاپذیر» را به مدل‌های رابطه‌ای و پیشوندها گسترش دهیم. پس از این
   کار، برهان سرراست است.
 \end{explain}
@@ -38,7 +38,7 @@
   $P \subseteq (\PosInt)^* \setminus \{\emptyseq\}$، و
   $\mModel{M}$ مدلی باشد. تابع~$f\colon P \to W$ یک
   \emph{تفسیرِ}~$P$ در~$\mModel{M}$ است اگر هرگاه~$\sigma$ و
-  $\sigma.n$ هر دو در~$P$ باشند، آنگاه~$Rf(\sigma)f(\sigma.n)$ برقرار باشد.
+  $\sigma'$ هر دو در~$P$ باشند و~$\sigma'$ امتداد~$\sigma$ باشد، آنگاه~$Rf(\sigma)f(\sigma')$ برقرار باشد.
 
   نسبت به یک تفسیر از پیشوندهای~$P$ می‌توانیم تعریف کنیم:
   \begin{enumerate}
@@ -49,9 +49,9 @@
   \end{enumerate}
 \end{defn}
 
-توجه کنید که چون~$R$ بازتابی و متعدی است و~$\sigma.{*}$ بر~$\sigma$،
-$\sigma.n_1$، $\sigma.n_1.n_2$، \dots{} دلالت دارد،
-$Rf(\sigma)f(\sigma.{*})$ نیز برقرار است.
+بنابراین، هرگاه~$\sigma$ و~$\sigma.{*}$ به~$P$ تعلق داشته باشند،
+$Rf(\sigma)f(\sigma.{*})$ برقرار است؛ حالت امتداد تهی نیز از
+بازتابی‌بودن~$R$ نتیجه می‌شود.
 
 \begin{defn}
   فرض کنید~$\Gamma$ مجموعه‌ای از فرمول‌های پیشونددار باشد و
@@ -74,12 +74,12 @@ $Rf(\sigma)f(\sigma.{*})$ نیز برقرار است.
 
 \begin{proof}
   چون همواره~$\mSat/{M}{\lfalse}[f(\sigma)]$، هر~$\Gamma$ای که
-  $\sFmla{\True}{\lfalse}$ را دربرداشته باشد ارضاناپذیر است.
+  $\sFmla{\True}{\lfalse}[\sigma]$ را دربرداشته باشد ارضاناپذیر است.
 
   همچنین هیچ مدل~$\mModel{M}$ و تفسیر~$f$ از~$P(\Gamma)$ نمی‌تواند وجود
-  داشته باشد که هر دو برقرار باشند. اگر~$\mSat{M}{!A}[f(\sigma)]$، آنگاه
+  داشته باشد که هر دو رابطه‌ی~$\mSat{M}{!A}[f(\sigma)]$ و~$\mSat/{M}{!A}[f(\sigma.{*})]$ برقرار باشند. اگر~$\mSat{M}{!A}[f(\sigma)]$، آنگاه
   بنا بر~\olref[sem][rel]{prop:true-monotonic}، از آنجا که
-  $Rf(\sigma)(\sigma.{*})$، داریم~$\mSat{M}{!A}[f(\sigma)]$. پس نمی‌توانیم
+  $Rf(\sigma)f(\sigma.{*})$، داریم~$\mSat{M}{!A}[f(\sigma.{*})]$. پس نمی‌توانیم
   هم~$\mSat{M}{!A}[f(\sigma)]$ و هم~$\mSat/{M}{!A}[f(\sigma.{*})]$ را
   داشته باشیم.
 \end{proof}
@@ -138,7 +138,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ همان فرمول علامت‌داری ب�
   $\mModel{M}$ نسبت به~$f$، هم~$\sFmla{\True}{!B}[\sigma]$ و هم
   $\sFmla{\True}{!C}[\sigma]$ را ارضا می‌کند.
 \item شاخه با اعمال~$\TRule{\False}{\lor}$ بر
-  $\sFmla{\False}{!B \lor !C} \in \Gamma$ گسترش می‌یابد: تمرین.
+  $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$ گسترش می‌یابد: تمرین.
 \item شاخه با اعمال~$\TRule{\False}{\lif}$ بر
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$ گسترش می‌یابد. این
   کار دو فرمول علامت‌دار تازه روی شاخه پدید می‌آورد:
@@ -149,22 +149,29 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ همان فرمول علامت‌داری ب�
   چون~$\Gamma$ ارضاپذیر است، مدل~$\mModel{M}$ و تفسیر~$f$ از
   $P(\Gamma)$ وجود دارند که~$\mSat{M}{\Gamma}[f]$؛ به‌ویژه
   $\mSat/{M}{!B \lif !C}[f(\sigma)]$ برقرار است. باید نشان دهیم
-  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$ ارضاپذیر است. برای این کار تفسیری از
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n],
+  \sFmla{\False}{!C}[\sigma.n]\}$ ارضاپذیر است. برای این کار تفسیری از
   $P(\Gamma) \cup \{\sigma.n\}$ چنین تعریف می‌کنیم:
   
   چون~$\mSat/{M}{!B \lif !C}[f(\sigma)]$، جهانی مانند~$w \in W$ وجود دارد
   که~$Rf(\sigma)w$، $\mSat{M}{!B}[w]$ و
   $\mSat/{M}{!C}[w]$ برقرار است. فرض کنید~$f'$ مانند~$f$ باشد، جز آنکه
   $f'(\sigma.n) = w$ برقرار باشد. چون~$f'(\sigma) = f(\sigma)$ و
-  $Rf(\sigma)w$، $Rf'(\sigma)f'(\sigma.n)$ برقرار است، بنابراین~$f'$ تفسیری از
+  $Rf(\sigma)w$، $Rf'(\sigma)f'(\sigma.n)$ برقرار است. اگر~$\sigma$
+  امتداد پیشوندی مانند~$\sigma' \in P(\Gamma)$ باشد، آنگاه
+  $Rf(\sigma')f(\sigma)$ برقرار است و، چون~$R$ متعدی است،
+  $Rf'(\sigma')f'(\sigma.n)$ نیز برقرار است. هیچ پیشوندی در~$P(\Gamma)$
+  امتداد~$\sigma.n$ نیست: چون همه‌ی فرض‌ها پیشوند یکسانی دارند، پیشوندی
+  مانند~$\sigma.n.k$ تنها در شاخه‌ای می‌تواند وارد شود که~$\sigma.n$
+  از پیش در آن رخ داده باشد، اما~$\sigma.n$ تازه است. بنابراین~$f'$ تفسیری از
   $P(\Gamma) \cup \{\sigma.n\}$ است. آشکارا
   $\mSat{M}{!B}[f'(\sigma.n)]$ و~$\mSat/{M}{!C}[f'(\sigma.n)]$ برقرار است.
   چون برای همه‌ی پیشوندهای~$\sigma' \in P(\Gamma)$،
   $f(\sigma') = f'(\sigma')$، $\mSat{M}{\Gamma}[f']$ برقرار است. پس
   $\mModel{M}, f'$ مجموعه‌ی
-  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$ را ارضا می‌کند.
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n], \sFmla{\False}{!C}[\sigma.n]\}$ را ارضا می‌کند.
 \end{enumerate}
-اکنون استنتاج‌های ممکن با دو مقدمه را بررسی می‌کنیم.
+اکنون استنتاج‌های ممکنی را بررسی می‌کنیم که شاخه‌ای را به دو شاخه تقسیم می‌کنند.
 \begin{enumerate}
 \item شاخه با اعمال~$\TRule{\False}{\land}$ بر
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$ گسترش می‌یابد و دو
@@ -204,7 +211,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$ همان فرمول علامت‌داری ب�
   آنگاه~$f$ تفسیری از~$P(\Delta)$ در~$\mModel{M}$ است و~$\mModel{M}$
   نسبت به~$f$، $\Delta$ را ارضا می‌کند. اما بنا بر
   \olref{thm:tableau-soundness}، چون~$\Delta$ یک تابلوی بسته
-  دارد ارضاناپذیر است و به تناقض می‌رسیم. پس باید~$\Gamma \Proves !A$ برقرار باشد.
+  دارد ارضاناپذیر است و به تناقض می‌رسیم. پس باید~$\Gamma \Entails !A$ برقرار باشد.
 \end{proof}
 
 \begin{cor}

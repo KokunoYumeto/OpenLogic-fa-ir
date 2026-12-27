@@ -43,24 +43,24 @@
 \end{defn}
 
 \begin{explain}
-برای نمونه، هر شاخه‌ی کامل هرگاه~$\sFmla{\True}{!B \land
-  !C}$ را شامل شود، $\sFmla{\True}{!B}[\sigma]$ و
+برای نمونه، هر شاخه‌ی کامل هرگاه~$\sFmla{\True}{!B
+  \land !C}[\sigma]$ را شامل شود، $\sFmla{\True}{!B}[\sigma]$ و
 $\sFmla{\True}{!C}[\sigma]$ را نیز شامل می‌شود. اگر
 $\sFmla{\True}{!B \lor !C}[\sigma]$ را شامل شود، دست‌کم یکی از
-$\sFmla{\False}{!B}[\sigma]$ و~$\sFmla{\True}{!C}[\sigma]$ را شامل
-می‌شود. اگر \iftag{prvBox}{$\sFmla{\False}{\Box}[\sigma]$}
-{$\sFmla{\True}{\Diamond}[\sigma]$} را شامل شود، برای دست‌کم یک
-$n$، \iftag{prvBox}{$\sFmla{\False}{\Box}[\sigma.n]$}
-{$\sFmla{\True}{\Diamond}[\sigma.n]$} را نیز شامل می‌شود. و هرگاه
-\iftag{prvBox}{$\sFmla{\True}{\Box}[\sigma]$}
-{$\sFmla{\False}{\Diamond}[\sigma]$} را شامل شود، برای هر~$n$ که
+$\sFmla{\True}{!B}[\sigma]$ و~$\sFmla{\True}{!C}[\sigma]$ را شامل
+می‌شود. اگر \iftag{prvBox}{$\sFmla{\False}{\Box !B}[\sigma]$}
+{$\sFmla{\True}{\Diamond !B}[\sigma]$} را شامل شود، برای دست‌کم یک
+$n$، \iftag{prvBox}{$\sFmla{\False}{!B}[\sigma.n]$}
+{$\sFmla{\True}{!B}[\sigma.n]$} را نیز شامل می‌شود. و هرگاه
+\iftag{prvBox}{$\sFmla{\True}{\Box !B}[\sigma]$}
+{$\sFmla{\False}{\Diamond !B}[\sigma]$} را شامل شود، برای هر~$n$ که
 $\sigma.n$ روی شاخه استفاده‌شده است، \iftag{prvBox}
-{$\sFmla{\True}{\Box}[\sigma.n]$}
-{$\sFmla{\False}{\Diamond}[\sigma.n]$} را نیز شامل می‌شود.
+{$\sFmla{\True}{!B}[\sigma.n]$}
+{$\sFmla{\False}{!B}[\sigma.n]$} را نیز شامل می‌شود.
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
-  هر~$\Gamma$ متناهی یک تابلو دارد که هر شاخه‌ی آن کامل است.
+  هر~$\Gamma$ متناهی یک تابلو دارد که هر شاخه‌ی آن بسته یا کامل است.
 \end{prop}
 
 \begin{proof}
@@ -74,18 +74,18 @@ $\sigma.n$ روی شاخه استفاده‌شده است، \iftag{prvBox}
   شمار فرمول‌های پیشونددار و شمار پیشوندهای استفاده‌شده روی شاخه
   متناهی است، این روش سرانجام شاخه‌هایی (احتمالاً بسیار) ایجاد می‌کند
   که شاخه‌ی اصلی را گسترش می‌دهند. روش را بر هریک اعمال و تکرار کنید.
-  اما بنا بر این ساخت، هر شاخه بسته است.
+  بنا بر این ساخت، هر شاخه‌ای که باز بماند کامل است.
 \end{proof}
 
 \begin{thm}[تمامیت]
   \ollabel{thm:tableau-completeness}
-  اگر~$\Gamma$ هیچ تابلوی بسته‌ای نداشته باشد،
+  اگر~$\Gamma$ متناهی باشد و هیچ تابلوی بسته‌ای نداشته باشد،
   $\Gamma$ ارضاپذیر است.
 \end{thm}
 
 \begin{proof}
-بنا بر گزاره، $\Gamma$ تابلویی دارد که هر شاخه‌ی آن کامل است. چون
-هیچ تابلوی بسته‌ای ندارد، تابلویی دارد که در آن دست‌کم یک شاخه باز و
+بنا بر گزاره، $\Gamma$ تابلویی دارد که هر شاخه‌ی آن بسته یا کامل است. چون
+هیچ تابلوی بسته‌ای ندارد، دست‌کم یکی از شاخه‌ها باز و
 کامل است. فرض کنید~$\Delta$ مجموعه‌ی فرمول‌های
 پیشونددار روی آن شاخه و~$P(\Delta)$ مجموعه‌ی پیشوندهای به‌کاررفته در آن
 باشد.
@@ -106,6 +106,12 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$، آنگاه
 $\mSat/{M(\Delta)}{!A}[\sigma]$ برقرار است.
 
 \begin{enumerate}
+  \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\sFmla{\True}{\indfrm}[\sigma]
+    \notin \Delta$ برقرار است، زیرا در غیر این صورت شاخه بسته می‌بود. و بنا به تعریف،
+    $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\sFmla{\False}{\indfrm}[\sigma]
+    \notin \Delta$ برقرار است، زیرا در غیر این صورت شاخه بسته می‌بود. و بنا به تعریف،
+    $\mSat{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.}}{}
   \item \indcase{!A}{p}{اگر~$\sFmla{\True}{\indfrm}[\sigma] \in
     \Delta$، آنگاه~$\sigma \in V(p)$ (بنا به تعریف~$V$)، و بنابراین
     $\mSat{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.
@@ -136,7 +142,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$ برقرار است.
       شاخه کامل است، یا~$\sFmla{\False}{!B}[\sigma] \in \Delta$ یا
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ برقرار است. بنا بر فرض استقرا،
       یا~$\mSat/{M(\Delta)}{!B}[\sigma]$ یا
-      $\mSat/{M(\Delta)}{!B}[\sigma]$ برقرار است. پس
+      $\mSat/{M(\Delta)}{!C}[\sigma]$ برقرار است. پس
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.}}
   \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{تمرین.}{اگر
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$، آنگاه چون شاخه
@@ -150,7 +156,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$ برقرار است.
       شاخه کامل است، هم~$\sFmla{\False}{!B}[\sigma] \in \Delta$ و هم
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ برقرارند. بنا بر فرض استقرا،
       هم~$\mSat/{M(\Delta)}{!B}[\sigma]$ و هم
-      $\mSat/{M(\Delta)}{!B}[\sigma]$ برقرارند. پس
+      $\mSat/{M(\Delta)}{!C}[\sigma]$ برقرارند. پس
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.}}
   \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{تمرین.}{اگر
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$، آنگاه چون شاخه
@@ -164,7 +170,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$ برقرار است.
       شاخه کامل است، هم~$\sFmla{\True}{!B}[\sigma] \in \Delta$ و هم
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ برقرارند. بنا بر فرض استقرا،
       هم~$\mSat{M(\Delta)}{!B}[\sigma]$ و هم
-      $\mSat/{M(\Delta)}{!B}[\sigma]$ برقرارند. پس
+      $\mSat/{M(\Delta)}{!C}[\sigma]$ برقرارند. پس
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$ برقرار است.}}
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{تمرین.}{اگر
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$، آنگاه چون شاخه
@@ -205,7 +211,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$ برقرار است.
 
 \begin{cor}
 \ollabel{cor:entailment-completeness}
-اگر~$\Gamma \Entails !A$، آنگاه
+اگر~$\Gamma$ متناهی باشد و~$\Gamma \Entails !A$، آنگاه
 $\Gamma \Proves !A$ برقرار است.
 \end{cor}
 

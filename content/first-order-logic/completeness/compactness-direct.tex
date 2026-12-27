@@ -140,7 +140,14 @@ $\Struct{M(\Gamma^*)}$ پوشیده است.}{}
 برهان لم صدق (\olref[mod]{lem:truth}) پیش می‌رود اگر
 ارجاع‌های \olref[ccs]{prop:ccs}\iftag{FOL}{ و
 \olref[hen]{prop:saturated-instances}}{} را با ارجاع‌های
-\olref{prop:fsat-ccs}\iftag{FOL}{ و \olref{prop:fsat-instances}، به ترتیب،}{} جایگزین کنیم.
+\olref{prop:fsat-ccs}\iftag{FOL}{ و \olref{prop:fsat-instances}، به ترتیب،}{} جایگزین کنیم.\iftag{FOL}{
+اگر $\Gamma$ شامل~$\eq$ باشد، به‌جای آن ساختار~$\Struct{\equivclass{M}{\approx}}$
+را به کار می‌بریم که در \olref[ide]{defn:term-model-factor} و
+\olref[ide]{lem:truth} آمده است. \olref[ide]{prop:approx-equiv} برای
+مجموعه‌ی کامل و متناهی‌وار ارضاپذیر~$\Gamma^*$ نیز برقرار است: اگر یکی از
+خواصی که در آنجا فهرست شده‌اند برقرار نمی‌بود، $\Gamma^*$ زیرمجموعه‌ای
+متناهی و ارضاناپذیر می‌داشت؛ برای نمونه،
+$\{\eq[t][t'], \eq[t'][t''], \eq/[t][t'']\}$، اگر $\approx$ متعدی نمی‌بود.}{}
 \end{proof}
 
 \tagprob{FOL}

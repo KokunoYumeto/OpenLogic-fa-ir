@@ -127,6 +127,8 @@ $!A(x)$ بازمی‌گرداند؛ و برهان $\lexists[x][!A(x)]$ از مق
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
@@ -199,6 +201,8 @@ $\mSat{M}{!A}[w]$ سپس این رابطه را به فرمول‌های دلخ�
 \item $\mSat{M}{(!A \lif !B)}[w]$ اگر و تنها اگر، برای هر
   $w' \geq w$، اگر $\mSat{M}{!A}[w']$، آنگاه $\mSat{M}{!B}[w']$.
 \end{enumerate}
+(به‌جای $\lnot !A$، $\ltrue$ و~$!A \liff !B$ به ترتیب بخوانید
+$!A \lif \lfalse$، $\lfalse \lif \lfalse$ و~$(!A \lif !B) \land (!B \lif !A)$.)
 تمرین خوبی است که بکوشید نشان دهید $\lnot (p \land q) \lif
 (\lnot p \lor \lnot q)$ از دیدگاه شهودگرایانه معتبر نیست: ساختاری کریپکی دست‌وپا کنید که مثال نقض آن باشد.
 
