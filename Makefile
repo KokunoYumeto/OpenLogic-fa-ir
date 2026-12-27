@@ -38,8 +38,10 @@ clean-all:
 
 index.html: FORCE_MAKE
 	cp INDEX.md index-fa.md
-	echo "<h2>بخش‌ها، فصل‌ها و زیربخش‌ها</h2>" >> index-fa.md
-	../../misc/htmltoc content content | sed -e "1d" -e 's/\.pdf>/-fa.pdf>/g' >> index-fa.md
+# The list of every part, chapter and section is left out: its links need a PDF of every section (make everything).
+# To print it again, take the # off the next two lines.
+#	echo "<h2>بخش‌ها، فصل‌ها و زیربخش‌ها</h2>" >> index-fa.md
+#	../../misc/htmltoc content content | sed -e "1d" -e 's/\.pdf>/-fa.pdf>/g' >> index-fa.md
 	echo "<p>بازبینی Git <code>" >> index-fa.md
 	grep shash .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/\1/' >>index-fa.md
 	grep authsdate .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/(\1)/' >> index-fa.md
