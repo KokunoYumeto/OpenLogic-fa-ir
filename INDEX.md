@@ -15,7 +15,7 @@ Open Logic Text به [زبان‌های بسیاری](https://builds.openlogicpr
 
 ### [*مجموعه‌ها، منطق، محاسبه (Sets, Logic, Computation)*](textbooks/sets-logic-computation/)
 
-[![](textbooks/sets-logic-computation/slc.png)](textbooks/sets-logic-computation/)_مجموعه‌ها، منطق، محاسبه_ ترجمه‌ی فارسی کتاب
+[<img src="textbooks/sets-logic-computation/slc.png" alt="" align="left" style="float: left">](textbooks/sets-logic-computation/)_مجموعه‌ها، منطق، محاسبه_ ترجمه‌ی فارسی کتاب
 _[Sets, Logic, Computation](https://slc.openlogicproject.org/)_، کتاب درسی
 مقدماتی فرامنطق اثر ریچارد زک است. این کتاب نظریه‌ی ساده‌انگارانه‌ی مجموعه‌ها،
 منطق مرتبه‌ی اول، حساب سکوئنت و استنتاج طبیعی، قضیه‌های تمامیت، فشردگی و
@@ -29,7 +29,7 @@ _[Sets, Logic, Computation](https://slc.openlogicproject.org/)_، کتاب در�
 
 ### [*ناتمامیت و محاسبه‌پذیری (Incompleteness and Computability)*](textbooks/incompleteness-computability/)
 
-[![](textbooks/incompleteness-computability/ic.png)](textbooks/incompleteness-computability/)_ناتمامیت و محاسبه‌پذیری_ ترجمه‌ی فارسی کتاب
+[<img src="textbooks/incompleteness-computability/ic.png" alt="" align="left" style="float: left">](textbooks/incompleteness-computability/)_ناتمامیت و محاسبه‌پذیری_ ترجمه‌ی فارسی کتاب
 _[Incompleteness and Computability](https://ic.openlogicproject.org/)_، کتاب
 درسی قضیه‌های ناتمامیت گودل و نظریه‌ی محاسبه‌پذیری اثر ریچارد زک است که
 برای درس Logic III دانشگاه کلگری و بر پایه‌ی پروژه‌ی منطق باز
@@ -43,7 +43,7 @@ _[Incompleteness and Computability](https://ic.openlogicproject.org/)_، کتا�
 
 ### [*جعبه‌ها و لوزی‌ها (Boxes and Diamonds)*](textbooks/boxes-and-diamonds/)
 
-[![](textbooks/boxes-and-diamonds/bd.png)](textbooks/boxes-and-diamonds/)_جعبه‌ها و لوزی‌ها_ ترجمه‌ی فارسی کتاب
+[<img src="textbooks/boxes-and-diamonds/bd.png" alt="" align="left" style="float: left">](textbooks/boxes-and-diamonds/)_جعبه‌ها و لوزی‌ها_ ترجمه‌ی فارسی کتاب
 _[Boxes and Diamonds](https://bd.openlogicproject.org/)_، کتاب درسی منطق
 موجهات و دیگر منطق‌های مفهومی اثر ریچارد زک است که بر پایه‌ی پروژه‌ی منطق
 باز (Open Logic Project) تهیه شده است. این کتاب منطق‌های موجهات نرمال،
@@ -56,7 +56,7 @@ _[Boxes and Diamonds](https://bd.openlogicproject.org/)_، کتاب درسی م�
 
 ### [*نظریه‌ی مجموعه‌ها (Set Theory: An Open Introduction)*](textbooks/set-theory/)
 
-[![](textbooks/set-theory/settheory.png)](textbooks/set-theory/)_نظریه‌ی مجموعه‌ها_ ترجمه‌ی فارسی کتاب
+[<img src="textbooks/set-theory/settheory.png" alt="" align="left" style="float: left">](textbooks/set-theory/)_نظریه‌ی مجموعه‌ها_ ترجمه‌ی فارسی کتاب
 _[Set Theory: An Open Introduction](https://st.openlogicproject.org/)_،
 مقدمه‌ای کوتاه بر فلسفه‌ی نظریه‌ی مجموعه‌ها اثر تیم باتن است که برای
 دانشجویانی با اندکی پیش‌زمینه در منطق و مقداری ریاضیات دبیرستانی نوشته شده
@@ -69,7 +69,7 @@ _[Set Theory: An Open Introduction](https://st.openlogicproject.org/)_،
 
 ### [*منطق میانی (Intermediate Logic)*](textbooks/intermediate-logic/)
 
-[![](textbooks/intermediate-logic/il.png)](textbooks/intermediate-logic/)_منطق میانی_ ترجمه‌ی فارسی کتاب
+[<img src="textbooks/intermediate-logic/il.png" alt="" align="left" style="float: left">](textbooks/intermediate-logic/)_منطق میانی_ ترجمه‌ی فارسی کتاب
 _[Intermediate Logic](https://builds.openlogicproject.org/textbooks/intermediate-logic/)_،
 کتاب درسی نظریه‌ی پایه‌ای مجموعه‌ها، منطق مرتبه‌ی اول و قضیه‌های ناتمامیت
 گودل اثر مایکل هالت و ریچارد زک است که برای درس Intermediate Logic دانشگاه
@@ -81,7 +81,7 @@ _[Intermediate Logic](https://builds.openlogicproject.org/textbooks/intermediate
 
 ### [*چه می‌شود اگر؟ (What If?)*](textbooks/what-if/)
 
-[![](textbooks/what-if/wi.png)](textbooks/what-if/)_چه می‌شود اگر؟_ ترجمه‌ی فارسی کتاب
+[<img src="textbooks/what-if/wi.png" alt="" align="left" style="float: left">](textbooks/what-if/)_چه می‌شود اگر؟_ ترجمه‌ی فارسی کتاب
 _[What If?](https://builds.openlogicproject.org/textbooks/what-if/)_، کتاب
 درسی منطق‌های غیرکلاسیک اثر آدری یاپ و ریچارد زک است که بر پایه‌ی پروژه‌ی
 منطق باز (Open Logic Project) تهیه شده است. این کتاب هنوز در دست تدوین است
@@ -93,7 +93,7 @@ _[What If?](https://builds.openlogicproject.org/textbooks/what-if/)_، کتاب
 
 ### [*سکوئنت‌ها، برهان‌ها، نوع‌ها (Sequents, Proofs, Types)*](textbooks/sequents-proofs-types/)
 
-[![](textbooks/sequents-proofs-types/spt.png)](textbooks/sequents-proofs-types/)_سکوئنت‌ها، برهان‌ها، نوع‌ها_ ترجمه‌ی فارسی کتاب
+[<img src="textbooks/sequents-proofs-types/spt.png" alt="" align="left" style="float: left">](textbooks/sequents-proofs-types/)_سکوئنت‌ها، برهان‌ها، نوع‌ها_ ترجمه‌ی فارسی کتاب
 _[Sequents, Proofs, Types](https://builds.openlogicproject.org/textbooks/sequents-proofs-types/)_،
 کتاب درسی نظریه‌ی برهان بر پایه‌ی پروژه‌ی منطق باز (Open Logic Project) است.
 این کتاب هنوز در دست تدوین است!
