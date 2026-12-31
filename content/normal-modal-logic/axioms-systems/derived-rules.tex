@@ -61,9 +61,11 @@ $!A \lif !B$ و~$!B \lif !C$ به~$!A \lif !C$ به نوشتن نمونه‌ی �
 \end{prop}
 
 \begin{proof}
+آنچه در پی می‌آید از نظر فنی یک اشتقاق نیست، زیرا از قواعد مشتق استفاده
+می‌کند. این امر را با قرار دادنِ~$\Log{K} \Proves$ در ابتدای خط نشان می‌دهیم.
   \begin{derivation}
-    1. & $\Log{K} \Proves !A \lif (!B \lif (!A \land !B))$ & \Taut \\
-    2. & $\Log{K} \Proves \Box!A \lif (\Box !B \lif \Box(!A \land !B))$ & \RK, 1\\
+    1. & $\Log{K} \Proves !A \lif (!B \lif (!A \land !B))$ & \Taut \\*
+    2. & $\Log{K} \Proves \Box!A \lif (\Box !B \lif \Box(!A \land !B))$ & \RK, 1\\*
     3. & $\Log{K} \Proves (\Box!A \land \Box!B) \lif \Box(!A \land !B)$ & \PL, 2
   \end{derivation}
 \end{proof}
@@ -91,8 +93,8 @@ $!A \lif !B$ و~$!B \lif !C$ به~$!A \lif !C$ به نوشتن نمونه‌ی �
 کاربردهای~\olref{prop:rewriting} را با «$!B$ به جای~$!A$» مشخص خواهیم
 کرد. به بیان دیگر، «$!B$ به جای~$!A$» صورت کوتاهِ استدلال زیر است:
   \begin{derivation}
-    & $\Proves !C(!A)$ \\
-    & $\Proves !A \liff !B$\\
+    & $\Proves !C(!A)$ \\*
+    & $\Proves !A \liff !B$\\*
     & $\Proves !C(!B)$ & بنا بر~\olref{prop:rewriting}
   \end{derivation}
 برای نمونه:
@@ -102,16 +104,17 @@ $!A \lif !B$ و~$!B \lif !C$ به~$!A \lif !C$ به نوشتن نمونه‌ی �
 \end{prop}
 
 \begin{proof}
+  باز هم از قواعد مشتق استفاده می‌کنیم:
   \iftag{prvDiamond}{% Diamond is primitive
   \begin{derivation}
     1. & $\Log{K} \Proves \Diamond \lnot p \liff \lnot\Box\lnot\lnot p$ &
-    \Dual\\
-    2. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \PL, 1\\
+    \Dual\\*
+    2. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \PL, 1\\*
     3. & $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$ & $p$ به جای~$\lnot\lnot p$\\
   \end{derivation}
   }{% Diamond is defined
   \begin{derivation}
-    1. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \Taut\\
+    1. & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot p$ & \Taut\\*
     2. & $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$ & $p$ به جای~$\lnot\lnot p$\\
   \end{derivation}
   فرمول خط~$1$ نمونه‌ای از~$\lnot q \lif \lnot q$ با جانشینی
@@ -124,8 +127,8 @@ $!A \lif !B$ و~$!B \lif !C$ به~$!A \lif !C$ به نوشتن نمونه‌ی �
 استدلال زیر است:
   \begin{derivation}
     & $\Log{K} \Proves \lnot \Box \lnot\lnot p \lif \Diamond \lnot
-    p$\\
-    & $\Log{K} \Proves \lnot\lnot p \liff p$ & \Taut\\
+    p$\\*
+    & $\Log{K} \Proves \lnot\lnot p \liff p$ & \Taut\\*
     & $\Log{K} \Proves \lnot\Box p \lif \Diamond \lnot p$ & بنا بر~\olref{prop:rewriting}
   \end{derivation}
 نقش‌های~$!C(q)$، $!A$ و~$!B$ در~\olref{prop:rewriting} در اینجا
