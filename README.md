@@ -43,6 +43,12 @@ latexmk -r ../../../latexmkrc completeness
 
 *In English:* the third column of `TERMS.tsv` says where we found a term: among the terms approved by the Academy of Persian Language and Literature, or as the title of an article in the Persian Wikipedia. Where the column is empty, we found the term in neither.
 
+## واژه‌نامه
+
+اصطلاحات این ترجمه در واژه‌نامه‌ای گرد آمده است که هر کس می‌تواند آن را برای ترجمه‌های دیگر به کار ببرد: [TERMS.tsv](TERMS.tsv).
+
+همهٔ واژه‌نامه‌های ما: [جست‌وجوی یک واژه](https://kokunoyumeto.github.io/mathematical-glossaries/) · [همهٔ فهرست‌هایی که فارسی دارند](https://github.com/KokunoYumeto/mathematical-glossaries/blob/main/languages/persian.md) · [کل مجموعه](https://github.com/KokunoYumeto/mathematical-glossaries)
+
 ## سپاس و مجوز
 
 متن اصلی اثر [Open Logic Project](https://openlogicproject.org/) و همکاران آن است. منبع هر بخش در پرونده‌های `content/` آمده است.
